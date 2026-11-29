@@ -4,7 +4,7 @@ name: quick-alerts
 on:
   workflow_dispatch:
   push:
-    paths: ["docs/data/holdings.json", "docs/data/alerts.json", "scripts/notify.py", "scripts/holdings.py", "scripts/alerts.py"]
+    paths: ["docs/data/holdings.json", "docs/data/alerts.json", "scripts/notify.py", "scripts/holdings.py", "scripts/alerts.py", "scripts/quotes.py"]
   schedule:
     - cron: "*/10 * * * *"
 
@@ -38,6 +38,7 @@ jobs:
         run: pip install -r requirements.txt
       - if: steps.open.outputs.open == '1' || github.event_name != 'schedule'
         run: |
+          python scripts/quotes.py || echo "시세 갱신 실패"
           python scripts/alerts.py || echo "가격 알림 확인 실패"
           python scripts/holdings.py || echo "내 종목 확인 실패"
           python scripts/notify.py || echo "알림 발송 실패"
@@ -46,7 +47,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/alerts.json docs/data/holdings_state.json
+          git add docs/data/alerts.json docs/data/holdings_state.json docs/data/quotes.json
           git diff --cached --quiet && exit 0
           git commit -m "data: 알림 확인 $(TZ=Asia/Seoul date '+%m-%d %H:%M')"
           for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep 7; done

@@ -94,8 +94,20 @@ async function load(){
   const [p,m] = await Promise.all([fetch("data/picks.json"+bust).then(r=>r.ok?r.json():{picks:[]}),
                                    fetch("data/market.json"+bust).then(r=>r.ok?r.json():{})]);
   state.picks = p.picks||[]; state.market = m;
-  $("#updated").textContent = "마지막 갱신 " + (p.updated||"–").replace("T"," ") + " (한국시간)";
+  // 10분 시세 덮어쓰기(분석 갱신보다 새 시세면 현재가·수익률·지수 대비를 다시 계산)
+  let qt=""; try{ const qj=await fetch("data/quotes.json"+bust).then(r=>r.ok?r.json():null);
+    if(qj&&qj.q&&(qj.updated||"").slice(0,16)>(p.updated||"").slice(0,16)){ qt=qj.updated; applyQuotes(qj.q); } }catch(e){}
+  $("#updated").textContent = "분석 " + (p.updated||"–").replace("T"," ").slice(5,16) + (qt?" · 시세 "+qt.slice(11,16):"") + " (한국시간)";
   drawMarkets(); drawScore(); drawTabs(); drawList();
+}
+const IDX={KOSPI:"^KS11",KOSDAQ:"^KQ11",SP500:"^GSPC",NASDAQ:"^IXIC"};
+function applyQuotes(q){
+  for(const p of state.picks){ const x=q[p.ticker]; if(!x) continue;
+    p.livePrice=x.p;
+    if(p.status!=="active"||p.entry==="pending"||!p.recPrice||!counting(p)) continue;
+    p.lastPrice=x.p; p.lastDate=x.d||p.lastDate; p.ret=+((x.p/p.recPrice-1)*100).toFixed(2);
+    p.maxRet=Math.max(p.maxRet??p.ret,p.ret); p.minRet=Math.min(p.minRet??p.ret,p.ret);
+    const ix=q[IDX[p.market]]; if(ix&&p.recIndex){ p.benchRet=+((ix.p/p.recIndex-1)*100).toFixed(2); p.excess=+(p.ret-p.benchRet).toFixed(2); } }
 }
 function drawMarkets(){
   const box=$("#markets"); box.replaceChildren();
@@ -531,7 +543,7 @@ async function holdingPlan(p, hd){
   let rows; try{ rows=(await fetch("data/prices/"+p.ticker.replace("^","IDX_")+".json?t="+Date.now()).then(r=>r.json())).d; }catch(e){ return null; }
   if(!rows||rows.length<25) return null;
   const C=rows.map(r=>r[4]), H=rows.map(r=>r[2]), L=rows.map(r=>r[3]), n=C.length, cu=p.currency;
-  const cur=p.lastPrice||C[n-1], b=+hd.price, rp=+p.recPrice||b, k=b/rp;
+  const cur=p.livePrice||p.lastPrice||C[n-1], b=+hd.price, rp=+p.recPrice||b, k=b/rp;
   const tr=[]; for(let i=n-14;i<n;i++) tr.push(Math.max(H[i]-L[i],Math.abs(H[i]-C[i-1]),Math.abs(L[i]-C[i-1])));
   const atr=tr.reduce((a,x)=>a+x,0)/tr.length, ma20=C.slice(n-20).reduce((a,x)=>a+x,0)/20;
   let g=0,l=0; for(let i=n-14;i<n;i++){ const d=C[i]-C[i-1]; if(d>0) g+=d; else l-=d; } const rsi=l?100-100/(1+g/l):100;
@@ -655,7 +667,7 @@ function openDetail(p){
   const drawSum=()=>{ const hd=getHold()[p.id]; sum.replaceChildren();
     if(!(hd&&hd.price)){ sum.style.display="none"; editor.style.display=""; return; }
     sum.style.display=""; editor.style.display="none";
-    const r=p.lastPrice?(p.lastPrice/hd.price-1)*100:null;
+    const cp=p.livePrice||p.lastPrice; const r=cp?(cp/hd.price-1)*100:null;
     // 한 줄: "매수가 25,000원 +3.2%" — 줄을 누르면 수정
     const d=el("div"); d.style.cursor="pointer"; d.title="눌러서 수정";
     // 라벨은 작고 흐리게, 가격은 굵게, 수익률은 색+굵게
@@ -663,7 +675,7 @@ function openDetail(p){
     const L=t=>{ const x=el("span",null,t); Object.assign(x.style,{fontSize:"12px",color:"var(--sub)"}); return x; };
     const V=t=>{ const x=el("span",null,t); Object.assign(x.style,{fontSize:"17px",fontWeight:"700"}); return x; };
     d.append(L("매수가"),V(price(hd.price,p.currency)));
-    if(p.lastPrice){ const sep=el("span",null,"→"); sep.style.color="var(--sub)"; d.append(sep,L("현재가"),V(price(p.lastPrice,p.currency))); }
+    if(cp){ const sep=el("span",null,"→"); sep.style.color="var(--sub)"; d.append(sep,L("현재가"),V(price(cp,p.currency))); }
     if(r!=null){ const x=el("span",cls(r),(r>0?"+":"")+r.toFixed(1)+"%");
       Object.assign(x.style,{fontSize:"17px",fontWeight:"800",marginLeft:"4px",padding:"1px 8px",borderRadius:"6px",
         background:r>0?"rgba(239,68,68,.14)":r<0?"rgba(59,130,246,.14)":"rgba(127,127,127,.12)"}); d.append(x); }
