@@ -781,6 +781,8 @@ function drawHistory(box){
     const p=g[0], mine=g.find(x=>hold[x.id]);
     const r=el("tr"); r.style.cursor="pointer";
     const nm=el("td",null,(mine?"✓ ":"")+p.name); if(mine) nm.style.fontWeight="700"; nm.append(mkb(p.market));
+    { const pf=(state.prof||{})[p.ticker]; const sec=pf&&(pf.industry||pf.sector);
+      if(sec){ const x=el("span",null," "+String(sec).replace(/^코스닥 |^코스피 /,"")); Object.assign(x.style,{fontSize:"11px",color:"var(--sub)",fontWeight:"400"}); nm.append(x); } }
     const label=(ML[p.method]||p.method)+(new Set(g.map(x=>x.method)).size>1||g.length>1?" 외":"");
     r.append(nm, el("td",null,label),
       el("td",null,p.recDate.slice(5)), el("td","r "+(counting(p)?cls(p.ret):""),counting(p)?pct(p.ret):(p.entry==="pending"?"진입 대기":"집계 전")), el("td","r "+(counting(p)?cls(p.excess):""),counting(p)?pct(p.excess):"–"),
