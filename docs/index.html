@@ -205,6 +205,7 @@ function card(p){
   c.append(line);
   if(p.ext && counting(p)) c.append(el("div","meta "+cls(p.ext.ret), (p.ext.phase==="pre"?"프리마켓 ":"애프터마켓 ")+price(p.ext.price,p.currency)+" (추천가 대비 "+pct(p.ext.ret)+", 참고용)"));
   if(p.entryNote) c.append(el("div","meta",p.entryNote));
+  if(p.invalid) c.append(el("div","meta down","⚠ "+p.invalid));
   if(p.source) c.append(el("div","meta","근거: "+p.source));
   const ol=el("ol"); (p.reasons||[]).slice(0,5).forEach(r=>ol.append(el("li",null,r))); c.append(ol);
   const det=el("details"); det.append(el("summary",null,"차트 보기"));

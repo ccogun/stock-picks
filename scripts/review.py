@@ -76,7 +76,7 @@ def adjust(state: dict, key: str, new, reason: str, now: datetime, sub: str | No
 def main() -> None:
     now = now_kst()
     picks = load_json(PICKS_FILE, {"picks": []})["picks"]
-    picks = sorted(picks, key=lambda p: p["recAt"])
+    picks = sorted([p for p in picks if not p.get("invalid")], key=lambda p: p["recAt"])   # 데이터 오류 추천은 학습 제외
     chart = [p for p in picks if p["method"] == "chart"]
     inv = [p for p in picks if p["method"] == "investor"]
     strat = [p for p in picks if p["method"] == "strategy"]
