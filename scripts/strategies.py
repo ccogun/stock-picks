@@ -211,8 +211,10 @@ def screen_strategies(market: str, universe: list[list[str]], data: dict, reg: d
             for k, ex in BOOK[MARKETS[market]["region"]].items():
                 if S.get(k) is not None and S[k][-1]:
                     sigs.append((f"book_{k}", BOOK_LABEL[k], 45 + rs_pct / 4 + ex * 3))
+        # 재무형 신호(가치·배당·퀄리티)는 추천에서 제외(사용자 결정) — 재무는 적자·고부채 걸러내기에만 쓴다
+        sigs = [s for s in sigs if s[0] not in ("value", "dividend", "quality")]
         if reg["regime"] == "하락":
-            sigs = [s for s in sigs if s[0] in ("value", "dividend", "quality", "trendline", "zone") or rs_pct >= 60]
+            sigs = [s for s in sigs if s[0] in ("trendline", "zone") or rs_pct >= 60]
         for s, why, sc in sigs:
             out.append({"ticker": ticker, "name": name, "signal": s, "why": why, "x": x, "f": f,
                         "rs_pct": rs_pct, "score": sc + P["weight"].get(s, 0)})
