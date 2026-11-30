@@ -4,7 +4,7 @@
    "no": 426,
    "name": "양자암호/양자컴퓨팅",
    "totalCount": 26,
-   "changeRate": "11.32",
+   "changeRate": "11.46",
    "riseCount": 24,
    "fallCount": 2,
    "steadyCount": 0
@@ -13,7 +13,7 @@
    "no": 580,
    "name": "유심(USIM)",
    "totalCount": 5,
-   "changeRate": "8.63",
+   "changeRate": "8.21",
    "riseCount": 5,
    "fallCount": 0,
    "steadyCount": 0
@@ -50,7 +50,7 @@
     "fluctuationsRatio": "29.79",
     "accumulatedTradingVolume": "752,943",
     "accumulatedTradingValue": "229",
-    "localTradedAt": "2026-11-30T12:53:03+09:00",
+    "localTradedAt": "2026-11-30T12:59:19+09:00",
     "marketValue": "108",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -94,17 +94,17 @@
     "reutersCode": "065440",
     "stockName": "이루온",
     "sosok": "1",
-    "closePrice": "1,230",
-    "compareToPreviousClosePrice": "60",
+    "closePrice": "1,228",
+    "compareToPreviousClosePrice": "58",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "5.13",
-    "accumulatedTradingVolume": "73,134",
-    "accumulatedTradingValue": "89",
-    "localTradedAt": "2026-11-30T12:54:49+09:00",
+    "fluctuationsRatio": "4.96",
+    "accumulatedTradingVolume": "73,507",
+    "accumulatedTradingValue": "90",
+    "localTradedAt": "2026-11-30T12:59:15+09:00",
     "marketValue": "335",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/065440",
     "newPcUrl": "https://stock.naver.com/domestic/stock/065440",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/065440_interest.png",
-    "closePriceRaw": "1230",
-    "compareToPreviousClosePriceRaw": "60",
-    "accumulatedTradingVolumeRaw": "73134",
-    "accumulatedTradingValueRaw": "89000000",
-    "marketValueRaw": "33548274600"
+    "closePriceRaw": "1228",
+    "compareToPreviousClosePriceRaw": "58",
+    "accumulatedTradingVolumeRaw": "73507",
+    "accumulatedTradingValueRaw": "90000000",
+    "marketValueRaw": "33493724560"
    }
   ]
  }
