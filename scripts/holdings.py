@@ -65,7 +65,7 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None) -> tuple[str,
         a, why = "1/4 추가 익절, 나머지는 추적", f"2차 목표 {P(t2)}({pc(t2)}) 도달, 추적 손절선 {P(trail)}"
     elif cur >= t1:
         a, why = "절반 익절", f"1차 목표 {P(t1)}({pc(t1)}) 도달 — 나머지는 손절선을 매수가로"
-    elif cur > b and rsi > 75 and cur > ma20 + 2.5 * atr:
+    elif cur - b >= max(R, 0.5 * (t1 - b)) and rsi > 75 and cur > ma20 + 2.5 * atr:   # 수익이 충분히 났을 때만 과열 익절
         a, why = "1/3 부분 익절", f"단기 과열(RSI {rsi:.0f}, 20일선 위 2.5ATR 이상)"
     elif reached:
         a, why = "보유 (추적 손절)", f"추적 손절선 {P(trail)}"
