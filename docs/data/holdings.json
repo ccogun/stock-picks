@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:15",
+ "updated": "2026-11-30T03:38",
  "items": [
   {
    "id": "2026-11-25-KOSPI-chart-192820.KS",
@@ -89,6 +89,15 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 57060,
+   "at": "2026-11-30"
+  },
+  {
+   "id": "2026-11-26-KOSDAQ-combined-086450.KQ",
+   "ticker": "086450.KQ",
+   "name": "동국제약",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 25532,
    "at": "2026-11-30"
   }
  ]
