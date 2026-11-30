@@ -136,14 +136,14 @@ function drawScore(){
 }
 function drawTabs(){
   const box=$("#tabs"); box.replaceChildren();
-  for(const k of ["ALL","KR","US","THEME","MAP","PAT","LEARN"]){
+  for(const k of ["ALL","THEME","MAP","PAT","LEARN"]){
     const b=el("button", state.tab===k?"on":"", k==="THEME"?"테마":k==="ALL"?"전체 기록":k==="LEARN"?"학습":k==="PAT"?"가격대 패턴":k==="MAP"?"섹터 지도":REGION[k].label);
     b.addEventListener("click",()=>{state.tab=k; drawTabs(); drawList();}); box.append(b);
   }
 }
 function drawList(){
   const box=$("#list"); box.replaceChildren();
-  if(state.tab==="ALL") return drawHistory(box);
+  if(state.tab==="ALL"||state.tab==="KR"||state.tab==="US") return drawHistory(box);
   if(state.tab==="LEARN") return drawLearn(box);
   if(state.tab==="PAT") return drawPatterns(box);
   if(state.tab==="MAP") return drawHeatmap(box);
@@ -156,9 +156,9 @@ function drawList(){
   fetch("data/alerts.json?t="+Date.now()).then(r=>r.ok?r.json():null).then(j=>{
     const al=((j&&j.alerts)||[]).filter(a=>a.kind!=="holding"&&(state.tab==="US")===!/\.(KS|KQ)$/.test(a.ticker));
     if(!al.length) return; const c=el("div","card"); c.append(el("b",null,"🔔 가격 알림"));
-    al.forEach(a=>{ const d=el("div","meta"); const gap=a.last?((a.last/a.level-1)*100):null;
+    al.forEach(a=>{ const d=el("div","meta"); const gap=a.last?((a.level/a.last-1)*100):null;
       d.textContent=(a.hitAt?"✅ 도달 ":"⏳ 대기 ")+a.name+" "+(a.dir==="above"?"≥ ":"≤ ")+a.level
-        +(a.hitAt?" ("+a.hitAt.replace("T"," ").slice(5,16)+")":(gap!=null?" · 현재 "+a.last+" ("+pct(gap)+" 남음)":""))+(a.note?" · "+a.note:"");
+        +(a.hitAt?" ("+a.hitAt.replace("T"," ").slice(5,16)+")":(gap!=null?" · 현재 "+a.last+" (도달까지 "+pct(gap)+")":""))+(a.note?" · "+a.note:"");
       c.append(d); });
     box.prepend(c); }).catch(()=>{});
   const act=meth=>state.picks.filter(p=>mks.includes(p.market) && p.method===meth && p.status==="active")
@@ -643,6 +643,11 @@ function openDetail(p){
   kv(info,"손절가 / 1차 목표가",(p.stop?price(p.stop,p.currency):"–")+" / "+(p.target?price(p.target,p.currency):"–"));
   kv(info,"평가",(p.verdict||"판단 중")+(p.status==="closed"?" (종료)":""),vcls(p.verdict));
   if(p.entryNote) info.append(el("div","note",p.entryNote));
+  const MEANING={combined:"종합 추천 — 투자자 근거와 차트 근거가 함께 있는 종목(주 추천)",investor:"투자자 방식 — 내부자·기관 등 투자자 근거 추천",
+    chart:"방식별 후보(차트) — 학습용, 매수 추천 아님",strategy:"방식별 후보(전통 전략) — 학습용, 매수 추천 아님",swing:"방식별 후보(단기 스윙 1~5일, 모의 검증) — 학습용",
+    theme:"이슈 테마 추천 — 고위험·단기(최대 5거래일)",theme_cand:"테마별 후보 — 학습용, 매수 추천 아님"};
+  if(MEANING[p.method]) info.append(el("div","note","구분: "+MEANING[p.method]));
+  { const m=state.market[p.market]; if(m) info.append(el("div","note","시장: "+(MK[p.market]||p.market)+" "+m.regime+" — "+m.note)); }
   sh.append(info);
 
   // 추천 근거·차트 (한국·미국 탭 카드 내용)
@@ -732,6 +737,18 @@ function drawHistory(box){
       background:histRegion===k?"var(--text)":"transparent",color:histRegion===k?"var(--bg)":"var(--sub)"});
     b.addEventListener("click",()=>{histRegion=k; drawList();}); seg.append(b); }
   box.append(seg);
+  for(const k of REGION[histRegion].mk){ const m=state.market[k]; if(!m) continue;
+    const n=el("div","note"); n.append(mkb(k)); n.firstChild.style.marginLeft="0";
+    n.append(document.createTextNode(" "+m.regime+" — "+m.note)); box.append(n); }
+  const alBox=el("div"); box.append(alBox);
+  fetch("data/alerts.json?t="+Date.now()).then(r=>r.ok?r.json():null).then(j=>{
+    const al=((j&&j.alerts)||[]).filter(a=>a.kind!=="holding"&&(histRegion==="US")===!/\.(KS|KQ)$/.test(a.ticker));
+    if(!al.length) return; const c=el("div","card"); c.append(el("b",null,"🔔 가격 알림"));
+    al.forEach(a=>{ const d=el("div","meta"); const gap=a.last?((a.level/a.last-1)*100):null;
+      d.textContent=(a.hitAt?"✅ 도달 ":"⏳ 대기 ")+a.name+" "+(a.dir==="above"?"≥ ":"≤ ")+a.level
+        +(a.hitAt?" ("+a.hitAt.replace("T"," ").slice(5,16)+")":(gap!=null?" · 현재 "+a.last+" (도달까지 "+pct(gap)+")":""))+(a.note?" · "+a.note:"");
+      c.append(d); });
+    alBox.append(c); }).catch(()=>{});
   const hold=getHold();
   const tg=el("label","meta"); tg.style.display="flex"; tg.style.gap="6px"; tg.style.alignItems="center"; tg.style.margin="0 0 8px";
   const c=el("input"); c.type="checkbox"; c.checked=histMine; c.addEventListener("change",()=>{histMine=c.checked; drawList();});
