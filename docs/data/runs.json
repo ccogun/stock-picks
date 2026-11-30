@@ -1046,5 +1046,17 @@
   "at": "2026-11-28T11:49+09:00",
   "scanned": [],
   "added": []
+ },
+ {
+  "at": "2026-11-30T08:58+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ"
+  ],
+  "added": [
+   "KOSPI:iM금융지주(strategy)",
+   "KOSPI:LG생활건강(strategy)",
+   "KOSDAQ:HPSP(strategy)"
+  ]
  }
 ]
