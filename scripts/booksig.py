@@ -51,10 +51,15 @@ LABEL = {
     "box_retest": "박스 상단 지지 전환: 긴 박스 상단을 뚫은 뒤 그 자리로 되돌림하고 반등",
     "fib786": "피보나치 0.786 되돌림 자리에서 반등",
     "hvn_bounce": "과거 횡보 매물대(거래량 많이 쌓인 가격대)까지 하락 후 반등",
+    # 재료 반응(뉴스·공시·실적·임상이 나온 날의 흔적)
+    "news_gap": "재료 반응: 3% 이상 갭 상승 + 거래량 3배↑ + 고가권 마감(+5% 이상)",
+    "news_follow": "재료 후속: 재료 반응 다음 날 갭을 지키고 추가 상승(실적 발표 후 추세 지속 효과)",
+    "rs_down": "역행 강세: 지수가 1.5% 넘게 빠진 날 거래량 2배↑로 3% 이상 상승",
 }
 TREND_RULES = {"granville1", "golden", "align", "squeeze", "sar", "cci0", "rsi50", "dmi", "ichimoku",
                "double_bottom", "gap", "trend_template", "tt_breakout", "vcp", "cup_handle", "flat_base",
-               "high_tight_flag", "stage2", "ma100", "high52", "pocket_pivot", "darvas", "diag_break"}
+               "high_tight_flag", "stage2", "ma100", "high52", "pocket_pivot", "darvas", "diag_break",
+               "news_gap", "news_follow", "rs_down"}
 
 
 def _cross_up(a: pd.Series, b) -> np.ndarray:
@@ -87,7 +92,7 @@ def _sar(h: np.ndarray, l: np.ndarray, af0=0.02, afmax=0.2) -> np.ndarray:
     return side
 
 
-def signals(df: pd.DataFrame) -> dict[str, np.ndarray]:
+def signals(df: pd.DataFrame, idx: pd.DataFrame | None = None) -> dict[str, np.ndarray]:
     c, o, h, l, v = df["Close"], df["Open"], df["High"], df["Low"], df["Volume"]
     n = len(df)
     ma = {k: c.rolling(k).mean() for k in (5, 20, 60, 120)}
@@ -323,6 +328,17 @@ def signals(df: pd.DataFrame) -> dict[str, np.ndarray]:
         if lo[t] <= z_hi and cc[t] >= z_lo and lo[t - 1] > z_hi:
             hv[t] = True
     S["hvn_bounce"] = hv
+
+    # ── 재료 반응 ──
+    rng_d = (h - l).replace(0, np.nan)
+    ng = ((o > h.shift(1) * 1.03) & (c >= o) & (c >= l + 0.7 * rng_d) & (v >= 3 * vavg) & (c / c.shift(1) - 1 >= 0.05))
+    S["news_gap"] = ng.to_numpy()
+    S["news_follow"] = (ng.shift(1, fill_value=False) & (l > o.shift(1)) & (c > c.shift(1))).to_numpy()
+    if idx is not None and len(idx):
+        ir = idx["Close"].pct_change().reindex(c.index).ffill(limit=2)
+        S["rs_down"] = ((ir <= -0.015) & (c / c.shift(1) - 1 >= 0.03) & (v >= 2 * vavg)).to_numpy()
+    else:
+        S["rs_down"] = np.zeros(n, bool)
 
     for k_ in S:
         S[k_] = np.nan_to_num(np.asarray(S[k_], dtype=float)).astype(bool)

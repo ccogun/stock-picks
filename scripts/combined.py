@@ -53,8 +53,14 @@ def build_candidates(market: str, tech: dict, fund: dict, flows: dict, reg: dict
     for o in tech.get("swing", []):
         add(o, "swing", "swing", o["x"]["c"])
 
+    from common import DATA, load_json
+    cats = {}
+    for x in load_json(DATA / "catalysts.json", {}).get("items", []):
+        cats.setdefault(x.get("ticker"), []).append(f"{x.get('type')}({x.get('strength', '')}) {x.get('summary', '')}"[:80])
     out = []
     for t, e in by.items():
+        if t in cats:
+            e["catalysts"] = cats[t][:3]
         bad = unsafe(fund.get(t))
         if bad:
             continue

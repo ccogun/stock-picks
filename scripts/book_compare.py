@@ -82,6 +82,7 @@ def main() -> None:
     global US_SET
     US_SET = us_set
     data = download(sorted(us_set | kr_set))
+    idxs = download(["^GSPC", "^KS11", "^KQ11"])
     events: dict[str, list[dict]] = {}
     by_mkt: dict[str, dict[str, list]] = {"US": {}, "KR": {}}
     base_r20, base_win_n, base_n, dates = [], 0, 0, []
@@ -89,7 +90,8 @@ def main() -> None:
         df = df.dropna(subset=["Open", "High", "Low", "Close"])
         if len(df) < 300:
             continue
-        S = signals(df)
+        ix = idxs.get("^GSPC") if t in US_SET else idxs.get("^KQ11" if t.endswith(".KQ") else "^KS11")
+        S = signals(df, ix)
         o, c = df["Open"].to_numpy(), df["Close"].to_numpy()
         n = len(df)
         r10 = np.full(n, np.nan)

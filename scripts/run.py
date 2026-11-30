@@ -566,6 +566,8 @@ def main() -> None:
                            "phase": session_phase(c["region"], now),
                            "updated": now.isoformat(timespec="minutes")}
             write_prices(c["index"], idx_data[c["index"]])
+            from strategies import IDX_CACHE
+            IDX_CACHE[m] = idx_data[c["index"]]
         else:
             print(f"[index] {m} 지수 시세 없음 — 이전 값 유지")
             mkt_info.setdefault(m, {})["phase"] = session_phase(c["region"], now)

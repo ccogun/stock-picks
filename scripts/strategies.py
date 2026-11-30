@@ -143,6 +143,9 @@ except Exception as _e:  # noqa: BLE001
     BOOK, BOOK_LABEL = {}, {}
 
 
+IDX_CACHE: dict = {}   # run.py 가 시장 지수 일봉을 넣어줌(역행 강세 판단용)
+
+
 def screen_strategies(market: str, universe: list[list[str]], data: dict, reg: dict, P: dict,
                       fund: dict) -> list[dict]:
     kr = MARKETS[market]["region"] == "KR"
@@ -207,7 +210,8 @@ def screen_strategies(market: str, universe: list[list[str]], data: dict, reg: d
                              45 + rs_pct / 4))
         # 『차트의 기술』 기법 — 6년 검증에서 채택된 것만(book_compare.json)
         if BOOK.get(MARKETS[market]["region"]):
-            S = book_signals(df)
+            S = book_signals(df, data.get(MARKETS[market]["index"]) if data.get(MARKETS[market]["index"]) is not None
+                             else IDX_CACHE.get(market))
             for k, ex in BOOK[MARKETS[market]["region"]].items():
                 if S.get(k) is not None and S[k][-1]:
                     sigs.append((f"book_{k}", BOOK_LABEL[k], 45 + rs_pct / 4 + ex * 3))
