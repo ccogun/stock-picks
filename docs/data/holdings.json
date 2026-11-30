@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:00",
+ "updated": "2026-11-30T06:08",
  "items": [
   {
    "id": "2026-11-25-KOSPI-chart-192820.KS",
@@ -107,6 +107,15 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 47585,
+   "at": "2026-11-30"
+  },
+  {
+   "id": "2026-11-30-KOSDAQ-theme-050890.KQ",
+   "ticker": "050890.KQ",
+   "name": "쏠리드",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 9865,
    "at": "2026-11-30"
   }
  ]
