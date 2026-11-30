@@ -133,7 +133,29 @@
    "hitAt": "2026-11-30T09:16+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-11-26-KOSDAQ-theme_cand-323350.KQ-11301113",
+   "kind": "holding",
+   "ticker": "323350.KQ",
+   "name": "다원넥스뷰",
+   "msg": "다원넥스뷰 — 보유 · 손절선을 매수가로 올리기: 현재 15,820원(+9.5%) · 손절 폭만큼 수익 — 손절선을 14,453원로",
+   "active": false,
+   "hitAt": "2026-11-30T11:13+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-11-27-KOSDAQ-theme-448900.KQ-11301113",
+   "kind": "holding",
+   "ticker": "448900.KQ",
+   "name": "한국피아이엠",
+   "msg": "한국피아이엠 — 절반 익절: 현재 65,200원(+14.3%) · 매도 절반 · 65,200원 부근(지정가) | 1차 목표 65,048원(+14.0%) 도달 — 나머지는 손절선을 매수가로 | 나머지 2차 목표 71,439원",
+   "active": false,
+   "hitAt": "2026-11-30T11:13+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-11-30T09:19+09:00"
+ "checkedAt": "2026-11-30T11:13+09:00"
 }
