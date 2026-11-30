@@ -199,7 +199,18 @@
    "hitAt": "2026-11-30T14:01+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-11-27-KOSPI-combined-003490.KS-11301509",
+   "kind": "holding",
+   "ticker": "003490.KS",
+   "name": "대한항공",
+   "msg": "대한항공 — 보유 · 손절선을 매수가로 올리기: 현재 31,300원(+4.1%) · 손절 폭만큼 수익 — 손절선을 30,075원로",
+   "active": false,
+   "hitAt": "2026-11-30T15:09+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-11-30T14:06+09:00"
+ "checkedAt": "2026-11-30T15:09+09:00"
 }
