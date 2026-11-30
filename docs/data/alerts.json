@@ -188,7 +188,18 @@
    "hitAt": "2026-11-30T13:59+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-11-30-KOSDAQ-swing-073490.KQ-11301401",
+   "kind": "holding",
+   "ticker": "073490.KQ",
+   "name": "LIG아큐버",
+   "msg": "LIG아큐버 — 1/3 부분 익절: 현재 47,700원(+0.2%) · 매도 1/3 · 47,700원 부근(지정가) | 단기 과열(RSI 82, 20일선 위 2.5ATR 이상) | 나머지: 1차 목표 53,295원, 손절선은 매수가 47,585원로",
+   "active": false,
+   "hitAt": "2026-11-30T14:01+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-11-30T13:59+09:00"
+ "checkedAt": "2026-11-30T14:01+09:00"
 }
