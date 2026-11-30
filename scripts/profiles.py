@@ -39,6 +39,9 @@ def kr_profile(code: str) -> dict | None:
     lis = re.findall(r'<li class="dot_cmp">(.*?)</li>', h, re.S)
     if lis:
         out["summary"] = " ".join(_clean(x) for x in lis[:3])[:400]
+    elif not (DATA / "profiles_debug.json").exists():
+        i = max(h.find("기업개요"), h.find("WICS"), 0)
+        save_json(DATA / "profiles_debug.json", {"code": code, "html": h[max(i - 3000, 0):i + 6000]})
     return out or None
 
 
@@ -60,7 +63,8 @@ def main() -> None:
     want = []
     for t in dict.fromkeys(p["ticker"] for p in sorted(picks, key=lambda p: p["recAt"], reverse=True)):
         c = cache.get(t)
-        if not c or now - datetime.fromisoformat(c["at"]) > timedelta(days=30):
+        if not c or now - datetime.fromisoformat(c["at"]) > timedelta(days=30) \
+                or (t.endswith((".KS", ".KQ")) and not c.get("summary")):
             want.append(t)
     done = 0
     for t in want[:PER_RUN]:
