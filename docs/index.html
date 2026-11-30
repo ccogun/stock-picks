@@ -79,7 +79,7 @@ details.cands{margin-top:18px;border-top:1px solid #ddd;padding-top:6px}details.
 <script>
 const MK = {KOSPI:"코스피",KOSDAQ:"코스닥",SP500:"S&P 500",NASDAQ:"나스닥"};
 const METHOD = {combined:"종합 추천",theme:"이슈 테마",theme_cand:"테마 후보",investor:"투자자 방식",chart:"차트 분석",strategy:"전통 전략",swing:"단기 스윙"};
-let state = {picks:[], market:{}, tab:"KR"};
+let state = {picks:[], market:{}, tab:"ALL"};
 const $ = (s)=>document.querySelector(s);
 const REGION = {KR:{label:"한국",mk:["KOSPI","KOSDAQ"]}, US:{label:"미국",mk:["SP500","NASDAQ"]}};
 const mkb = (m)=>{const s=document.createElement("span"); s.className="mkb mkb-"+m; s.textContent=({KOSPI:"코스피",KOSDAQ:"코스닥",SP500:"S&P500",NASDAQ:"나스닥"})[m]||m; return s;};
@@ -136,7 +136,7 @@ function drawScore(){
 }
 function drawTabs(){
   const box=$("#tabs"); box.replaceChildren();
-  for(const k of ["KR","US","THEME","MAP","PAT","ALL","LEARN"]){
+  for(const k of ["ALL","KR","US","THEME","MAP","PAT","LEARN"]){
     const b=el("button", state.tab===k?"on":"", k==="THEME"?"테마":k==="ALL"?"전체 기록":k==="LEARN"?"학습":k==="PAT"?"가격대 패턴":k==="MAP"?"섹터 지도":REGION[k].label);
     b.addEventListener("click",()=>{state.tab=k; drawTabs(); drawList();}); box.append(b);
   }
@@ -485,7 +485,7 @@ const HKEY="sp_holdings_v1";
 function getHold(){ try{ return JSON.parse(localStorage.getItem(HKEY)||"{}"); }catch(e){ return {}; } }
 function setHold(id,v){ const all=getHold(); if(v) all[id]=v; else delete all[id];
   try{ localStorage.setItem(HKEY,JSON.stringify(all)); return true; }catch(e){ return false; } }
-let histMine=false;
+let histMine=false, histRegion="KR";
 
 // ── 폰 알림용 동기화: 종목·매수가·날짜만 저장소 docs/data/holdings.json 에 올린다(토큰은 이 기기에만) ──
 const TKEY="sp_gh_token_v1", REPO="ccogun/stock-picks", HPATH="docs/data/holdings.json";
@@ -645,6 +645,21 @@ function openDetail(p){
   if(p.entryNote) info.append(el("div","note",p.entryNote));
   sh.append(info);
 
+  // 추천 근거·차트 (한국·미국 탭 카드 내용)
+  { const rc=el("div","card");
+    if(p.closeReason) rc.append(el("div","meta","종료: "+p.closeReason));
+    if(p.ext && counting(p)) rc.append(el("div","meta "+cls(p.ext.ret),(p.ext.phase==="pre"?"프리마켓 ":"애프터마켓 ")+price(p.ext.price,p.currency)+" (추천가 대비 "+pct(p.ext.ret)+", 참고용)"));
+    if(p.source) rc.append(el("div","meta","근거: "+p.source));
+    const ol=el("ol"); (p.reasons||[]).slice(0,5).forEach(r=>ol.append(el("li",null,r))); rc.append(ol);
+    sh.append(el("h2",null,"추천 사유"), rc);
+    const ch=el("div","card"); sh.append(el("h2",null,"차트"), ch); drawChart(ch,p);
+    const others=state.picks.filter(x=>x.ticker===p.ticker&&x.id!==p.id).sort((a,b)=>b.recAt.localeCompare(a.recAt));
+    if(others.length){ const oc=el("div","card");
+      others.forEach(x=>{ const r=el("div","meta"); r.style.cursor="pointer"; r.style.padding="4px 0";
+        r.textContent="› "+x.recDate.slice(5)+" "+(METHOD[x.method]||x.method)+" · "+(x.verdict||"판단 중")+(x.status==="closed"?" (종료)":"")+(counting(x)?" · "+pct(x.ret):"");
+        r.addEventListener("click",()=>openDetail(x)); oc.append(r); });
+      sh.append(el("h2",null,"같은 종목의 다른 추천"), oc); } }
+
   // 내 매수 기록
   const mine=el("div","card"); sh.append(el("h2",null,"내 매수"));
   const hold=getHold()[p.id];
@@ -707,11 +722,16 @@ function openDetail(p){
   save.addEventListener("click",persist);
   inp.addEventListener("keydown",e=>{ if(e.key==="Enter") persist(); });
   drawAdv(); drawSum();
-  sh.append(el("h2",null,"추천 사유·차트")); sh.append(card(p));
 }
 
 function drawHistory(box){
   box.append(el("h2",null,"전체 추천 기록"));
+  const seg=el("div"); Object.assign(seg.style,{display:"flex",gap:"6px",margin:"0 0 10px"});
+  for(const [k,lab] of [["KR","한국"],["US","미국"]]){ const b=el("button",null,lab);
+    Object.assign(b.style,{flex:"1",padding:"9px",borderRadius:"10px",border:"1px solid var(--line)",fontSize:"15px",fontWeight:histRegion===k?"700":"400",
+      background:histRegion===k?"var(--text)":"transparent",color:histRegion===k?"var(--bg)":"var(--sub)"});
+    b.addEventListener("click",()=>{histRegion=k; drawList();}); seg.append(b); }
+  box.append(seg);
   const hold=getHold();
   const tg=el("label","meta"); tg.style.display="flex"; tg.style.gap="6px"; tg.style.alignItems="center"; tg.style.margin="0 0 8px";
   const c=el("input"); c.type="checkbox"; c.checked=histMine; c.addEventListener("change",()=>{histMine=c.checked; drawList();});
@@ -724,7 +744,7 @@ function drawHistory(box){
   // 같은 종목은 한 줄로: 먼저 추천된 건을 대표로, 방식은 "테마 외"처럼 표기
   const ML={combined:"종합",theme:"테마",theme_cand:"테마후보",chart:"차트",investor:"투자자",strategy:"전략",swing:"스윙"};
   const groups={};
-  [...state.picks].sort((a,b)=>a.recAt.localeCompare(b.recAt)).forEach(p=>{ (groups[p.ticker]=groups[p.ticker]||[]).push(p); });
+  [...state.picks].filter(p=>REGION[histRegion].mk.includes(p.market)).sort((a,b)=>a.recAt.localeCompare(b.recAt)).forEach(p=>{ (groups[p.ticker]=groups[p.ticker]||[]).push(p); });
   Object.values(groups).filter(g=>!histMine||g.some(x=>hold[x.id])).sort((a,b)=>b[0].recAt.localeCompare(a[0].recAt)).forEach(g=>{
     const p=g[0], mine=g.find(x=>hold[x.id]);
     const r=el("tr"); r.style.cursor="pointer";
