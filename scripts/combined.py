@@ -58,7 +58,15 @@ def build_candidates(market: str, tech: dict, fund: dict, flows: dict, reg: dict
     for x in load_json(DATA / "catalysts.json", {}).get("items", []):
         cats.setdefault(x.get("ticker"), []).append(f"{x.get('type')}({x.get('strength', '')}) {x.get('summary', '')}"[:80])
     out = []
-    for t, e in by.items():
+    from booksig import signals as _sig
+    for t, e in list(by.items()):
+        # 검증 결과: 재료 반응 급등(갭+거래량 폭증) 직후 사면 20일 성과가 평소보다 -3%p 안팎 → 3거래일 안이면 제외
+        df = data.get(t)
+        if df is not None and len(df) > 30:
+            S = _sig(df.tail(260))
+            if S["news_gap"][-3:].any() or S["news_follow"][-3:].any():
+                del by[t]
+                continue
         if t in cats:
             e["catalysts"] = cats[t][:3]
         bad = unsafe(fund.get(t))
