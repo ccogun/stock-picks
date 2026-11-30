@@ -14,7 +14,7 @@ import requests
 from common import DATA, load_json, now_kst, save_json
 
 OUT = DATA / "profiles.json"
-PER_RUN = 40
+PER_RUN = 80
 UA = {"User-Agent": "Mozilla/5.0 (stock-picks bot)"}
 SECTOR_KO = {"Technology": "정보기술", "Healthcare": "헬스케어", "Financial Services": "금융", "Consumer Cyclical": "경기소비재",
              "Consumer Defensive": "필수소비재", "Industrials": "산업재", "Energy": "에너지", "Basic Materials": "소재",
@@ -62,8 +62,9 @@ def main() -> None:
     want = []
     for t in dict.fromkeys(p["ticker"] for p in sorted(picks, key=lambda p: p["recAt"], reverse=True)):
         c = cache.get(t)
-        if not c or now - datetime.fromisoformat(c["at"]) > timedelta(days=30) \
-                or (t.endswith((".KS", ".KQ")) and not c.get("summary")):
+        if not c:
+            want.insert(0, t)                 # 아직 없는 종목 먼저
+        elif now - datetime.fromisoformat(c["at"]) > timedelta(days=30):
             want.append(t)
     done = 0
     for t in want[:PER_RUN]:
