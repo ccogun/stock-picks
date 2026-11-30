@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:42+09:00",
+ "updated": "2026-12-01T07:44+09:00",
  "markets": {
   "KOSPI": {
    "phase": "after",
@@ -53,31 +53,11 @@
    "items": []
   },
   "SP500": {
-   "phase": "pre",
-   "items": [
-    {
-     "ticker": "CAH",
-     "name": "Cardinal Health",
-     "price": 290.7,
-     "signals": [
-      "ext"
-     ],
-     "why": [
-      "시간외 갭 돌파"
-     ],
-     "rs_pct": 96.4,
-     "flow": null,
-     "stop": 278.33,
-     "target": 315.43,
-     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 0,
-     "score": 19.6
-    }
-   ]
+   "phase": "after",
+   "items": []
   },
   "NASDAQ": {
-   "phase": "pre",
+   "phase": "after",
    "items": []
   }
  }

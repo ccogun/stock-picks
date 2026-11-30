@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:44+09:00",
+ "updated": "2026-12-01T07:45+09:00",
  "metric": "10거래일 시점 지수 대비 초과수익(%p), 손절 종료는 종료 시점 값",
  "overall": {
   "combined": {
@@ -31,12 +31,12 @@
    "worst": -7.55
   },
   "strategy": {
-   "n": 3,
-   "open": 55,
+   "n": 5,
+   "open": 53,
    "hit": 0.0,
-   "avg": -8.76,
+   "avg": -9.64,
    "best": -4.01,
-   "worst": -14.0
+   "worst": -14.35
   },
   "swing": {
    "n": 2,
@@ -150,8 +150,12 @@
     "worst": -7.55
    },
    "strategy": {
-    "n": 0,
-    "open": 18
+    "n": 1,
+    "open": 17,
+    "hit": 0.0,
+    "avg": -7.57,
+    "best": -7.57,
+    "worst": -7.57
    },
    "swing": {
     "n": 0,
@@ -180,12 +184,12 @@
     "open": 4
    },
    "strategy": {
-    "n": 1,
-    "open": 17,
+    "n": 2,
+    "open": 16,
     "hit": 0.0,
-    "avg": -8.28,
+    "avg": -11.31,
     "best": -8.28,
-    "worst": -8.28
+    "worst": -14.35
    },
    "swing": {
     "n": 0,
@@ -219,8 +223,12 @@
    "worst": -8.28
   },
   "macd": {
-   "n": 0,
-   "open": 13
+   "n": 1,
+   "open": 12,
+   "hit": 0.0,
+   "avg": -14.35,
+   "best": -14.35,
+   "worst": -14.35
   },
   "value": {
    "n": 0,
@@ -251,8 +259,12 @@
    "worst": -4.01
   },
   "book_bb_reentry": {
-   "n": 0,
-   "open": 2
+   "n": 1,
+   "open": 1,
+   "hit": 0.0,
+   "avg": -7.57,
+   "best": -7.57,
+   "worst": -7.57
   },
   "book_granville4": {
    "n": 0,
@@ -285,12 +297,12 @@
    "worst": -14.0
   },
   "조정": {
-   "n": 2,
-   "open": 64,
+   "n": 4,
+   "open": 62,
    "hit": 0.0,
-   "avg": -7.91,
+   "avg": -9.44,
    "best": -7.55,
-   "worst": -8.28
+   "worst": -14.35
   }
  },
  "byOverlap": {
@@ -363,7 +375,7 @@
    "open": 13
   }
  },
- "stopOuts": 7,
+ "stopOuts": 9,
  "params": {
   "rs_min": 70,
   "rs_min_bear": 85,
