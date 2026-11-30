@@ -30,7 +30,7 @@ def kr_profile(code: str) -> dict | None:
     r.encoding = "utf-8"
     h = r.text
     out = {}
-    m = re.search(r"(KSE|KOSDAQ)\s*:\s*([^<\n]+?)\s*(?:<|\n)", h)
+    m = re.search(r"(KSE|KOSPI|KOSDAQ)\s*:\s*([^<\n]+?)\s*(?:<|\n)", h)
     if m:
         out["sector"] = m.group(2).strip()
     m = re.search(r"WICS\s*:\s*([^<\n]+?)\s*(?:<|\n)", h)
@@ -39,9 +39,8 @@ def kr_profile(code: str) -> dict | None:
     lis = re.findall(r'<li class="dot_cmp">(.*?)</li>', h, re.S)
     if lis:
         out["summary"] = " ".join(_clean(x) for x in lis[:3])[:400]
-    elif not (DATA / "profiles_debug.json").exists():
-        i = max(h.find("기업개요"), h.find("WICS"), 0)
-        save_json(DATA / "profiles_debug.json", {"code": code, "html": h[max(i - 3000, 0):i + 6000]})
+    elif not load_json(DATA / "profiles_debug.json", {}).get("full"):
+        save_json(DATA / "profiles_debug.json", {"code": code, "full": True, "html": h})
     return out or None
 
 
