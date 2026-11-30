@@ -366,5 +366,341 @@
   "sector": "코스닥 화학",
   "industry": "화장품",
   "at": "2026-11-30T17:46+09:00"
+ },
+ "MSFT": {
+  "sector": "정보기술",
+  "industry": "Software - Infrastructure",
+  "summaryEn": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applications, business solution applications, software development tools, desktop and server management tools, and video games; and devices, such as PCs, tablets, gaming and entertainment consoles, other inte",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "AMZN": {
+  "sector": "경기소비재",
+  "industry": "Internet Retail",
+  "summaryEn": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "PCG": {
+  "sector": "유틸리티",
+  "industry": "Utilities - Regulated Electric",
+  "summaryEn": "PG&E Corporation, through its subsidiary, Pacific Gas and Electric Company, engages in the sale and delivery of electricity and natural gas to customers in northern and central California, the United States. It generates electricity using nuclear, hydroelectric, fossil fuel-fired, fuel cells, and photovoltaic sources.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "XOM": {
+  "sector": "에너지",
+  "industry": "Oil & Gas Integrated",
+  "summaryEn": "ExxonMobil Holdings Corporation engages in the exploration and production of crude oil and natural gas in the United States, Canada, and internationally. The company operates through Upstream, Energy Products, Chemical Products, and Specialty Products segments.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "DHR": {
+  "sector": "헬스케어",
+  "industry": "Diagnostics & Research",
+  "summaryEn": "Danaher Corporation designs, manufactures, and markets professional, medical, research, and industrial products and services in the United States, China, and internationally. The company operates through Biotechnology, Life Sciences, and Diagnostics segments.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "204620.KQ": {
+  "sector": "코스닥 금융",
+  "industry": "기타금융",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "196170.KQ": {
+  "sector": "코스닥 일반서비스",
+  "industry": "생물공학",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "090430.KS": {
+  "sector": "코스피 화학",
+  "industry": "화장품",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "105560.KS": {
+  "sector": "코스피 기타금융업",
+  "industry": "은행",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "015760.KS": {
+  "sector": "코스피 전기·가스",
+  "industry": "전기유틸리티",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "MDLZ": {
+  "sector": "필수소비재",
+  "industry": "Confectioners",
+  "summaryEn": "Mondelez International, Inc., through its subsidiaries, manufactures, markets, and sells snack food and beverage products in Latin America, North America, Asia, the Middle East, Africa, and Europe. The company provides biscuits and baked snacks, including cookies, crackers, salted snacks, snack bars, and cakes and pastries; chocolates; and gums and candies, as well as various cheese, grocery, and ",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "CTAS": {
+  "sector": "산업재",
+  "industry": "Specialty Business Services",
+  "summaryEn": "Cintas Corporation provides corporate identity uniforms and other garments in the United States, Canada, and Latin America. It operates through Uniform Rental and Facility Services, First Aid and Safety Services, and All Other segments.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "GILD": {
+  "sector": "헬스케어",
+  "industry": "Drug Manufacturers - General",
+  "summaryEn": "Gilead Sciences, Inc., a biopharmaceutical company, discovers, develops, and commercializes medicines in the areas of unmet medical need in the United States, Europe, and internationally. The company provides Biktarvy, Descovy, Genvoya, Odefsey, Sunlenca, Symtuza, and YeztugoFor the treatment of HIV-1 infection in patients.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "BRK-B": {
+  "sector": "금융",
+  "industry": "Insurance - Diversified",
+  "summaryEn": "Berkshire Hathaway Inc., together with its subsidiaries, engages in the insurance, freight rail transportation, and utility businesses. The company provides property, casualty, life, accident, and health insurance and reinsurance; operates railroad systems in North America; generates, transmits, stores, and distributes electricity from natural gas, coal, wind, solar, hydroelectric, nuclear, and ge",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "AAPL": {
+  "sector": "정보기술",
+  "industry": "Consumer Electronics",
+  "summaryEn": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "CCEP": {
+  "sector": "필수소비재",
+  "industry": "Beverages - Non-Alcoholic",
+  "summaryEn": "Coca-Cola Europacific Partners PLC, together with its subsidiaries, produces, distributes, and sells a range of non-alcoholic ready-to-drink beverages. It offers flavours, mixers, energy drinks, soft drinks, water, enhanced water, isotonic drinks, tea and coffee, juices, and other drinks.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "MA": {
+  "sector": "금융",
+  "industry": "Credit Services",
+  "summaryEn": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and internationally. The company offers products and services for account holders, merchants, financial institutions, digital partners, businesses, governments, and other organizations, such as programs that enable issuers to provide consumers with cre",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "ICE": {
+  "sector": "금융",
+  "industry": "Financial Data & Stock Exchanges",
+  "summaryEn": "Intercontinental Exchange, Inc., together with its subsidiaries, provides technology and data to financial institutions, corporations, and government entities in the United States, the United Kingdom, the European Union, Canada, Asia Pacific, and the Middle East. It operates through three segments: Exchanges, Fixed Income and Data Services, and Mortgage Technology.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "PEP": {
+  "sector": "필수소비재",
+  "industry": "Beverages - Non-Alcoholic",
+  "summaryEn": "PepsiCo, Inc. engages in the manufacture, marketing, distribution, and sale of various beverages and convenient foods worldwide.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "AMGN": {
+  "sector": "헬스케어",
+  "industry": "Drug Manufacturers - General",
+  "summaryEn": "Amgen Inc. discovers, develops, manufactures, and delivers human therapeutics worldwide.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "CMCSA": {
+  "sector": "커뮤니케이션",
+  "industry": "Telecom Services",
+  "summaryEn": "Comcast Corporation operates as a media and technology company worldwide. The company operates through Residential Connectivity & Platforms, Business Services Connectivity, Media, Studios, and Theme Parks segments.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "ACGL": {
+  "sector": "금융",
+  "industry": "Insurance - Diversified",
+  "summaryEn": "Arch Capital Group Ltd., together with its subsidiaries, provides insurance, reinsurance, and mortgage insurance products in the United States, Canada, Bermuda, the United Kingdom, Europe, and Australia. The company operates through three segments: Insurance, Reinsurance, and Mortgage.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "TJX": {
+  "sector": "경기소비재",
+  "industry": "Apparel Retail",
+  "summaryEn": "The TJX Companies, Inc., together with its subsidiaries, operates as an off-price apparel and home fashions retailer worldwide. It operates through four segments: Marmaxx, HomeGoods, TJX Canada, and TJX International.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "ACN": {
+  "sector": "정보기술",
+  "industry": "Information Technology Services",
+  "summaryEn": "Accenture plc provides consulting and managed services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It offers artificial intelligence and data; cloud consulting; cybersecurity consulting; digital engineering and manufacturing; ecosystem partners; emerging technology; finance and risk management consulting; infrastructure and capital projects; digital learning; supply cha",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "ELV": {
+  "sector": "헬스케어",
+  "industry": "Healthcare Plans",
+  "summaryEn": "Elevance Health, Inc., together with its subsidiaries, operates as a health benefits company in the United States. The company operates in four segments: Health Benefits, CarelonRx, Carelon Services, and Corporate & Other.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "IRTC": {
+  "sector": "헬스케어",
+  "industry": "Medical Devices",
+  "summaryEn": "iRhythm Holdings, Inc., a digital healthcare company, engages in the design, development, and commercialization of device-based technology that provides ambulatory cardiac monitoring services to diagnose arrhythmias in the United States. The company offers Zio ambulatory cardiac monitoring services, including long-term and short-term continuous monitoring and mobile cardiac telemetry monitoring se",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "425420.KQ": {
+  "sector": "코스닥 전기·전자",
+  "industry": "반도체와반도체장비",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "293490.KQ": {
+  "sector": "코스닥 IT 서비스",
+  "industry": "게임엔터테인먼트",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "068270.KS": {
+  "sector": "코스피 제약",
+  "industry": "제약",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "003230.KS": {
+  "sector": "코스피 음식료·담배",
+  "industry": "식품",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "028050.KS": {
+  "sector": "코스피 일반서비스",
+  "industry": "건설",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "290550.KQ": {
+  "sector": "코스닥 전기·전자",
+  "industry": "핸드셋",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "PDD": {
+  "sector": "경기소비재",
+  "industry": "Internet Retail",
+  "summaryEn": "PDD Holdings Inc., a multinational commerce group that owns and operates a portfolio of businesses. The company operates Pinduoduo platform, which provides various product categories and interactive shopping experiences; and Temu, an online platform, which enables merchants to streamline their manufacturing and commercial operations.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "PLTR": {
+  "sector": "정보기술",
+  "industry": "Software - Infrastructure",
+  "summaryEn": "Palantir Technologies Inc. builds and deploys software platforms for the intelligence community to assist in counterterrorism investigations and operations in the United States, the United Kingdom, and internationally.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "REGN": {
+  "sector": "헬스케어",
+  "industry": "Biotechnology",
+  "summaryEn": "Regeneron Pharmaceuticals, Inc. discovers, invents, develops, manufactures, and commercializes medicines to treat various diseases worldwide.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "EXPD": {
+  "sector": "산업재",
+  "industry": "Integrated Freight & Logistics",
+  "summaryEn": "Expeditors International of Washington, Inc., together with its subsidiaries, provides logistics services in the Americas, North Asia, South Asia, Europe, and Middle East, Africa, and India. The company offers airfreight services, such as air freight consolidation and forwarding; ocean freight and ocean services, including ocean freight consolidation, direct ocean forwarding, and order management;",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "RVTY": {
+  "sector": "헬스케어",
+  "industry": "Diagnostics & Research",
+  "summaryEn": "Revvity, Inc. provides health sciences solutions, technologies, and services.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "VEEV": {
+  "sector": "헬스케어",
+  "industry": "Health Information Services",
+  "summaryEn": "Veeva Systems Inc. provides cloud-based software for the life sciences industry in North America, Europe, the Asia Pacific, the Middle East, Africa, and Latin America.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "PG": {
+  "sector": "필수소비재",
+  "industry": "Household & Personal Products",
+  "summaryEn": "The Procter & Gamble Company provides branded consumer packaged goods worldwide. It operates through five segments: Beauty; Grooming; Health Care; Fabric & Home Care; and Baby, Feminine & Family Care.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "BIIB": {
+  "sector": "헬스케어",
+  "industry": "Drug Manufacturers - General",
+  "summaryEn": "Biogen Inc. discovers, develops, manufactures, and delivers therapies in the United States, Europe, Germany, Asia, and internationally.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "OKTA": {
+  "sector": "정보기술",
+  "industry": "Software - Infrastructure",
+  "summaryEn": "Okta, Inc. operates as an identity partner in the United States and internationally.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "491000.KQ": {
+  "sector": "코스닥 의료·정밀기기",
+  "industry": "건강관리장비와용품",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "251970.KQ": {
+  "sector": "코스닥 화학",
+  "industry": "포장재",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "468530.KQ": {
+  "sector": "코스닥 일반서비스",
+  "industry": "생물공학",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "281820.KS": {
+  "sector": "코스피 의료·정밀기기",
+  "industry": "반도체와반도체장비",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "008930.KS": {
+  "sector": "코스피 기타금융업",
+  "industry": "제약",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "161890.KS": {
+  "sector": "코스피 화학",
+  "industry": "화장품",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "030530.KQ": {
+  "sector": "코스닥 화학",
+  "industry": "반도체와반도체장비",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "EXC": {
+  "sector": "유틸리티",
+  "industry": "Utilities - Regulated Electric",
+  "summaryEn": "Exelon Corporation, a utility services holding company, engages in the energy distribution and transmission businesses in the United States. The company is involved in the purchase and regulated retail sale of electricity and natural gas; transmission and distribution of electricity; and distribution of natural gas to retail customers.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "CRWD": {
+  "sector": "정보기술",
+  "industry": "Software - Infrastructure",
+  "summaryEn": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "ISRG": {
+  "sector": "헬스케어",
+  "industry": "Medical Instruments & Supplies",
+  "summaryEn": "Intuitive Surgical, Inc. develops, manufactures, and markets products that enable physicians and healthcare providers to enhance the quality of and access to minimally invasive care in the United States and internationally.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "DG": {
+  "sector": "필수소비재",
+  "industry": "Discount Stores",
+  "summaryEn": "Dollar General Corporation, a discount retailer, provides various merchandise products in the southern, southwestern, midwestern, and eastern United States. It offers consumable products, including paper towels, bath tissues, paper dinnerware, trash and storage bags, disinfectants, and laundry products; packaged food, such as cereals, pasta, canned soups, canned meats, fruits and vegetables, condi",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "KHC": {
+  "sector": "필수소비재",
+  "industry": "Packaged Foods",
+  "summaryEn": "The Kraft Heinz Company, together with its subsidiaries, manufactures and markets food and beverage products in North America and internationally. Its products include condiments, sauces, dressings, and spreads; cheese, frozen potato products, and other frozen meals; meal kits, frozen snacks, and pickles; dry packaged desserts, refrigerated ready to eat desserts, and other dessert toppings; ready ",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "IDXX": {
+  "sector": "헬스케어",
+  "industry": "Diagnostics & Research",
+  "summaryEn": "IDEXX Laboratories, Inc. develops, manufactures, and distributes products for the companion animal veterinary, livestock and poultry, dairy, and water testing industries in the United States and internationally.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "GIS": {
+  "sector": "필수소비재",
+  "industry": "Packaged Foods",
+  "summaryEn": "General Mills, Inc. manufactures and markets branded consumer food in the United States and internationally.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "KR": {
+  "sector": "필수소비재",
+  "industry": "Grocery Stores",
+  "summaryEn": "The Kroger Co. operates as a food and drug retailer in the United States.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "A": {
+  "sector": "헬스케어",
+  "industry": "Diagnostics & Research",
+  "summaryEn": "Agilent Technologies, Inc. provides application focused solutions to the life sciences, diagnostics, and applied chemical markets worldwide.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "DLTR": {
+  "sector": "필수소비재",
+  "industry": "Discount Stores",
+  "summaryEn": "Dollar Tree, Inc. operates retail discount stores under the Dollar Tree and Dollar Tree Canada brands in the United States and Canada.",
+  "at": "2026-11-30T18:45+09:00"
+ },
+ "CAH": {
+  "sector": "헬스케어",
+  "industry": "Medical Distribution",
+  "summaryEn": "Cardinal Health, Inc. operates as a healthcare services and products company in the United States and internationally.",
+  "at": "2026-11-30T18:45+09:00"
  }
 }

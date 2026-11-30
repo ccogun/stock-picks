@@ -4,7 +4,7 @@
    "no": 426,
    "name": "양자암호/양자컴퓨팅",
    "totalCount": 26,
-   "changeRate": "12.61",
+   "changeRate": "13.45",
    "riseCount": 24,
    "fallCount": 2,
    "steadyCount": 0
@@ -13,7 +13,7 @@
    "no": 586,
    "name": "광통신(광케이블/광섬유 등)",
    "totalCount": 15,
-   "changeRate": "11.56",
+   "changeRate": "10.34",
    "riseCount": 15,
    "fallCount": 0,
    "steadyCount": 0
@@ -48,9 +48,9 @@
      "name": "RISING"
     },
     "fluctuationsRatio": "11.44",
-    "accumulatedTradingVolume": "6,213,914",
-    "accumulatedTradingValue": "7,518,328",
-    "localTradedAt": "2026-11-30T17:45:25+09:00",
+    "accumulatedTradingVolume": "6,269,487",
+    "accumulatedTradingValue": "7,587,085",
+    "localTradedAt": "2026-11-30T18:44:17+09:00",
     "marketValue": "8,743,105",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -83,8 +83,8 @@
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/000660_interest.png",
     "closePriceRaw": "1237000",
     "compareToPreviousClosePriceRaw": "127000",
-    "accumulatedTradingVolumeRaw": "6213914",
-    "accumulatedTradingValueRaw": "7518328000000",
+    "accumulatedTradingVolumeRaw": "6269487",
+    "accumulatedTradingValueRaw": "7587085000000",
     "marketValueRaw": "874310478041000"
    },
    {
@@ -94,18 +94,18 @@
     "reutersCode": "005930",
     "stockName": "삼성전자",
     "sosok": "0",
-    "closePrice": "190,700",
-    "compareToPreviousClosePrice": "11,600",
+    "closePrice": "189,800",
+    "compareToPreviousClosePrice": "10,700",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "6.48",
-    "accumulatedTradingVolume": "22,353,957",
-    "accumulatedTradingValue": "4,204,841",
-    "localTradedAt": "2026-11-30T17:45:25+09:00",
-    "marketValue": "11,148,853",
+    "fluctuationsRatio": "5.97",
+    "accumulatedTradingVolume": "22,618,750",
+    "accumulatedTradingValue": "4,255,125",
+    "localTradedAt": "2026-11-30T18:44:23+09:00",
+    "marketValue": "11,096,237",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/005930",
     "newPcUrl": "https://stock.naver.com/domestic/stock/005930",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/005930_interest.png",
-    "closePriceRaw": "190700",
-    "compareToPreviousClosePriceRaw": "11600",
-    "accumulatedTradingVolumeRaw": "22353957",
-    "accumulatedTradingValueRaw": "4204841000000",
-    "marketValueRaw": "1114885330545600"
+    "closePriceRaw": "189800",
+    "compareToPreviousClosePriceRaw": "10700",
+    "accumulatedTradingVolumeRaw": "22618750",
+    "accumulatedTradingValueRaw": "4255125000000",
+    "marketValueRaw": "1109623679798400"
    }
   ]
  }
