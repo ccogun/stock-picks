@@ -567,6 +567,11 @@ async function holdingPlan(p, hd){
     if(f>=0.5&&below20){ o.action="절반 부분 손절"; o.tone="down"; o.why.push("손절선까지 절반 넘게 내려왔고, 이틀 연속 20일선 아래에서 마감했습니다. 반등 근거가 약해졌습니다."); o.why.push("나머지 절반은 손절선 "+P(stop)+"("+pc(stop)+")에서 정리."); }
     else if(f>=0.5){ o.action="경계 · 추가 매수 금지"; o.tone="down"; o.why.push("손절선 "+P(stop)+"까지 "+((cur/stop-1)*100).toFixed(1)+"% 남았습니다. 20일선("+P(ma20)+") 아래로 이틀 마감하면 절반 손절하세요."); }
     else { o.action="보유 · 추가 매수 금지"; o.why.push("평소 흔들림 범위 안입니다. 손절 "+P(stop)+"("+pc(stop)+"), 물타기는 하지 마세요."); } }
+  // 매도 행동이면 수량·가격을 맨 앞에(한국은 호가 단위로 내림)
+  const tk=v=>{ if(cu!=="KRW") return Math.floor(v*100)/100; for(const [lim,t] of [[2000,1],[5000,5],[20000,10],[50000,50],[200000,100],[500000,500]]) if(v<lim) return Math.floor(v/t)*t; return Math.floor(v/1000)*1000; };
+  const SELL={"전량 손절":["전량",cur],"남은 물량 정리":["남은 물량 전부",cur],"절반 부분 손절":["절반",cur],"1/3 부분 익절":["1/3",cur],"절반 익절":["절반",Math.max(cur,t1)],"1/4 추가 익절, 나머지는 추적":["1/4",cur]};
+  if(SELL[o.action]) o.why.unshift("매도 "+SELL[o.action][0]+" · "+P(tk(SELL[o.action][1]))+" 부근 지정가");
+  else if(o.action==="1차 익절 근접") o.why.unshift("지정가 매도 준비 · 절반 "+P(tk(t1)));
   if(short&&days>=5&&!/손절|정리/.test(o.action)){ o.action+=" · 보유 기한(5거래일) 지남"; o.why.push("단기 추천이라 기한이 지나면 결과와 관계없이 정리하는 게 원칙입니다."); }
   return o;
 }

@@ -22,6 +22,16 @@ def fmt(v: float, cur: str) -> str:
     return f"{v:,.0f}원" if cur == "KRW" else f"${v:,.2f}"
 
 
+def tick(v: float, cur: str) -> float:
+    """한국 호가 단위로 내림(미국은 0.01)"""
+    if cur != "KRW":
+        return int(v * 100) / 100
+    for lim, t in ((2000, 1), (5000, 5), (20000, 10), (50000, 50), (200000, 100), (500000, 500)):
+        if v < lim:
+            return v // t * t
+    return v // 1000 * 1000
+
+
 def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None) -> tuple[str, str]:
     C, H, L = df["Close"].to_numpy(), df["High"].to_numpy(), df["Low"].to_numpy()
     n = len(C)
@@ -75,6 +85,18 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None) -> tuple[str,
             a, why = "보유 · 추가 매수 금지", f"손절 {P(stop)}({pc(stop)})"
     if pick and pick.get("method") in SHORT and len(after) >= 5 and "손절" not in a and "정리" not in a:
         a += " · 보유 기한(5거래일) 지남"
+    # 매도 행동이면 수량·가격을 맨 앞에
+    sell = {"전량 손절": ("전량", cur), "남은 물량 정리": ("남은 물량 전부", cur), "절반 부분 손절": ("절반", cur),
+            "1/3 부분 익절": ("1/3", cur), "절반 익절": ("절반", max(cur, t1)), "1/4 추가 익절, 나머지는 추적": ("1/4", cur)}
+    if a in sell:
+        q, px = sell[a]
+        why = f"매도 {q} · {P(tick(px, cu))} 부근(지정가) | " + why
+        if a == "1/3 부분 익절":
+            why += f" | 나머지: 1차 목표 {P(t1)}, 손절선은 매수가 {P(b)}로"
+        elif a == "절반 익절":
+            why += f" | 나머지 2차 목표 {P(t2)}"
+    elif a == "1차 익절 근접":
+        why = f"지정가 매도 준비 · 절반 {P(tick(t1, cu))} | " + why
     return a, f"현재 {P(cur)}({(cur / b - 1) * 100:+.1f}%) · {why}"
 
 
