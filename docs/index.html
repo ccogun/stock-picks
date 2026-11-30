@@ -661,14 +661,9 @@ function openDetail(p){
       if(txt){ const d=el("div","meta"); d.style.marginTop="6px"; d.style.lineHeight="1.5"; d.textContent=txt; c.append(d); }
       sh.append(el("h2",null,"회사 소개"), c); } }
 
-  // 추천 근거·차트 (한국·미국 탭 카드 내용)
-  { const rc=el("div","card");
-    if(p.closeReason) rc.append(el("div","meta","종료: "+p.closeReason));
-    if(p.ext && counting(p)) rc.append(el("div","meta "+cls(p.ext.ret),(p.ext.phase==="pre"?"프리마켓 ":"애프터마켓 ")+price(p.ext.price,p.currency)+" (추천가 대비 "+pct(p.ext.ret)+", 참고용)"));
-    if(p.source) rc.append(el("div","meta","근거: "+p.source));
-    const ol=el("ol"); (p.reasons||[]).slice(0,5).forEach(r=>ol.append(el("li",null,r))); rc.append(ol);
-    sh.append(el("h2",null,"추천 사유"), rc);
-    const ch=el("div","card"); sh.append(el("h2",null,"차트"), ch); drawChart(ch,p);
+  // 이전 한국·미국 탭 카드 그대로(추천 정보·사유 5줄·근거·차트), 차트는 펼쳐서
+  { sh.append(el("h2",null,"추천 정보")); const cd=card(p); sh.append(cd);
+    const dt=cd.querySelector("details"); if(dt) dt.open=true;
     const others=state.picks.filter(x=>x.ticker===p.ticker&&x.id!==p.id).sort((a,b)=>b.recAt.localeCompare(a.recAt));
     if(others.length){ const oc=el("div","card");
       others.forEach(x=>{ const r=el("div","meta"); r.style.cursor="pointer"; r.style.padding="4px 0";
