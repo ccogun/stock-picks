@@ -94,6 +94,7 @@ async function load(){
   const [p,m] = await Promise.all([fetch("data/picks.json"+bust).then(r=>r.ok?r.json():{picks:[]}),
                                    fetch("data/market.json"+bust).then(r=>r.ok?r.json():{})]);
   state.picks = p.picks||[]; state.market = m;
+  try{ state.prof=await fetch("data/profiles.json"+bust).then(r=>r.ok?r.json():{}); }catch(e){ state.prof={}; }
   // 10분 시세 덮어쓰기(분석 갱신보다 새 시세면 현재가·수익률·지수 대비를 다시 계산)
   let qt=""; try{ const qj=await fetch("data/quotes.json"+bust).then(r=>r.ok?r.json():null);
     if(qj&&qj.q&&(qj.updated||"").slice(0,16)>(p.updated||"").slice(0,16)){ qt=qj.updated; applyQuotes(qj.q); } }catch(e){}
@@ -651,6 +652,14 @@ function openDetail(p){
   if(MEANING[p.method]) info.append(el("div","note","구분: "+MEANING[p.method]));
   { const m=state.market[p.market]; if(m) info.append(el("div","note","시장: "+(MK[p.market]||p.market)+" "+m.regime+" — "+m.note)); }
   sh.append(info);
+  // 회사 소개: 섹터·산업·사업 내용
+  { const pf=(state.prof||{})[p.ticker];
+    if(pf){ const c=el("div","card");
+      const sec=[pf.sector,pf.industry].filter(Boolean).join(" · ");
+      if(sec){ const d=el("div"); d.append(el("span","sub","업종 "),el("b",null,sec)); c.append(d); }
+      const txt=pf.summary||pf.ko||pf.summaryEn;
+      if(txt){ const d=el("div","meta"); d.style.marginTop="6px"; d.style.lineHeight="1.5"; d.textContent=txt; c.append(d); }
+      sh.append(el("h2",null,"회사 소개"), c); } }
 
   // 추천 근거·차트 (한국·미국 탭 카드 내용)
   { const rc=el("div","card");
