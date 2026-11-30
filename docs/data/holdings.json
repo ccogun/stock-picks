@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:07",
+ "updated": "2026-11-30T00:15",
  "items": [
   {
    "id": "2026-11-25-KOSPI-chart-192820.KS",
@@ -81,6 +81,15 @@
    "currency": "KRW",
    "price": 22125,
    "at": "2026-11-27"
+  },
+  {
+   "id": "2026-11-27-KOSDAQ-theme-448900.KQ",
+   "ticker": "448900.KQ",
+   "name": "한국피아이엠",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 57060,
+   "at": "2026-11-30"
   }
  ]
 }
