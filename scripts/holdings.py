@@ -59,6 +59,8 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None) -> tuple[str,
         a, why = "1/3 부분 익절", f"단기 과열(RSI {rsi:.0f}, 20일선 위 2.5ATR 이상)"
     elif reached:
         a, why = "보유 (추적 손절)", f"추적 손절선 {P(trail)}"
+    elif cur >= t1 * 0.98:
+        a, why = "1차 익절 근접", f"1차 목표 {P(t1)}({pc(t1)})까지 {(t1 / cur - 1) * 100:.1f}% — 닿으면 절반 익절 준비"
     elif cur - b >= R:
         a, why = "보유 · 손절선을 매수가로 올리기", f"손절 폭만큼 수익 — 손절선을 {P(b)}로"
     elif cur >= b:
@@ -97,7 +99,8 @@ def main() -> None:
         key = f"{h['id']}|{h['price']}"
         prev = state.get(key, {}).get("action")
         state[key] = {"action": action, "detail": detail, "at": now.isoformat(timespec="minutes")}
-        if action != prev and not (prev is None and action in QUIET) and action not in QUIET:
+        back = prev == "1차 익절 근접" and action.startswith("보유")   # 근접했다가 살짝 밀린 건 알리지 않음
+        if action != prev and not (prev is None and action in QUIET) and action not in QUIET and not back:
             alerts.setdefault("alerts", []).append({
                 "id": f"hold-{h['id']}-{now.strftime('%m%d%H%M')}", "kind": "holding", "ticker": h["ticker"],
                 "name": h.get("name", h["ticker"]), "msg": f"{h.get('name')} — {action}: {detail}",
