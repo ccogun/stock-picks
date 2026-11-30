@@ -166,7 +166,29 @@
    "hitAt": "2026-11-30T12:39+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-11-25-KOSDAQ-swing-035760.KQ-11301359",
+   "kind": "holding",
+   "ticker": "035760.KQ",
+   "name": "CJ ENM",
+   "msg": "CJ ENM — 경계 · 추가 매수 금지: 현재 51,000원(-3.3%) · 손절선 49,574원까지 2.9% 남음",
+   "active": false,
+   "hitAt": "2026-11-30T13:59+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-11-23-KOSDAQ-swing-035760.KQ-11301359",
+   "kind": "holding",
+   "ticker": "035760.KQ",
+   "name": "CJ ENM",
+   "msg": "CJ ENM — 경계 · 추가 매수 금지: 현재 51,000원(-3.2%) · 손절선 49,528원까지 3.0% 남음",
+   "active": false,
+   "hitAt": "2026-11-30T13:59+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-11-30T12:39+09:00"
+ "checkedAt": "2026-11-30T13:59+09:00"
 }
