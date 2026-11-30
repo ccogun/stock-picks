@@ -178,8 +178,10 @@ function drawList(){
     items.forEach(p=>det.append(card(p)));
   }
   box.append(det);
-  const closed = state.picks.filter(p=>mks.includes(p.market) && p.status==="closed").sort((a,b)=>(b.closedAt||"").localeCompare(a.closedAt||""));
-  if(closed.length){ box.append(el("h2",null,"종료된 추천")); closed.slice(0,20).forEach(p=>box.append(card(p))); }
+  // 종료된 지 3일 이내만 (그 뒤는 전체 기록 탭에서)
+  const cut=new Date(Date.now()-3*864e5).toISOString().slice(0,10);
+  const closed = state.picks.filter(p=>mks.includes(p.market) && p.status==="closed" && (p.closedAt||p.lastDate||"")>=cut).sort((a,b)=>(b.closedAt||"").localeCompare(a.closedAt||""));
+  if(closed.length){ box.append(el("h2",null,"최근 종료된 추천")); box.append(el("div","note","종료 후 3일 동안만 보이고, 그 뒤에는 전체 기록 탭에 남습니다.")); closed.forEach(p=>box.append(card(p))); }
 }
 const counting=p=>(p.daysHeld||0)>=1;   // 추천일 다음 거래일 종가부터 집계
 function card(p){
