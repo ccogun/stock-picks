@@ -4,16 +4,16 @@
    "no": 426,
    "name": "양자암호/양자컴퓨팅",
    "totalCount": 26,
-   "changeRate": "8.10",
-   "riseCount": 23,
-   "fallCount": 3,
+   "changeRate": "9.14",
+   "riseCount": 24,
+   "fallCount": 2,
    "steadyCount": 0
   },
   {
    "no": 580,
    "name": "유심(USIM)",
    "totalCount": 5,
-   "changeRate": "7.11",
+   "changeRate": "7.16",
    "riseCount": 4,
    "fallCount": 0,
    "steadyCount": 1
@@ -48,9 +48,9 @@
      "name": "UPPER_LIMIT"
     },
     "fluctuationsRatio": "29.79",
-    "accumulatedTradingVolume": "658,948",
+    "accumulatedTradingVolume": "659,292",
     "accumulatedTradingValue": "201",
-    "localTradedAt": "2026-11-30T09:12:36+09:00",
+    "localTradedAt": "2026-11-30T09:15:25+09:00",
     "marketValue": "108",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -83,7 +83,7 @@
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/070300_interest.png",
     "closePriceRaw": "305",
     "compareToPreviousClosePriceRaw": "70",
-    "accumulatedTradingVolumeRaw": "658948",
+    "accumulatedTradingVolumeRaw": "659292",
     "accumulatedTradingValueRaw": "201000000",
     "marketValueRaw": "10835042345"
    },
@@ -94,18 +94,18 @@
     "reutersCode": "065440",
     "stockName": "이루온",
     "sosok": "1",
-    "closePrice": "1,200",
-    "compareToPreviousClosePrice": "30",
+    "closePrice": "1,204",
+    "compareToPreviousClosePrice": "34",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "2.56",
-    "accumulatedTradingVolume": "5,568",
+    "fluctuationsRatio": "2.91",
+    "accumulatedTradingVolume": "5,776",
     "accumulatedTradingValue": "7",
-    "localTradedAt": "2026-11-30T09:13:13+09:00",
-    "marketValue": "327",
+    "localTradedAt": "2026-11-30T09:15:21+09:00",
+    "marketValue": "328",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/065440",
     "newPcUrl": "https://stock.naver.com/domestic/stock/065440",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/065440_interest.png",
-    "closePriceRaw": "1200",
-    "compareToPreviousClosePriceRaw": "30",
-    "accumulatedTradingVolumeRaw": "5568",
+    "closePriceRaw": "1204",
+    "compareToPreviousClosePriceRaw": "34",
+    "accumulatedTradingVolumeRaw": "5776",
     "accumulatedTradingValueRaw": "7000000",
-    "marketValueRaw": "32730024000"
+    "marketValueRaw": "32839124080"
    }
   ]
  }
