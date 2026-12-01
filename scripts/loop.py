@@ -54,17 +54,23 @@ def stamp(fmt):
     return now_kst().strftime(fmt)
 
 
-def alerts_changed():
-    return subprocess.run("git diff --quiet -- docs/data/alerts.json", shell=True).returncode != 0
+def alert_keys():
+    import json
+    try:
+        a = json.load(open("docs/data/alerts.json", encoding="utf-8")).get("alerts", [])
+    except Exception:  # noqa: BLE001
+        return set()
+    return {(x.get("id"), bool(x.get("active")), x.get("hitAt")) for x in a}
 
 
 def quick(full):
     if full:
         sync()
         sh("python scripts/quotes.py || echo 'quotes 실패'")
+    before = alert_keys()
     for s in ("alerts", "holdings", "notify"):
         sh(f"python scripts/{s}.py || echo '{s} 실패'")
-    if full or alerts_changed():
+    if full or alert_keys() != before:   # 새 알림이 생겼을 때만 바로 기록
         commit("docs/data/alerts.json docs/data/holdings_state.json docs/data/quotes.json",
                f"data: 알림 확인 {stamp('%m-%d %H:%M')}")
 
