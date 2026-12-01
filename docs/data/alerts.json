@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.96,
-   "lastAt": "2026-12-01T17:49:25-05:00"
+   "last": 142.66,
+   "lastAt": "2026-12-01T18:01:11-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.96,
-   "lastAt": "2026-12-01T17:49:25-05:00"
+   "last": 142.66,
+   "lastAt": "2026-12-01T18:01:11-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.96,
-   "lastAt": "2026-12-01T17:49:25-05:00"
+   "last": 142.66,
+   "lastAt": "2026-12-01T18:01:11-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 42.92,
-   "lastAt": "2026-12-01T17:49:24-05:00"
+   "last": 43.78,
+   "lastAt": "2026-12-01T18:01:25-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 454.99,
-   "lastAt": "2026-12-01T17:49:16-05:00"
+   "last": 458.47,
+   "lastAt": "2026-12-01T18:01:16-05:00"
   },
   {
    "id": "amd-265",
@@ -87,9 +87,20 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 454.99,
-   "lastAt": "2026-12-01T17:49:16-05:00"
+   "last": 458.47,
+   "lastAt": "2026-12-01T18:01:16-05:00"
+  },
+  {
+   "id": "hold-2026-11-27-KOSPI-combined-003670.KS-12020801",
+   "kind": "holding",
+   "ticker": "003670.KS",
+   "name": "포스코퓨처엠",
+   "msg": "포스코퓨처엠 — 보유 · 손절선을 매수가로 올리기: 현재 188,900원(+9.2%) · 손절 폭만큼 수익 — 손절선을 173,047원로",
+   "active": false,
+   "hitAt": "2026-12-02T08:01+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-02T07:49+09:00"
+ "checkedAt": "2026-12-02T08:01+09:00"
 }
