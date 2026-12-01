@@ -354,7 +354,7 @@ async function drawLearn(box){
   n.textContent=ls||"아직 작성된 노트가 없습니다."; box.append(n);
 }
 // ── 섹터 지도(히트맵) ──
-let mapRegion="KR";
+let mapRegion=defaultRegion();   // 섹터 지도도 지금 열린 장 기준
 function squarify(items,x,y,w,h){
   const out=[]; const total=items.reduce((a,b)=>a+b.v,0); if(!total||w<=0||h<=0) return out;
   const sc=w*h/total; let rest=items.map(it=>({...it,a:it.v*sc}));
