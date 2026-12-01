@@ -888,7 +888,14 @@ function drawHistory(box){
   if(histMine && !t.querySelector("tr+tr")) box.append(el("div","empty","아직 산 종목으로 표시한 게 없어요."));
   box.append(t);
 }
-load();
+// 알림의 "분석" 버튼: 주소 끝 #s=종목코드 → 그 종목 분석창을 바로 연다(산 종목 > 최근 추천 순)
+function openFromHash(){ const m=location.hash.match(/^#s=([^&]+)/); if(!m||!state.picks||!state.picks.length) return false;
+  const t=decodeURIComponent(m[1]); const hold=getHold();
+  const ps=state.picks.filter(p=>p.ticker===t).sort((a,b)=>b.recAt.localeCompare(a.recAt));
+  if(!ps.length) return false; openDetail(ps.find(p=>hold[p.id])||ps[0]);
+  history.replaceState(null,"",location.pathname); return true; }
+load().then(()=>openFromHash());
+window.addEventListener("hashchange",()=>{ if(!openFromHash()) load().then(()=>openFromHash()); });
 setInterval(load, 10*60*1000);
 </script>
 </body>

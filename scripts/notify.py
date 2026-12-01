@@ -13,6 +13,17 @@ TOPIC = "sp-c2a50f24aa22f3fd"
 FILE = DATA / "alerts.json"
 
 
+APP = "https://ccogun.github.io/stock-picks/"
+
+
+def actions(ticker, name):
+    """알림 아래 버튼: 종목 분석창 열기(알림 본문을 누르면 ntfy 앱에서 전체 내용을 본다)."""
+    if not ticker:
+        return [{"action": "view", "label": "📊 앱 열기", "url": APP}]
+    from urllib.parse import quote
+    return [{"action": "view", "label": f"📊 {name or ticker} 분석"[:40], "url": APP + "#s=" + quote(ticker)}]
+
+
 def main() -> None:
     j = load_json(FILE, {"alerts": []})
     sent = 0
@@ -27,7 +38,7 @@ def main() -> None:
         try:
             r = requests.post("https://ntfy.sh/", json={"topic": TOPIC, "title": title, "message": msg,
                                                         "tags": tags, "priority": pr,
-                                                        "click": "https://ccogun.github.io/stock-picks/"}, timeout=15)
+                                                        "actions": actions(a.get("ticker"), a.get("name"))}, timeout=15)
             if r.ok:
                 a["notified"], a["notifiedBy"] = True, "ntfy"
                 sent += 1

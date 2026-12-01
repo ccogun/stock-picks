@@ -12,7 +12,7 @@ from datetime import datetime, timedelta
 import requests
 
 from common import DATA, load_json, now_kst, save_json
-from notify import TOPIC
+from notify import TOPIC, actions
 
 STATE = DATA / "rec_notified.json"
 MAIN = {"combined": "종합", "theme": "이슈 테마", "investor": "투자자"}
@@ -26,10 +26,11 @@ def px(v, cur):
     return f"{v:,.0f}원" if cur == "KRW" else f"${v:,.2f}"
 
 
-def send(title, msg, tags, pr=4):
+def send(title, msg, tags, pr=4, acts=None):
     try:
         r = requests.post("https://ntfy.sh/", json={"topic": TOPIC, "title": title, "message": msg,
-                                                    "tags": tags, "priority": pr, "click": URL}, timeout=15)
+                                                    "tags": tags, "priority": pr,
+                                                    "actions": acts or actions(None, None)}, timeout=15)
         return r.ok
     except Exception as e:  # noqa: BLE001
         print("[recnotify] 오류", e)
@@ -54,7 +55,7 @@ def main(init=False) -> None:
         done_rec |= {p["id"] for p in picks}
         done_appr |= set(appr)
     sent = 0
-    learn = []
+    learn, learn_acts = [], []
     for p in picks:
         if p["id"] in done_rec or p.get("status") != "active":
             continue
@@ -65,6 +66,8 @@ def main(init=False) -> None:
             done_rec.add(p["id"])
             if g["r"] != "fail" and recent(p["recAt"], 6):
                 cur = p.get("currency")
+                if len(learn_acts) < 3:
+                    learn_acts += actions(p["ticker"], p["name"])
                 learn.append(f"{'⚠ ' if g['r'] == 'warn' else ''}{p['name']}({LEARN[p['method']]}) "
                              f"{px(p.get('recPrice'), cur)} · 손절 {px(p.get('stop'), cur)}")
             continue
@@ -80,12 +83,12 @@ def main(init=False) -> None:
         warn = (" · 주의: " + g["why"][0]) if g["r"] == "warn" and g["why"] else ""
         msg = (f"추천가 {px(p.get('recPrice'), cur)} · 손절 {px(p.get('stop'), cur)} · 1차 목표 {px(p.get('target'), cur)}"
                f"{warn}\nClaude 검토 대기(보통 1시간 안) — 승인 알림을 보고 사도 늦지 않으면 그게 더 안전해요.")
-        if send(f"🆕 새 추천({MAIN[p['method']]}) {p['name']}", msg, ["new"]):
+        if send(f"🆕 새 추천({MAIN[p['method']]}) {p['name']}", msg, ["new"], 4, actions(p["ticker"], p["name"])):
             sent += 1
     if learn:
         msg = "\n".join(learn[:12]) + (f"\n외 {len(learn) - 12}개" if len(learn) > 12 else "") \
               + "\n학습용 후보 — 매수 추천 아님, Claude 승인 대상 아님(자동 점검만 통과)"
-        if send(f"📘 학습용 후보 {len(learn)}개", msg, ["blue_book"], 2):
+        if send(f"📘 학습용 후보 {len(learn)}개", msg, ["blue_book"], 2, learn_acts):
             sent += 1
     byid = {p["id"]: p for p in picks}
     for pid, a in appr.items():
@@ -98,7 +101,8 @@ def main(init=False) -> None:
         ok = a["v"] == "승인"
         cur = p.get("currency")
         msg = f"{a['why']}\n추천가 {px(p.get('recPrice'), cur)} · 현재 {px(p.get('lastPrice'), cur)}"
-        if send(f"{'✅ 승인' if ok else '⛔ 보류'}: {p['name']}", msg, ["white_check_mark" if ok else "no_entry"], 4 if ok else 3):
+        if send(f"{'✅ 승인' if ok else '⛔ 보류'}: {p['name']}", msg, ["white_check_mark" if ok else "no_entry"],
+                4 if ok else 3, actions(p["ticker"], p["name"])):
             sent += 1
     save_json(STATE, {"rec": sorted(done_rec), "appr": sorted(done_appr)})
     print(f"[recnotify] {sent}건 발송")
