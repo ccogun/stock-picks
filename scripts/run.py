@@ -187,6 +187,16 @@ def screen(market: str, universe: list[list[str]], data: dict[str, pd.DataFrame]
                     and c.iloc[-1] > c.iloc[-2] and vol_ratio >= P["pullback_vol"])
         if not (breakout or pullback) or r >= P["rsi_max"]:
             continue
+        day = last / float(c.iloc[-2]) - 1
+        if pullback and not breakout and day >= 0.05:
+            continue   # 하루 +5% 이상 급등은 '눌림 후 반등'이 아니라 재료 급등 → 진입가가 높아져 손절 폭이 커짐
+        try:
+            from booksig import signals as _bs
+            _S = _bs(df)
+            if _S["news_gap"][-3:].any() or _S["news_follow"][-3:].any():
+                continue   # 재료 급등 직후 진입은 검증에서 지수 대비 마이너스(-3%p대) → 제외(종합 추천과 같은 규칙)
+        except Exception:  # noqa: BLE001
+            pass
         rows.append(dict(ticker=ticker, name=name, last=last, rsi=r, atr=a, hi52=hi52, r63=r63,
                          rs=r63 - idx_r63, vol_ratio=vol_ratio, breakout=breakout,
                          ma20=float(ma20.iloc[-1]), ma50=float(ma50.iloc[-1]), ma200=float(ma200.iloc[-1])))
