@@ -66,7 +66,10 @@ details.cands{margin-top:18px;border-top:1px solid #ddd;padding-top:6px}details.
 </head>
 <body>
 <div class="wrap">
-  <h1>주식 분석</h1>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+    <h1>주식 분석</h1>
+    <button id="askbtn" style="padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--text);font-size:14px;font-weight:700">💬 Claude에게 묻기</button>
+  </div>
   <div class="sub" id="updated">불러오는 중…</div>
   <div class="grid" id="markets"></div>
   <div class="score" id="score"></div>
@@ -77,6 +80,7 @@ details.cands{margin-top:18px;border-top:1px solid #ddd;padding-top:6px}details.
     투자 판단과 책임은 본인에게 있습니다.</div>
 </div>
 <script>
+document.addEventListener("DOMContentLoaded",()=>{ const b=document.getElementById("askbtn"); if(b) b.addEventListener("click",()=>openAsk(null)); });
 const MK = {KOSPI:"코스피",KOSDAQ:"코스닥",SP500:"S&P 500",NASDAQ:"나스닥"};
 const METHOD = {combined:"종합 추천",theme:"이슈 테마",theme_cand:"테마 후보",investor:"투자자 방식",chart:"차트 분석",strategy:"전통 전략",swing:"단기 스윙"};
 let state = {picks:[], market:{}, tab:"ALL"};
@@ -631,11 +635,49 @@ function openKiwoom(p){
     : "heromts://";
   setTimeout(()=>{ if(!document.hidden&&Date.now()-t0<2500) kwToast("영웅문S#이 열리지 않았어요 (코드 "+code+")"); },2000);
 }
+// Claude 대화창 연결: 질문(+종목 정보)을 복사한 뒤 이 앱을 만든 Claude 대화를 연다. 대화창에 붙여넣고 보내면 된다.
+const CLAUDE_URL="https://claude.ai/code/session_01NG6vYCathaQf2Pohpn5cUX";
+function copyText(t){ let ok=false;
+  try{ const ta=document.createElement("textarea"); ta.value=t; ta.setAttribute("readonly",""); ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.append(ta); ta.select(); ok=document.execCommand("copy"); ta.remove(); }catch(_){}
+  if(!ok&&navigator.clipboard) navigator.clipboard.writeText(t).catch(()=>{}); return ok; }
+async function askContext(p){
+  if(!p) return "";
+  const L=[], cur=p.currency, hd=getHold()[p.id];
+  L.push("[종목] "+p.name+" ("+p.ticker+") · "+(METHOD[p.method]||p.method)+" · 추천 "+p.recAt.slice(0,16).replace("T"," "));
+  L.push("[추천가] "+price(p.recPrice,cur)+" · 현재가 "+price(p.lastPrice,cur)+(p.lastDate?" ("+p.lastDate.slice(5)+")":"")
+    +" · 손절 "+(p.stop?price(p.stop,cur):"–")+" · 1차 목표 "+(p.target?price(p.target,cur):"–"));
+  if(hd&&hd.price){ const r=p.lastPrice?(p.lastPrice/hd.price-1)*100:null;
+    L.push("[내 매수] "+price(+hd.price,cur)+(r!=null?" ("+(r>0?"+":"")+r.toFixed(1)+"%)":"")+(hd.at?" · "+hd.at:""));
+    try{ const plan=await holdingPlan(p,hd); if(plan) L.push("[앱 판단] "+plan.action); }catch(_){} }
+  return L.join("\n")+"\n\n";
+}
+async function openAsk(p){
+  const {sh}=makeSheet(p?p.name+" — Claude에게 묻기":"Claude에게 묻기");
+  const ctx=await askContext(p);
+  if(ctx){ const c=el("div","card"); c.style.whiteSpace="pre-wrap"; c.style.fontSize="13px"; c.textContent=ctx.trim();
+    sh.append(el("div","note","아래 종목 정보가 질문과 함께 자동으로 붙어요.")); sh.append(c); }
+  const ta=document.createElement("textarea"); ta.rows=4; ta.placeholder=p?"예: 대응방향, 지금 흐름 어때?, 추가 매수해도 돼?":"질문을 적으세요";
+  Object.assign(ta.style,{width:"100%",boxSizing:"border-box",padding:"10px",borderRadius:"10px",border:"1px solid var(--line)",background:"transparent",color:"var(--text)",fontSize:"16px",margin:"6px 0"});
+  const chips=el("div"); Object.assign(chips.style,{display:"flex",flexWrap:"wrap",gap:"6px",margin:"2px 0 8px"});
+  (p?["대응방향","지금 흐름 어때?","추가 매수해도 돼?","손절해야 돼?"]:["오늘 추천 정리해줘","내 종목 전체 대응방향","시장 분위기 어때?"]).forEach(q=>{
+    const b=el("button",null,q); Object.assign(b.style,{padding:"6px 10px",borderRadius:"999px",border:"1px solid var(--line)",background:"transparent",color:"var(--sub)",fontSize:"13px"});
+    b.addEventListener("click",()=>{ ta.value=q; ta.focus(); }); chips.append(b); });
+  const go=el("button",null,"복사하고 Claude 열기 ↗");
+  Object.assign(go.style,{width:"100%",padding:"12px",borderRadius:"10px",border:"none",background:"#d97757",color:"#fff",fontSize:"16px",fontWeight:"700"});
+  go.addEventListener("click",()=>{ const q=ta.value.trim(); const text=ctx+(q||"대응방향");
+    copyText(text); kwToast("질문이 복사됐어요 · Claude 대화창에 붙여넣고 보내세요"); setTimeout(()=>{ location.href=CLAUDE_URL; },600); });
+  sh.append(ta, chips, go);
+  sh.append(el("div","note","이 앱을 만든 Claude 대화가 열려요. 앱에서 대화창에 바로 글을 넣을 수는 없어서, 복사한 내용을 붙여넣어 보내는 방식이에요."));
+}
 function openDetail(p){
   const {sh}=makeSheet(p.name);
   { const b=el("button",null,"영웅문S#에서 주문하기 ↗");
     Object.assign(b.style,{width:"100%",margin:"4px 0 10px",padding:"11px",borderRadius:"10px",border:"1px solid #e11d48",background:"#e11d48",color:"#fff",fontSize:"15px",fontWeight:"700"});
     b.addEventListener("click",()=>openKiwoom(p)); sh.append(b); }
+  { const b=el("button",null,"💬 이 종목 Claude에게 묻기");
+    Object.assign(b.style,{width:"100%",margin:"-4px 0 10px",padding:"10px",borderRadius:"10px",border:"1px solid var(--line)",background:"transparent",color:"var(--text)",fontSize:"15px",fontWeight:"700"});
+    b.addEventListener("click",()=>openAsk(p)); sh.append(b); }
   { const d=el("div","meta"); d.append(mkb(p.market)); d.firstChild.style.marginLeft="0";
     d.append(document.createTextNode(" "+p.ticker+" · "+(METHOD[p.method]||p.method))); sh.append(d); }
   const info=el("div","card");
