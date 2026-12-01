@@ -2,7 +2,8 @@
 
 GitHub의 예약 실행(cron)은 바쁠 때 몇 시간씩 건너뛰어서, 장중 스캔·10분 알림이 빠지는 일이 잦다.
 그래서 한 번 시작되면 최대 5시간 40분 동안 직접 시간을 재며
-  - 10분마다: 시세·가격 알림·내 종목 대응·폰 알림
+  - 2분마다: 내 종목 대응·가격 알림 확인 → 바뀌면 즉시 폰 알림(바로 기록)
+  - 10분마다: 진행 중 추천 전체 시세 갱신·기록
   - 1시간마다(매시 20~35분): 추천 스캔·복기·히트맵·종목 소개
 를 돌리고, 끝날 때 장이 곧 열려 있으면 자기 자신을 다시 실행시킨다(이어달리기).
 주말처럼 오래 닫혀 있으면 멈추고, 예약 실행이나 Claude 예약 작업이 다시 깨운다.
@@ -53,12 +54,19 @@ def stamp(fmt):
     return now_kst().strftime(fmt)
 
 
-def quick():
-    sync()
-    for s in ("quotes", "alerts", "holdings", "notify"):
+def alerts_changed():
+    return subprocess.run("git diff --quiet -- docs/data/alerts.json", shell=True).returncode != 0
+
+
+def quick(full):
+    if full:
+        sync()
+        sh("python scripts/quotes.py || echo 'quotes 실패'")
+    for s in ("alerts", "holdings", "notify"):
         sh(f"python scripts/{s}.py || echo '{s} 실패'")
-    commit("docs/data/alerts.json docs/data/holdings_state.json docs/data/quotes.json",
-           f"data: 알림 확인 {stamp('%m-%d %H:%M')}")
+    if full or alerts_changed():
+        commit("docs/data/alerts.json docs/data/holdings_state.json docs/data/quotes.json",
+               f"data: 알림 확인 {stamp('%m-%d %H:%M')}")
 
 
 def scan():
@@ -72,6 +80,7 @@ def scan():
 
 def main():
     last_scan = 0.0
+    last_full = 0.0
     while time.time() - START < LIMIT:
         now = now_kst()
         if is_open(now):
@@ -79,12 +88,16 @@ def main():
             if due:
                 scan()
                 last_scan = time.time()
-            quick()
+            full = time.time() - last_full >= 9.5 * 60
+            quick(full)
+            if full:
+                last_full = time.time()
         elif not opens_within(1):
             print("장이 1시간 안에 열리지 않음 → 종료", flush=True)
             return False
-        # 다음 10분 경계까지 대기
-        time.sleep(max(30, 600 - (time.time() % 600)))
+        # 장중엔 다음 2분 경계까지, 닫혀 있으면 10분 경계까지 대기
+        step = 120 if is_open(now_kst()) else 600
+        time.sleep(max(20, step - (time.time() % step)))
     return opens_within(12)
 
 
