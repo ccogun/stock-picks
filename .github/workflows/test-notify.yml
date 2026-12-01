@@ -22,7 +22,7 @@ jobs:
           body = json.dumps({"topic": "sp-c2a50f24aa22f3fd", "title": os.environ["T"],
                              "message": os.environ["M"].replace("\\n", "\n"), "tags": ["new"], "priority": 4,
                              "actions": [{"action": "view", "label": "📊 대한항공 분석",
-                                          "url": "https://ccogun.github.io/stock-picks/#s=003490.KS"}]}).encode()
+                                          "url": "https://ccogun.github.io/stock-picks/?s=003490.KS"}]}).encode()
           r = urllib.request.urlopen(urllib.request.Request("https://ntfy.sh/", data=body,
                                      headers={"Content-Type": "application/json"}), timeout=15)
           print(r.status)

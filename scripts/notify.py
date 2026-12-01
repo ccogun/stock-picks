@@ -21,7 +21,7 @@ def actions(ticker, name):
     if not ticker:
         return [{"action": "view", "label": "📊 앱 열기", "url": APP}]
     from urllib.parse import quote
-    return [{"action": "view", "label": f"📊 {name or ticker} 분석"[:40], "url": APP + "#s=" + quote(ticker)}]
+    return [{"action": "view", "label": f"📊 {name or ticker} 분석"[:40], "url": APP + "?s=" + quote(ticker)}]
 
 
 def main() -> None:
