@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:08",
+ "updated": "2026-12-01T19:47",
  "items": [
   {
    "id": "2026-11-25-KOSPI-chart-192820.KS",
@@ -116,6 +116,15 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 9865,
+   "at": "2026-11-30"
+  },
+  {
+   "id": "2026-11-30-KOSDAQ-theme-368770.KQ",
+   "ticker": "368770.KQ",
+   "name": "파이버프로",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 11363,
    "at": "2026-11-30"
   }
  ]
