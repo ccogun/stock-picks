@@ -11,7 +11,9 @@
    "active": true,
    "hitAt": null,
    "hitPrice": null,
-   "notified": false
+   "notified": false,
+   "last": 144.0,
+   "lastAt": "2026-12-01T16:25:03-05:00"
   },
   {
    "id": "soxx-103",
@@ -24,7 +26,9 @@
    "active": true,
    "hitAt": null,
    "hitPrice": null,
-   "notified": false
+   "notified": false,
+   "last": 144.0,
+   "lastAt": "2026-12-01T16:25:03-05:00"
   },
   {
    "id": "soxx-87",
@@ -37,7 +41,9 @@
    "active": true,
    "hitAt": null,
    "hitPrice": null,
-   "notified": false
+   "notified": false,
+   "last": 144.0,
+   "lastAt": "2026-12-01T16:25:03-05:00"
   },
   {
    "id": "soxl-11",
@@ -50,7 +56,9 @@
    "active": true,
    "hitAt": null,
    "hitPrice": null,
-   "notified": false
+   "notified": false,
+   "last": 45.06,
+   "lastAt": "2026-12-01T16:26:03-05:00"
   },
   {
    "id": "amd-359",
@@ -63,7 +71,9 @@
    "active": true,
    "hitAt": null,
    "hitPrice": null,
-   "notified": false
+   "notified": false,
+   "last": 463.0,
+   "lastAt": "2026-12-01T16:25:53-05:00"
   },
   {
    "id": "amd-265",
@@ -76,7 +86,9 @@
    "active": true,
    "hitAt": null,
    "hitPrice": null,
-   "notified": false
+   "notified": false,
+   "last": 463.0,
+   "lastAt": "2026-12-01T16:25:53-05:00"
   },
   {
    "id": "hold-2026-11-25-KOSDAQ-swing-035760.KQ-12020402",
@@ -166,5 +178,6 @@
    "notified": true,
    "notifiedBy": "ntfy"
   }
- ]
+ ],
+ "checkedAt": "2026-12-02T06:26+09:00"
 }
