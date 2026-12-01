@@ -1338,5 +1338,17 @@
    "NASDAQ"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-02T08:20+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "SP500",
+   "NASDAQ"
+  ],
+  "added": [
+   "KOSDAQ:AP위성(strategy)"
+  ]
  }
 ]
