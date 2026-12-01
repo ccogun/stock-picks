@@ -2,7 +2,8 @@
 
 - 새 주 추천(종합·테마·투자자)이 자동 점검에서 제외되지 않으면 바로 알림 → 추천 가격 근처에서 살 수 있게.
 - Claude가 승인/보류하면 한 번 더 알림(최근 24시간 추천만).
-학습용 후보(차트·전략·스윙·테마 후보)는 매수 추천이 아니라서 알리지 않는다.
+- 학습용 후보(차트·전략·스윙·테마 후보)도 자동 점검을 통과하면 알린다. 매수 추천이 아니라는 표시와 함께,
+  한 번 스캔에서 나온 후보는 알림 하나로 묶어서 보낸다(알림 폭탄 방지).
 """
 from __future__ import annotations
 
@@ -15,6 +16,7 @@ from notify import TOPIC
 
 STATE = DATA / "rec_notified.json"
 MAIN = {"combined": "종합", "theme": "이슈 테마", "investor": "투자자"}
+LEARN = {"chart": "차트", "strategy": "전략", "swing": "스윙", "theme_cand": "테마 후보"}
 URL = "https://ccogun.github.io/stock-picks/"
 
 
@@ -52,8 +54,21 @@ def main(init=False) -> None:
         done_rec |= {p["id"] for p in picks}
         done_appr |= set(appr)
     sent = 0
+    learn = []
     for p in picks:
-        if p["method"] not in MAIN or p["id"] in done_rec or p.get("status") != "active":
+        if p["id"] in done_rec or p.get("status") != "active":
+            continue
+        if p["method"] in LEARN:
+            g = gate.get(p["id"])
+            if g is None:
+                continue
+            done_rec.add(p["id"])
+            if g["r"] != "fail" and recent(p["recAt"], 6):
+                cur = p.get("currency")
+                learn.append(f"{'⚠ ' if g['r'] == 'warn' else ''}{p['name']}({LEARN[p['method']]}) "
+                             f"{px(p.get('recPrice'), cur)} · 손절 {px(p.get('stop'), cur)}")
+            continue
+        if p["method"] not in MAIN:
             continue
         g = gate.get(p["id"])
         if g is None:
@@ -66,6 +81,11 @@ def main(init=False) -> None:
         msg = (f"추천가 {px(p.get('recPrice'), cur)} · 손절 {px(p.get('stop'), cur)} · 1차 목표 {px(p.get('target'), cur)}"
                f"{warn}\nClaude 검토 대기(보통 1시간 안) — 승인 알림을 보고 사도 늦지 않으면 그게 더 안전해요.")
         if send(f"🆕 새 추천({MAIN[p['method']]}) {p['name']}", msg, ["new"]):
+            sent += 1
+    if learn:
+        msg = "\n".join(learn[:12]) + (f"\n외 {len(learn) - 12}개" if len(learn) > 12 else "") \
+              + "\n학습용 후보 — 매수 추천 아님, Claude 승인 대상 아님(자동 점검만 통과)"
+        if send(f"📘 학습용 후보 {len(learn)}개", msg, ["blue_book"], 2):
             sent += 1
     byid = {p["id"]: p for p in picks}
     for pid, a in appr.items():
