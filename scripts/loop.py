@@ -67,11 +67,12 @@ def quick(full):
     if full:
         sync()
         sh("python scripts/quotes.py || echo 'quotes 실패'")
+        sh("python scripts/recnotify.py || echo 'recnotify 실패'")   # Claude 승인/보류 알림
     before = alert_keys()
     for s in ("alerts", "holdings", "notify"):
         sh(f"python scripts/{s}.py || echo '{s} 실패'")
     if full or alert_keys() != before:   # 새 알림이 생겼을 때만 바로 기록
-        commit("docs/data/alerts.json docs/data/holdings_state.json docs/data/quotes.json",
+        commit("docs/data/alerts.json docs/data/holdings_state.json docs/data/quotes.json docs/data/rec_notified.json",
                f"data: 알림 확인 {stamp('%m-%d %H:%M')}")
 
 
@@ -79,6 +80,7 @@ def scan():
     sync()
     sh("python scripts/run.py --markets auto || echo 'scan 실패'")
     sh("python scripts/gate.py || echo 'gate 실패'")
+    sh("python scripts/recnotify.py || echo 'recnotify 실패'")
     sh("python scripts/review.py || echo 'review 실패'")
     sh("python scripts/heatmap.py || echo 'heatmap 실패'")
     sh("python scripts/profiles.py || echo 'profiles 실패'")

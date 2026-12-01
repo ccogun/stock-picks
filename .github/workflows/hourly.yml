@@ -33,6 +33,7 @@ jobs:
           MK="${{ github.event.inputs.markets }}"
           python scripts/run.py --markets "${MK:-auto}"
           python scripts/gate.py || echo "추천 점검 실패"
+          python scripts/recnotify.py || echo "새 추천 알림 실패"
           python scripts/review.py
           python scripts/heatmap.py || echo "heatmap 실패(다음 실행에 재시도)"
           python scripts/profiles.py || echo "종목 소개 갱신 실패(다음 실행에 재시도)"
