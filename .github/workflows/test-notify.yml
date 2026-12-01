@@ -1,0 +1,28 @@
+name: test-notify
+
+# 폰 알림(ntfy) 시험 발송용. 필요할 때 수동 실행.
+on:
+  workflow_dispatch:
+    inputs:
+      title:
+        default: "🆕 새 추천(종합) 샘플종목"
+      message:
+        default: "추천가 30,075원 · 손절 28,661원 · 1차 목표 33,079원\nClaude 검토 대기(보통 1시간 안) — 시험 알림입니다"
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          T: ${{ github.event.inputs.title }}
+          M: ${{ github.event.inputs.message }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          body = json.dumps({"topic": "sp-c2a50f24aa22f3fd", "title": os.environ["T"],
+                             "message": os.environ["M"].replace("\\n", "\n"), "tags": ["new"], "priority": 4,
+                             "click": "https://ccogun.github.io/stock-picks/"}).encode()
+          r = urllib.request.urlopen(urllib.request.Request("https://ntfy.sh/", data=body,
+                                     headers={"Content-Type": "application/json"}), timeout=15)
+          print(r.status)
+          PY
