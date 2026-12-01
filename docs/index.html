@@ -840,7 +840,17 @@ function drawHistory(box){
   const alBox=el("div"); box.append(alBox);
   fetch("data/alerts.json?t="+Date.now()).then(r=>r.ok?r.json():null).then(j=>{
     const al=((j&&j.alerts)||[]).filter(a=>a.kind!=="holding"&&(histRegion==="US")===!/\.(KS|KQ)$/.test(a.ticker));
-    if(!al.length) return; const c=el("div","card"); c.append(el("b",null,"🔔 가격 알림"));
+    if(!al.length) return;
+    // 평상시엔 한 줄 요약, 누르면 펼침(펼친 상태는 기억)
+    const c=document.createElement("details"); c.className="card"; c.style.padding="8px 12px"; c.open=!!window._alOpen;
+    c.addEventListener("toggle",()=>{ window._alOpen=c.open; });
+    const wait=al.filter(a=>!a.hitAt&&a.last), hit=al.filter(a=>a.hitAt);
+    const near=wait.map(a=>({a,g:Math.abs(a.level/a.last-1)*100})).sort((x,y)=>x.g-y.g)[0];
+    const sm=document.createElement("summary"); sm.style.cursor="pointer"; sm.style.fontSize="13px";
+    sm.append(el("b",null,"🔔 가격 알림 "+al.length+"개"));
+    sm.append(document.createTextNode(near?" · 가장 가까운 "+near.a.name+" "+near.a.level+" ("+near.g.toFixed(1)+"% 남음)":"")
+      +(hit.length?" · 도달 "+hit.length:""));
+    c.append(sm);
     al.forEach(a=>{ const d=el("div","meta"); const gap=a.last?((a.level/a.last-1)*100):null;
       d.textContent=(a.hitAt?"✅ 도달 ":"⏳ 대기 ")+a.name+" "+(a.dir==="above"?"≥ ":"≤ ")+a.level
         +(a.hitAt?" ("+a.hitAt.replace("T"," ").slice(5,16)+")":(gap!=null?" · 현재 "+a.last+" (도달까지 "+pct(gap)+")":""))+(a.note?" · "+a.note:"");
