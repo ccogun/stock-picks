@@ -114,6 +114,8 @@ def main() -> None:
     now = now_kst()
     new = 0
     from common import session_phase
+    from naver import quotes as nq
+    live = nq(sorted({h["ticker"] for h in items}))
     recent_sent = {(a.get("ticker"), a.get("msg", "").split(":")[0]) for a in alerts.get("alerts", [])
                    if a.get("kind") == "holding" and a.get("hitAt", "") >= (now - timedelta(hours=20)).isoformat()}
     for h in items:
@@ -124,7 +126,8 @@ def main() -> None:
         if df is None or len(df) < 25 or not h.get("price"):
             continue
         pick = picks.get(h["id"])
-        cur = float(df["Close"].iloc[-1])            # 방금 받은 시세(장중이면 실시간에 가까움)
+        nv = live.get(h["ticker"])
+        cur = nv["p"] if nv else float(df["Close"].iloc[-1])   # 네이버 실시간(장전·장후 포함), 실패 시 일봉 마지막 값
         action, detail = plan(df, cur, h, pick)
         key = f"{h['id']}|{h['price']}"
         prev = state.get(key, {}).get("action")

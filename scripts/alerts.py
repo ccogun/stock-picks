@@ -25,6 +25,31 @@ def main() -> None:
     now = now_kst()
     since = pd.Timestamp(j.get("checkedAt") or (now - pd.Timedelta(hours=2)).isoformat())
     tickers = sorted({a["ticker"] for a in act})
+    # 1) 네이버 실시간: 현재가(장전·장후 포함) + 정규장 중이면 오늘 고가·저가로 판정
+    from naver import quote
+    done = set()
+    for t in tickers:
+        v = quote(t)
+        if not v:
+            continue
+        done.add(t)
+        lo = min(v["p"], v["lo"]) if v["session"] == "regular" and v.get("lo") else v["p"]
+        hi = max(v["p"], v["hi"]) if v["session"] == "regular" and v.get("hi") else v["p"]
+        for a in act:
+            if a["ticker"] != t:
+                continue
+            a["last"], a["lastAt"] = round(v["p"], 4), v.get("at")
+            below = a.get("dir", "below") == "below"
+            if (lo <= a["level"]) if below else (hi >= a["level"]):
+                a.update(hitAt=now.isoformat(timespec="minutes"), hitPrice=round(float(a["level"]), 4),
+                         active=False, notified=False)
+                print(f"[alerts] 도달(네이버): {t} {a['level']} ({a.get('note', '')})")
+    tickers = [t for t in tickers if t not in done]
+    if not tickers:
+        j["checkedAt"] = now.isoformat(timespec="minutes")
+        save_json(FILE, j)
+        return
+    # 2) 네이버 실패분: 야후 5분봉
     raw = yf.download(tickers, period="2d", interval="5m", prepost=True, group_by="ticker",
                       auto_adjust=False, threads=False, progress=False)
     for t in tickers:

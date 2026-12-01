@@ -1,8 +1,25 @@
 name: probe
+# 시세 소스 점검용(기록·커밋 안 함). 필요할 때 수동 실행.
 on: workflow_dispatch
 jobs:
   p:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pip install requests && python tools/probe_naver.py
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: |
+          python scripts/quotes.py
+          python scripts/alerts.py
+          python scripts/holdings.py
+          python - <<'PY'
+          import json
+          q=json.load(open("docs/data/quotes.json"))["q"]
+          from collections import Counter
+          print("sources", Counter(v.get("src","old") for v in q.values()))
+          for t in ["003490.KS","323350.KQ","AMD","SOXX","SOXL","MRNA","XYZ","^KS11"]:
+              print(t, q.get(t))
+          print(json.load(open("docs/data/naver_codes.json")))
+          print([ (a["ticker"],a.get("last"),a.get("lastAt")) for a in json.load(open("docs/data/alerts.json"))["alerts"] if a.get("kind")!="holding"])
+          PY

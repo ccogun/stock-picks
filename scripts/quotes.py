@@ -1,6 +1,7 @@
 """10분 시세: 진행 중 추천·내가 산 종목·지수의 최신 가격을 docs/data/quotes.json 에 저장 → 앱이 현재가·수익률에 덮어씀.
 
-한국: 네이버(FinanceDataReader) 일봉의 오늘 값(장중엔 현재가), 미국: 야후 5분봉(프리·애프터 포함) 마지막 값.
+종목: 네이버페이 증권 실시간 시세(한국·미국 공통, 장전·장후 거래 포함) — scripts/naver.py
+지수와 네이버에서 못 받은 종목: 예전 방식(한국 FinanceDataReader, 미국 야후 5분봉)으로 대신.
 """
 from __future__ import annotations
 
@@ -19,6 +20,14 @@ def main() -> None:
     kr = sorted(t for t in tickers if t.endswith((".KS", ".KQ")) or t in ("^KS11", "^KQ11"))
     us = sorted(t for t in tickers if t not in kr)
     q: dict[str, dict] = {}
+
+    from naver import quotes as nq
+    for t, v in nq([x for x in tickers if not x.startswith("^")]).items():
+        q[t] = {"p": round(v["p"], 4), "d": (v.get("at") or now_kst().isoformat())[:10],
+                "at": v.get("at"), "s": v.get("session"), "src": "naver"}
+    print(f"[quotes] 네이버 {len(q)}종목")
+    kr = [t for t in kr if t not in q]
+    us = [t for t in us if t not in q]
 
     if kr:
         from run import download_kr
