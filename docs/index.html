@@ -506,7 +506,15 @@ const HKEY="sp_holdings_v1";
 function getHold(){ try{ return JSON.parse(localStorage.getItem(HKEY)||"{}"); }catch(e){ return {}; } }
 function setHold(id,v){ const all=getHold(); if(v) all[id]=v; else delete all[id];
   try{ localStorage.setItem(HKEY,JSON.stringify(all)); return true; }catch(e){ return false; } }
-let histMine=false, histRegion="KR", histRec=true;
+// 처음 열 때 지금 열려 있는 장을 기본으로: 한국 07~17시(평일)는 한국, 미국 거래시간(프리·애프터 포함, 평일 04~20시 ET)은 미국
+function defaultRegion(){ const now=new Date();
+  const part=(tz)=>{ const f=new Intl.DateTimeFormat("en-US",{timeZone:tz,weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(now);
+    const g=k=>(f.find(x=>x.type===k)||{}).value; return {wd:g("weekday"),h:(+g("hour"))%24+(+g("minute"))/60}; };
+  const kr=part("Asia/Seoul"), us=part("America/New_York"), wk=d=>!["Sat","Sun"].includes(d);
+  if(wk(kr.wd)&&kr.h>=7&&kr.h<17) return "KR";
+  if(wk(us.wd)&&us.h>=4&&us.h<20) return "US";
+  return "KR"; }
+let histMine=false, histRegion=defaultRegion(), histRec=true;
 
 // ── 폰 알림용 동기화: 종목·매수가·날짜만 저장소 docs/data/holdings.json 에 올린다(토큰은 이 기기에만) ──
 const TKEY="sp_gh_token_v1", REPO="ccogun/stock-picks", HPATH="docs/data/holdings.json";
