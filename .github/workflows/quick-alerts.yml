@@ -4,7 +4,7 @@ name: quick-alerts
 on:
   workflow_dispatch:
   push:
-    paths: ["docs/data/holdings.json", "docs/data/alerts.json", "scripts/notify.py", "scripts/holdings.py", "scripts/alerts.py", "scripts/quotes.py"]
+    paths: ["docs/data/holdings.json"]   # 앱에서 매수가를 저장했을 때만 즉시 확인(나머지는 market-loop)
 
 permissions:
   contents: write

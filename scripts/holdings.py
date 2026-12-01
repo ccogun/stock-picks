@@ -7,6 +7,8 @@ holdings.json: {"updated": "...", "items": [{"id", "ticker", "name", "market", "
 """
 from __future__ import annotations
 
+from datetime import timedelta
+
 import pandas as pd
 
 from common import DATA, load_json, now_kst, save_json
@@ -111,7 +113,13 @@ def main() -> None:
     alerts = load_json(ALERTS, {"alerts": []})
     now = now_kst()
     new = 0
+    from common import session_phase
+    recent_sent = {(a.get("ticker"), a.get("msg", "").split(":")[0]) for a in alerts.get("alerts", [])
+                   if a.get("kind") == "holding" and a.get("hitAt", "") >= (now - timedelta(hours=20)).isoformat()}
     for h in items:
+        region = "KR" if h["ticker"].endswith((".KS", ".KQ")) else "US"
+        if session_phase(region, now) == "closed":
+            continue   # 그 종목의 장이 닫혀 있으면 가격이 안 변하니 확인·알림 안 함
         df = data.get(h["ticker"])
         if df is None or len(df) < 25 or not h.get("price"):
             continue
@@ -122,7 +130,8 @@ def main() -> None:
         prev = state.get(key, {}).get("action")
         state[key] = {"action": action, "detail": detail, "at": now.isoformat(timespec="minutes")}
         back = prev == "1차 익절 근접" and action.startswith("보유")   # 근접했다가 살짝 밀린 건 알리지 않음
-        if action != prev and not (prev is None and action in QUIET) and action not in QUIET and not back:
+        dup = (h["ticker"], f"{h.get('name')} — {action}") in recent_sent   # 20시간 안에 같은 안내를 이미 보냄
+        if action != prev and not (prev is None and action in QUIET) and action not in QUIET and not back and not dup:
             alerts.setdefault("alerts", []).append({
                 "id": f"hold-{h['id']}-{now.strftime('%m%d%H%M')}", "kind": "holding", "ticker": h["ticker"],
                 "name": h.get("name", h["ticker"]), "msg": f"{h.get('name')} — {action}: {detail}",
