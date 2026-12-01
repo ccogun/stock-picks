@@ -142,6 +142,7 @@ n=$(gh run list -w market-loop -L 5 --json status -q '[.[]|select(.status=="in_p
 4. 테마 추천 성적(review.json의 `overall.theme`, `byThemeKind`)이 나쁜 종류는 theme_watch에 올리지 않는다.
 
 ## 4-3. 가격 알림 (매 실행 맨 먼저, 거래시간이 아니어도 확인)
+새 가격 알림은 `docs/data/alert_levels.json`의 `levels`에 추가한다(id·ticker·name·level·dir·note·source). 알림 진행 상태는 스크립트가 alerts.json에 관리한다.
 `docs/data/alerts.json`의 `alerts` 중 `hitAt`이 있고 `notified`가 false인 항목이 있으면:
 1. 보고 맨 위에 "🔔 가격 알림: {name} {level} 도달 ({hitAt}, 메모: {note})"를 쓰고 **반드시 알림을 보낸다.**
    `kind`가 "holding"인 항목(내가 산 종목의 할 일 변경)은 "📌 내 종목: {msg}"로 쓰고 역시 반드시 알림을 보낸다.

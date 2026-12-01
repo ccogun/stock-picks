@@ -16,8 +16,17 @@ from common import DATA, load_json, now_kst, save_json
 FILE = DATA / "alerts.json"
 
 
+LEVELS = DATA / "alert_levels.json"   # 알림 가격 정의(사람·Claude만 고침). alerts.json 은 진행 상태.
+
+
 def main() -> None:
     j = load_json(FILE, {"alerts": []})
+    # 정의 파일에 있는데 alerts.json 에서 빠진 가격 알림은 복구(동시 기록 충돌로 사라진 적이 있음)
+    have = {a.get("id") for a in j.get("alerts", [])}
+    for lv in load_json(LEVELS, {"levels": []}).get("levels", []):
+        if lv.get("id") not in have and not lv.get("done"):
+            j.setdefault("alerts", []).append({**lv, "active": True, "hitAt": None, "hitPrice": None, "notified": False})
+            print(f"[alerts] 복구: {lv['id']}")
     act = [a for a in j.get("alerts", []) if a.get("active", True) and not a.get("hitAt")]
     if not act:
         return
