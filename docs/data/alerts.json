@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.21,
-   "lastAt": "2026-12-01T16:43:41-05:00"
+   "last": 143.98,
+   "lastAt": "2026-12-01T16:49:21-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.21,
-   "lastAt": "2026-12-01T16:43:41-05:00"
+   "last": 143.98,
+   "lastAt": "2026-12-01T16:49:21-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.21,
-   "lastAt": "2026-12-01T16:43:41-05:00"
+   "last": 143.98,
+   "lastAt": "2026-12-01T16:49:21-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 45.16,
-   "lastAt": "2026-12-01T16:43:53-05:00"
+   "last": 44.85,
+   "lastAt": "2026-12-01T16:49:23-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 462.5,
-   "lastAt": "2026-12-01T16:43:18-05:00"
+   "last": 461.5,
+   "lastAt": "2026-12-01T16:49:18-05:00"
   },
   {
    "id": "amd-265",
@@ -87,97 +87,9 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 462.5,
-   "lastAt": "2026-12-01T16:43:18-05:00"
-  },
-  {
-   "id": "hold-2026-11-25-KOSDAQ-swing-035760.KQ-12020402",
-   "kind": "holding",
-   "ticker": "035760.KQ",
-   "name": "CJ ENM",
-   "msg": "CJ ENM — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 50,600원(-4.1%) · 손절선 49,574원까지 2.1% 남음",
-   "active": false,
-   "hitAt": "2026-12-02T04:02+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-11-23-KOSDAQ-swing-035760.KQ-12020402",
-   "kind": "holding",
-   "ticker": "035760.KQ",
-   "name": "CJ ENM",
-   "msg": "CJ ENM — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 50,600원(-4.0%) · 손절선 49,528원까지 2.2% 남음",
-   "active": false,
-   "hitAt": "2026-12-02T04:02+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-11-26-KOSDAQ-theme_cand-323350.KQ-12020402",
-   "kind": "holding",
-   "ticker": "323350.KQ",
-   "name": "다원넥스뷰",
-   "msg": "다원넥스뷰 — 보유 · 손절선을 매수가로 올리기: 현재 15,950원(+10.4%) · 손절 폭만큼 수익 — 손절선을 14,453원로",
-   "active": false,
-   "hitAt": "2026-12-02T04:02+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-11-27-KOSDAQ-theme-448900.KQ-12020402",
-   "kind": "holding",
-   "ticker": "448900.KQ",
-   "name": "한국피아이엠",
-   "msg": "한국피아이엠 — 1/3 부분 익절: 현재 62,700원(+9.9%) · 매도 1/3 · 62,700원 부근(지정가) | 단기 과열(RSI 77, 20일선 위 2.5ATR 이상) | 나머지: 1차 목표 65,048원, 손절선은 매수가 57,060원로",
-   "active": false,
-   "hitAt": "2026-12-02T04:02+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-11-25-KOSDAQ-swing-035760.KQ-12020454",
-   "kind": "holding",
-   "ticker": "035760.KQ",
-   "name": "CJ ENM",
-   "msg": "CJ ENM — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 50,600원(-4.1%) · 손절선 49,574원까지 2.1% 남음",
-   "active": false,
-   "hitAt": "2026-12-02T04:54+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-11-23-KOSDAQ-swing-035760.KQ-12020454",
-   "kind": "holding",
-   "ticker": "035760.KQ",
-   "name": "CJ ENM",
-   "msg": "CJ ENM — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 50,600원(-4.0%) · 손절선 49,528원까지 2.2% 남음",
-   "active": false,
-   "hitAt": "2026-12-02T04:54+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-11-26-KOSDAQ-theme_cand-323350.KQ-12020454",
-   "kind": "holding",
-   "ticker": "323350.KQ",
-   "name": "다원넥스뷰",
-   "msg": "다원넥스뷰 — 보유 · 손절선을 매수가로 올리기: 현재 15,950원(+10.4%) · 손절 폭만큼 수익 — 손절선을 14,453원로",
-   "active": false,
-   "hitAt": "2026-12-02T04:54+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-11-27-KOSDAQ-theme-448900.KQ-12020454",
-   "kind": "holding",
-   "ticker": "448900.KQ",
-   "name": "한국피아이엠",
-   "msg": "한국피아이엠 — 1/3 부분 익절: 현재 62,700원(+9.9%) · 매도 1/3 · 62,700원 부근(지정가) | 단기 과열(RSI 77, 20일선 위 2.5ATR 이상) | 나머지: 1차 목표 65,048원, 손절선은 매수가 57,060원로",
-   "active": false,
-   "hitAt": "2026-12-02T04:54+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 461.5,
+   "lastAt": "2026-12-01T16:49:18-05:00"
   }
  ],
- "checkedAt": "2026-12-02T06:43+09:00"
+ "checkedAt": "2026-12-02T06:49+09:00"
 }
