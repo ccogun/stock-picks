@@ -100,6 +100,8 @@ async function load(){
   state.picks = p.picks||[]; state.market = m;
   try{ state.prof=await fetch("data/profiles.json"+bust).then(r=>r.ok?r.json():{}); }catch(e){ state.prof={}; }
   try{ state.cat=(await fetch("data/catalysts.json"+bust).then(r=>r.ok?r.json():{})).items||[]; }catch(e){ state.cat=[]; }
+  try{ state.gate=(await fetch("data/gate.json"+bust).then(r=>r.ok?r.json():{})).items||{}; }catch(e){ state.gate={}; }
+  try{ state.appr=(await fetch("data/approvals.json"+bust).then(r=>r.ok?r.json():{})).items||{}; }catch(e){ state.appr={}; }
   // 10분 시세 덮어쓰기(분석 갱신보다 새 시세면 현재가·수익률·지수 대비를 다시 계산)
   let qt=""; try{ const qj=await fetch("data/quotes.json"+bust).then(r=>r.ok?r.json():null);
     if(qj&&qj.q&&(qj.updated||"").slice(0,16)>(p.updated||"").slice(0,16)){ qt=qj.updated; applyQuotes(qj.q); } }catch(e){}
@@ -494,7 +496,7 @@ const HKEY="sp_holdings_v1";
 function getHold(){ try{ return JSON.parse(localStorage.getItem(HKEY)||"{}"); }catch(e){ return {}; } }
 function setHold(id,v){ const all=getHold(); if(v) all[id]=v; else delete all[id];
   try{ localStorage.setItem(HKEY,JSON.stringify(all)); return true; }catch(e){ return false; } }
-let histMine=false, histRegion="KR";
+let histMine=false, histRegion="KR", histRec=true;
 
 // ── 폰 알림용 동기화: 종목·매수가·날짜만 저장소 docs/data/holdings.json 에 올린다(토큰은 이 기기에만) ──
 const TKEY="sp_gh_token_v1", REPO="ccogun/stock-picks", HPATH="docs/data/holdings.json";
@@ -635,6 +637,25 @@ function openKiwoom(p){
     : "heromts://";
   setTimeout(()=>{ if(!document.hidden&&Date.now()-t0<2500) kwToast("영웅문S#이 열리지 않았어요 (코드 "+code+")"); },2000);
 }
+// 추천 검토: 자동 점검(gate.json) + Claude 승인(approvals.json)
+const MAINM=new Set(["combined","theme","investor"]);
+function review(p){ const g=(state.gate||{})[p.id]||null, a=(state.appr||{})[p.id]||null, main=MAINM.has(p.method);
+  let badge="", tone="";
+  if(g&&g.r==="fail"){ badge="⛔"; tone="bad"; }
+  else if(a&&a.v==="보류"){ badge="⛔"; tone="bad"; }
+  else if(a&&a.v==="승인"){ badge="✅"; tone="good"; }
+  else if(main){ badge="⏳"; }
+  else if(g&&g.r==="warn"){ badge="⚠"; }
+  return {g,a,main,badge,tone,ok:main&&!(g&&g.r==="fail")&&!(a&&a.v==="보류")}; }
+function reviewCard(p){ const rv=review(p); const c=el("div","card");
+  const G={pass:"통과",warn:"주의",fail:"제외"};
+  const h=el("div",null,"자동 점검: "+(rv.g?G[rv.g.r]:"점검 전")); h.style.fontWeight="700"; if(rv.g) h.className=rv.g.r==="fail"?"bad":rv.g.r==="pass"?"good":""; c.append(h);
+  if(rv.g) rv.g.why.forEach(t=>c.append(el("div",null,"• "+t)));
+  if(rv.main){ const a=el("div",null,"Claude 검토: "+(rv.a?rv.a.v+" — "+rv.a.why:(rv.g&&rv.g.r==="fail"?"자동 점검 제외로 검토 안 함":"검토 대기(매시간 확인)")));
+    a.style.fontWeight="700"; a.style.marginTop="6px"; if(rv.a) a.className=rv.a.v==="승인"?"good":"bad"; c.append(a); }
+  else c.append(el("div","note","학습용 후보라 Claude 승인 대상이 아니에요. 매수 추천이 아닙니다."));
+  c.append(el("div","note","자동 점검: 급등 직후 진입·재무 위험·손절 폭 10% 초과·외국인·기관 동반 순매도·과열(RSI 80↑)을 공통으로 거릅니다."));
+  return c; }
 // Claude 대화창 연결: 질문(+종목 정보)을 복사한 뒤 이 앱을 만든 Claude 대화를 연다. 대화창에 붙여넣고 보내면 된다.
 const CLAUDE_URL="https://claude.ai/code/session_01NG6vYCathaQf2Pohpn5cUX";
 function copyText(t){ let ok=false;
@@ -696,6 +717,7 @@ function openDetail(p){
   if(MEANING[p.method]) info.append(el("div","note","구분: "+MEANING[p.method]));
   { const m=state.market[p.market]; if(m) info.append(el("div","note","시장: "+(MK[p.market]||p.market)+" "+m.regime+" — "+m.note)); }
   sh.append(info);
+  sh.append(el("h2",null,"추천 검토")); sh.append(reviewCard(p));
   // 재료(공시·뉴스·예정 이벤트)
   { const cs=(state.cat||[]).filter(x=>x.ticker===p.ticker);
     if(cs.length){ const c=el("div","card");
@@ -794,6 +816,14 @@ function drawHistory(box){
       background:histRegion===k?"var(--text)":"transparent",color:histRegion===k?"var(--bg)":"var(--sub)"});
     b.addEventListener("click",()=>{histRegion=k; drawList();}); seg.append(b); }
   box.append(seg);
+  { const s2=el("div"); Object.assign(s2.style,{display:"flex",gap:"6px",margin:"0 0 10px"});
+    for(const [k,lab] of [[true,"✅ 추천만"],[false,"학습용 후보 포함"]]){ const b=el("button",null,lab);
+      Object.assign(b.style,{flex:"1",padding:"7px",borderRadius:"10px",border:"1px solid var(--line)",fontSize:"13px",fontWeight:histRec===k?"700":"400",
+        background:histRec===k?"var(--accent)":"transparent",color:histRec===k?"#fff":"var(--sub)"});
+      b.addEventListener("click",()=>{histRec=k; drawList();}); s2.append(b); }
+    box.append(s2);
+    box.append(el("div","note",histRec?"종합·테마·투자자 추천 중 자동 점검을 통과한 것만 보여요. ✅ Claude 승인 · ⏳ 검토 대기 · 학습용 후보는 빠져요."
+      :"흐린 줄은 학습용 후보(매수 추천 아님) · ⛔ 점검 제외/보류 · ⚠ 주의")); }
   for(const k of REGION[histRegion].mk){ const m=state.market[k]; if(!m) continue;
     const n=el("div","note"); n.append(mkb(k)); n.firstChild.style.marginLeft="0";
     n.append(document.createTextNode(" "+m.regime+" — "+m.note)); box.append(n); }
@@ -818,11 +848,13 @@ function drawHistory(box){
   // 같은 종목은 한 줄로: 먼저 추천된 건을 대표로, 방식은 "테마 외"처럼 표기
   const ML={combined:"종합",theme:"테마",theme_cand:"테마후보",chart:"차트",investor:"투자자",strategy:"전략",swing:"스윙"};
   const groups={};
-  [...state.picks].filter(p=>REGION[histRegion].mk.includes(p.market)).sort((a,b)=>a.recAt.localeCompare(b.recAt)).forEach(p=>{ (groups[p.ticker]=groups[p.ticker]||[]).push(p); });
+  [...state.picks].filter(p=>REGION[histRegion].mk.includes(p.market)&&(histMine||!histRec||review(p).ok)).sort((a,b)=>a.recAt.localeCompare(b.recAt)).forEach(p=>{ (groups[p.ticker]=groups[p.ticker]||[]).push(p); });
   Object.values(groups).filter(g=>!histMine||g.some(x=>hold[x.id])).sort((a,b)=>b[0].recAt.localeCompare(a[0].recAt)).forEach(g=>{
     const p=g[0], mine=g.find(x=>hold[x.id]);
     const r=el("tr"); r.style.cursor="pointer";
-    const nm=el("td",null,(mine?"✓ ":"")+p.name); if(mine) nm.style.fontWeight="700"; nm.append(mkb(p.market));
+    const rv=review(p);
+    const nm=el("td",null,(rv.badge?rv.badge+" ":"")+(mine?"✓ ":"")+p.name); if(mine) nm.style.fontWeight="700"; nm.append(mkb(p.market));
+    if(!rv.main && !g.some(x=>MAINM.has(x.method))) r.style.opacity=".5";
     { const pf=(state.prof||{})[p.ticker]; const sec=pf&&(p.currency==="KRW"?(pf.industry||pf.sector):(pf.sector||pf.industry));
       if(sec){ const x=el("span",null," "+String(sec).replace(/^코스닥 |^코스피 /,"")); Object.assign(x.style,{fontSize:"11px",color:"var(--sub)",fontWeight:"400"}); nm.append(x); } }
     const label=(ML[p.method]||p.method)+(new Set(g.map(x=>x.method)).size>1||g.length>1?" 외":"");

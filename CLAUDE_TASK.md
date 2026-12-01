@@ -195,6 +195,24 @@ git add docs/data/inbox docs/data/lessons.md && git commit -m "picks: 종합 추
 `recPrice`(현재가)를 모르면 빼도 된다 — Actions가 추천 시각의 가격을 채운다. `stop`·`target`도 선택.
 push하면 Actions가 바로 돌아 가격·차트·성과를 채운다. `docs/data/picks.json`은 직접 고치지 않는다.
 
+## 6-1. 추천 승인 (매 실행, 추천을 추가한 뒤)
+모든 추천은 `scripts/gate.py`가 공통 안전 규칙으로 자동 점검한다(docs/data/gate.json: pass/warn/fail).
+너는 **사람 검토자** 역할이다. 주 추천(method가 combined·theme·investor)이면서 자동 점검이 pass 또는 warn이고,
+docs/data/approvals.json 에 아직 결정이 없는 추천을 하나씩 확인해 승인/보류를 남긴다.
+먼저 `python scripts/gate.py` 를 실행해 새 추천의 점검 결과를 만든다.
+
+확인할 것(종목당 검색 1~2번, 짧게):
+1. 추천 직전 급등·급락의 원인(재료가 이미 가격에 반영됐는지)
+2. 5거래일 안의 큰 이벤트: 실적 발표, 임상·허가 결과, 보호예수 해제, 유상증자·전환사채(CB) 발행·전환가
+3. 내부자(임원·대주주) 매도, 대규모 지분 매각(블록딜)
+4. 애널리스트 목표가가 현재가보다 대부분 낮은지
+5. 자동 점검의 warn 사유가 실제로 위험한지
+하나라도 크게 걸리면 보류. 애매하면 보류(사용자는 잘못된 추천을 가장 싫어한다).
+
+기록: `python scripts/approve.py <id> 승인 "이유 한 줄"` 또는 `... 보류 "이유 한 줄"` 후 docs/data/approvals.json 을 commit·push.
+- picks.json 은 직접 고치지 않는다. 보류해도 추천 기록은 그대로 남아 성과가 집계된다.
+- 사용자가 산 종목(docs/data/holdings.json)에 해당하는 추천을 보류하면 이유와 함께 ntfy 알림을 남기지 말고 마지막 보고에 적는다.
+
 ## 7. 마지막 보고
-추가한 종목과 각 사유 1줄(또는 추가하지 않은 이유), 복기 노트를 갱신했다면 새로 정한 규칙을 짧게 남긴다.
+추가한 종목과 각 사유 1줄(또는 추가하지 않은 이유), 승인/보류한 추천과 이유, 복기 노트를 갱신했다면 새로 정한 규칙을 짧게 남긴다.
 복기만 하고 추천이 없어도 lessons.md는 commit·push 한다.
