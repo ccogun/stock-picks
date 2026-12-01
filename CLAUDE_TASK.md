@@ -10,6 +10,15 @@
 - 차트·전략·스윙 단독 신호는 학습용 "후보"로 계속 자동 기록된다. Claude는 손대지 않는다.
 - **투자자 근거만 있는 단독 추천(method `investor`)은 더 이상 하지 않는다.**
 
+## 0. 자동 실행기 살아있는지 확인 (매 실행 맨 처음, 1분 이내)
+GitHub 예약 실행은 자주 건너뛴다. 장중 스캔·10분 알림은 `market-loop` 워크플로가 상주하며 맡는다.
+한국(08:00~20:00 KST) 또는 미국 거래시간(프리·애프터 포함)이면 확인하고, 멈춰 있으면 깨운다:
+```
+n=$(gh run list -w market-loop -L 5 --json status -q '[.[]|select(.status=="in_progress" or .status=="queued")]|length')
+[ "$n" = "0" ] && gh api repos/ccogun/stock-picks/actions/workflows/market-loop.yml/dispatches -f ref=main
+```
+마지막 보고에 "실행기 재시작함"을 한 줄 남긴다(재시작했을 때만).
+
 ## 1. 지금 볼 시장 정하기 — 정규장 + 시간외 거래 시간
 - 한국(평일 08:00~20:00 KST, 넥스트레이드 프리·애프터마켓 포함): KOSPI, KOSDAQ
 - 미국(평일 04:00~20:00 미국 동부시간, 프리마켓·정규장·애프터마켓): SP500, NASDAQ

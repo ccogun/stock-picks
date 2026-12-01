@@ -1,0 +1,36 @@
+name: market-loop
+
+# 장중 상주 실행(스캔 매시간 + 알림 10분마다). GitHub 예약 실행이 자주 건너뛰어서 직접 시간을 잰다.
+# 끝날 때 장이 이어지면 자기 자신을 다시 실행한다. 아래 예약은 멈췄을 때 다시 깨우는 용도.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/20 22-23 * * 0-4"   # 한국 아침(07~08시 KST) 시작 시도
+    - cron: "17 */2 * * 1-5"       # 그 밖에 2시간마다 재시도
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: market-loop
+  cancel-in-progress: false
+
+jobs:
+  loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Loop
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python scripts/loop.py

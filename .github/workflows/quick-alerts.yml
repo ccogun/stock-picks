@@ -1,12 +1,10 @@
 name: quick-alerts
 
-# 가격 알림·내 종목 알림을 10분마다 확인해 즉시 폰(ntfy)으로 보낸다. 장이 닫혀 있으면 바로 끝난다.
+# 매수가 저장·알림 설정 직후 즉시 확인용. 10분 주기 확인은 market-loop가 맡는다.
 on:
   workflow_dispatch:
   push:
     paths: ["docs/data/holdings.json", "docs/data/alerts.json", "scripts/notify.py", "scripts/holdings.py", "scripts/alerts.py", "scripts/quotes.py"]
-  schedule:
-    - cron: "*/10 * * * *"
 
 permissions:
   contents: write
