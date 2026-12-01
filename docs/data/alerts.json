@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.29,
-   "lastAt": "2026-12-01T18:13:20-05:00"
+   "last": 142.97,
+   "lastAt": "2026-12-01T18:15:52-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.29,
-   "lastAt": "2026-12-01T18:13:20-05:00"
+   "last": 142.97,
+   "lastAt": "2026-12-01T18:15:52-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.29,
-   "lastAt": "2026-12-01T18:13:20-05:00"
+   "last": 142.97,
+   "lastAt": "2026-12-01T18:15:52-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 43.46,
-   "lastAt": "2026-12-01T18:13:24-05:00"
+   "last": 43.81,
+   "lastAt": "2026-12-01T18:15:59-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 457.0,
-   "lastAt": "2026-12-01T18:12:36-05:00"
+   "last": 457.95,
+   "lastAt": "2026-12-01T18:15:13-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 457.0,
-   "lastAt": "2026-12-01T18:12:36-05:00"
+   "last": 457.95,
+   "lastAt": "2026-12-01T18:15:13-05:00"
   },
   {
    "id": "hold-2026-11-27-KOSPI-combined-003670.KS-12020801",
@@ -100,7 +100,29 @@
    "hitAt": "2026-12-02T08:01+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-11-25-KOSDAQ-swing-035760.KQ-12020816",
+   "kind": "holding",
+   "ticker": "035760.KQ",
+   "name": "CJ ENM",
+   "msg": "CJ ENM — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 51,200원(-2.9%) · 손절 49,574원(-6.0%)",
+   "active": false,
+   "hitAt": "2026-12-02T08:16+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-11-23-KOSDAQ-swing-035760.KQ-12020816",
+   "kind": "holding",
+   "ticker": "035760.KQ",
+   "name": "CJ ENM",
+   "msg": "CJ ENM — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 51,200원(-2.8%) · 손절 49,528원(-6.0%)",
+   "active": false,
+   "hitAt": "2026-12-02T08:16+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-02T08:13+09:00"
+ "checkedAt": "2026-12-02T08:16+09:00"
 }
