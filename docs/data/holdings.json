@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:15",
+ "updated": "2026-12-02T10:49",
  "items": [
   {
    "id": "2026-11-27-KOSPI-combined-003490.KS",
@@ -62,15 +62,6 @@
    "market": "KOSPI",
    "currency": "KRW",
    "price": 64332,
-   "at": "2026-12-02"
-  },
-  {
-   "id": "2026-12-02-KOSPI-strategy-030200.KS",
-   "ticker": "030200.KS",
-   "name": "KT",
-   "market": "KOSPI",
-   "currency": "KRW",
-   "price": 43786,
    "at": "2026-12-02"
   },
   {
@@ -229,6 +220,10 @@
   "2026-12-02-KOSPI-strategy-030200.KS": {
    "price": 43786,
    "at": "2026-12-02",
+   "sold": {
+    "price": 44100,
+    "at": "2026-12-02"
+   },
    "ticker": "030200.KS",
    "name": "KT"
   },
