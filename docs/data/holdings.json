@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:08",
+ "updated": "2026-12-02T04:29",
  "items": [
   {
    "id": "2026-11-25-KOSPI-chart-192820.KS",
@@ -100,5 +100,117 @@
    "price": 471.6,
    "at": "2026-12-01"
   }
+ ],
+ "history": {
+  "2026-11-25-KOSPI-chart-192820.KS": {
+   "price": 322500,
+   "at": "2026-11-25",
+   "ticker": "192820.KS",
+   "name": "코스맥스"
+  },
+  "2026-11-25-KOSDAQ-swing-035760.KQ": {
+   "price": 52738,
+   "at": "2026-11-25",
+   "ticker": "035760.KQ",
+   "name": "CJ ENM"
+  },
+  "2026-11-25-KOSPI-strategy-128940.KS": {
+   "price": 462350,
+   "at": "2026-11-27",
+   "ticker": "128940.KS",
+   "name": "한미약품"
+  },
+  "2026-11-23-KOSDAQ-swing-035760.KQ": {
+   "price": 52689,
+   "at": "2026-11-25",
+   "ticker": "035760.KQ",
+   "name": "CJ ENM"
+  },
+  "2026-11-26-KOSDAQ-theme_cand-323350.KQ": {
+   "price": 14453,
+   "at": "2026-11-26",
+   "sold": {
+    "price": 14430,
+    "at": "2026-12-02"
+   },
+   "ticker": "323350.KQ",
+   "name": "다원넥스뷰"
+  },
+  "2026-11-26-KOSPI-strategy-000100.KS": {
+   "price": 81985,
+   "at": "2026-11-26",
+   "sold": {
+    "price": 80400,
+    "at": "2026-12-02"
+   },
+   "ticker": "000100.KS",
+   "name": "유한양행"
+  },
+  "2026-11-27-KOSPI-combined-003670.KS": {
+   "price": 173047,
+   "at": "2026-11-27",
+   "ticker": "003670.KS",
+   "name": "포스코퓨처엠"
+  },
+  "2026-11-27-KOSPI-combined-003490.KS": {
+   "price": 30075,
+   "at": "2026-11-27",
+   "ticker": "003490.KS",
+   "name": "대한항공"
+  },
+  "2026-11-26-KOSPI-strategy-011200.KS": {
+   "price": 22125,
+   "at": "2026-11-27",
+   "sold": {
+    "price": 23100,
+    "at": "2026-12-02"
+   },
+   "ticker": "011200.KS",
+   "name": "HMM"
+  },
+  "2026-11-27-KOSDAQ-theme-448900.KQ": {
+   "price": 57060,
+   "at": "2026-11-30",
+   "sold": {
+    "price": 62000,
+    "at": "2026-12-02"
+   },
+   "ticker": "448900.KQ",
+   "name": "한국피아이엠"
+  },
+  "2026-11-26-KOSDAQ-combined-086450.KQ": {
+   "price": 25532,
+   "at": "2026-11-30",
+   "ticker": "086450.KQ",
+   "name": "동국제약"
+  },
+  "2026-11-30-KOSDAQ-theme-050890.KQ": {
+   "price": 9865,
+   "at": "2026-11-30",
+   "ticker": "050890.KQ",
+   "name": "쏠리드"
+  },
+  "2026-11-30-KOSDAQ-theme-368770.KQ": {
+   "price": 11363,
+   "at": "2026-11-30",
+   "ticker": "368770.KQ",
+   "name": "파이버프로"
+  },
+  "2026-12-01-SP500-chart-LLY": {
+   "price": 1399.9,
+   "at": "2026-12-01",
+   "ticker": "LLY",
+   "name": "Lilly (Eli)"
+  },
+  "2026-12-01-SP500-strategy-WAT": {
+   "price": 471.6,
+   "at": "2026-12-01",
+   "ticker": "WAT",
+   "name": "Waters Corporation"
+  }
+ },
+ "hidden": [
+  "2026-11-30-KOSDAQ-swing-073490.KQ",
+  "2026-11-30-KOSDAQ-combined-073490.KQ"
  ]
 }
