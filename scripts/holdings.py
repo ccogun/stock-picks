@@ -59,7 +59,13 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None) -> tuple[str,
     below20 = C[-1] < ma20 and C[-2] < ma20
     reached = hi_c >= t1
     trail = max(b, hi_c - 2 * atr)
-    if cur <= stop:
+    # 한 번 '손절선을 매수가로 올리기'가 나온 뒤(최고 종가가 손절 폭만큼 올랐던 적이 있으면) 손절선은 매수가로 고정
+    be = hi_c - b >= R and not reached
+    if be:
+        stop = max(stop, b)
+    if be and cur <= stop:
+        a, why = "본전 정리", f"매수가로 올린 손절선 {P(stop)} 이탈 — 최고 종가 {P(hi_c)}({pc(hi_c)})에서 되돌림"
+    elif cur <= stop:
         a, why = "전량 손절", f"손절선 {P(stop)}({pc(stop)}) 이탈"
     elif reached and cur <= trail:
         a, why = "남은 물량 정리", f"최고 종가 {P(hi_c)}에서 2ATR 넘게 하락(추적 손절선 {P(trail)})"
@@ -73,8 +79,8 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None) -> tuple[str,
         a, why = "보유 (추적 손절)", f"추적 손절선 {P(trail)}"
     elif cur >= t1 * 0.98:
         a, why = "1차 익절 근접", f"1차 목표 {P(t1)}({pc(t1)})까지 {(t1 / cur - 1) * 100:.1f}% — 닿으면 절반 익절 준비"
-    elif cur - b >= R:
-        a, why = "보유 · 손절선을 매수가로 올리기", f"손절 폭만큼 수익 — 손절선을 {P(b)}로"
+    elif be:
+        a, why = "보유 · 손절선을 매수가로 올리기", f"손절선 {P(b)}(매수가) — 최고 종가 {P(hi_c)}({pc(hi_c)})"
     elif cur >= b:
         a, why = "보유", f"1차 익절 {P(t1)}, 손절 {P(stop)}"
     else:
@@ -88,7 +94,7 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None) -> tuple[str,
     if pick and pick.get("method") in SHORT and len(after) >= 5 and "손절" not in a and "정리" not in a:
         a += " · 보유 기한(5거래일) 지남"
     # 매도 행동이면 수량·가격을 맨 앞에
-    sell = {"전량 손절": ("전량", cur), "남은 물량 정리": ("남은 물량 전부", cur), "절반 부분 손절": ("절반", cur),
+    sell = {"전량 손절": ("전량", cur), "본전 정리": ("전량", cur), "남은 물량 정리": ("남은 물량 전부", cur), "절반 부분 손절": ("절반", cur),
             "1/3 부분 익절": ("1/3", cur), "절반 익절": ("절반", max(cur, t1)), "1/4 추가 익절, 나머지는 추적": ("1/4", cur)}
     if a in sell:
         q, px = sell[a]
