@@ -155,7 +155,18 @@
    "hitAt": "2026-12-02T13:05+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-11-27-KOSPI-combined-003670.KS-12021336",
+   "kind": "holding",
+   "ticker": "003670.KS",
+   "name": "포스코퓨처엠",
+   "msg": "포스코퓨처엠 — 보유 · 손절선을 매수가로 올리기: 현재 187,000원(+8.1%) · 손절선 173,047원(매수가) — 최고 종가 187,000원(+8.1%)",
+   "active": false,
+   "hitAt": "2026-12-02T13:36+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-02T13:35+09:00"
+ "checkedAt": "2026-12-02T13:36+09:00"
 }
