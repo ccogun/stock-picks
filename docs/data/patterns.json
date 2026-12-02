@@ -1,123 +1,8 @@
 {
- "updated": "2026-12-01T19:15+09:00",
+ "updated": "2026-12-03T02:03+09:00",
  "method": "좌우 20거래일 스윙 저점이 2번 이상 모인 ±3% 가격대. 과거 사례는 그 시점에 가격대가 이미 있던 경우만 집계(미래 정보 없음).",
- "scanned": 74,
+ "scanned": 75,
  "items": [
-  {
-   "ticker": "DIS",
-   "name": "Disney",
-   "market": "US",
-   "currency": "USD",
-   "center": 128.82,
-   "low": 124.96,
-   "high": 132.68,
-   "pivots": 2,
-   "events": 0,
-   "winRate": null,
-   "avgRet20": null,
-   "confEvents": 0,
-   "confWinRate": null,
-   "confAvgRet20": null,
-   "baseline20": -0.1,
-   "breakRate": null,
-   "lastClose": 128.59,
-   "distPct": -0.2,
-   "status": null,
-   "history": [],
-   "near": true
-  },
-  {
-   "ticker": "196170.KQ",
-   "name": "알테오젠",
-   "market": "KR",
-   "currency": "KRW",
-   "center": 190384.62,
-   "low": 184673.08,
-   "high": 196096.16,
-   "pivots": 2,
-   "events": 0,
-   "winRate": null,
-   "avgRet20": null,
-   "confEvents": 0,
-   "confWinRate": null,
-   "confAvgRet20": null,
-   "baseline20": 3.2,
-   "breakRate": null,
-   "lastClose": 190800.0,
-   "distPct": 0.2,
-   "status": null,
-   "history": [
-    {
-     "date": "2026-11-04",
-     "entry": 196096.16,
-     "confirmed": true
-    }
-   ],
-   "near": true
-  },
-  {
-   "ticker": "PEP",
-   "name": "PepsiCo",
-   "market": "US",
-   "currency": "USD",
-   "center": 141.56,
-   "low": 137.31,
-   "high": 145.8,
-   "pivots": 8,
-   "events": 5,
-   "winRate": 20,
-   "avgRet20": -2.0,
-   "confEvents": 4,
-   "confWinRate": 25,
-   "confAvgRet20": -3.2,
-   "baseline20": 0.1,
-   "breakRate": 0,
-   "lastClose": 142.19,
-   "distPct": 0.4,
-   "status": null,
-   "history": [
-    {
-     "date": "2025-03-21",
-     "entry": 145.45,
-     "ret20": -2.6,
-     "broke": false,
-     "confirmed": true,
-     "cret20": -2.0
-    },
-    {
-     "date": "2025-09-05",
-     "entry": 145.8,
-     "ret20": -2.6,
-     "broke": false,
-     "confirmed": false
-    },
-    {
-     "date": "2025-10-29",
-     "entry": 145.8,
-     "ret20": 1.5,
-     "broke": false,
-     "confirmed": true,
-     "cret20": 0.8
-    },
-    {
-     "date": "2025-12-05",
-     "entry": 145.02,
-     "ret20": -4.2,
-     "broke": false,
-     "confirmed": true,
-     "cret20": -5.9
-    },
-    {
-     "date": "2026-05-26",
-     "entry": 145.68,
-     "ret20": -2.3,
-     "broke": false,
-     "confirmed": true,
-     "cret20": -5.6
-    }
-   ],
-   "near": true
-  },
   {
    "ticker": "BAC",
    "name": "Bank of America",
@@ -135,8 +20,8 @@
    "confAvgRet20": -2.3,
    "baseline20": 1.0,
    "breakRate": 0,
-   "lastClose": 48.64,
-   "distPct": -0.6,
+   "lastClose": 48.92,
+   "distPct": 0.0,
    "status": null,
    "history": [
     {
@@ -151,104 +36,52 @@
    "near": true
   },
   {
-   "ticker": "AVGO",
-   "name": "Broadcom",
+   "ticker": "SMCI",
+   "name": "Super Micro",
    "market": "US",
    "currency": "USD",
-   "center": 326.55,
-   "low": 316.76,
-   "high": 336.35,
-   "pivots": 4,
+   "center": 25.42,
+   "low": 24.66,
+   "high": 26.18,
+   "pivots": 2,
    "events": 3,
    "winRate": 100,
-   "avgRet20": 4.4,
-   "confEvents": 1,
-   "confWinRate": 0,
-   "confAvgRet20": -0.9,
-   "baseline20": 3.3,
+   "avgRet20": 29.7,
+   "confEvents": 2,
+   "confWinRate": 100,
+   "confAvgRet20": 15.0,
+   "baseline20": 5.9,
    "breakRate": 33,
-   "lastClose": 324.3,
-   "distPct": -0.7,
+   "lastClose": 25.43,
+   "distPct": 0.0,
    "status": null,
    "history": [
     {
-     "date": "2025-12-16",
-     "entry": 336.35,
-     "ret20": 2.0,
-     "broke": false,
-     "confirmed": false
-    },
-    {
-     "date": "2026-09-16",
-     "entry": 336.35,
-     "ret20": 2.9,
-     "broke": false,
-     "confirmed": true,
-     "cret20": -0.9
-    },
-    {
-     "date": "2026-10-15",
-     "entry": 336.35,
-     "ret20": 8.3,
+     "date": "2026-03-20",
+     "entry": 20.53,
+     "ret20": 40.3,
      "broke": true,
      "confirmed": false
-    }
-   ],
-   "near": true
-  },
-  {
-   "ticker": "ADBE",
-   "name": "Adobe",
-   "market": "US",
-   "currency": "USD",
-   "center": 224.4,
-   "low": 217.67,
-   "high": 231.13,
-   "pivots": 2,
-   "events": 0,
-   "winRate": null,
-   "avgRet20": null,
-   "confEvents": 0,
-   "confWinRate": null,
-   "confAvgRet20": null,
-   "baseline20": -0.4,
-   "breakRate": null,
-   "lastClose": 226.43,
-   "distPct": 0.9,
-   "status": null,
-   "history": [
+    },
     {
-     "date": "2026-11-18",
-     "entry": 226.2,
-     "confirmed": false
-    }
-   ],
-   "near": true
-  },
-  {
-   "ticker": "AMD",
-   "name": "AMD",
-   "market": "US",
-   "currency": "USD",
-   "center": 432.26,
-   "low": 419.3,
-   "high": 445.23,
-   "pivots": 2,
-   "events": 0,
-   "winRate": null,
-   "avgRet20": null,
-   "confEvents": 0,
-   "confWinRate": null,
-   "confAvgRet20": null,
-   "baseline20": 3.6,
-   "breakRate": null,
-   "lastClose": 427.78,
-   "distPct": -1.0,
-   "status": null,
-   "history": [
+     "date": "2026-04-23",
+     "entry": 26.18,
+     "ret20": 27.8,
+     "broke": false,
+     "confirmed": true,
+     "cret20": 22.4
+    },
+    {
+     "date": "2026-07-07",
+     "entry": 26.18,
+     "ret20": 21.0,
+     "broke": false,
+     "confirmed": true,
+     "cret20": 7.6
+    },
     {
      "date": "2026-11-05",
-     "entry": 404.4,
+     "entry": 26.18,
      "confirmed": true
     }
    ],
@@ -271,8 +104,8 @@
    "confAvgRet20": 3.5,
    "baseline20": 0.5,
    "breakRate": 29,
-   "lastClose": 90.68,
-   "distPct": 1.1,
+   "lastClose": 89.73,
+   "distPct": 0.1,
    "status": null,
    "history": [
     {
@@ -322,6 +155,216 @@
    "near": true
   },
   {
+   "ticker": "196170.KQ",
+   "name": "알테오젠",
+   "market": "KR",
+   "currency": "KRW",
+   "center": 190384.62,
+   "low": 184673.08,
+   "high": 196096.16,
+   "pivots": 2,
+   "events": 0,
+   "winRate": null,
+   "avgRet20": null,
+   "confEvents": 0,
+   "confWinRate": null,
+   "confAvgRet20": null,
+   "baseline20": 3.2,
+   "breakRate": null,
+   "lastClose": 190800.0,
+   "distPct": 0.2,
+   "status": null,
+   "history": [
+    {
+     "date": "2026-11-04",
+     "entry": 196096.16,
+     "confirmed": true
+    }
+   ],
+   "near": true
+  },
+  {
+   "ticker": "VST",
+   "name": "Vistra",
+   "market": "US",
+   "currency": "USD",
+   "center": 133.44,
+   "low": 129.44,
+   "high": 137.44,
+   "pivots": 5,
+   "events": 3,
+   "winRate": 67,
+   "avgRet20": -1.7,
+   "confEvents": 3,
+   "confWinRate": 67,
+   "confAvgRet20": -1.7,
+   "baseline20": 3.4,
+   "breakRate": 33,
+   "lastClose": 133.85,
+   "distPct": 0.3,
+   "status": null,
+   "history": [
+    {
+     "date": "2026-08-07",
+     "entry": 137.44,
+     "ret20": 8.6,
+     "broke": false,
+     "confirmed": true,
+     "cret20": 6.2
+    },
+    {
+     "date": "2026-09-24",
+     "entry": 137.44,
+     "ret20": 2.5,
+     "broke": false,
+     "confirmed": true,
+     "cret20": 1.2
+    },
+    {
+     "date": "2026-10-23",
+     "entry": 137.44,
+     "ret20": -16.1,
+     "broke": true,
+     "confirmed": true,
+     "cret20": -12.6
+    }
+   ],
+   "near": true
+  },
+  {
+   "ticker": "ISRG",
+   "name": "Intuitive Surgical",
+   "market": "US",
+   "currency": "USD",
+   "center": 419.41,
+   "low": 406.83,
+   "high": 431.99,
+   "pivots": 4,
+   "events": 3,
+   "winRate": 67,
+   "avgRet20": 0.6,
+   "confEvents": 2,
+   "confWinRate": 0,
+   "confAvgRet20": -4.7,
+   "baseline20": 1.1,
+   "breakRate": 0,
+   "lastClose": 415.73,
+   "distPct": -0.9,
+   "status": null,
+   "history": [
+    {
+     "date": "2025-09-16",
+     "entry": 431.99,
+     "ret20": 1.0,
+     "broke": false,
+     "confirmed": false
+    },
+    {
+     "date": "2026-05-11",
+     "entry": 420.06,
+     "ret20": 1.6,
+     "broke": false,
+     "confirmed": true,
+     "cret20": -4.6
+    },
+    {
+     "date": "2026-10-30",
+     "entry": 431.99,
+     "ret20": -0.7,
+     "broke": false,
+     "confirmed": true,
+     "cret20": -4.7
+    }
+   ],
+   "near": true
+  },
+  {
+   "ticker": "PEP",
+   "name": "PepsiCo",
+   "market": "US",
+   "currency": "USD",
+   "center": 141.56,
+   "low": 137.31,
+   "high": 145.8,
+   "pivots": 8,
+   "events": 5,
+   "winRate": 20,
+   "avgRet20": -2.0,
+   "confEvents": 4,
+   "confWinRate": 25,
+   "confAvgRet20": -3.2,
+   "baseline20": 0.1,
+   "breakRate": 0,
+   "lastClose": 143.16,
+   "distPct": 1.1,
+   "status": null,
+   "history": [
+    {
+     "date": "2025-03-21",
+     "entry": 145.45,
+     "ret20": -2.6,
+     "broke": false,
+     "confirmed": true,
+     "cret20": -2.0
+    },
+    {
+     "date": "2025-09-05",
+     "entry": 145.8,
+     "ret20": -2.6,
+     "broke": false,
+     "confirmed": false
+    },
+    {
+     "date": "2025-10-29",
+     "entry": 145.8,
+     "ret20": 1.5,
+     "broke": false,
+     "confirmed": true,
+     "cret20": 0.8
+    },
+    {
+     "date": "2025-12-05",
+     "entry": 145.02,
+     "ret20": -4.2,
+     "broke": false,
+     "confirmed": true,
+     "cret20": -5.9
+    },
+    {
+     "date": "2026-05-26",
+     "entry": 145.68,
+     "ret20": -2.3,
+     "broke": false,
+     "confirmed": true,
+     "cret20": -5.6
+    }
+   ],
+   "near": true
+  },
+  {
+   "ticker": "DIS",
+   "name": "Disney",
+   "market": "US",
+   "currency": "USD",
+   "center": 128.82,
+   "low": 124.96,
+   "high": 132.68,
+   "pivots": 2,
+   "events": 0,
+   "winRate": null,
+   "avgRet20": null,
+   "confEvents": 0,
+   "confWinRate": null,
+   "confAvgRet20": null,
+   "baseline20": -0.1,
+   "breakRate": null,
+   "lastClose": 130.24,
+   "distPct": 1.1,
+   "status": null,
+   "history": [],
+   "near": true
+  },
+  {
    "ticker": "000270.KS",
    "name": "기아",
    "market": "KR",
@@ -354,46 +397,66 @@
    "near": true
   },
   {
-   "ticker": "ORCL",
-   "name": "Oracle",
+   "ticker": "MSFT",
+   "name": "Microsoft",
    "market": "US",
    "currency": "USD",
-   "center": 111.95,
-   "low": 108.6,
-   "high": 115.31,
-   "pivots": 4,
-   "events": 2,
+   "center": 478.63,
+   "low": 464.27,
+   "high": 492.99,
+   "pivots": 2,
+   "events": 1,
    "winRate": 100,
-   "avgRet20": 25.8,
-   "confEvents": 2,
-   "confWinRate": 100,
-   "confAvgRet20": 19.5,
-   "baseline20": 1.6,
+   "avgRet20": 7.4,
+   "confEvents": 0,
+   "confWinRate": null,
+   "confAvgRet20": null,
+   "baseline20": 1.4,
    "breakRate": 0,
-   "lastClose": 110.44,
+   "lastClose": 471.9,
    "distPct": -1.4,
    "status": null,
    "history": [
     {
-     "date": "2024-05-31",
-     "entry": 115.31,
-     "ret20": 24.1,
+     "date": "2026-09-08",
+     "entry": 492.99,
+     "ret20": 7.4,
      "broke": false,
-     "confirmed": true,
-     "cret20": 20.1
+     "confirmed": false
     },
     {
-     "date": "2026-07-24",
-     "entry": 114.99,
-     "ret20": 27.4,
-     "broke": false,
-     "confirmed": true,
-     "cret20": 18.8
-    },
-    {
-     "date": "2026-11-05",
-     "entry": 115.16,
+     "date": "2026-11-20",
+     "entry": 484.52,
      "confirmed": true
+    }
+   ],
+   "near": true
+  },
+  {
+   "ticker": "ADBE",
+   "name": "Adobe",
+   "market": "US",
+   "currency": "USD",
+   "center": 224.4,
+   "low": 217.67,
+   "high": 231.13,
+   "pivots": 2,
+   "events": 0,
+   "winRate": null,
+   "avgRet20": null,
+   "confEvents": 0,
+   "confWinRate": null,
+   "confAvgRet20": null,
+   "baseline20": -0.4,
+   "breakRate": null,
+   "lastClose": 221.35,
+   "distPct": -1.4,
+   "status": null,
+   "history": [
+    {
+     "date": "2026-11-18",
+     "entry": 226.2,
+     "confirmed": false
     }
    ],
    "near": true
@@ -458,42 +521,6 @@
    "near": true
   },
   {
-   "ticker": "MSFT",
-   "name": "Microsoft",
-   "market": "US",
-   "currency": "USD",
-   "center": 478.63,
-   "low": 464.27,
-   "high": 492.99,
-   "pivots": 2,
-   "events": 1,
-   "winRate": 100,
-   "avgRet20": 7.4,
-   "confEvents": 0,
-   "confWinRate": null,
-   "confAvgRet20": null,
-   "baseline20": 1.4,
-   "breakRate": 0,
-   "lastClose": 487.2,
-   "distPct": 1.8,
-   "status": null,
-   "history": [
-    {
-     "date": "2026-09-08",
-     "entry": 492.99,
-     "ret20": 7.4,
-     "broke": false,
-     "confirmed": false
-    },
-    {
-     "date": "2026-11-20",
-     "entry": 484.52,
-     "confirmed": true
-    }
-   ],
-   "near": true
-  },
-  {
    "ticker": "MCD",
    "name": "McDonald's",
    "market": "US",
@@ -510,8 +537,8 @@
    "confAvgRet20": -4.1,
    "baseline20": 0.5,
    "breakRate": 0,
-   "lastClose": 278.42,
-   "distPct": -1.8,
+   "lastClose": 276.35,
+   "distPct": -2.5,
    "status": null,
    "history": [
     {
@@ -555,135 +582,6 @@
    "near": true
   },
   {
-   "ticker": "ISRG",
-   "name": "Intuitive Surgical",
-   "market": "US",
-   "currency": "USD",
-   "center": 419.41,
-   "low": 406.83,
-   "high": 431.99,
-   "pivots": 4,
-   "events": 3,
-   "winRate": 67,
-   "avgRet20": 0.6,
-   "confEvents": 1,
-   "confWinRate": 0,
-   "confAvgRet20": -4.6,
-   "baseline20": 1.2,
-   "breakRate": 0,
-   "lastClose": 428.83,
-   "distPct": 2.2,
-   "status": null,
-   "history": [
-    {
-     "date": "2025-09-16",
-     "entry": 431.99,
-     "ret20": 1.0,
-     "broke": false,
-     "confirmed": false
-    },
-    {
-     "date": "2026-05-11",
-     "entry": 420.06,
-     "ret20": 1.6,
-     "broke": false,
-     "confirmed": true,
-     "cret20": -4.6
-    },
-    {
-     "date": "2026-10-30",
-     "entry": 431.99,
-     "ret20": -0.7,
-     "broke": false,
-     "confirmed": true
-    }
-   ],
-   "near": true
-  },
-  {
-   "ticker": "CEG",
-   "name": "Constellation Energy",
-   "market": "US",
-   "currency": "USD",
-   "center": 245.25,
-   "low": 237.89,
-   "high": 252.61,
-   "pivots": 2,
-   "events": 0,
-   "winRate": null,
-   "avgRet20": null,
-   "confEvents": 0,
-   "confWinRate": null,
-   "confAvgRet20": null,
-   "baseline20": 3.8,
-   "breakRate": null,
-   "lastClose": 239.7,
-   "distPct": -2.3,
-   "status": null,
-   "history": [
-    {
-     "date": "2026-11-04",
-     "entry": 245.72,
-     "confirmed": false
-    }
-   ],
-   "near": true
-  },
-  {
-   "ticker": "SBUX",
-   "name": "Starbucks",
-   "market": "US",
-   "currency": "USD",
-   "center": 106.45,
-   "low": 103.26,
-   "high": 109.64,
-   "pivots": 4,
-   "events": 4,
-   "winRate": 50,
-   "avgRet20": -5.2,
-   "confEvents": 2,
-   "confWinRate": 50,
-   "confAvgRet20": 2.2,
-   "baseline20": 0.3,
-   "breakRate": 50,
-   "lastClose": 109.26,
-   "distPct": 2.6,
-   "status": null,
-   "history": [
-    {
-     "date": "2021-10-06",
-     "entry": 109.64,
-     "ret20": 2.7,
-     "broke": false,
-     "confirmed": true,
-     "cret20": -0.0
-    },
-    {
-     "date": "2021-11-26",
-     "entry": 109.64,
-     "ret20": 4.2,
-     "broke": false,
-     "confirmed": true,
-     "cret20": 4.4
-    },
-    {
-     "date": "2022-01-07",
-     "entry": 107.57,
-     "ret20": -11.5,
-     "broke": true,
-     "confirmed": false
-    },
-    {
-     "date": "2025-03-06",
-     "entry": 105.47,
-     "ret20": -16.3,
-     "broke": true,
-     "confirmed": false
-    }
-   ],
-   "near": true
-  },
-  {
    "ticker": "UBER",
    "name": "Uber",
    "market": "US",
@@ -700,8 +598,8 @@
    "confAvgRet20": 6.7,
    "baseline20": 1.0,
    "breakRate": 0,
-   "lastClose": 65.84,
-   "distPct": -2.9,
+   "lastClose": 65.99,
+   "distPct": -2.7,
    "status": null,
    "history": [
     {
@@ -738,60 +636,47 @@
    "near": true
   },
   {
-   "ticker": "SMCI",
-   "name": "Super Micro",
+   "ticker": "AVGO",
+   "name": "Broadcom",
    "market": "US",
    "currency": "USD",
-   "center": 23.1,
-   "low": 22.41,
-   "high": 23.8,
+   "center": 326.55,
+   "low": 316.76,
+   "high": 336.35,
    "pivots": 4,
-   "events": 4,
+   "events": 3,
    "winRate": 100,
-   "avgRet20": 52.2,
-   "confEvents": 2,
-   "confWinRate": 100,
-   "confAvgRet20": 46.4,
-   "baseline20": 5.9,
-   "breakRate": 50,
-   "lastClose": 23.78,
-   "distPct": 2.9,
+   "avgRet20": 4.4,
+   "confEvents": 1,
+   "confWinRate": 0,
+   "confAvgRet20": -0.9,
+   "baseline20": 3.3,
+   "breakRate": 33,
+   "lastClose": 338.3,
+   "distPct": 3.6,
    "status": null,
    "history": [
     {
-     "date": "2023-10-26",
-     "entry": 23.8,
-     "ret20": 20.0,
-     "broke": false,
-     "confirmed": true,
-     "cret20": 20.3
-    },
-    {
-     "date": "2024-11-06",
-     "entry": 22.7,
-     "ret20": 81.2,
-     "broke": true,
-     "confirmed": true,
-     "cret20": 72.4
-    },
-    {
-     "date": "2026-03-20",
-     "entry": 20.53,
-     "ret20": 40.3,
-     "broke": true,
-     "confirmed": false
-    },
-    {
-     "date": "2026-07-17",
-     "entry": 23.8,
-     "ret20": 67.4,
+     "date": "2025-12-16",
+     "entry": 336.35,
+     "ret20": 2.0,
      "broke": false,
      "confirmed": false
     },
     {
-     "date": "2026-11-17",
-     "entry": 23.8,
-     "confirmed": true
+     "date": "2026-09-16",
+     "entry": 336.35,
+     "ret20": 2.9,
+     "broke": false,
+     "confirmed": true,
+     "cret20": -0.9
+    },
+    {
+     "date": "2026-10-15",
+     "entry": 336.35,
+     "ret20": 8.3,
+     "broke": true,
+     "confirmed": false
     }
    ],
    "near": true
@@ -849,48 +734,55 @@
    "near": true
   },
   {
-   "ticker": "HD",
-   "name": "Home Depot",
+   "ticker": "SBUX",
+   "name": "Starbucks",
    "market": "US",
    "currency": "USD",
-   "center": 339.37,
-   "low": 329.19,
-   "high": 349.55,
-   "pivots": 3,
-   "events": 3,
-   "winRate": 67,
-   "avgRet20": 2.9,
+   "center": 106.45,
+   "low": 103.26,
+   "high": 109.64,
+   "pivots": 4,
+   "events": 4,
+   "winRate": 50,
+   "avgRet20": -5.2,
    "confEvents": 2,
    "confWinRate": 50,
-   "confAvgRet20": 2.0,
-   "baseline20": 0.6,
-   "breakRate": 0,
-   "lastClose": 355.29,
-   "distPct": 4.7,
+   "confAvgRet20": 2.2,
+   "baseline20": 0.3,
+   "breakRate": 50,
+   "lastClose": 111.61,
+   "distPct": 4.8,
    "status": null,
    "history": [
     {
-     "date": "2025-11-18",
-     "entry": 336.48,
-     "ret20": 6.0,
+     "date": "2021-10-06",
+     "entry": 109.64,
+     "ret20": 2.7,
      "broke": false,
+     "confirmed": true,
+     "cret20": -0.0
+    },
+    {
+     "date": "2021-11-26",
+     "entry": 109.64,
+     "ret20": 4.2,
+     "broke": false,
+     "confirmed": true,
+     "cret20": 4.4
+    },
+    {
+     "date": "2022-01-07",
+     "entry": 107.57,
+     "ret20": -11.5,
+     "broke": true,
      "confirmed": false
     },
     {
-     "date": "2025-12-19",
-     "entry": 345.0,
-     "ret20": 11.5,
-     "broke": false,
-     "confirmed": true,
-     "cret20": 10.0
-    },
-    {
-     "date": "2026-03-09",
-     "entry": 349.55,
-     "ret20": -8.8,
-     "broke": false,
-     "confirmed": true,
-     "cret20": -5.9
+     "date": "2025-03-06",
+     "entry": 105.47,
+     "ret20": -16.3,
+     "broke": true,
+     "confirmed": false
     }
    ],
    "near": true
@@ -912,71 +804,52 @@
    "confAvgRet20": null,
    "baseline20": 1.0,
    "breakRate": null,
-   "lastClose": 65.84,
-   "distPct": 4.7,
+   "lastClose": 65.99,
+   "distPct": 4.9,
    "status": null,
    "history": [],
    "near": true
   },
   {
-   "ticker": "GOOGL",
-   "name": "Alphabet",
+   "ticker": "SMCI",
+   "name": "Super Micro",
    "market": "US",
    "currency": "USD",
-   "center": 321.32,
-   "low": 311.68,
-   "high": 330.96,
+   "center": 27.68,
+   "low": 26.84,
+   "high": 28.51,
    "pivots": 2,
-   "events": 1,
-   "winRate": 0,
-   "avgRet20": -14.7,
-   "confEvents": 0,
-   "confWinRate": null,
-   "confAvgRet20": null,
-   "baseline20": 1.9,
+   "events": 2,
+   "winRate": 50,
+   "avgRet20": 13.6,
+   "confEvents": 1,
+   "confWinRate": 0,
+   "confAvgRet20": -22.3,
+   "baseline20": 5.9,
    "breakRate": 100,
-   "lastClose": 295.16,
+   "lastClose": 25.43,
    "distPct": -8.1,
    "status": null,
    "history": [
     {
-     "date": "2026-10-21",
-     "entry": 330.96,
-     "ret20": -14.7,
+     "date": "2026-03-20",
+     "entry": 20.53,
+     "ret20": 40.3,
      "broke": true,
      "confirmed": false
-    }
-   ],
-   "near": false
-  },
-  {
-   "ticker": "ISRG",
-   "name": "Intuitive Surgical",
-   "market": "US",
-   "currency": "USD",
-   "center": 467.88,
-   "low": 453.84,
-   "high": 481.91,
-   "pivots": 2,
-   "events": 1,
-   "winRate": 0,
-   "avgRet20": -6.1,
-   "confEvents": 1,
-   "confWinRate": 0,
-   "confAvgRet20": -8.2,
-   "baseline20": 1.2,
-   "breakRate": 0,
-   "lastClose": 428.83,
-   "distPct": -8.3,
-   "status": null,
-   "history": [
+    },
     {
-     "date": "2026-03-06",
-     "entry": 481.91,
-     "ret20": -6.1,
-     "broke": false,
+     "date": "2026-06-17",
+     "entry": 27.78,
+     "ret20": -13.0,
+     "broke": true,
      "confirmed": true,
-     "cret20": -8.2
+     "cret20": -22.3
+    },
+    {
+     "date": "2026-11-05",
+     "entry": 27.08,
+     "confirmed": true
     }
    ],
    "near": false
@@ -1050,6 +923,127 @@
    "near": false
   },
   {
+   "ticker": "NOW",
+   "name": "ServiceNow",
+   "market": "US",
+   "currency": "USD",
+   "center": 98.13,
+   "low": 95.19,
+   "high": 101.07,
+   "pivots": 4,
+   "events": 4,
+   "winRate": 75,
+   "avgRet20": 9.9,
+   "confEvents": 2,
+   "confWinRate": 100,
+   "confAvgRet20": 6.5,
+   "baseline20": 0.5,
+   "breakRate": 50,
+   "lastClose": 89.73,
+   "distPct": -8.6,
+   "status": null,
+   "history": [
+    {
+     "date": "2026-02-06",
+     "entry": 100.74,
+     "ret20": 21.0,
+     "broke": false,
+     "confirmed": true,
+     "cret20": 12.3
+    },
+    {
+     "date": "2026-03-26",
+     "entry": 101.07,
+     "ret20": -10.8,
+     "broke": true,
+     "confirmed": false
+    },
+    {
+     "date": "2026-06-12",
+     "entry": 101.07,
+     "ret20": 3.7,
+     "broke": true,
+     "confirmed": true,
+     "cret20": 0.6
+    },
+    {
+     "date": "2026-07-16",
+     "entry": 101.07,
+     "ret20": 25.9,
+     "broke": false,
+     "confirmed": false
+    },
+    {
+     "date": "2026-11-06",
+     "entry": 101.07,
+     "confirmed": true
+    }
+   ],
+   "near": false
+  },
+  {
+   "ticker": "META",
+   "name": "Meta",
+   "market": "US",
+   "currency": "USD",
+   "center": 706.46,
+   "low": 685.27,
+   "high": 727.66,
+   "pivots": 2,
+   "events": 1,
+   "winRate": 0,
+   "avgRet20": -2.8,
+   "confEvents": 0,
+   "confWinRate": null,
+   "confAvgRet20": null,
+   "baseline20": 1.8,
+   "breakRate": 100,
+   "lastClose": 644.01,
+   "distPct": -8.8,
+   "status": null,
+   "history": [
+    {
+     "date": "2025-10-30",
+     "entry": 666.47,
+     "ret20": -2.8,
+     "broke": true,
+     "confirmed": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "market": "US",
+   "currency": "USD",
+   "center": 321.32,
+   "low": 311.68,
+   "high": 330.96,
+   "pivots": 2,
+   "events": 1,
+   "winRate": 0,
+   "avgRet20": -14.7,
+   "confEvents": 0,
+   "confWinRate": null,
+   "confAvgRet20": null,
+   "baseline20": 1.9,
+   "breakRate": 100,
+   "lastClose": 292.58,
+   "distPct": -8.9,
+   "status": null,
+   "history": [
+    {
+     "date": "2026-10-21",
+     "entry": 330.96,
+     "ret20": -14.7,
+     "broke": true,
+     "confirmed": false
+    }
+   ],
+   "near": false
+  },
+  {
    "ticker": "NVDA",
    "name": "NVIDIA",
    "market": "US",
@@ -1064,10 +1058,10 @@
    "confEvents": 1,
    "confWinRate": 100,
    "confAvgRet20": 13.8,
-   "baseline20": 4.5,
+   "baseline20": 4.4,
    "breakRate": 0,
-   "lastClose": 152.55,
-   "distPct": -8.6,
+   "lastClose": 151.35,
+   "distPct": -9.3,
    "status": null,
    "history": [
     {
@@ -1094,41 +1088,102 @@
    "near": false
   },
   {
-   "ticker": "ORCL",
-   "name": "Oracle",
+   "ticker": "NFLX",
+   "name": "Netflix",
    "market": "US",
    "currency": "USD",
-   "center": 122.31,
-   "low": 118.64,
-   "high": 125.97,
+   "center": 66.43,
+   "low": 64.44,
+   "high": 68.43,
    "pivots": 2,
-   "events": 2,
-   "winRate": 50,
-   "avgRet20": 7.0,
-   "confEvents": 2,
-   "confWinRate": 50,
-   "confAvgRet20": -0.3,
-   "baseline20": 1.6,
-   "breakRate": 50,
-   "lastClose": 110.44,
-   "distPct": -9.7,
+   "events": 1,
+   "winRate": 0,
+   "avgRet20": -8.5,
+   "confEvents": 0,
+   "confWinRate": null,
+   "confAvgRet20": null,
+   "baseline20": 1.0,
+   "breakRate": 0,
+   "lastClose": 60.28,
+   "distPct": -9.3,
    "status": null,
    "history": [
     {
-     "date": "2026-07-16",
-     "entry": 124.21,
-     "ret20": 25.8,
+     "date": "2026-10-01",
+     "entry": 67.85,
+     "ret20": -8.5,
+     "broke": false,
+     "confirmed": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "ticker": "PEP",
+   "name": "PepsiCo",
+   "market": "US",
+   "currency": "USD",
+   "center": 158.39,
+   "low": 153.64,
+   "high": 163.14,
+   "pivots": 9,
+   "events": 6,
+   "winRate": 67,
+   "avgRet20": 2.8,
+   "confEvents": 4,
+   "confWinRate": 50,
+   "confAvgRet20": 0.8,
+   "baseline20": 0.1,
+   "breakRate": 0,
+   "lastClose": 143.16,
+   "distPct": -9.6,
+   "status": null,
+   "history": [
+    {
+     "date": "2022-09-30",
+     "entry": 163.14,
+     "ret20": 11.7,
      "broke": false,
      "confirmed": true,
-     "cret20": 19.1
+     "cret20": 9.9
     },
     {
-     "date": "2026-10-22",
-     "entry": 125.54,
-     "ret20": -11.9,
-     "broke": true,
+     "date": "2023-10-05",
+     "entry": 160.1,
+     "ret20": 4.2,
+     "broke": false,
+     "confirmed": false
+    },
+    {
+     "date": "2024-03-05",
+     "entry": 162.04,
+     "ret20": 4.7,
+     "broke": false,
      "confirmed": true,
-     "cret20": -19.8
+     "cret20": 4.1
+    },
+    {
+     "date": "2024-06-12",
+     "entry": 163.14,
+     "ret20": 2.0,
+     "broke": false,
+     "confirmed": false
+    },
+    {
+     "date": "2024-11-13",
+     "entry": 163.14,
+     "ret20": -2.6,
+     "broke": false,
+     "confirmed": true,
+     "cret20": -4.3
+    },
+    {
+     "date": "2026-02-17",
+     "entry": 161.92,
+     "ret20": -3.3,
+     "broke": false,
+     "confirmed": true,
+     "cret20": -6.6
     }
    ],
    "near": false
@@ -1204,133 +1259,33 @@
    "near": false
   },
   {
-   "ticker": "PEP",
-   "name": "PepsiCo",
+   "ticker": "ISRG",
+   "name": "Intuitive Surgical",
    "market": "US",
    "currency": "USD",
-   "center": 158.39,
-   "low": 153.64,
-   "high": 163.14,
-   "pivots": 9,
-   "events": 6,
-   "winRate": 67,
-   "avgRet20": 2.8,
-   "confEvents": 4,
-   "confWinRate": 50,
-   "confAvgRet20": 0.8,
-   "baseline20": 0.1,
-   "breakRate": 0,
-   "lastClose": 142.19,
-   "distPct": -10.2,
-   "status": null,
-   "history": [
-    {
-     "date": "2022-09-30",
-     "entry": 163.14,
-     "ret20": 11.7,
-     "broke": false,
-     "confirmed": true,
-     "cret20": 9.9
-    },
-    {
-     "date": "2023-10-05",
-     "entry": 160.1,
-     "ret20": 4.2,
-     "broke": false,
-     "confirmed": false
-    },
-    {
-     "date": "2024-03-05",
-     "entry": 162.04,
-     "ret20": 4.7,
-     "broke": false,
-     "confirmed": true,
-     "cret20": 4.1
-    },
-    {
-     "date": "2024-06-12",
-     "entry": 163.14,
-     "ret20": 2.0,
-     "broke": false,
-     "confirmed": false
-    },
-    {
-     "date": "2024-11-13",
-     "entry": 163.14,
-     "ret20": -2.6,
-     "broke": false,
-     "confirmed": true,
-     "cret20": -4.3
-    },
-    {
-     "date": "2026-02-17",
-     "entry": 161.92,
-     "ret20": -3.3,
-     "broke": false,
-     "confirmed": true,
-     "cret20": -6.6
-    }
-   ],
-   "near": false
-  },
-  {
-   "ticker": "META",
-   "name": "Meta",
-   "market": "US",
-   "currency": "USD",
-   "center": 706.46,
-   "low": 685.27,
-   "high": 727.66,
+   "center": 467.88,
+   "low": 453.84,
+   "high": 481.91,
    "pivots": 2,
    "events": 1,
    "winRate": 0,
-   "avgRet20": -2.8,
-   "confEvents": 0,
-   "confWinRate": null,
-   "confAvgRet20": null,
-   "baseline20": 1.8,
-   "breakRate": 100,
-   "lastClose": 633.47,
-   "distPct": -10.3,
+   "avgRet20": -6.1,
+   "confEvents": 1,
+   "confWinRate": 0,
+   "confAvgRet20": -8.2,
+   "baseline20": 1.1,
+   "breakRate": 0,
+   "lastClose": 415.73,
+   "distPct": -11.1,
    "status": null,
    "history": [
     {
-     "date": "2025-10-30",
-     "entry": 666.47,
-     "ret20": -2.8,
-     "broke": true,
-     "confirmed": false
-    }
-   ],
-   "near": false
-  },
-  {
-   "ticker": "GEV",
-   "name": "GE Vernova",
-   "market": "US",
-   "currency": "USD",
-   "center": 868.25,
-   "low": 842.2,
-   "high": 894.3,
-   "pivots": 3,
-   "events": 1,
-   "winRate": 0,
-   "avgRet20": -8.5,
-   "confEvents": 0,
-   "confWinRate": null,
-   "confAvgRet20": null,
-   "baseline20": 6.4,
-   "breakRate": 100,
-   "lastClose": 776.26,
-   "distPct": -10.6,
-   "status": null,
-   "history": [
-    {
-     "date": "2026-10-15",
-     "entry": 894.3,
-     "ret20": -8.5,
-     "broke": true,
-     "confirmed": false
+     "date": "2026-03-06",
+     "entry": 481.91,
+     "ret20": -6.1,
+     "broke": false,
+     "confirmed": true,
+     "cret20": -8.2
     }
    ],
    "near": false
@@ -1430,37 +1385,6 @@
    "near": false
   },
   {
-   "ticker": "NKE",
-   "name": "Nike",
-   "market": "US",
-   "currency": "USD",
-   "center": 41.35,
-   "low": 40.11,
-   "high": 42.59,
-   "pivots": 3,
-   "events": 1,
-   "winRate": 0,
-   "avgRet20": -0.4,
-   "confEvents": 0,
-   "confWinRate": null,
-   "confAvgRet20": null,
-   "baseline20": -1.3,
-   "breakRate": 0,
-   "lastClose": 36.27,
-   "distPct": -12.3,
-   "status": null,
-   "history": [
-    {
-     "date": "2026-06-23",
-     "entry": 42.38,
-     "ret20": -0.4,
-     "broke": false,
-     "confirmed": false
-    }
-   ],
-   "near": false
-  },
-  {
    "ticker": "012450.KS",
    "name": "한화에어로스페이스",
    "market": "KR",
@@ -1496,6 +1420,77 @@
      "broke": true,
      "confirmed": true,
      "cret20": -21.7
+    }
+   ],
+   "near": false
+  },
+  {
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "market": "US",
+   "currency": "USD",
+   "center": 122.31,
+   "low": 118.64,
+   "high": 125.97,
+   "pivots": 2,
+   "events": 2,
+   "winRate": 50,
+   "avgRet20": 7.0,
+   "confEvents": 2,
+   "confWinRate": 50,
+   "confAvgRet20": -0.3,
+   "baseline20": 1.5,
+   "breakRate": 50,
+   "lastClose": 106.56,
+   "distPct": -12.9,
+   "status": null,
+   "history": [
+    {
+     "date": "2026-07-16",
+     "entry": 124.21,
+     "ret20": 25.8,
+     "broke": false,
+     "confirmed": true,
+     "cret20": 19.1
+    },
+    {
+     "date": "2026-10-22",
+     "entry": 125.54,
+     "ret20": -11.9,
+     "broke": true,
+     "confirmed": true,
+     "cret20": -19.8
+    }
+   ],
+   "near": false
+  },
+  {
+   "ticker": "NKE",
+   "name": "Nike",
+   "market": "US",
+   "currency": "USD",
+   "center": 41.35,
+   "low": 40.11,
+   "high": 42.59,
+   "pivots": 3,
+   "events": 1,
+   "winRate": 0,
+   "avgRet20": -0.4,
+   "confEvents": 0,
+   "confWinRate": null,
+   "confAvgRet20": null,
+   "baseline20": -1.3,
+   "breakRate": 0,
+   "lastClose": 35.61,
+   "distPct": -13.9,
+   "status": null,
+   "history": [
+    {
+     "date": "2026-06-23",
+     "entry": 42.38,
+     "ret20": -0.4,
+     "broke": false,
+     "confirmed": false
     }
    ],
    "near": false
@@ -1699,8 +1694,8 @@
    "confAvgRet20": null,
    "baseline20": 2.1,
    "breakRate": 100,
-   "lastClose": 1316.13,
-   "distPct": -15.2,
+   "lastClose": 1310.34,
+   "distPct": -15.6,
    "status": null,
    "history": [
     {
@@ -1730,8 +1725,8 @@
    "confAvgRet20": 2.9,
    "baseline20": 0.4,
    "breakRate": 17,
-   "lastClose": 193.56,
-   "distPct": -16.6,
+   "lastClose": 192.68,
+   "distPct": -17.0,
    "status": null,
    "history": [
     {
@@ -1776,35 +1771,6 @@
      "entry": 237.92,
      "ret20": 1.2,
      "broke": false,
-     "confirmed": false
-    }
-   ],
-   "near": false
-  },
-  {
-   "ticker": "NVDA",
-   "name": "NVIDIA",
-   "market": "US",
-   "currency": "USD",
-   "center": 189.9,
-   "low": 184.21,
-   "high": 195.6,
-   "pivots": 2,
-   "events": 0,
-   "winRate": null,
-   "avgRet20": null,
-   "confEvents": 0,
-   "confWinRate": null,
-   "confAvgRet20": null,
-   "baseline20": 4.5,
-   "breakRate": null,
-   "lastClose": 152.55,
-   "distPct": -19.7,
-   "status": null,
-   "history": [
-    {
-     "date": "2026-11-05",
-     "entry": 181.6,
      "confirmed": false
     }
    ],
@@ -1872,6 +1838,51 @@
    "near": false
   },
   {
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "market": "US",
+   "currency": "USD",
+   "center": 111.95,
+   "low": 108.6,
+   "high": 115.31,
+   "pivots": 4,
+   "events": 2,
+   "winRate": 100,
+   "avgRet20": 25.8,
+   "confEvents": 2,
+   "confWinRate": 100,
+   "confAvgRet20": 19.5,
+   "baseline20": 1.5,
+   "breakRate": 0,
+   "lastClose": 106.56,
+   "distPct": -4.8,
+   "status": "가격대 하단 이탈 중",
+   "history": [
+    {
+     "date": "2024-05-31",
+     "entry": 115.31,
+     "ret20": 24.1,
+     "broke": false,
+     "confirmed": true,
+     "cret20": 20.1
+    },
+    {
+     "date": "2026-07-24",
+     "entry": 114.99,
+     "ret20": 27.4,
+     "broke": false,
+     "confirmed": true,
+     "cret20": 18.8
+    },
+    {
+     "date": "2026-11-05",
+     "entry": 115.16,
+     "confirmed": true
+    }
+   ],
+   "near": false
+  },
+  {
    "ticker": "035720.KS",
    "name": "카카오",
    "market": "KR",
@@ -1911,54 +1922,6 @@
    "near": false
   },
   {
-   "ticker": "VST",
-   "name": "Vistra",
-   "market": "US",
-   "currency": "USD",
-   "center": 133.44,
-   "low": 129.44,
-   "high": 137.44,
-   "pivots": 5,
-   "events": 3,
-   "winRate": 67,
-   "avgRet20": -1.7,
-   "confEvents": 3,
-   "confWinRate": 67,
-   "confAvgRet20": -1.7,
-   "baseline20": 3.4,
-   "breakRate": 33,
-   "lastClose": 126.87,
-   "distPct": -4.9,
-   "status": "가격대 하단 이탈 중",
-   "history": [
-    {
-     "date": "2026-08-07",
-     "entry": 137.44,
-     "ret20": 8.6,
-     "broke": false,
-     "confirmed": true,
-     "cret20": 6.2
-    },
-    {
-     "date": "2026-09-24",
-     "entry": 137.44,
-     "ret20": 2.5,
-     "broke": false,
-     "confirmed": true,
-     "cret20": 1.2
-    },
-    {
-     "date": "2026-10-23",
-     "entry": 137.44,
-     "ret20": -16.1,
-     "broke": true,
-     "confirmed": true,
-     "cret20": -12.6
-    }
-   ],
-   "near": false
-  },
-  {
    "ticker": "CRM",
    "name": "Salesforce",
    "market": "US",
@@ -1975,8 +1938,8 @@
    "confAvgRet20": null,
    "baseline20": 0.4,
    "breakRate": 25,
-   "lastClose": 193.56,
-   "distPct": -5.7,
+   "lastClose": 192.68,
+   "distPct": -6.1,
    "status": "가격대 하단 이탈 중",
    "history": [
     {
@@ -2047,58 +2010,6 @@
    "near": false
   },
   {
-   "ticker": "SMCI",
-   "name": "Super Micro",
-   "market": "US",
-   "currency": "USD",
-   "center": 25.42,
-   "low": 24.66,
-   "high": 26.18,
-   "pivots": 2,
-   "events": 3,
-   "winRate": 100,
-   "avgRet20": 29.7,
-   "confEvents": 2,
-   "confWinRate": 100,
-   "confAvgRet20": 15.0,
-   "baseline20": 5.9,
-   "breakRate": 33,
-   "lastClose": 23.78,
-   "distPct": -6.4,
-   "status": "가격대 하단 이탈 중",
-   "history": [
-    {
-     "date": "2026-03-20",
-     "entry": 20.53,
-     "ret20": 40.3,
-     "broke": true,
-     "confirmed": false
-    },
-    {
-     "date": "2026-04-23",
-     "entry": 26.18,
-     "ret20": 27.8,
-     "broke": false,
-     "confirmed": true,
-     "cret20": 22.4
-    },
-    {
-     "date": "2026-07-07",
-     "entry": 26.18,
-     "ret20": 21.0,
-     "broke": false,
-     "confirmed": true,
-     "cret20": 7.6
-    },
-    {
-     "date": "2026-11-05",
-     "entry": 26.18,
-     "confirmed": true
-    }
-   ],
-   "near": false
-  },
-  {
    "ticker": "HD",
    "name": "Home Depot",
    "market": "US",
@@ -2115,8 +2026,8 @@
    "confAvgRet20": null,
    "baseline20": 0.6,
    "breakRate": 50,
-   "lastClose": 355.29,
-   "distPct": -6.7,
+   "lastClose": 356.82,
+   "distPct": -6.3,
    "status": "가격대 하단 이탈 중",
    "history": [
     {
@@ -2132,6 +2043,53 @@
      "ret20": -2.8,
      "broke": false,
      "confirmed": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "ticker": "UNH",
+   "name": "UnitedHealth",
+   "market": "US",
+   "currency": "USD",
+   "center": 383.12,
+   "low": 371.63,
+   "high": 394.61,
+   "pivots": 3,
+   "events": 3,
+   "winRate": 0,
+   "avgRet20": -12.9,
+   "confEvents": 2,
+   "confWinRate": 0,
+   "confAvgRet20": -18.6,
+   "baseline20": 0.6,
+   "breakRate": 67,
+   "lastClose": 357.14,
+   "distPct": -6.8,
+   "status": "가격대 하단 이탈 중",
+   "history": [
+    {
+     "date": "2025-05-02",
+     "entry": 394.61,
+     "ret20": -22.8,
+     "broke": true,
+     "confirmed": true,
+     "cret20": -25.6
+    },
+    {
+     "date": "2026-08-17",
+     "entry": 394.61,
+     "ret20": -4.7,
+     "broke": false,
+     "confirmed": false
+    },
+    {
+     "date": "2026-11-02",
+     "entry": 394.61,
+     "ret20": -11.2,
+     "broke": true,
+     "confirmed": true,
+     "cret20": -11.7
     }
    ],
    "near": false
@@ -2176,135 +2134,32 @@
    "near": false
   },
   {
-   "ticker": "UNH",
-   "name": "UnitedHealth",
+   "ticker": "GEV",
+   "name": "GE Vernova",
    "market": "US",
    "currency": "USD",
-   "center": 383.12,
-   "low": 371.63,
-   "high": 394.61,
+   "center": 868.25,
+   "low": 842.2,
+   "high": 894.3,
    "pivots": 3,
-   "events": 2,
-   "winRate": 0,
-   "avgRet20": -13.8,
-   "confEvents": 1,
-   "confWinRate": 0,
-   "confAvgRet20": -25.6,
-   "baseline20": 0.6,
-   "breakRate": 50,
-   "lastClose": 355.13,
-   "distPct": -7.3,
-   "status": "가격대 하단 이탈 중",
-   "history": [
-    {
-     "date": "2025-05-02",
-     "entry": 394.61,
-     "ret20": -22.8,
-     "broke": true,
-     "confirmed": true,
-     "cret20": -25.6
-    },
-    {
-     "date": "2026-08-17",
-     "entry": 394.61,
-     "ret20": -4.7,
-     "broke": false,
-     "confirmed": false
-    },
-    {
-     "date": "2026-11-02",
-     "entry": 394.61,
-     "confirmed": true
-    }
-   ],
-   "near": false
-  },
-  {
-   "ticker": "NFLX",
-   "name": "Netflix",
-   "market": "US",
-   "currency": "USD",
-   "center": 66.43,
-   "low": 64.44,
-   "high": 68.43,
-   "pivots": 2,
    "events": 1,
    "winRate": 0,
    "avgRet20": -8.5,
    "confEvents": 0,
    "confWinRate": null,
    "confAvgRet20": null,
-   "baseline20": 1.1,
-   "breakRate": 0,
-   "lastClose": 61.58,
+   "baseline20": 6.3,
+   "breakRate": 100,
+   "lastClose": 805.29,
    "distPct": -7.3,
    "status": "가격대 하단 이탈 중",
    "history": [
     {
-     "date": "2026-10-01",
-     "entry": 67.85,
+     "date": "2026-10-15",
+     "entry": 894.3,
      "ret20": -8.5,
-     "broke": false,
-     "confirmed": false
-    }
-   ],
-   "near": false
-  },
-  {
-   "ticker": "NOW",
-   "name": "ServiceNow",
-   "market": "US",
-   "currency": "USD",
-   "center": 98.13,
-   "low": 95.19,
-   "high": 101.07,
-   "pivots": 4,
-   "events": 4,
-   "winRate": 75,
-   "avgRet20": 9.9,
-   "confEvents": 2,
-   "confWinRate": 100,
-   "confAvgRet20": 6.5,
-   "baseline20": 0.5,
-   "breakRate": 50,
-   "lastClose": 90.68,
-   "distPct": -7.6,
-   "status": "가격대 하단 이탈 중",
-   "history": [
-    {
-     "date": "2026-02-06",
-     "entry": 100.74,
-     "ret20": 21.0,
-     "broke": false,
-     "confirmed": true,
-     "cret20": 12.3
-    },
-    {
-     "date": "2026-03-26",
-     "entry": 101.07,
-     "ret20": -10.8,
      "broke": true,
      "confirmed": false
-    },
-    {
-     "date": "2026-06-12",
-     "entry": 101.07,
-     "ret20": 3.7,
-     "broke": true,
-     "confirmed": true,
-     "cret20": 0.6
-    },
-    {
-     "date": "2026-07-16",
-     "entry": 101.07,
-     "ret20": 25.9,
-     "broke": false,
-     "confirmed": false
-    },
-    {
-     "date": "2026-11-06",
-     "entry": 101.07,
-     "confirmed": true
     }
    ],
    "near": false
@@ -2330,8 +2185,8 @@
      "confAvgRet20": null,
      "baseline20": 6.1,
      "breakRate": 0,
-     "lastClose": 192.42,
-     "distPct": 1941.6,
+     "lastClose": 223.76,
+     "distPct": 2274.1,
      "status": null,
      "history": [
       {
@@ -2356,8 +2211,8 @@
      "confAvgRet20": 1.3,
      "baseline20": 6.1,
      "breakRate": 80,
-     "lastClose": 192.42,
-     "distPct": 1446.7,
+     "lastClose": 223.76,
+     "distPct": 1698.6,
      "status": null,
      "history": [
       {
@@ -2412,8 +2267,8 @@
      "confAvgRet20": 0.4,
      "baseline20": 6.1,
      "breakRate": 40,
-     "lastClose": 192.42,
-     "distPct": 1044.0,
+     "lastClose": 223.76,
+     "distPct": 1230.3,
      "status": null,
      "history": [
       {
@@ -2470,8 +2325,8 @@
      "confAvgRet20": null,
      "baseline20": 6.1,
      "breakRate": 100,
-     "lastClose": 192.42,
-     "distPct": 888.3,
+     "lastClose": 223.76,
+     "distPct": 1049.3,
      "status": null,
      "history": [
       {
@@ -2482,24 +2337,6 @@
        "confirmed": false
       }
      ]
-    },
-    {
-     "center": 160.0,
-     "low": 155.2,
-     "high": 164.8,
-     "pivots": 0,
-     "events": 0,
-     "winRate": null,
-     "avgRet20": null,
-     "confEvents": 0,
-     "confWinRate": null,
-     "confAvgRet20": null,
-     "baseline20": 6.1,
-     "breakRate": null,
-     "lastClose": 192.42,
-     "distPct": 20.3,
-     "status": null,
-     "history": []
     }
    ]
   }
