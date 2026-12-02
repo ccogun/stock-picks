@@ -4,7 +4,7 @@
    "no": 178,
    "name": "전선",
    "totalCount": 8,
-   "changeRate": "11.72",
+   "changeRate": "12.14",
    "riseCount": 8,
    "fallCount": 0,
    "steadyCount": 0
@@ -13,7 +13,7 @@
    "no": 559,
    "name": "고체산화물 연료전지(SOFC)",
    "totalCount": 16,
-   "changeRate": "7.48",
+   "changeRate": "7.06",
    "riseCount": 16,
    "fallCount": 0,
    "steadyCount": 0
@@ -40,18 +40,18 @@
     "reutersCode": "024840",
     "stockName": "KBI메탈",
     "sosok": "1",
-    "closePrice": "5,080",
-    "compareToPreviousClosePrice": "1,160",
+    "closePrice": "5,090",
+    "compareToPreviousClosePrice": "1,170",
     "compareToPreviousPrice": {
-     "code": "2",
-     "text": "상승",
-     "name": "RISING"
+     "code": "1",
+     "text": "상한",
+     "name": "UPPER_LIMIT"
     },
-    "fluctuationsRatio": "29.59",
-    "accumulatedTradingVolume": "8,292,548",
-    "accumulatedTradingValue": "38,412",
-    "localTradedAt": "2026-12-02T09:21:16+09:00",
-    "marketValue": "2,218",
+    "fluctuationsRatio": "29.85",
+    "accumulatedTradingVolume": "9,489,526",
+    "accumulatedTradingValue": "44,505",
+    "localTradedAt": "2026-12-02T09:31:23+09:00",
+    "marketValue": "2,223",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/024840",
     "newPcUrl": "https://stock.naver.com/domestic/stock/024840",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/024840_interest.png",
-    "compareToPreviousClosePriceRaw": "1160",
-    "closePriceRaw": "5080",
-    "marketValueRaw": "221822020160",
-    "accumulatedTradingVolumeRaw": "8292548",
-    "accumulatedTradingValueRaw": "38412000000"
+    "compareToPreviousClosePriceRaw": "1170",
+    "closePriceRaw": "5090",
+    "marketValueRaw": "222258677680",
+    "accumulatedTradingVolumeRaw": "9489526",
+    "accumulatedTradingValueRaw": "44505000000"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "006340",
     "stockName": "대원전선",
     "sosok": "0",
-    "closePrice": "10,310",
-    "compareToPreviousClosePrice": "1,830",
+    "closePrice": "10,170",
+    "compareToPreviousClosePrice": "1,690",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "21.58",
-    "accumulatedTradingVolume": "3,367,347",
-    "accumulatedTradingValue": "32,812",
-    "localTradedAt": "2026-12-02T09:21:14+09:00",
-    "marketValue": "8,085",
+    "fluctuationsRatio": "19.93",
+    "accumulatedTradingVolume": "5,348,920",
+    "accumulatedTradingValue": "52,974",
+    "localTradedAt": "2026-12-02T09:31:22+09:00",
+    "marketValue": "7,975",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/006340",
     "newPcUrl": "https://stock.naver.com/domestic/stock/006340",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/006340_interest.png",
-    "compareToPreviousClosePriceRaw": "1830",
-    "closePriceRaw": "10310",
-    "marketValueRaw": "808452628960",
-    "accumulatedTradingVolumeRaw": "3367347",
-    "accumulatedTradingValueRaw": "32812000000"
+    "compareToPreviousClosePriceRaw": "1690",
+    "closePriceRaw": "10170",
+    "marketValueRaw": "797474610720",
+    "accumulatedTradingVolumeRaw": "5348920",
+    "accumulatedTradingValueRaw": "52974000000"
    }
   ]
  }
