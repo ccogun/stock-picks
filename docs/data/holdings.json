@@ -1,33 +1,6 @@
 {
- "updated": "2026-12-02T04:46",
+ "updated": "2026-12-02T04:47",
  "items": [
-  {
-   "id": "2026-11-25-KOSPI-chart-192820.KS",
-   "ticker": "192820.KS",
-   "name": "코스맥스",
-   "market": "KOSPI",
-   "currency": "KRW",
-   "price": 322500,
-   "at": "2026-11-25"
-  },
-  {
-   "id": "2026-11-25-KOSDAQ-swing-035760.KQ",
-   "ticker": "035760.KQ",
-   "name": "CJ ENM",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 52738,
-   "at": "2026-11-25"
-  },
-  {
-   "id": "2026-11-23-KOSDAQ-swing-035760.KQ",
-   "ticker": "035760.KQ",
-   "name": "CJ ENM",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 52689,
-   "at": "2026-11-25"
-  },
   {
    "id": "2026-11-27-KOSPI-combined-003490.KS",
    "ticker": "003490.KS",
@@ -105,12 +78,20 @@
   "2026-11-25-KOSPI-chart-192820.KS": {
    "price": 322500,
    "at": "2026-11-25",
+   "sold": {
+    "price": 3298000,
+    "at": "2026-12-02"
+   },
    "ticker": "192820.KS",
    "name": "코스맥스"
   },
   "2026-11-25-KOSDAQ-swing-035760.KQ": {
    "price": 52738,
    "at": "2026-11-25",
+   "sold": {
+    "price": 53406,
+    "at": "2026-12-02"
+   },
    "ticker": "035760.KQ",
    "name": "CJ ENM"
   },
@@ -127,6 +108,10 @@
   "2026-11-23-KOSDAQ-swing-035760.KQ": {
    "price": 52689,
    "at": "2026-11-25",
+   "sold": {
+    "price": 53406,
+    "at": "2026-12-02"
+   },
    "ticker": "035760.KQ",
    "name": "CJ ENM"
   },
