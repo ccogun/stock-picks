@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>주식 분석</title>
 <meta name="theme-color" content="#0f1115">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-title" content="주식 분석">
 <meta name="application-name" content="주식 분석">
 <script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
@@ -80,6 +83,7 @@ details.cands{margin-top:18px;border-top:1px solid #ddd;padding-top:6px}details.
     투자 판단과 책임은 본인에게 있습니다.</div>
 </div>
 <script>
+if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
 document.addEventListener("DOMContentLoaded",()=>{ const b=document.getElementById("askbtn"); if(b) b.addEventListener("click",()=>openAsk(null)); });
 const MK = {KOSPI:"코스피",KOSDAQ:"코스닥",SP500:"S&P 500",NASDAQ:"나스닥"};
 const METHOD = {combined:"종합 추천",theme:"이슈 테마",theme_cand:"테마 후보",investor:"투자자 방식",chart:"차트 분석",strategy:"전통 전략",swing:"단기 스윙"};
