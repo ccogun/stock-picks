@@ -6915,13 +6915,13 @@
   "per": null,
   "fper": null,
   "pbr": null,
-  "dy": 0.43,
-  "roe": 0.091639996,
-  "de": 1.1299299999999999,
-  "payout": 0.113900006,
-  "om": 0.02796,
+  "dy": 0.0038,
+  "roe": 0.066750005,
+  "de": 1.21854,
+  "payout": 0.1458,
+  "om": 0.03208,
   "sector": "Consumer Cyclical",
-  "at": "2026-11-23T09:07+09:00"
+  "at": "2026-12-02T13:21+09:00"
  },
  "445680.KQ": {
   "per": null,
@@ -17614,5 +17614,89 @@
   "om": -0.4394,
   "sector": "Technology",
   "at": "2026-12-02T12:13+09:00"
+ },
+ "047310.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": null,
+  "roe": null,
+  "de": null,
+  "payout": null,
+  "om": null,
+  "sector": null,
+  "at": "2026-12-02T13:21+09:00"
+ },
+ "037330.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": null,
+  "roe": null,
+  "de": null,
+  "payout": null,
+  "om": null,
+  "sector": null,
+  "at": "2026-12-02T13:21+09:00"
+ },
+ "065130.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": -0.03857,
+  "de": 0.23241,
+  "payout": 0.0,
+  "om": 0.01148,
+  "sector": "Technology",
+  "at": "2026-12-02T13:21+09:00"
+ },
+ "004830.KS": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0304,
+  "roe": -0.02121,
+  "de": 0.42571,
+  "payout": 0.4873,
+  "om": 0.00496,
+  "sector": "Consumer Cyclical",
+  "at": "2026-12-02T13:21+09:00"
+ },
+ "217820.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": -0.24319,
+  "de": 1.4208699999999999,
+  "payout": 0.0,
+  "om": -0.092159994,
+  "sector": "Industrials",
+  "at": "2026-12-02T13:21+09:00"
+ },
+ "023800.KS": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0583,
+  "roe": -0.00081,
+  "de": 1.4599199999999999,
+  "payout": 0.17940001,
+  "om": 0.03844,
+  "sector": "Consumer Cyclical",
+  "at": "2026-12-02T13:21+09:00"
+ },
+ "012170.KS": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": -0.31789,
+  "de": 0.01476,
+  "payout": 0.0,
+  "om": -0.65116,
+  "sector": "Communication Services",
+  "at": "2026-12-02T13:21+09:00"
  }
 }
