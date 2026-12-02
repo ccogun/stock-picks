@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "ticker": "094360.KQ",
+   "name": "칩스앤미디어",
+   "date": "2026-12-02",
+   "type": "자사주",
+   "summary": "자사주 109만5,451주(약 130억) 소각일을 27/4/30→12/2로 앞당김(비건뉴스 12/2)",
+   "strength": "중",
+   "upcoming": false,
+   "source": "공시/비건뉴스"
+  },
+  {
+   "ticker": "LLY",
+   "name": "Lilly (Eli)",
+   "date": "2026-12-01",
+   "type": "기타",
+   "summary": "Biolojic과 항체 개발 협업 발표, UBS 목표가 1,720달러로 상향(12/1)",
+   "strength": "약",
+   "upcoming": false,
+   "source": "ad-hoc-news 12/1"
+  },
+  {
    "ticker": "003670.KS",
    "name": "포스코퓨처엠",
    "date": "2026-12-01",
@@ -31,5 +51,5 @@
    "source": "메디파나 11/29"
   }
  ],
- "updated": null
+ "updated": "2026-12-02T09:55+09:00"
 }
