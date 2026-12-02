@@ -4,7 +4,7 @@
    "no": 187,
    "name": "핵융합에너지",
    "totalCount": 8,
-   "changeRate": "12.92",
+   "changeRate": "13.71",
    "riseCount": 7,
    "fallCount": 1,
    "steadyCount": 0
@@ -13,7 +13,7 @@
    "no": 178,
    "name": "전선",
    "totalCount": 8,
-   "changeRate": "12.42",
+   "changeRate": "12.63",
    "riseCount": 8,
    "fallCount": 0,
    "steadyCount": 0
@@ -40,18 +40,18 @@
     "reutersCode": "017510",
     "stockName": "세명전기",
     "sosok": "1",
-    "closePrice": "6,770",
-    "compareToPreviousClosePrice": "1,110",
+    "closePrice": "6,760",
+    "compareToPreviousClosePrice": "1,100",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "19.61",
-    "accumulatedTradingVolume": "3,853,994",
-    "accumulatedTradingValue": "25,929",
-    "localTradedAt": "2026-12-02T13:20:22+09:00",
-    "marketValue": "1,032",
+    "fluctuationsRatio": "19.43",
+    "accumulatedTradingVolume": "3,858,161",
+    "accumulatedTradingValue": "25,957",
+    "localTradedAt": "2026-12-02T13:24:24+09:00",
+    "marketValue": "1,031",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/017510",
     "newPcUrl": "https://stock.naver.com/domestic/stock/017510",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/017510_interest.png",
-    "closePriceRaw": "6770",
-    "accumulatedTradingVolumeRaw": "3853994",
-    "accumulatedTradingValueRaw": "25929000000",
-    "marketValueRaw": "103215420000",
-    "compareToPreviousClosePriceRaw": "1110"
+    "compareToPreviousClosePriceRaw": "1100",
+    "closePriceRaw": "6760",
+    "accumulatedTradingVolumeRaw": "3858161",
+    "accumulatedTradingValueRaw": "25957000000",
+    "marketValueRaw": "103062960000"
    },
    {
     "stockType": "domestic",
@@ -102,9 +102,9 @@
      "name": "RISING"
     },
     "fluctuationsRatio": "13.45",
-    "accumulatedTradingVolume": "2,184,005",
-    "accumulatedTradingValue": "4,981",
-    "localTradedAt": "2026-12-02T13:20:22+09:00",
+    "accumulatedTradingVolume": "2,196,133",
+    "accumulatedTradingValue": "5,008",
+    "localTradedAt": "2026-12-02T13:24:22+09:00",
     "marketValue": "570",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/025550",
     "newPcUrl": "https://stock.naver.com/domestic/stock/025550",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/025550_interest.png",
+    "compareToPreviousClosePriceRaw": "265",
     "closePriceRaw": "2235",
-    "accumulatedTradingVolumeRaw": "2184005",
-    "accumulatedTradingValueRaw": "4981000000",
-    "marketValueRaw": "57023798940",
-    "compareToPreviousClosePriceRaw": "265"
+    "accumulatedTradingVolumeRaw": "2196133",
+    "accumulatedTradingValueRaw": "5008000000",
+    "marketValueRaw": "57023798940"
    }
   ]
  }
