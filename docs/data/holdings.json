@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:41",
+ "updated": "2026-12-02T03:47",
  "items": [
   {
    "id": "2026-11-25-KOSPI-chart-192820.KS",
@@ -101,15 +101,6 @@
    "at": "2026-11-30"
   },
   {
-   "id": "2026-11-30-KOSDAQ-swing-073490.KQ",
-   "ticker": "073490.KQ",
-   "name": "LIG아큐버",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 47585,
-   "at": "2026-11-30"
-  },
-  {
    "id": "2026-11-30-KOSDAQ-theme-050890.KQ",
    "ticker": "050890.KQ",
    "name": "쏠리드",
@@ -134,6 +125,15 @@
    "market": "SP500",
    "currency": "USD",
    "price": 1399.9,
+   "at": "2026-12-01"
+  },
+  {
+   "id": "2026-12-01-SP500-strategy-WAT",
+   "ticker": "WAT",
+   "name": "Waters Corporation",
+   "market": "SP500",
+   "currency": "USD",
+   "price": 471.6,
    "at": "2026-12-01"
   }
  ]
