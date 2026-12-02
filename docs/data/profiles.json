@@ -860,5 +860,59 @@
   "sector": "코스닥 전기·전자",
   "industry": "가정용기기와용품",
   "at": "2026-12-02T13:21+09:00"
+ },
+ "IBB": {
+  "sector": null,
+  "industry": null,
+  "summaryEn": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and may invest up to 20% of its assets in certain futures, options and swap contracts, cash and cash equivalents. It is non-diversified.",
+  "at": "2026-12-03T00:21+09:00"
+ },
+ "XLP": {
+  "sector": null,
+  "industry": null,
+  "summaryEn": "In seeking to track the performance of the index, the fund employs a replication strategy. It generally invests substantially all, but at least 95%, of its total assets in the securities comprising the index.",
+  "at": "2026-12-03T00:21+09:00"
+ },
+ "AEP": {
+  "sector": "유틸리티",
+  "industry": "Utilities - Regulated Electric",
+  "summaryEn": "American Electric Power Company, Inc., an electric public utility holding company, engages in the generation, transmission, and distribution of electricity for sale to retail and wholesale customers in the United States. It operates through Vertically Integrated Utilities, Transmission and Distribution Utilities, AEP Transmission Holdco, and Generation & Marketing segments.",
+  "at": "2026-12-03T00:21+09:00"
+ },
+ "GEHC": {
+  "sector": "헬스케어",
+  "industry": "Medical Devices",
+  "summaryEn": "GE HealthCare Technologies Inc. engages in the development, manufacture, and marketing of products, services, and complementary digital solutions used in the diagnosis, treatment, and monitoring of patients in the United States, Canada, and internationally.",
+  "at": "2026-12-03T00:21+09:00"
+ },
+ "CSX": {
+  "sector": "산업재",
+  "industry": "Railroads",
+  "summaryEn": "CSX Corporation, together with its subsidiaries, provides rail-based freight transportation services in the United States and Canada. It operates through two segments: rail and trucking.",
+  "at": "2026-12-03T00:21+09:00"
+ },
+ "BBY": {
+  "sector": "경기소비재",
+  "industry": "Specialty Retail",
+  "summaryEn": "Best Buy Co., Inc. offers technology products and solutions in the United States, Canada, and internationally.",
+  "at": "2026-12-03T00:21+09:00"
+ },
+ "CRL": {
+  "sector": "헬스케어",
+  "industry": "Diagnostics & Research",
+  "summaryEn": "Charles River Laboratories International, Inc. provides drug discovery, non-clinical development, and safety testing services in the United States, Europe, Canada, the Asia Pacific, and internationally.",
+  "at": "2026-12-03T00:21+09:00"
+ },
+ "SPGI": {
+  "sector": "금융",
+  "industry": "Financial Data & Stock Exchanges",
+  "summaryEn": "S&P Global Inc., together with its subsidiaries, provides benchmarks, data, analytics, and workflow solutions in the global capital, energy and commodity, and automotive markets. It operates through four segments: S&P Global Market Intelligence, S&P Global Ratings, S&P Global Energy, and S&P Dow Jones Indices.",
+  "at": "2026-12-03T00:21+09:00"
+ },
+ "MSCI": {
+  "sector": "금융",
+  "industry": "Financial Data & Stock Exchanges",
+  "summaryEn": "MSCI Inc., together with its subsidiaries, provides research-based data, analytics, and indexes, supported by advanced technology worldwide. The Index segment provides indexes for use in various areas of the investment process, including indexed financial products, such as ETFs, mutual funds, annuities, futures, options, structured products, and over-the-counter derivatives; performance benchmarki",
+  "at": "2026-12-03T00:21+09:00"
  }
 }
