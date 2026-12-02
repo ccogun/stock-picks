@@ -4,19 +4,19 @@
    "no": 187,
    "name": "핵융합에너지",
    "totalCount": 8,
-   "changeRate": "12.35",
-   "riseCount": 7,
-   "fallCount": 1,
+   "changeRate": "12.17",
+   "riseCount": 6,
+   "fallCount": 2,
    "steadyCount": 0
   },
   {
    "no": 178,
    "name": "전선",
    "totalCount": 8,
-   "changeRate": "11.92",
-   "riseCount": 8,
+   "changeRate": "11.60",
+   "riseCount": 7,
    "fallCount": 0,
-   "steadyCount": 0
+   "steadyCount": 1
   }
  ],
  "detailSample": {
@@ -48,9 +48,9 @@
      "name": "UPPER_LIMIT"
     },
     "fluctuationsRatio": "29.85",
-    "accumulatedTradingVolume": "10,006,569",
-    "accumulatedTradingValue": "47,136",
-    "localTradedAt": "2026-12-02T15:20:22+09:00",
+    "accumulatedTradingVolume": "10,010,820",
+    "accumulatedTradingValue": "47,158",
+    "localTradedAt": "2026-12-02T16:20:24+09:00",
     "marketValue": "2,223",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/024840",
     "newPcUrl": "https://stock.naver.com/domestic/stock/024840",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/024840_interest.png",
-    "marketValueRaw": "222258677680",
     "closePriceRaw": "5090",
-    "accumulatedTradingVolumeRaw": "10006569",
-    "compareToPreviousClosePriceRaw": "1170",
-    "accumulatedTradingValueRaw": "47136000000"
+    "accumulatedTradingVolumeRaw": "10010820",
+    "accumulatedTradingValueRaw": "47158000000",
+    "marketValueRaw": "222258677680",
+    "compareToPreviousClosePriceRaw": "1170"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "006340",
     "stockName": "대원전선",
     "sosok": "0",
-    "closePrice": "11,020",
-    "compareToPreviousClosePrice": "2,540",
+    "closePrice": "10,950",
+    "compareToPreviousClosePrice": "2,470",
     "compareToPreviousPrice": {
-     "code": "1",
-     "text": "상한",
-     "name": "UPPER_LIMIT"
+     "code": "2",
+     "text": "상승",
+     "name": "RISING"
     },
-    "fluctuationsRatio": "29.95",
-    "accumulatedTradingVolume": "28,289,742",
-    "accumulatedTradingValue": "298,379",
-    "localTradedAt": "2026-12-02T15:20:22+09:00",
-    "marketValue": "8,641",
+    "fluctuationsRatio": "29.13",
+    "accumulatedTradingVolume": "28,735,826",
+    "accumulatedTradingValue": "303,275",
+    "localTradedAt": "2026-12-02T16:21:00+09:00",
+    "marketValue": "8,586",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/006340",
     "newPcUrl": "https://stock.naver.com/domestic/stock/006340",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/006340_interest.png",
-    "marketValueRaw": "864126864320",
-    "closePriceRaw": "11020",
-    "accumulatedTradingVolumeRaw": "28289742",
-    "compareToPreviousClosePriceRaw": "2540",
-    "accumulatedTradingValueRaw": "298379000000"
+    "closePriceRaw": "10950",
+    "accumulatedTradingVolumeRaw": "28735826",
+    "accumulatedTradingValueRaw": "303275000000",
+    "marketValueRaw": "858637855200",
+    "compareToPreviousClosePriceRaw": "2470"
    }
   ]
  }
