@@ -775,239 +775,239 @@
       "t": "AAPL",
       "n": "Apple Inc.",
       "cap": 5167353167872,
-      "chg": 0.02,
-      "px": 351.27
+      "chg": -0.01,
+      "px": 351.16
      },
      {
       "t": "MSFT",
       "n": "Microsoft",
       "cap": 3638315450368,
-      "chg": -0.53,
-      "px": 472.93
+      "chg": -0.71,
+      "px": 472.08
      },
      {
       "t": "NVDA",
       "n": "Nvidia",
       "cap": 3605147156480,
-      "chg": -3.93,
-      "px": 150.52
+      "chg": -3.58,
+      "px": 151.05
      },
      {
       "t": "AVGO",
       "n": "Broadcom",
       "cap": 1436194177024,
-      "chg": -1.18,
-      "px": 337.83
+      "chg": -1.03,
+      "px": 338.33
      },
      {
       "t": "MU",
       "n": "Micron Technology",
       "cap": 680268201984,
-      "chg": 0.28,
-      "px": 733.66
+      "chg": -0.07,
+      "px": 731.05
      },
      {
       "t": "AMD",
       "n": "Advanced Micro Devices",
       "cap": 672006275072,
-      "chg": -0.79,
-      "px": 460.03
+      "chg": -0.99,
+      "px": 459.09
      },
      {
       "t": "PLTR",
       "n": "Palantir Technologies",
       "cap": 394169712640,
-      "chg": 1.32,
-      "px": 182.94
+      "chg": 0.97,
+      "px": 182.3
      },
      {
       "t": "CSCO",
       "n": "Cisco",
       "cap": 371378585600,
-      "chg": -0.53,
-      "px": 101.14
+      "chg": -0.19,
+      "px": 101.49
      },
      {
       "t": "ORCL",
       "n": "Oracle Corporation",
       "cap": 323867508736,
-      "chg": -3.55,
-      "px": 105.35
+      "chg": -1.84,
+      "px": 107.22
      },
      {
       "t": "PANW",
       "n": "Palo Alto Networks",
       "cap": 292390961152,
-      "chg": 0.15,
-      "px": 398.18
+      "chg": -0.75,
+      "px": 394.57
      },
      {
       "t": "INTC",
       "n": "Intel",
       "cap": 289508032512,
-      "chg": -5.02,
-      "px": 59.4
+      "chg": -4.56,
+      "px": 59.69
      },
      {
       "t": "AMAT",
       "n": "Applied Materials",
       "cap": 246951641088,
-      "chg": -4.63,
-      "px": 329.54
+      "chg": -4.18,
+      "px": 331.1
      },
      {
       "t": "TXN",
       "n": "Texas Instruments",
       "cap": 246891593728,
-      "chg": -2.92,
-      "px": 286.4
+      "chg": -2.61,
+      "px": 287.29
      },
      {
       "t": "LRCX",
       "n": "Lam Research",
       "cap": 231109115904,
-      "chg": -4.52,
-      "px": 197.77
+      "chg": -3.87,
+      "px": 199.12
      },
      {
       "t": "IBM",
       "n": "IBM",
       "cap": 230108577792,
-      "chg": 1.02,
-      "px": 249.06
+      "chg": 1.57,
+      "px": 250.42
      },
      {
       "t": "CRWD",
       "n": "CrowdStrike",
       "cap": 215703863296,
-      "chg": -2.78,
-      "px": 226.49
+      "chg": -2.04,
+      "px": 228.21
      },
      {
       "t": "ANET",
       "n": "Arista Networks",
       "cap": 207185362944,
-      "chg": 0.05,
-      "px": 195.8
+      "chg": -0.13,
+      "px": 195.45
      },
      {
       "t": "DELL",
       "n": "Dell Technologies",
       "cap": 188874522624,
-      "chg": -0.73,
-      "px": 350.43
+      "chg": -0.78,
+      "px": 350.26
      },
      {
       "t": "QCOM",
       "n": "Qualcomm",
       "cap": 180466204672,
-      "chg": -1.9,
-      "px": 167.43
+      "chg": -2.29,
+      "px": 166.77
      },
      {
       "t": "APH",
       "n": "Amphenol",
       "cap": 180453621760,
-      "chg": -0.13,
-      "px": 83.7
+      "chg": -0.76,
+      "px": 83.18
      },
      {
       "t": "KLAC",
       "n": "KLA Corporation",
       "cap": 174857551872,
-      "chg": -3.42,
-      "px": 147.44
+      "chg": -3.12,
+      "px": 147.9
      },
      {
       "t": "CRM",
       "n": "Salesforce",
       "cap": 162303836160,
-      "chg": -0.9,
-      "px": 192.74
+      "chg": -0.3,
+      "px": 193.91
      },
      {
       "t": "ADI",
       "n": "Analog Devices",
       "cap": 160781926400,
-      "chg": -2.83,
-      "px": 358.73
+      "chg": -2.51,
+      "px": 359.92
      },
      {
       "t": "ACN",
       "n": "Accenture",
       "cap": 142066450432,
-      "chg": 1.49,
-      "px": 231.05
+      "chg": 2.19,
+      "px": 232.64
      },
      {
       "t": "UBER",
       "n": "Uber",
       "cap": 135479934976,
-      "chg": 0.76,
-      "px": 66.46
+      "chg": 1.05,
+      "px": 66.65
      },
      {
       "t": "ADP",
       "n": "Automatic Data Processing",
       "cap": 125028204544,
-      "chg": 0.88,
-      "px": 315.17
+      "chg": 1.18,
+      "px": 316.11
      },
      {
       "t": "MRVL",
       "n": "Marvell Technology",
       "cap": 117806342144,
-      "chg": -3.17,
-      "px": 148.8
+      "chg": -2.06,
+      "px": 150.51
      },
      {
       "t": "STX",
       "n": "Seagate Technology",
       "cap": 108428591104,
-      "chg": 0.75,
-      "px": 598.09
+      "chg": -0.42,
+      "px": 591.13
      },
      {
       "t": "WDC",
       "n": "Western Digital",
       "cap": 101984378880,
-      "chg": -0.29,
-      "px": 336.24
+      "chg": -1.15,
+      "px": 333.33
      },
      {
       "t": "FTNT",
       "n": "Fortinet",
       "cap": 99156434944,
-      "chg": -0.89,
-      "px": 144.2
+      "chg": -0.96,
+      "px": 144.1
      },
      {
       "t": "NOW",
       "n": "ServiceNow",
       "cap": 95654436864,
-      "chg": -1.85,
-      "px": 88.9
+      "chg": -0.51,
+      "px": 90.12
      },
      {
       "t": "ADBE",
       "n": "Adobe Inc.",
       "cap": 90617438208,
-      "chg": -0.98,
-      "px": 220.96
+      "chg": -0.46,
+      "px": 222.1
      },
      {
       "t": "MSI",
       "n": "Motorola Solutions",
       "cap": 89445662720,
-      "chg": 1.55,
-      "px": 554.63
+      "chg": 1.1,
+      "px": 552.16
      },
      {
       "t": "GLW",
       "n": "Corning Inc.",
       "cap": 86346842112,
-      "chg": -2.84,
-      "px": 114.81
+      "chg": -1.91,
+      "px": 115.91
      }
     ]
    },
@@ -1019,71 +1019,71 @@
       "t": "GOOGL",
       "n": "Alphabet Inc. (Class A)",
       "cap": 3357491331072,
-      "chg": -2.69,
-      "px": 291.91
+      "chg": -2.3,
+      "px": 293.08
      },
      {
       "t": "GOOG",
       "n": "Alphabet Inc. (Class C)",
       "cap": 3331428188160,
-      "chg": -2.67,
-      "px": 288.68
+      "chg": -2.28,
+      "px": 289.83
      },
      {
       "t": "META",
       "n": "Meta Platforms",
       "cap": 1559025942528,
-      "chg": -0.95,
-      "px": 641.8
+      "chg": -1.21,
+      "px": 640.14
      },
      {
       "t": "NFLX",
       "n": "Netflix",
       "cap": 243956826112,
-      "chg": -2.01,
-      "px": 59.79
+      "chg": -1.37,
+      "px": 60.19
      },
      {
       "t": "DIS",
       "n": "Walt Disney Company (The)",
       "cap": 214528524288,
-      "chg": -0.59,
-      "px": 130.21
+      "chg": -0.23,
+      "px": 130.68
      },
      {
       "t": "VZ",
       "n": "Verizon",
       "cap": 195956604928,
-      "chg": 1.0,
-      "px": 47.27
+      "chg": 1.38,
+      "px": 47.44
      },
      {
       "t": "TMUS",
       "n": "T-Mobile US",
       "cap": 176104062976,
-      "chg": 0.55,
-      "px": 171.24
+      "chg": 0.9,
+      "px": 171.85
      },
      {
       "t": "T",
       "n": "AT&T",
       "cap": 154736787456,
-      "chg": 0.93,
-      "px": 22.98
+      "chg": 1.21,
+      "px": 23.05
      },
      {
       "t": "APP",
       "n": "AppLovin",
       "cap": 125554507776,
-      "chg": -1.5,
-      "px": 421.42
+      "chg": -1.77,
+      "px": 420.23
      },
      {
       "t": "CMCSA",
       "n": "Comcast",
       "cap": 91367391232,
-      "chg": 0.1,
-      "px": 25.38
+      "chg": 0.75,
+      "px": 25.54
      }
     ]
    },
@@ -1095,176 +1095,176 @@
       "t": "BRK-B",
       "n": "Berkshire Hathaway",
       "cap": 1230776565760,
-      "chg": -0.19,
-      "px": 572.61
+      "chg": -0.03,
+      "px": 573.56
      },
      {
       "t": "JPM",
       "n": "JPMorgan Chase",
       "cap": 841137782784,
-      "chg": 1.24,
-      "px": 328.13
+      "chg": 1.1,
+      "px": 327.66
      },
      {
       "t": "V",
       "n": "Visa Inc.",
       "cap": 791826923520,
-      "chg": 1.62,
-      "px": 431.84
+      "chg": 1.76,
+      "px": 432.47
      },
      {
       "t": "MA",
       "n": "Mastercard",
       "cap": 574950080512,
-      "chg": 1.86,
-      "px": 673.69
+      "chg": 2.05,
+      "px": 674.98
      },
      {
       "t": "BAC",
       "n": "Bank of America",
       "cap": 334936145920,
-      "chg": 1.15,
-      "px": 49.26
+      "chg": 0.84,
+      "px": 49.11
      },
      {
       "t": "MS",
       "n": "Morgan Stanley",
       "cap": 261888000000,
-      "chg": 0.96,
-      "px": 176.49
+      "chg": 1.13,
+      "px": 176.8
      },
      {
       "t": "WFC",
       "n": "Wells Fargo",
       "cap": 242969772032,
-      "chg": 2.17,
-      "px": 83.25
+      "chg": 2.0,
+      "px": 83.12
      },
      {
       "t": "GS",
       "n": "Goldman Sachs",
       "cap": 231044775936,
       "chg": 0.37,
-      "px": 852.16
+      "px": 852.18
      },
      {
       "t": "AXP",
       "n": "American Express",
       "cap": 209473748992,
-      "chg": 2.02,
-      "px": 320.88
+      "chg": 2.23,
+      "px": 321.52
      },
      {
       "t": "C",
       "n": "Citigroup",
       "cap": 187584331776,
-      "chg": 0.75,
-      "px": 119.98
+      "chg": 0.61,
+      "px": 119.82
      },
      {
       "t": "BLK",
       "n": "BlackRock",
       "cap": 176329932800,
-      "chg": 1.23,
-      "px": 1180.78
+      "chg": 1.1,
+      "px": 1179.31
      },
      {
       "t": "SCHW",
       "n": "Charles Schwab Corporation",
       "cap": 161295417344,
-      "chg": 0.65,
-      "px": 94.11
+      "chg": 0.82,
+      "px": 94.27
      },
      {
       "t": "BX",
       "n": "Blackstone Inc.",
       "cap": 146828722176,
-      "chg": 2.77,
-      "px": 124.14
+      "chg": 2.39,
+      "px": 123.69
      },
      {
       "t": "CB",
       "n": "Chubb Limited",
       "cap": 145384980480,
-      "chg": 0.85,
-      "px": 376.83
+      "chg": 0.86,
+      "px": 376.9
      },
      {
       "t": "PGR",
       "n": "Progressive Corporation",
       "cap": 137896984576,
-      "chg": 1.55,
-      "px": 230.08
+      "chg": 1.71,
+      "px": 230.46
      },
      {
       "t": "SPGI",
       "n": "S&P Global",
       "cap": 133568520192,
-      "chg": 2.01,
-      "px": 469.7
+      "chg": 2.31,
+      "px": 471.08
      },
      {
       "t": "IBKR",
       "n": "Interactive Brokers",
       "cap": 127345082368,
-      "chg": 1.38,
-      "px": 77.05
+      "chg": 1.93,
+      "px": 77.46
      },
      {
       "t": "CME",
       "n": "CME Group",
       "cap": 111582306304,
-      "chg": 1.57,
-      "px": 323.82
+      "chg": 1.5,
+      "px": 323.61
      },
      {
       "t": "COF",
       "n": "Capital One",
       "cap": 109791838208,
-      "chg": 1.87,
-      "px": 185.96
+      "chg": 1.59,
+      "px": 185.44
      },
      {
       "t": "MRSH",
       "n": "Marsh McLennan",
       "cap": 103024934912,
-      "chg": 1.49,
-      "px": 214.2
+      "chg": 1.61,
+      "px": 214.46
      },
      {
       "t": "ICE",
       "n": "Intercontinental Exchange",
       "cap": 99370614784,
-      "chg": 1.3,
-      "px": 181.07
+      "chg": 1.43,
+      "px": 181.31
      },
      {
       "t": "BNY",
       "n": "BNY Mellon",
       "cap": 99023749120,
-      "chg": 0.62,
-      "px": 151.88
+      "chg": 0.84,
+      "px": 152.21
      },
      {
       "t": "USB",
       "n": "U.S. Bancorp",
       "cap": 91233124352,
-      "chg": 1.48,
-      "px": 59.04
+      "chg": 1.25,
+      "px": 58.9
      },
      {
       "t": "PNC",
       "n": "PNC Financial Services",
       "cap": 87422099456,
-      "chg": 1.15,
-      "px": 220.67
+      "chg": 1.21,
+      "px": 220.8
      },
      {
       "t": "KKR",
       "n": "KKR & Co.",
       "cap": 86392684544,
-      "chg": 1.83,
-      "px": 98.08
+      "chg": 0.79,
+      "px": 97.08
      }
     ]
    },
@@ -1276,85 +1276,85 @@
       "t": "AMZN",
       "n": "Amazon",
       "cap": 2643055345664,
-      "chg": 0.53,
-      "px": 263.87
+      "chg": 0.26,
+      "px": 263.17
      },
      {
       "t": "TSLA",
       "n": "Tesla, Inc.",
       "cap": 1502601543680,
-      "chg": -0.23,
-      "px": 423.48
+      "chg": -0.27,
+      "px": 423.33
      },
      {
       "t": "HD",
       "n": "Home Depot (The)",
       "cap": 360484110336,
-      "chg": 0.83,
-      "px": 358.23
+      "chg": 0.46,
+      "px": 356.92
      },
      {
       "t": "MCD",
       "n": "McDonald's",
       "cap": 200089976832,
-      "chg": 0.96,
-      "px": 274.42
+      "chg": 1.26,
+      "px": 275.26
      },
      {
       "t": "CVNA",
       "n": "Carvana",
       "cap": 170370711552,
-      "chg": 1.48,
-      "px": 74.02
+      "chg": 1.56,
+      "px": 74.07
      },
      {
       "t": "TJX",
       "n": "TJX Companies",
       "cap": 161386266624,
-      "chg": -0.67,
-      "px": 135.42
+      "chg": -0.56,
+      "px": 135.57
      },
      {
       "t": "LOW",
       "n": "Lowe's",
       "cap": 132212375552,
-      "chg": 1.13,
-      "px": 239.37
+      "chg": 0.22,
+      "px": 237.23
      },
      {
       "t": "SBUX",
       "n": "Starbucks",
       "cap": 122834370560,
-      "chg": 1.88,
-      "px": 111.53
+      "chg": 2.11,
+      "px": 111.78
      },
      {
       "t": "BKNG",
       "n": "Booking Holdings",
       "cap": 111183339520,
-      "chg": -0.72,
-      "px": 149.7
+      "chg": 0.28,
+      "px": 151.2
      },
      {
       "t": "MAR",
       "n": "Marriott International",
       "cap": 107062599680,
-      "chg": -0.25,
-      "px": 426.58
+      "chg": -0.23,
+      "px": 426.66
      },
      {
       "t": "ABNB",
       "n": "Airbnb",
       "cap": 102729170944,
-      "chg": 0.1,
-      "px": 184.72
+      "chg": 0.17,
+      "px": 184.85
      },
      {
       "t": "RCL",
       "n": "Royal Caribbean Group",
       "cap": 84015292416,
-      "chg": -0.63,
-      "px": 329.11
+      "chg": 0.06,
+      "px": 331.39
      }
     ]
    },
@@ -1366,162 +1366,162 @@
       "t": "LLY",
       "n": "Lilly (Eli)",
       "cap": 1240112955392,
-      "chg": 3.17,
-      "px": 1420.62
+      "chg": 3.14,
+      "px": 1420.19
      },
      {
       "t": "JNJ",
       "n": "Johnson & Johnson",
       "cap": 659458621440,
-      "chg": 1.67,
-      "px": 270.25
+      "chg": 1.68,
+      "px": 270.28
      },
      {
       "t": "ABBV",
       "n": "AbbVie",
       "cap": 520527642624,
-      "chg": 1.54,
-      "px": 289.22
+      "chg": 1.51,
+      "px": 289.14
      },
      {
       "t": "MRK",
       "n": "Merck & Co.",
       "cap": 345849298944,
-      "chg": 2.95,
-      "px": 145.26
+      "chg": 3.07,
+      "px": 145.43
      },
      {
       "t": "UNH",
       "n": "UnitedHealth Group",
       "cap": 310194077696,
-      "chg": 1.11,
-      "px": 354.49
+      "chg": 1.87,
+      "px": 357.17
      },
      {
       "t": "TMO",
       "n": "Thermo Fisher Scientific",
       "cap": 253996040192,
-      "chg": 2.98,
-      "px": 697.1
+      "chg": 2.91,
+      "px": 696.66
      },
      {
       "t": "AMGN",
       "n": "Amgen",
       "cap": 253817307136,
-      "chg": 4.03,
-      "px": 485.43
+      "chg": 3.67,
+      "px": 483.76
      },
      {
       "t": "GILD",
       "n": "Gilead Sciences",
       "cap": 219217444864,
-      "chg": 0.86,
-      "px": 175.86
+      "chg": 0.58,
+      "px": 175.37
      },
      {
       "t": "ABT",
       "n": "Abbott Laboratories",
       "cap": 187049689088,
-      "chg": 1.65,
-      "px": 106.57
+      "chg": 2.29,
+      "px": 107.25
      },
      {
       "t": "PFE",
       "n": "Pfizer",
       "cap": 162217836544,
-      "chg": 2.16,
-      "px": 28.88
+      "chg": 2.03,
+      "px": 28.84
      },
      {
       "t": "DHR",
       "n": "Danaher Corporation",
       "cap": 159947735040,
-      "chg": 2.26,
-      "px": 229.87
+      "chg": 2.24,
+      "px": 229.82
      },
      {
       "t": "ISRG",
       "n": "Intuitive Surgical",
       "cap": 148079263744,
-      "chg": -0.07,
-      "px": 416.19
+      "chg": 0.39,
+      "px": 418.11
      },
      {
       "t": "VRTX",
       "n": "Vertex Pharmaceuticals",
       "cap": 143025668096,
-      "chg": 3.08,
-      "px": 535.72
+      "chg": 2.57,
+      "px": 533.07
      },
      {
       "t": "SYK",
       "n": "Stryker Corporation",
       "cap": 126732034048,
-      "chg": -0.14,
-      "px": 315.14
+      "chg": 0.6,
+      "px": 317.49
      },
      {
       "t": "BMY",
       "n": "Bristol Myers Squibb",
       "cap": 125833928704,
-      "chg": 2.35,
-      "px": 63.12
+      "chg": 2.58,
+      "px": 63.26
      },
      {
       "t": "MCK",
       "n": "McKesson",
       "cap": 124383764480,
-      "chg": 1.24,
-      "px": 1057.59
+      "chg": 1.3,
+      "px": 1058.27
      },
      {
       "t": "MDT",
       "n": "Medtronic",
       "cap": 122873987072,
-      "chg": 0.93,
-      "px": 93.97
+      "chg": 0.95,
+      "px": 93.99
      },
      {
       "t": "CVS",
       "n": "CVS Health",
       "cap": 103714177024,
-      "chg": 1.41,
-      "px": 82.14
+      "chg": 2.02,
+      "px": 82.64
      },
      {
       "t": "HCA",
       "n": "HCA Healthcare",
       "cap": 102568304640,
-      "chg": -0.62,
-      "px": 463.33
+      "chg": -0.98,
+      "px": 461.64
      },
      {
       "t": "REGN",
       "n": "Regeneron Pharmaceuticals",
       "cap": 101572345856,
-      "chg": 2.18,
-      "px": 999.14
+      "chg": 2.52,
+      "px": 1002.47
      },
      {
       "t": "WAT",
       "n": "Waters Corporation",
       "cap": 89409093632,
-      "chg": 2.75,
-      "px": 482.63
+      "chg": 2.82,
+      "px": 482.96
      },
      {
       "t": "MRNA",
       "n": "Moderna",
       "cap": 89356492800,
-      "chg": 7.67,
-      "px": 256.83
+      "chg": 7.18,
+      "px": 255.66
      },
      {
       "t": "ELV",
       "n": "Elevance Health",
       "cap": 84196982784,
-      "chg": 0.19,
-      "px": 377.36
+      "chg": 1.03,
+      "px": 380.55
      }
     ]
    },
@@ -1533,57 +1533,57 @@
       "t": "WMT",
       "n": "Walmart",
       "cap": 1046778478592,
-      "chg": 0.97,
-      "px": 128.59
+      "chg": 0.5,
+      "px": 127.99
      },
      {
       "t": "COST",
       "n": "Costco",
       "cap": 481597423616,
-      "chg": 0.9,
-      "px": 1086.72
+      "chg": 0.95,
+      "px": 1087.25
      },
      {
       "t": "KO",
       "n": "Coca-Cola Company (The)",
       "cap": 419822632960,
-      "chg": 1.52,
-      "px": 95.4
+      "chg": 1.47,
+      "px": 95.36
      },
      {
       "t": "PG",
       "n": "Procter & Gamble",
       "cap": 401509548032,
-      "chg": 0.6,
-      "px": 173.04
+      "chg": 0.78,
+      "px": 173.37
      },
      {
       "t": "PM",
       "n": "Philip Morris International",
       "cap": 287291408384,
-      "chg": 2.02,
-      "px": 183.38
+      "chg": 2.59,
+      "px": 184.4
      },
      {
       "t": "PEP",
       "n": "PepsiCo",
       "cap": 196139319296,
-      "chg": 1.13,
-      "px": 142.87
+      "chg": 1.09,
+      "px": 142.82
      },
      {
       "t": "MO",
       "n": "Altria",
       "cap": 126886969344,
-      "chg": 1.43,
-      "px": 76.72
+      "chg": 1.75,
+      "px": 76.96
      },
      {
       "t": "MDLZ",
       "n": "Mondelez International",
       "cap": 85836496896,
-      "chg": 1.29,
-      "px": 67.36
+      "chg": 0.99,
+      "px": 67.17
      }
     ]
    },
@@ -1595,141 +1595,141 @@
       "t": "GE",
       "n": "GE Aerospace",
       "cap": 327551909888,
-      "chg": 1.01,
-      "px": 340.42
+      "chg": 0.45,
+      "px": 338.54
      },
      {
       "t": "RTX",
       "n": "RTX Corporation",
       "cap": 264746729472,
-      "chg": 2.15,
-      "px": 204.51
+      "chg": 1.57,
+      "px": 203.35
      },
      {
       "t": "CAT",
       "n": "Caterpillar Inc.",
       "cap": 248789385216,
-      "chg": 0.59,
-      "px": 593.52
+      "chg": 0.38,
+      "px": 592.26
      },
      {
       "t": "GEV",
       "n": "GE Vernova",
       "cap": 189244112896,
-      "chg": 0.73,
-      "px": 808.55
+      "chg": 1.01,
+      "px": 810.85
      },
      {
       "t": "UNP",
       "n": "Union Pacific Corporation",
       "cap": 177312448512,
-      "chg": 0.29,
-      "px": 303.55
+      "chg": 0.73,
+      "px": 304.89
      },
      {
       "t": "DE",
       "n": "Deere & Company",
       "cap": 172835291136,
-      "chg": 0.07,
-      "px": 653.62
+      "chg": -0.76,
+      "px": 648.16
      },
      {
       "t": "LMT",
       "n": "Lockheed Martin",
       "cap": 138427219968,
-      "chg": 1.83,
-      "px": 610.19
+      "chg": 1.09,
+      "px": 605.78
      },
      {
       "t": "BA",
       "n": "Boeing",
       "cap": 130381783040,
-      "chg": 1.35,
-      "px": 175.92
+      "chg": 0.99,
+      "px": 175.29
      },
      {
       "t": "ETN",
       "n": "Eaton Corporation",
       "cap": 123469185024,
-      "chg": 0.47,
-      "px": 353.02
+      "chg": -0.05,
+      "px": 351.17
      },
      {
       "t": "PH",
       "n": "Parker Hannifin",
       "cap": 113222311936,
-      "chg": -0.09,
-      "px": 957.96
+      "chg": -0.24,
+      "px": 956.45
      },
      {
       "t": "WM",
       "n": "Waste Management",
       "cap": 98331131904,
-      "chg": 1.25,
-      "px": 245.18
+      "chg": 1.15,
+      "px": 244.94
      },
      {
       "t": "MMM",
       "n": "3M",
       "cap": 98090778624,
-      "chg": 0.43,
-      "px": 191.63
+      "chg": 0.44,
+      "px": 191.65
      },
      {
       "t": "GD",
       "n": "General Dynamics",
       "cap": 97353490432,
-      "chg": 1.43,
-      "px": 373.52
+      "chg": 1.14,
+      "px": 372.45
      },
      {
       "t": "UPS",
       "n": "United Parcel Service",
       "cap": 94913290240,
-      "chg": 1.52,
-      "px": 117.06
+      "chg": 1.08,
+      "px": 116.54
      },
      {
       "t": "CSX",
       "n": "CSX Corporation",
       "cap": 94308253696,
-      "chg": 1.15,
-      "px": 52.64
+      "chg": 1.63,
+      "px": 52.89
      },
      {
       "t": "CTAS",
       "n": "Cintas",
       "cap": 90394148864,
-      "chg": 1.1,
-      "px": 226.61
+      "chg": 1.08,
+      "px": 226.57
      },
      {
       "t": "TT",
       "n": "Trane Technologies",
       "cap": 88319893504,
-      "chg": 2.1,
-      "px": 425.39
+      "chg": 2.31,
+      "px": 426.26
      },
      {
       "t": "EMR",
       "n": "Emerson Electric",
       "cap": 86256377856,
-      "chg": -0.03,
-      "px": 170.15
+      "chg": -0.29,
+      "px": 169.71
      },
      {
       "t": "PWR",
       "n": "Quanta Services",
       "cap": 85203402752,
-      "chg": 4.02,
-      "px": 678.69
+      "chg": 4.25,
+      "px": 680.16
      },
      {
       "t": "HWM",
       "n": "Howmet Aerospace",
       "cap": 83934199808,
-      "chg": 2.2,
-      "px": 230.15
+      "chg": 1.72,
+      "px": 229.06
      }
     ]
    },
@@ -1741,43 +1741,43 @@
       "t": "XOM",
       "n": "ExxonMobil",
       "cap": 644843503616,
-      "chg": 1.47,
-      "px": 164.5
+      "chg": 1.41,
+      "px": 164.4
      },
      {
       "t": "CVX",
       "n": "Chevron Corporation",
       "cap": 411616935936,
-      "chg": 1.74,
-      "px": 217.34
+      "chg": 1.73,
+      "px": 217.29
      },
      {
       "t": "COP",
       "n": "ConocoPhillips",
       "cap": 159638896640,
-      "chg": 1.72,
-      "px": 142.41
+      "chg": 1.57,
+      "px": 142.2
      },
      {
       "t": "MPC",
       "n": "Marathon Petroleum",
       "cap": 94283177984,
-      "chg": 0.64,
-      "px": 382.3
+      "chg": 0.85,
+      "px": 383.09
      },
      {
       "t": "PSX",
       "n": "Phillips 66",
       "cap": 92088279040,
-      "chg": 1.12,
-      "px": 253.63
+      "chg": 1.06,
+      "px": 253.49
      },
      {
       "t": "VLO",
       "n": "Valero Energy",
       "cap": 90079666176,
-      "chg": 0.94,
-      "px": 354.73
+      "chg": 0.79,
+      "px": 354.19
      }
     ]
    },
@@ -1789,36 +1789,36 @@
       "t": "WELL",
       "n": "Welltower",
       "cap": 180600061952,
-      "chg": 1.4,
-      "px": 245.37
+      "chg": 1.01,
+      "px": 244.44
      },
      {
       "t": "PLD",
       "n": "Prologis",
       "cap": 123507580928,
-      "chg": 0.09,
-      "px": 128.21
+      "chg": -0.2,
+      "px": 127.84
      },
      {
       "t": "EQIX",
       "n": "Equinix",
       "cap": 96832348160,
-      "chg": 0.94,
-      "px": 1019.44
+      "chg": 0.83,
+      "px": 1018.3
      },
      {
       "t": "SPG",
       "n": "Simon Property Group",
       "cap": 88569421824,
-      "chg": 0.54,
-      "px": 233.71
+      "chg": 0.42,
+      "px": 233.41
      },
      {
       "t": "AMT",
       "n": "American Tower",
       "cap": 85606113280,
-      "chg": 0.63,
-      "px": 183.32
+      "chg": 0.25,
+      "px": 182.63
      }
     ]
    },
@@ -1830,29 +1830,29 @@
       "t": "LIN",
       "n": "Linde plc",
       "cap": 240839933952,
-      "chg": -0.3,
-      "px": 522.2
+      "chg": -0.53,
+      "px": 520.99
      },
      {
       "t": "NEM",
       "n": "Newmont",
       "cap": 105415761920,
-      "chg": 2.11,
-      "px": 108.31
+      "chg": 1.95,
+      "px": 108.14
      },
      {
       "t": "SHW",
       "n": "Sherwin-Williams",
       "cap": 87218118656,
-      "chg": 0.65,
-      "px": 358.14
+      "chg": 0.6,
+      "px": 357.96
      },
      {
       "t": "ECL",
       "n": "Ecolab",
       "cap": 86633693184,
-      "chg": 0.92,
-      "px": 310.55
+      "chg": 1.01,
+      "px": 310.82
      }
     ]
    },
@@ -1864,26 +1864,26 @@
       "t": "NEE",
       "n": "NextEra Energy",
       "cap": 179130925056,
-      "chg": 2.17,
-      "px": 87.59
+      "chg": 1.95,
+      "px": 87.4
      },
      {
       "t": "SO",
       "n": "Southern Company",
       "cap": 110604795904,
-      "chg": 1.63,
-      "px": 95.61
+      "chg": 1.56,
+      "px": 95.55
      },
      {
       "t": "DUK",
       "n": "Duke Energy",
       "cap": 102843514880,
-      "chg": 1.16,
-      "px": 131.95
+      "chg": 0.92,
+      "px": 131.64
      }
     ]
    }
   ]
  },
- "updated": "2026-12-03T00:21+09:00"
+ "updated": "2026-12-03T01:05+09:00"
 }
