@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:29",
+ "updated": "2026-12-02T04:31",
  "items": [
   {
    "id": "2026-11-25-KOSPI-chart-192820.KS",
@@ -26,24 +26,6 @@
    "market": "KOSPI",
    "currency": "KRW",
    "price": 462350,
-   "at": "2026-11-27"
-  },
-  {
-   "id": "2026-11-23-KOSDAQ-swing-035760.KQ",
-   "ticker": "035760.KQ",
-   "name": "CJ ENM",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 52689,
-   "at": "2026-11-25"
-  },
-  {
-   "id": "2026-11-27-KOSPI-combined-003670.KS",
-   "ticker": "003670.KS",
-   "name": "포스코퓨처엠",
-   "market": "KOSPI",
-   "currency": "KRW",
-   "price": 173047,
    "at": "2026-11-27"
   },
   {
@@ -123,6 +105,10 @@
   "2026-11-23-KOSDAQ-swing-035760.KQ": {
    "price": 52689,
    "at": "2026-11-25",
+   "sold": {
+    "price": 53406,
+    "at": "2026-12-02"
+   },
    "ticker": "035760.KQ",
    "name": "CJ ENM"
   },
@@ -149,6 +135,10 @@
   "2026-11-27-KOSPI-combined-003670.KS": {
    "price": 173047,
    "at": "2026-11-27",
+   "sold": {
+    "price": 185800,
+    "at": "2026-12-02"
+   },
    "ticker": "003670.KS",
    "name": "포스코퓨처엠"
   },
