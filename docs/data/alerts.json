@@ -13,7 +13,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 143.1,
-   "lastAt": "2026-12-01T19:01:10-05:00"
+   "lastAt": "2026-12-01T19:01:32-05:00"
   },
   {
    "id": "soxx-103",
@@ -28,7 +28,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 143.1,
-   "lastAt": "2026-12-01T19:01:10-05:00"
+   "lastAt": "2026-12-01T19:01:32-05:00"
   },
   {
    "id": "soxx-87",
@@ -43,7 +43,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 143.1,
-   "lastAt": "2026-12-01T19:01:10-05:00"
+   "lastAt": "2026-12-01T19:01:32-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 44.07,
-   "lastAt": "2026-12-01T19:01:27-05:00"
+   "last": 44.05,
+   "lastAt": "2026-12-01T19:02:02-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 457.41,
-   "lastAt": "2026-12-01T19:01:21-05:00"
+   "last": 457.17,
+   "lastAt": "2026-12-01T19:01:46-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 457.41,
-   "lastAt": "2026-12-01T19:01:21-05:00"
+   "last": 457.17,
+   "lastAt": "2026-12-01T19:01:46-05:00"
   },
   {
    "id": "hold-2026-11-27-KOSPI-combined-003670.KS-12020801",
@@ -144,7 +144,29 @@
    "hitAt": "2026-12-02T09:01+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-11-27-KOSPI-combined-003490.KS-12020902",
+   "kind": "holding",
+   "ticker": "003490.KS",
+   "name": "대한항공",
+   "msg": "대한항공 — 보유 · 손절선을 매수가로 올리기: 현재 31,300원(+4.1%) · 손절 폭만큼 수익 — 손절선을 30,075원로",
+   "active": false,
+   "hitAt": "2026-12-02T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-11-26-KOSPI-strategy-011200.KS-12020902",
+   "kind": "holding",
+   "ticker": "011200.KS",
+   "name": "HMM",
+   "msg": "HMM — 보유 · 손절선을 매수가로 올리기: 현재 23,100원(+4.4%) · 손절 폭만큼 수익 — 손절선을 22,125원로",
+   "active": false,
+   "hitAt": "2026-12-02T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-02T09:01+09:00"
+ "checkedAt": "2026-12-02T09:02+09:00"
 }
