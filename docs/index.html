@@ -889,7 +889,11 @@ function openDetail(p){
       paint(); seg.append(...segs);
       const ok=mkB("매도 기록","#2563eb",()=>{ const v=parseFloat(pi.value.replace(/,/g,"")); if(!v){ pi.focus(); return; }
         const cur={...getHold()[p.id]}; const rec={price:v, at:new Date().toISOString().slice(0,10)};
-        if(part==="전량") cur.sold=rec; else cur.sells=[...(cur.sells||[]),{...rec,part:"일부"}];
+        if(part==="전량"){ cur.sold=rec;
+          // 같은 종목을 여러 추천에서 '샀어요'로 기록했으면(중복 기록·추가 매수) 전량 매도는 모두에 적용
+          const all=getHold(); state.picks.filter(x=>x.ticker===p.ticker&&x.id!==p.id&&all[x.id]&&!all[x.id].sold)
+            .forEach(x=>setHold(x.id,{...all[x.id],sold:rec})); }
+        else cur.sells=[...(cur.sells||[]),{...rec,part:"일부"}];
         setHold(p.id,cur); if(ghToken()) syncHoldings();
         kwToast(part==="전량"?"전량 매도 기록 · 이 종목 알림은 멈춰요":"일부 매도 기록 · 남은 물량은 계속 알려드려요");
         drawAdv(); drawSum(); if(state.tab==="ALL") drawList(); });
