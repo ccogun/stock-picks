@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:56",
+ "updated": "2026-12-02T06:59",
  "items": [
   {
    "id": "2026-11-27-KOSPI-combined-003490.KS",
@@ -224,10 +224,20 @@
    "name": "KT"
   },
   "2026-11-27-KOSDAQ-theme-358570.KQ": {
-   "price": null,
+   "price": 9541,
    "at": "2026-12-02",
+   "sold": {
+    "price": 8890,
+    "at": "2026-12-02"
+   },
    "ticker": "358570.KQ",
    "name": "지아이이노베이션"
+  },
+  "2026-12-02-KOSDAQ-theme-078600.KQ": {
+   "price": null,
+   "at": "2026-12-02",
+   "ticker": "078600.KQ",
+   "name": "대주전자재료"
   }
  },
  "hidden": [
