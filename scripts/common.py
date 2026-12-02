@@ -23,6 +23,11 @@ MARKETS = {
                "min_value": 5e7},      # $50M 이상
     "NASDAQ": {"label": "나스닥", "index": "^IXIC", "region": "US", "currency": "USD",
                 "min_value": 5e7},
+    # 대표 지수·섹터 ETF(레버리지 제외). 차트·스윙 학습용 후보만 — 재무 규칙·종합 추천 없음.
+    "ETF_KR": {"label": "한국 ETF", "index": "^KS11", "region": "KR", "currency": "KRW",
+               "min_value": 2e9, "etf": True},    # 20억원 이상
+    "ETF_US": {"label": "미국 ETF", "index": "^GSPC", "region": "US", "currency": "USD",
+               "min_value": 5e7, "etf": True},
 }
 
 MAX_NEW_PER_DAY = 3          # 시장·방식별 하루 최대 신규 추천 수

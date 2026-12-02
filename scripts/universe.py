@@ -72,6 +72,26 @@ BUILDERS = {
 }
 
 
+# 대표 ETF(고정 목록, 네이버에서 코드·이름 확인함 2026-12-02). 레버리지·인버스 제외.
+ETF = {
+    "ETF_KR": [[c + ".KS", n] for c, n in [
+        ("069500", "KODEX 200"), ("229200", "KODEX 코스닥150"), ("091160", "KODEX 반도체"),
+        ("395160", "KODEX AI반도체TOP2플러스"), ("139260", "TIGER 200 IT"), ("487240", "KODEX AI전력핵심설비"),
+        ("305720", "KODEX 2차전지산업"), ("364980", "TIGER 2차전지TOP10"), ("466920", "SOL 조선TOP3플러스"),
+        ("494670", "TIGER 조선TOP10"), ("449450", "PLUS K방산"), ("102970", "KODEX 증권"),
+        ("091170", "KODEX 은행"), ("244580", "KODEX 바이오"), ("445290", "KODEX 로봇액티브"),
+        ("228790", "TIGER 화장품"), ("117700", "KODEX 건설"), ("360750", "TIGER 미국S&P500"),
+        ("133690", "TIGER 미국나스닥100")]],
+    "ETF_US": [[t, n] for t, n in [
+        ("SPY", "S&P500 ETF"), ("QQQ", "나스닥100 ETF"), ("DIA", "다우 ETF"), ("IWM", "러셀2000 ETF"),
+        ("SOXX", "반도체 ETF(SOXX)"), ("SMH", "반도체 ETF(SMH)"), ("XLK", "기술 섹터 ETF"),
+        ("XLE", "에너지 섹터 ETF"), ("XLF", "금융 섹터 ETF"), ("XLV", "헬스케어 섹터 ETF"),
+        ("XLI", "산업재 섹터 ETF"), ("XLU", "유틸리티 섹터 ETF"), ("XLY", "경기소비재 섹터 ETF"),
+        ("XLP", "필수소비재 섹터 ETF"), ("XLB", "소재 섹터 ETF"), ("XLC", "커뮤니케이션 섹터 ETF"),
+        ("ITA", "항공우주·방산 ETF"), ("IBB", "바이오 ETF"), ("GLD", "금 ETF"), ("TLT", "미국 장기국채 ETF")]],
+}
+
+
 def get_universe(force: bool = False) -> dict[str, list[list[str]]]:
     cached = load_json(UNIVERSE_FILE, {})
     fresh = False
@@ -79,7 +99,7 @@ def get_universe(force: bool = False) -> dict[str, list[list[str]]]:
         age = datetime.now(KST) - datetime.fromisoformat(cached["updated"])
         fresh = age < timedelta(days=7)
     if fresh and not force and all(len(cached["markets"].get(m, [])) >= 20 for m in BUILDERS):
-        return cached["markets"]
+        return {**cached["markets"], **ETF}
 
     markets = {}
     for m, build in BUILDERS.items():
@@ -96,7 +116,7 @@ def get_universe(force: bool = False) -> dict[str, list[list[str]]]:
             markets[m] = cached.get("markets", {}).get(m) or FALLBACK[m]
     save_json(UNIVERSE_FILE, {"updated": datetime.now(KST).isoformat(timespec="seconds"),
                               "markets": markets})
-    return markets
+    return {**markets, **ETF}
 
 
 if __name__ == "__main__":

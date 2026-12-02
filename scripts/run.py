@@ -650,11 +650,14 @@ def main() -> None:
             from fundamentals import refresh
             from strategies import screen_strategies, screen_swing, strategy_reasons, swing_reasons
             P = load_params()
-            fund = refresh([t for t, _ in uni[m]])
-            groups = [] if ext_us else [
+            is_etf = bool(cfg.get("etf"))
+            fund = {} if is_etf else refresh([t for t, _ in uni[m]])   # ETF는 재무 정보 없음
+            groups = [] if ext_us else ([
+                ("swing", screen_swing(m, uni[m], data, mkt_info[m], P, frac if open_ else 1.0)
+                 if phase == "regular" else [], swing_reasons, "단기 스윙(1~5일, 모의 검증)")] if is_etf else [
                 ("strategy", screen_strategies(m, uni[m], data, mkt_info[m], P, fund), strategy_reasons, "전통 투자 전략"),
                 ("swing", screen_swing(m, uni[m], data, mkt_info[m], P, frac if open_ else 1.0)
-                 if phase == "regular" else [], swing_reasons, "단기 스윙(1~5일, 모의 검증)")]
+                 if phase == "regular" else [], swing_reasons, "단기 스윙(1~5일, 모의 검증)")])
             if cfg["region"] == "KR":   # 전통 전략·단기 스윙도 동반 순매도 종목 제외
                 groups = [(mth, [o for o in lst if flow_tag(flows.get(o["ticker"])) != "동반 순매도"], fn, sr)
                           for mth, lst, fn, sr in groups]
@@ -686,6 +689,8 @@ def main() -> None:
                     n_today += 1
                     log["added"].append(f"{m}:{o['name']}({method})")
 
+            if is_etf:
+                continue   # ETF는 학습용 후보(차트·스윙)만. 몇 주 성적을 본 뒤 종합 추천 포함 여부 결정
             # ── 종합 추천: 투자자 근거 + 차트(기술적) 근거가 모두 있는 종목 ──
             from combined import build_candidates, auto_combined
             tech = {"chart": chart_all, "strategy": groups[0][1] if groups else [],
