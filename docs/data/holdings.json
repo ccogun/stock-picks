@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:32",
+ "updated": "2026-12-02T04:33",
  "items": [
   {
    "id": "2026-11-25-KOSPI-chart-192820.KS",
@@ -72,6 +72,33 @@
    "currency": "USD",
    "price": 471.6,
    "at": "2026-12-01"
+  },
+  {
+   "id": "2026-12-02-KOSDAQ-theme_cand-065350.KQ",
+   "ticker": "065350.KQ",
+   "name": "신성델타테크",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 32430,
+   "at": "2026-12-02"
+  },
+  {
+   "id": "2026-12-02-KOSPI-theme-103590.KS",
+   "ticker": "103590.KS",
+   "name": "일진전기",
+   "market": "KOSPI",
+   "currency": "KRW",
+   "price": 64332,
+   "at": "2026-12-02"
+  },
+  {
+   "id": "2026-12-02-KOSPI-strategy-030200.KS",
+   "ticker": "030200.KS",
+   "name": "KT",
+   "market": "KOSPI",
+   "currency": "KRW",
+   "price": 43786,
+   "at": "2026-12-02"
   }
  ],
  "history": {
@@ -194,10 +221,22 @@
    "name": "Waters Corporation"
   },
   "2026-12-02-KOSDAQ-theme_cand-065350.KQ": {
-   "price": null,
+   "price": 32430,
    "at": "2026-12-02",
    "ticker": "065350.KQ",
    "name": "신성델타테크"
+  },
+  "2026-12-02-KOSPI-theme-103590.KS": {
+   "price": 64332,
+   "at": "2026-12-02",
+   "ticker": "103590.KS",
+   "name": "일진전기"
+  },
+  "2026-12-02-KOSPI-strategy-030200.KS": {
+   "price": 43786,
+   "at": "2026-12-02",
+   "ticker": "030200.KS",
+   "name": "KT"
   }
  },
  "hidden": [
