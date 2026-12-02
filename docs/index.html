@@ -960,7 +960,7 @@ function drawHistory(box){
   const hold=getHold();
   const tg=el("label","meta"); tg.style.display="flex"; tg.style.gap="6px"; tg.style.alignItems="center"; tg.style.margin="0 0 8px";
   const c=el("input"); c.type="checkbox"; c.checked=histMine; c.addEventListener("change",()=>{histMine=c.checked; drawList();});
-  tg.append(c, document.createTextNode("내가 산 종목만 보기 ("+Object.keys(hold).filter(id=>state.picks.some(p=>p.id===id)).length+"개)"));
+  tg.append(c, document.createTextNode("내가 산 종목만 보기 ("+Object.keys(hold).filter(id=>hold[id]&&!hold[id].sold&&state.picks.some(p=>p.id===id)).length+"개 · 매도 완료 제외)"));
   box.append(tg);
   box.append(el("div","note","행을 누르면 분석창, 길게 누르면 목록에서 삭제해요."));
   const t=el("table"); const h=el("tr");
@@ -971,7 +971,7 @@ function drawHistory(box){
   const groups={};
   const hidden=getHidden();
   [...state.picks].filter(p=>!hidden.has(p.id)&&REGION[histRegion].mk.includes(p.market)&&(histMine||!histRec||review(p).ok)).sort((a,b)=>a.recAt.localeCompare(b.recAt)).forEach(p=>{ (groups[p.ticker]=groups[p.ticker]||[]).push(p); });
-  Object.values(groups).filter(g=>!histMine||g.some(x=>hold[x.id])).sort((a,b)=>b[0].recAt.localeCompare(a[0].recAt)).forEach(g=>{
+  Object.values(groups).filter(g=>!histMine||g.some(x=>hold[x.id]&&!hold[x.id].sold)).sort((a,b)=>b[0].recAt.localeCompare(a[0].recAt)).forEach(g=>{
     const p=g[0], mine=g.find(x=>hold[x.id]);
     const r=el("tr"); r.style.cursor="pointer";
     const rv=review(p);
