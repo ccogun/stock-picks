@@ -568,7 +568,7 @@ function ghToken(){ try{ return localStorage.getItem(TKEY)||""; }catch(e){ retur
 function b64(str){ return btoa(unescape(encodeURIComponent(str))); }
 async function syncHoldings(){
   const tk=ghToken(); if(!tk) return {ok:false, why:"no-token"};
-  const hold=getHold(); const items=Object.entries(hold).filter(([id,v])=>v&&v.price).map(([id,v])=>{
+  const hold=getHold(); const items=Object.entries(hold).filter(([id,v])=>v&&v.price&&!v.sold).map(([id,v])=>{
     const p=state.picks.find(x=>x.id===id)||{}; return {id, ticker:p.ticker, name:p.name, market:p.market, currency:p.currency, price:+v.price, at:v.at}; })
     .filter(x=>x.ticker);
   const body=JSON.stringify({updated:new Date().toISOString().slice(0,16), items},null,1);
@@ -853,10 +853,41 @@ function openDetail(p){
     if(r!=null){ const x=el("span",cls(r),(r>0?"+":"")+r.toFixed(1)+"%");
       Object.assign(x.style,{fontSize:"17px",fontWeight:"800",marginLeft:"4px",padding:"1px 8px",borderRadius:"6px",
         background:r>0?"rgba(239,68,68,.14)":r<0?"rgba(59,130,246,.14)":"rgba(127,127,127,.12)"}); d.append(x); }
-    d.addEventListener("click",()=>{ sum.style.display="none"; editor.style.display=""; msg.textContent=""; inp.focus(); });
-    sum.append(d); };
+    if(hd.sold){ // 전량 매도 완료: 실현 수익률로 표시
+      d.replaceChildren(); const rr=(hd.sold.price/hd.price-1)*100;
+      d.append(L("매수가"),V(price(hd.price,p.currency)),el("span",null,"→"),L("매도가"),V(price(hd.sold.price,p.currency)));
+      const x=el("span",cls(rr),(rr>0?"+":"")+rr.toFixed(1)+"%"); Object.assign(x.style,{fontSize:"17px",fontWeight:"800",marginLeft:"4px"}); d.append(x);
+      d.append(L(" · 매도 완료 "+hd.sold.at.slice(5))); }
+    else d.addEventListener("click",()=>{ sum.style.display="none"; editor.style.display=""; msg.textContent=""; inp.focus(); });
+    sum.append(d);
+    (hd.sells||[]).forEach(x=>{ const rr=(x.price/hd.price-1)*100; sum.append(el("div","meta","일부 매도 "+x.at.slice(5)+" · "+price(x.price,p.currency)+" ("+(rr>0?"+":"")+rr.toFixed(1)+"%)")); });
+    // 매도 버튼·입력
+    const bar=el("div"); Object.assign(bar.style,{display:"flex",gap:"8px",marginTop:"10px"});
+    const mkB=(t,bg,fn)=>{ const b=el("button",null,t); Object.assign(b.style,{flex:"1",padding:"9px",borderRadius:"10px",border:"1px solid "+(bg||"var(--line)"),background:bg||"transparent",color:bg?"#fff":"var(--text)",fontSize:"15px",fontWeight:"700"}); b.addEventListener("click",fn); return b; };
+    if(hd.sold){ bar.append(mkB("매도 취소",null,()=>{ if(!confirm("매도 기록을 지우고 다시 보유 중으로 돌릴까요?")) return; const v={...getHold()[p.id]}; delete v.sold; setHold(p.id,v); if(ghToken()) syncHoldings(); drawAdv(); drawSum(); if(state.tab==="ALL") drawList(); })); }
+    else { const form=el("div"); form.style.display="none"; form.style.marginTop="10px";
+      const pi=el("input"); pi.type="text"; pi.inputMode="decimal"; pi.value=cp?fmtNum(String(cp)):""; pi.placeholder="매도가";
+      Object.assign(pi.style,{width:"100%",boxSizing:"border-box",padding:"8px",borderRadius:"8px",border:"1px solid var(--line)",background:"var(--bg)",color:"var(--text)",fontSize:"16px"});
+      pi.addEventListener("input",()=>{ pi.value=fmtNum(pi.value); });
+      let part="전량"; const seg=el("div"); Object.assign(seg.style,{display:"flex",gap:"6px",margin:"8px 0"});
+      const segs=["전량","일부"].map(k=>{ const b=el("button",null,k==="전량"?"전량 매도":"일부 매도"); Object.assign(b.style,{flex:"1",padding:"7px",borderRadius:"8px",border:"1px solid var(--line)",fontSize:"14px"});
+        b.addEventListener("click",()=>{ part=k; paint(); }); return b; });
+      const paint=()=>segs.forEach((b,i)=>{ const on=(i===0)===(part==="전량"); b.style.background=on?"var(--accent)":"transparent"; b.style.color=on?"#fff":"var(--sub)"; });
+      paint(); seg.append(...segs);
+      const ok=mkB("매도 기록","#2563eb",()=>{ const v=parseFloat(pi.value.replace(/,/g,"")); if(!v){ pi.focus(); return; }
+        const cur={...getHold()[p.id]}; const rec={price:v, at:new Date().toISOString().slice(0,10)};
+        if(part==="전량") cur.sold=rec; else cur.sells=[...(cur.sells||[]),{...rec,part:"일부"}];
+        setHold(p.id,cur); if(ghToken()) syncHoldings();
+        kwToast(part==="전량"?"전량 매도 기록 · 이 종목 알림은 멈춰요":"일부 매도 기록 · 남은 물량은 계속 알려드려요");
+        drawAdv(); drawSum(); if(state.tab==="ALL") drawList(); });
+      const kw=mkB("영웅문에서 매도 주문 ↗",null,()=>openKiwoom(p));
+      form.append(pi,seg,ok); const kwRow=el("div"); kwRow.style.marginTop="8px"; kwRow.append(kw); form.append(kwRow);
+      bar.append(mkB("매도","#2563eb",()=>{ form.style.display=form.style.display==="none"?"":"none"; }));
+      sum.append(bar, form); return; }
+    sum.append(bar); };
   const adv=el("div","card"); sh.append(el("h2",null,"대응 방향")); sh.append(adv);
   const drawAdv=async()=>{ adv.replaceChildren(); const hd=getHold()[p.id]; const base=hd&&hd.price?+hd.price:null;
+    if(hd&&hd.sold){ const rr=(hd.sold.price/hd.price-1)*100; adv.append(el("div",null,"매도 완료 — 실현 수익률 "+(rr>0?"+":"")+rr.toFixed(1)+"%. 이 종목 대응 알림은 멈췄어요.")); return; }
     if(base){ const plan=await holdingPlan(p,hd);
       if(plan){ const h=el("div"); Object.assign(h.style,{fontSize:"17px",fontWeight:"800",margin:"2px 0 6px"}); h.textContent="지금: "+plan.action;
         if(plan.tone) h.className=plan.tone; adv.append(h); plan.why.forEach(t=>adv.append(el("div",null,"• "+t)));
@@ -931,7 +962,7 @@ function drawHistory(box){
     const p=g[0], mine=g.find(x=>hold[x.id]);
     const r=el("tr"); r.style.cursor="pointer";
     const rv=review(p);
-    const nm=el("td",null,(rv.badge?rv.badge+" ":"")+(mine?"✓ ":"")+p.name); if(mine) nm.style.fontWeight="700"; nm.append(mkb(p.market));
+    const nm=el("td",null,(rv.badge?rv.badge+" ":"")+(mine?(hold[mine.id].sold?"💰 ":"✓ "):"")+p.name); if(mine) nm.style.fontWeight="700"; nm.append(mkb(p.market));
     if(!rv.main && !g.some(x=>MAINM.has(x.method))) r.style.opacity=".5";
     { const pf=(state.prof||{})[p.ticker]; const sec=pf&&(p.currency==="KRW"?(pf.industry||pf.sector):(pf.sector||pf.industry));
       if(sec){ const x=el("span",null," "+String(sec).replace(/^코스닥 |^코스피 /,"")); Object.assign(x.style,{fontSize:"11px",color:"var(--sub)",fontWeight:"400"}); nm.append(x); } }
