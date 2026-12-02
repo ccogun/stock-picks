@@ -4,7 +4,7 @@
    "no": 178,
    "name": "전선",
    "totalCount": 8,
-   "changeRate": "12.56",
+   "changeRate": "13.19",
    "riseCount": 8,
    "fallCount": 0,
    "steadyCount": 0
@@ -13,10 +13,10 @@
    "no": 123,
    "name": "전력설비",
    "totalCount": 34,
-   "changeRate": "7.10",
-   "riseCount": 30,
+   "changeRate": "7.09",
+   "riseCount": 31,
    "fallCount": 3,
-   "steadyCount": 1
+   "steadyCount": 0
   }
  ],
  "detailSample": {
@@ -36,22 +36,22 @@
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "025550",
-    "reutersCode": "025550",
-    "stockName": "한국선재",
+    "itemCode": "024840",
+    "reutersCode": "024840",
+    "stockName": "KBI메탈",
     "sosok": "1",
-    "closePrice": "2,365",
-    "compareToPreviousClosePrice": "395",
+    "closePrice": "5,090",
+    "compareToPreviousClosePrice": "1,170",
     "compareToPreviousPrice": {
-     "code": "2",
-     "text": "상승",
-     "name": "RISING"
+     "code": "1",
+     "text": "상한",
+     "name": "UPPER_LIMIT"
     },
-    "fluctuationsRatio": "20.05",
-    "accumulatedTradingVolume": "1,138,045",
-    "accumulatedTradingValue": "2,547",
-    "localTradedAt": "2026-12-02T10:20:21+09:00",
-    "marketValue": "603",
+    "fluctuationsRatio": "29.85",
+    "accumulatedTradingVolume": "9,782,562",
+    "accumulatedTradingValue": "45,996",
+    "localTradedAt": "2026-12-02T10:37:16+09:00",
+    "marketValue": "2,223",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -62,7 +62,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-02T08:02:09.032+09:00",
+    "tradableStatusUpdatedAt": "2026-12-02T08:02:08.551+09:00",
     "stockExchangeType": {
      "code": "KQ",
      "zoneId": "Asia/Seoul",
@@ -78,34 +78,34 @@
      "nationName": "대한민국",
      "name": "KOSDAQ"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/025550",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/025550",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/025550_interest.png",
-    "compareToPreviousClosePriceRaw": "395",
-    "closePriceRaw": "2365",
-    "accumulatedTradingValueRaw": "2547000000",
-    "marketValueRaw": "60340619460",
-    "accumulatedTradingVolumeRaw": "1138045"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/024840",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/024840",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/024840_interest.png",
+    "accumulatedTradingVolumeRaw": "9782562",
+    "accumulatedTradingValueRaw": "45996000000",
+    "marketValueRaw": "222258677680",
+    "compareToPreviousClosePriceRaw": "1170",
+    "closePriceRaw": "5090"
    },
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "006260",
-    "reutersCode": "006260",
-    "stockName": "LS",
+    "itemCode": "006340",
+    "reutersCode": "006340",
+    "stockName": "대원전선",
     "sosok": "0",
-    "closePrice": "214,500",
-    "compareToPreviousClosePrice": "25,400",
+    "closePrice": "10,940",
+    "compareToPreviousClosePrice": "2,460",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "13.43",
-    "accumulatedTradingVolume": "114,348",
-    "accumulatedTradingValue": "24,099",
-    "localTradedAt": "2026-12-02T10:20:22+09:00",
-    "marketValue": "66,924",
+    "fluctuationsRatio": "29.01",
+    "accumulatedTradingVolume": "15,736,567",
+    "accumulatedTradingValue": "161,127",
+    "localTradedAt": "2026-12-02T10:37:14+09:00",
+    "marketValue": "8,579",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -116,7 +116,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-02T08:01:51.636+09:00",
+    "tradableStatusUpdatedAt": "2026-12-02T08:01:51.692+09:00",
     "stockExchangeType": {
      "code": "KS",
      "zoneId": "Asia/Seoul",
@@ -132,14 +132,14 @@
      "nationName": "대한민국",
      "name": "KOSPI"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/006260",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/006260",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/006260_interest.png",
-    "compareToPreviousClosePriceRaw": "25400",
-    "closePriceRaw": "214500",
-    "accumulatedTradingValueRaw": "24099000000",
-    "marketValueRaw": "6692400000000",
-    "accumulatedTradingVolumeRaw": "114348"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/006340",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/006340",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/006340_interest.png",
+    "accumulatedTradingVolumeRaw": "15736567",
+    "accumulatedTradingValueRaw": "161127000000",
+    "marketValueRaw": "857853711040",
+    "compareToPreviousClosePriceRaw": "2460",
+    "closePriceRaw": "10940"
    }
   ]
  }
