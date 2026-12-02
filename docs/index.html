@@ -961,7 +961,11 @@ function drawHistory(box){
   const tg=el("label","meta"); tg.style.display="flex"; tg.style.gap="6px"; tg.style.alignItems="center"; tg.style.margin="0 0 8px";
   const c=el("input"); c.type="checkbox"; c.checked=histMine; c.addEventListener("change",()=>{histMine=c.checked; drawList();});
   tg.append(c, document.createTextNode("내가 산 종목만 보기 ("+Object.keys(hold).filter(id=>hold[id]&&!hold[id].sold&&state.picks.some(p=>p.id===id)).length+"개 · 매도 완료 제외)"));
-  box.append(tg);
+  { const soldN=Object.values(hold).filter(v=>v&&v.sold).length;
+    const sb=el("label","meta"); Object.assign(sb.style,{display:"flex",gap:"6px",alignItems:"center",margin:"0 0 8px"});
+    const c2=el("input"); c2.type="checkbox"; c2.checked=!!window._histSold; c2.addEventListener("change",()=>{ window._histSold=c2.checked; drawList(); });
+    sb.append(c2, document.createTextNode("💰 매도 완료만 보기 ("+soldN+"개)")); box.append(tg, sb); }
+  if(window._histSold){ drawSold(box, hold); return; }
   box.append(el("div","note","행을 누르면 분석창, 길게 누르면 목록에서 삭제해요."));
   const t=el("table"); const h=el("tr");
   ["종목","방식","추천일","수익률","지수 대비","평가"].forEach((x,i)=>h.append(el("th",i>=3&&i<=4?"r":"",x)));
@@ -997,6 +1001,26 @@ function drawHistory(box){
       b.addEventListener("click",()=>{ if(!confirm("다시 보이게 할까요?\n"+names.join(", "))) return;
         const h=getHidden(); hp.forEach(p=>h.delete(p.id)); setHidden(h); if(ghToken()) syncHoldings(); drawList(); });
       box.append(b); } }
+}
+// 매도 완료 종목 모아보기(한국·미국 모두): 실현 수익률·보유 기간, 위에 합계
+function drawSold(box, hold){
+  const rows=Object.entries(hold).filter(([id,v])=>v&&v.sold).map(([id,v])=>{ const p=state.picks.find(x=>x.id===id); return p?{p,v,r:(v.sold.price/v.price-1)*100}:null; })
+    .filter(Boolean).sort((a,b)=>b.v.sold.at.localeCompare(a.v.sold.at));
+  if(!rows.length){ box.append(el("div","empty","아직 매도 완료로 기록한 종목이 없어요. 종목 분석창의 '내 매수 → 매도'로 기록하세요.")); return; }
+  const win=rows.filter(x=>x.r>0).length, avg=rows.reduce((a,x)=>a+x.r,0)/rows.length;
+  const c=el("div","card"); c.append(el("b",null,"💰 매도 완료 "+rows.length+"건"));
+  c.append(el("div",null,"수익 "+win+"건 · 손실 "+(rows.length-win)+"건 · 평균 실현 수익률 "));
+  c.lastChild.append(el("b",cls(avg),pct(avg)));
+  c.append(el("div","note","종목별 투자 금액을 저장하지 않아서, 평균은 종목마다 같은 금액을 샀다고 가정한 값이에요. 한국·미국 모두 표시해요."));
+  box.append(c);
+  const t=el("table"); const h=el("tr"); ["종목","매수가","매도가","실현","매도일"].forEach((x,i)=>h.append(el("th",i>=1&&i<=3?"r":"",x))); t.append(h);
+  rows.forEach(({p,v,r})=>{ const tr=el("tr"); tr.style.cursor="pointer";
+    const days=Math.round((new Date(v.sold.at)-new Date(v.at||p.recDate))/86400000);
+    const nm=el("td",null,p.name); nm.append(mkb(p.market));
+    tr.append(nm, el("td","r",price(v.price,p.currency)), el("td","r",price(v.sold.price,p.currency)), el("td","r "+cls(r),pct(r)),
+      el("td",null,v.sold.at.slice(5)+(days>=0?" ("+days+"일)":"")));
+    tr.addEventListener("click",()=>openDetail(p)); t.append(tr); });
+  box.append(t);
 }
 // 알림의 "분석" 버튼: 주소 ?s=종목코드(또는 #s=) → 그 종목 분석창을 바로 연다(산 종목 > 최근 추천 순)
 function openFromHash(){ const q=new URLSearchParams(location.search).get("s"); const m=location.hash.match(/^#s=([^&]+)/);
