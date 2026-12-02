@@ -188,7 +188,29 @@
    "hitAt": "2026-12-02T10:12+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-11-25-KOSDAQ-swing-035760.KQ-12021014",
+   "kind": "holding",
+   "ticker": "035760.KQ",
+   "name": "CJ ENM",
+   "msg": "CJ ENM — 보유 · 보유 기한(5거래일) 지남: 현재 53,100원(+0.7%) · 1차 익절 59,067원, 손절 49,574원",
+   "active": false,
+   "hitAt": "2026-12-02T10:14+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-11-23-KOSDAQ-swing-035760.KQ-12021014",
+   "kind": "holding",
+   "ticker": "035760.KQ",
+   "name": "CJ ENM",
+   "msg": "CJ ENM — 보유 · 보유 기한(5거래일) 지남: 현재 53,100원(+0.8%) · 1차 익절 59,012원, 손절 49,528원",
+   "active": false,
+   "hitAt": "2026-12-02T10:14+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-02T10:12+09:00"
+ "checkedAt": "2026-12-02T10:14+09:00"
 }
