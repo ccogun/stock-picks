@@ -33,7 +33,6 @@ jobs:
           MK="${{ github.event.inputs.markets }}"
           python scripts/run.py --markets "${MK:-auto}"
           python scripts/gate.py || echo "추천 점검 실패"
-          python scripts/recnotify.py || echo "새 추천 알림 실패"
           python scripts/review.py
           python scripts/heatmap.py || echo "heatmap 실패(다음 실행에 재시도)"
           python scripts/profiles.py || echo "종목 소개 갱신 실패(다음 실행에 재시도)"
@@ -44,4 +43,11 @@ jobs:
           git add docs/data
           git diff --cached --quiet && exit 0
           git commit -m "data: $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') 갱신"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
+      - name: New pick alerts (자료를 올린 뒤에 보냄)
+        run: |
+          python scripts/recnotify.py || echo "새 추천 알림 실패"
+          git add docs/data/rec_notified.json
+          git diff --cached --quiet && exit 0
+          git commit -m "data: 새 추천 알림 기록"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done

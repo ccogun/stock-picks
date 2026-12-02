@@ -990,7 +990,14 @@ function openFromHash(){ const q=new URLSearchParams(location.search).get("s"); 
   if(!(q||m)||!state.picks||!state.picks.length) return false;
   const t=q||decodeURIComponent(m[1]); const hold=getHold();
   const ps=state.picks.filter(p=>p.ticker===t).sort((a,b)=>b.recAt.localeCompare(a.recAt));
-  if(!ps.length) return false; openDetail(ps.find(p=>hold[p.id])||ps[0]);
+  if(!ps.length){
+    // 방금 나온 추천은 알림이 먼저 오고 화면 자료는 1~3분 뒤에 올라온다 → 기다렸다가 자동으로 연다
+    window._dlTry=(window._dlTry||0)+1;
+    if(window._dlTry===1) kwToast("방금 나온 추천이라 자료를 불러오는 중이에요… (최대 3분)");
+    if(window._dlTry<=12) setTimeout(()=>load().then(()=>openFromHash()),15000);
+    else { kwToast("자료를 찾지 못했어요. 잠시 뒤 ⟳를 눌러주세요."); history.replaceState(null,"",location.pathname); }
+    return false; }
+  window._dlTry=0; openDetail(ps.find(p=>hold[p.id])||ps[0]);
   history.replaceState(null,"",location.pathname); return true; }
 load().then(()=>openFromHash());
 // 앱 안 업데이트: 새 버전이 올라오면 배너로 알리고, 누르면 바로 적용. ⟳ 버튼은 언제든 최신으로 다시 불러오기.

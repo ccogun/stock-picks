@@ -80,11 +80,13 @@ def scan():
     sync()
     sh("python scripts/run.py --markets auto || echo 'scan 실패'")
     sh("python scripts/gate.py || echo 'gate 실패'")
-    sh("python scripts/recnotify.py || echo 'recnotify 실패'")
     sh("python scripts/review.py || echo 'review 실패'")
     sh("python scripts/heatmap.py || echo 'heatmap 실패'")
     sh("python scripts/profiles.py || echo 'profiles 실패'")
     commit("docs/data", f"data: {stamp('%Y-%m-%d %H:%M')} 갱신")
+    # 새 추천 알림은 자료를 올린 뒤에 보낸다(알림을 눌렀을 때 화면에 자료가 있도록)
+    sh("python scripts/recnotify.py || echo 'recnotify 실패'")
+    commit("docs/data/rec_notified.json", "data: 새 추천 알림 기록")
 
 
 def main():
