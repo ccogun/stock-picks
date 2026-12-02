@@ -68,6 +68,8 @@ def quick(full):
         sync()
         sh("python scripts/quotes.py || echo 'quotes 실패'")
         sh("python scripts/recnotify.py || echo 'recnotify 실패'")   # Claude 승인/보류 알림
+    if not full:   # 매 확인마다 앱에서 바꾼 내 매수 목록(매도·삭제 포함)을 최신으로
+        sh("git fetch -q origin main && git checkout origin/main -- docs/data/holdings.json || true")
     before = alert_keys()
     for s in ("alerts", "holdings", "notify"):
         sh(f"python scripts/{s}.py || echo '{s} 실패'")

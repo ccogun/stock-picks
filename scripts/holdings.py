@@ -109,7 +109,9 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None) -> tuple[str,
 
 
 def main() -> None:
-    items = load_json(HOLD, {}).get("items", [])
+    hj = load_json(HOLD, {})
+    sold = {k for k, v in (hj.get("history") or {}).items() if v and v.get("sold")}
+    items = [h for h in hj.get("items", []) if h.get("id") not in sold]   # 전량 매도한 종목은 확인·알림 안 함
     if not items:
         return
     from run import download
