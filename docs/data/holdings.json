@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:59",
+ "updated": "2026-12-02T07:15",
  "items": [
   {
    "id": "2026-11-27-KOSPI-combined-003490.KS",
@@ -52,7 +52,7 @@
    "name": "신성델타테크",
    "market": "KOSDAQ",
    "currency": "KRW",
-   "price": 32430,
+   "price": 32099,
    "at": "2026-12-02"
   },
   {
@@ -71,6 +71,15 @@
    "market": "KOSPI",
    "currency": "KRW",
    "price": 43786,
+   "at": "2026-12-02"
+  },
+  {
+   "id": "2026-12-02-KOSDAQ-theme-078600.KQ",
+   "ticker": "078600.KQ",
+   "name": "대주전자재료",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 105553,
    "at": "2026-12-02"
   }
  ],
@@ -206,7 +215,7 @@
    "name": "Waters Corporation"
   },
   "2026-12-02-KOSDAQ-theme_cand-065350.KQ": {
-   "price": 32430,
+   "price": 32099,
    "at": "2026-12-02",
    "ticker": "065350.KQ",
    "name": "신성델타테크"
@@ -234,7 +243,7 @@
    "name": "지아이이노베이션"
   },
   "2026-12-02-KOSDAQ-theme-078600.KQ": {
-   "price": null,
+   "price": 105553,
    "at": "2026-12-02",
    "ticker": "078600.KQ",
    "name": "대주전자재료"
