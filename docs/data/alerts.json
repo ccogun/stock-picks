@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.01,
-   "lastAt": "2026-12-02T05:05:00-05:00"
+   "last": 139.65,
+   "lastAt": "2026-12-02T05:16:53-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.01,
-   "lastAt": "2026-12-02T05:05:00-05:00"
+   "last": 139.65,
+   "lastAt": "2026-12-02T05:16:53-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.01,
-   "lastAt": "2026-12-02T05:05:00-05:00"
+   "last": 139.65,
+   "lastAt": "2026-12-02T05:16:53-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 41.11,
-   "lastAt": "2026-12-02T05:05:12-05:00"
+   "last": 40.71,
+   "lastAt": "2026-12-02T05:17:11-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 445.81,
-   "lastAt": "2026-12-02T05:04:42-05:00"
+   "last": 444.6,
+   "lastAt": "2026-12-02T05:16:58-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 445.81,
-   "lastAt": "2026-12-02T05:04:42-05:00"
+   "last": 444.6,
+   "lastAt": "2026-12-02T05:16:58-05:00"
   },
   {
    "id": "hold-2026-12-02-KOSDAQ-theme-078600.KQ-12021810",
@@ -100,7 +100,29 @@
    "hitAt": "2026-12-02T18:10+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-11-30-KOSDAQ-theme-050890.KQ-12021917",
+   "kind": "holding",
+   "ticker": "050890.KQ",
+   "name": "쏠리드",
+   "msg": "쏠리드 — 경계 · 추가 매수 금지: 현재 9,510원(-3.6%) · 손절선 9,174원까지 3.7% 남음",
+   "active": false,
+   "hitAt": "2026-12-02T19:17+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-02-KOSPI-theme-103590.KS-12021917",
+   "kind": "holding",
+   "ticker": "103590.KS",
+   "name": "일진전기",
+   "msg": "일진전기 — 경계 · 추가 매수 금지: 현재 62,000원(-3.6%) · 손절선 59,829원까지 3.6% 남음",
+   "active": false,
+   "hitAt": "2026-12-02T19:17+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-02T19:05+09:00"
+ "checkedAt": "2026-12-02T19:17+09:00"
 }
