@@ -63,10 +63,42 @@ def alert_keys():
     return {(x.get("id"), bool(x.get("active")), x.get("hitAt")) for x in a}
 
 
+def publish_live():
+    """시세를 'live' 브랜치에 바로 올린다(화면 배포를 거치지 않아 1~2분 안에 앱에 보임).
+    매번 부모 없는 커밋 1개로 브랜치를 덮어써서 기록이 쌓이지 않게 한다."""
+    import base64
+    import json
+    try:
+        content = open("docs/data/quotes.json", encoding="utf-8").read()
+    except Exception:  # noqa: BLE001
+        return
+
+    def api(args, data=None):
+        r = subprocess.run(["gh", "api", *args, "--input", "-"], input=json.dumps(data or {}),
+                           capture_output=True, text=True)
+        return json.loads(r.stdout) if r.returncode == 0 and r.stdout.strip() else None
+
+    repo = os.environ.get("GITHUB_REPOSITORY", "ccogun/stock-picks")
+    blob = api(["-X", "POST", f"repos/{repo}/git/blobs"],
+               {"content": base64.b64encode(content.encode()).decode(), "encoding": "base64"})
+    if not blob:
+        return
+    tree = api(["-X", "POST", f"repos/{repo}/git/trees"],
+               {"tree": [{"path": "quotes.json", "mode": "100644", "type": "blob", "sha": blob["sha"]}]})
+    commit = tree and api(["-X", "POST", f"repos/{repo}/git/commits"],
+                          {"message": "live quotes", "tree": tree["sha"], "parents": []})
+    if not commit:
+        return
+    if not api(["-X", "PATCH", f"repos/{repo}/git/refs/heads/live"], {"sha": commit["sha"], "force": True}):
+        api(["-X", "POST", f"repos/{repo}/git/refs"], {"ref": "refs/heads/live", "sha": commit["sha"]})
+
+
 def quick(full):
+    # 시세는 매 확인(2분)마다 받아 live 브랜치로 바로 올림 → 앱이 1분마다 읽어 감
+    sh("python scripts/quotes.py || echo 'quotes 실패'")
+    publish_live()
     if full:
         sync()
-        sh("python scripts/quotes.py || echo 'quotes 실패'")
         sh("python scripts/recnotify.py || echo 'recnotify 실패'")   # Claude 승인/보류 알림
     if not full:   # 매 확인마다 앱에서 바꾼 내 매수 목록(매도·삭제 포함)을 최신으로
         sh("git fetch -q origin main && git checkout origin/main -- docs/data/holdings.json || true")

@@ -117,9 +117,26 @@ async function load(){
   // 10분 시세 덮어쓰기(분석 갱신보다 새 시세면 현재가·수익률·지수 대비를 다시 계산)
   let qt=""; try{ const qj=await fetch("data/quotes.json"+bust).then(r=>r.ok?r.json():null);
     if(qj&&qj.q&&(qj.updated||"").slice(0,16)>(p.updated||"").slice(0,16)){ qt=qj.updated; applyQuotes(qj.q); } }catch(e){}
-  $("#updated").textContent = "분석 " + (p.updated||"–").replace("T"," ").slice(5,16) + (qt?" · 시세 "+qt.slice(11,16):"") + " (한국시간)";
+  state.anaAt=p.updated||""; state.qAt=qt||state.qAt||"";
+  $("#updated").textContent = "분석 " + (p.updated||"–").replace("T"," ").slice(5,16) + (state.qAt?" · 시세 "+state.qAt.slice(11,16):"") + " (한국시간)";
   drawMarkets(); drawScore(); drawTabs(); drawList();
 }
+// 실시간에 가까운 시세: 실행기가 2분마다 'live' 브랜치에 올리는 시세를 1분마다 읽는다(화면 배포를 기다리지 않음)
+async function liveQuotes(){
+  if(document.hidden||!state.picks||!state.picks.length) return;
+  let qj=null; const tk=ghToken();
+  try{
+    if(tk) qj=await fetch("https://api.github.com/repos/"+REPO+"/contents/quotes.json?ref=live&t="+Date.now(),
+      {headers:{Authorization:"Bearer "+tk, Accept:"application/vnd.github.raw+json"}, cache:"no-store"}).then(r=>r.ok?r.json():null);
+    if(!qj) qj=await fetch("https://raw.githubusercontent.com/"+REPO+"/live/quotes.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null);
+  }catch(e){ return; }
+  if(!qj||!qj.q||(qj.updated||"")<=(state.qAt||"")) return;
+  state.qAt=qj.updated; applyQuotes(qj.q);
+  $("#updated").textContent = "분석 " + (state.anaAt||"–").replace("T"," ").slice(5,16) + " · 시세 "+state.qAt.slice(11,16)+" (한국시간)";
+  if(state.tab==="ALL"){ const y=window.scrollY; drawList(); window.scrollTo(0,y); }
+}
+setInterval(liveQuotes, 60*1000);
+document.addEventListener("visibilitychange",()=>{ if(!document.hidden) liveQuotes(); });
 const IDX={KOSPI:"^KS11",KOSDAQ:"^KQ11",SP500:"^GSPC",NASDAQ:"^IXIC",ETF_KR:"^KS11",ETF_US:"^GSPC"};
 function applyQuotes(q){
   for(const p of state.picks){ const x=q[p.ticker]; if(!x) continue;
@@ -1040,7 +1057,7 @@ function openFromHash(){ const q=new URLSearchParams(location.search).get("s"); 
     return false; }
   window._dlTry=0; openDetail(ps.find(p=>hold[p.id])||ps[0]);
   history.replaceState(null,"",location.pathname); return true; }
-load().then(()=>openFromHash());
+load().then(()=>{ openFromHash(); liveQuotes(); });
 // 앱 안 업데이트: 새 버전이 올라오면 배너로 알리고, 누르면 바로 적용. ⟳ 버튼은 언제든 최신으로 다시 불러오기.
 (function(){ let base=null;
   const h=(t)=>{ let x=0; for(let i=0;i<t.length;i++){ x=(x*31+t.charCodeAt(i))|0; } return x; };
