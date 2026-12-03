@@ -8697,7 +8697,7 @@
   "payout": null,
   "om": null,
   "sector": null,
-  "at": "2026-11-23T10:45+09:00"
+  "at": "2026-12-03T14:21+09:00"
  },
  "253590.KQ": {
   "per": null,
@@ -18262,5 +18262,53 @@
   "om": -0.056599997,
   "sector": "Technology",
   "at": "2026-12-03T12:21+09:00"
+ },
+ "462860.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0169,
+  "roe": 0.15361,
+  "de": 0.09941000000000001,
+  "payout": 0.2059,
+  "om": 0.2326,
+  "sector": "Technology",
+  "at": "2026-12-03T14:21+09:00"
+ },
+ "201490.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": 0.02691,
+  "de": 0.02257,
+  "payout": 0.0,
+  "om": 0.10529,
+  "sector": "Communication Services",
+  "at": "2026-12-03T14:21+09:00"
+ },
+ "214180.KQ": {
+  "per": null,
+  "fper": 5.1680107,
+  "pbr": null,
+  "dy": 0.0331,
+  "roe": 0.09759,
+  "de": 0.05152,
+  "payout": 0.22620001,
+  "om": 0.12470999,
+  "sector": "Technology",
+  "at": "2026-12-03T14:21+09:00"
+ },
+ "205500.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": -0.14712,
+  "de": 0.8637900000000001,
+  "payout": 0.0,
+  "om": -0.14916,
+  "sector": "Technology",
+  "at": "2026-12-03T14:21+09:00"
  }
 }

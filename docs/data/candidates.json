@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:20+09:00",
+ "updated": "2026-12-03T14:20+09:00",
  "markets": {
   "KOSPI": {
    "phase": "regular",
@@ -7,19 +7,19 @@
     {
      "ticker": "181710.KS",
      "name": "NHN",
-     "price": 66800.0,
+     "price": 66600.0,
      "signals": [
       "macd"
      ],
      "why": [
       "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
      ],
-     "rs_pct": 69.5,
+     "rs_pct": 69.0,
      "flow": "한쪽 순매수",
      "f5": -185279.0,
      "i5": 428202.0,
-     "stop": 53829.71,
-     "target": 92740.57,
+     "stop": 53429.71,
+     "target": 92940.57,
      "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
@@ -28,7 +28,7 @@
     {
      "ticker": "175330.KS",
      "name": "JB금융지주",
-     "price": 24350.0,
+     "price": 24450.0,
      "signals": [
       "trendline"
      ],
