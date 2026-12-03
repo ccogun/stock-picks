@@ -49,8 +49,11 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None) -> tuple[str,
     since = h.get("at") or (pick or {}).get("recDate") or str(df.index[-1].date())
     after = df[df.index >= pd.Timestamp(since)]
     hi_c = max([b, cur, *after["Close"].tolist()])
-    stop = max(float(pick["stop"]) * k if pick and pick.get("stop") else b - 2 * atr, b * 0.92)
-    t1 = max(float(pick["target"]) * k if pick and pick.get("target") else 0, b + 2 * (b - stop))
+    # 손절·목표는 차트에 그린 추천 가격 그대로(지지·저항 가격 자리). 매수가가 손절가 아래/목표가 위일 때만 비율 환산. 손절 최대 -8%
+    ps = float(pick["stop"]) if pick and pick.get("stop") else None
+    pt = float(pick["target"]) if pick and pick.get("target") else None
+    stop = max((ps if ps < b else ps * k) if ps else b - 2 * atr, b * 0.92)
+    t1 = max((pt if pt > b else pt * k) if pt else 0, b + 2 * (b - stop))
     t2 = b + (t1 - b) * 1.8
     R = max(b - stop, 1e-9)
     cu = h.get("currency", "KRW")
