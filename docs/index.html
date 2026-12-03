@@ -275,10 +275,12 @@ async function drawChart(host,p){
 function openChartZoom(p,j){
   const {sh}=makeSheet(p.name+" 차트");
   const leg=el("div","meta"); leg.style.minHeight="20px"; sh.append(leg);
-  const box=el("div","chart"); box.style.height="auto"; sh.append(box);
+  const box=el("div","chart"); box.style.height="auto"; box.style.touchAction="none"; sh.append(box);   // 브라우저 화면 확대·스크롤이 차트 확대를 가로채지 않게
   const h=Math.max(320,Math.min(innerHeight*0.62,620));
-  requestAnimationFrame(()=>buildChart(box,p,j,h,true,leg));
-  sh.append(el("div","note","두 손가락으로 확대·축소, 끌어서 이동, 누르고 있으면 그날 가격이 위에 나옵니다. 보라색 점선이 추천 가격·추천 시점이고, 두 선이 만나는 점이 추천한 자리입니다."));
+  const fit=el("button",null,"전체 보기"); Object.assign(fit.style,{margin:"0 0 6px",padding:"5px 12px",borderRadius:"99px",border:"1px solid var(--line)",background:"transparent",color:"var(--sub)",fontSize:"13px"});
+  box.before(fit);
+  requestAnimationFrame(()=>{ const ch=buildChart(box,p,j,h,true,leg); fit.addEventListener("click",()=>ch.timeScale().fitContent()); });
+  sh.append(el("div","note","두 손가락으로 확대·축소, 좌우로 끌어서 이동, '전체 보기'를 누르면 처음 화면으로, 누르고 있으면 그날 가격이 위에 나옵니다. 보라색 점선이 추천 가격·추천 시점이고, 두 선이 만나는 점이 추천한 자리입니다."));
   if(p.chartNote) sh.append(el("div","note",p.chartNote.replace("▲가 추천 시점입니다","보라색 점이 추천 시점·가격입니다")));
 }
 function buildChart(box,p,j,height,big,leg){
@@ -287,8 +289,11 @@ function buildChart(box,p,j,height,big,leg){
   const ch = LightweightCharts.createChart(box,{width:box.clientWidth,height:height,
     layout:{background:{color:"transparent"},textColor:dark?"#9aa1ad":"#6b7280"},
     grid:{vertLines:{visible:false},horzLines:{color:dark?"#262a33":"#eef0f3"}},
-    rightPriceScale:{borderVisible:false},timeScale:{borderVisible:false,rightOffset:big?4:7},
-    handleScroll:big,handleScale:big,
+    rightPriceScale:{borderVisible:false,autoScale:true},timeScale:{borderVisible:false,rightOffset:big?4:7,fixLeftEdge:big,lockVisibleTimeRangeOnResize:true,minBarSpacing:0.5},
+    // 큰 차트: 가로 끌기·두 손가락 확대만 허용(세로 끌기·가격축 끌기는 끔 — 화면 스크롤과 엉키지 않게)
+    handleScroll:big?{mouseWheel:true,pressedMouseMove:true,horzTouchDrag:true,vertTouchDrag:false}:false,
+    handleScale:big?{mouseWheel:true,pinch:true,axisPressedMouseMove:{time:true,price:false},axisDoubleClickReset:true}:false,
+    kineticScroll:{touch:false,mouse:false},
     crosshair:{mode:big?0:1},
     // 가격축·손절/목표 라벨에 천 단위 쉼표
     localization:{priceFormatter:fmtP}});
@@ -328,7 +333,8 @@ function buildChart(box,p,j,height,big,leg){
   const n=d.length;
   // 작은 차트도 큰 차트처럼 최근 구간(약 3개월)을 크게 보여주고, 오른쪽 여백을 둬 ▲가 가리지 않게 한다
   const ri=rec?d.indexOf(rec):n-1;   // 오래된 추천이면 추천 시점이 보이도록 더 앞에서 시작
-  ch.timeScale().setVisibleLogicalRange({from:Math.max(0,Math.min(n-(big?120:65),ri-15)),to:n+4});
+  if(big) ch.timeScale().fitContent();   // 큰 차트는 전체 기간
+  else ch.timeScale().setVisibleLogicalRange({from:Math.max(0,Math.min(n-65,ri-15)),to:n+4});
   if(leg){
     const show=x=>{ if(!x){ leg.textContent=""; return; }
       const i=d.findIndex(y=>y.time===x.time), pv=i>0?d[i-1].close:x.open, c=(x.close/pv-1)*100;
