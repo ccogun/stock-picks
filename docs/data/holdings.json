@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:28",
+ "updated": "2026-12-03T06:42",
  "items": [
   {
    "id": "2026-11-27-KOSPI-combined-003490.KS",
@@ -72,6 +72,15 @@
    "currency": "KRW",
    "price": 105553,
    "at": "2026-12-02"
+  },
+  {
+   "id": "2026-12-03-KOSDAQ-theme_cand-042510.KQ",
+   "ticker": "042510.KQ",
+   "name": "라온시큐어",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 21500,
+   "at": "2026-12-03"
   }
  ],
  "history": {
@@ -244,9 +253,9 @@
    "name": "대주전자재료"
   },
   "2026-12-03-KOSDAQ-theme_cand-042510.KQ": {
-   "price": null,
+   "price": 21500,
    "at": "2026-12-03",
-   "u": 1796275700487,
+   "u": 1796275702864,
    "ticker": "042510.KQ",
    "name": "라온시큐어"
   }
