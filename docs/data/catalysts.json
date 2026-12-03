@@ -3,6 +3,26 @@
   {
    "ticker": "PANW",
    "name": "Palo Alto Networks",
+   "date": "2026-12-02",
+   "type": "내부자",
+   "summary": "이사 James Goetz 약 3,823만$ 매도 Form 4(12/2 제출) — 매수 아님, 업종 강세 속 차익 실현 주의",
+   "strength": "약",
+   "upcoming": false,
+   "source": "Form 4/Callisto"
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "date": "2026-12-03",
+   "type": "내부자",
+   "summary": "CEO George Kurtz 약 460만$·이사 Sameer Gandhi 약 330만$ 매도 Form 4(12/3 공개) — 매수 아님",
+   "strength": "약",
+   "upcoming": false,
+   "source": "Form 4/AlphaYou"
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
    "date": "2026-12-03",
    "type": "기타",
    "summary": "NSA 암호화 보안 경고·빅테크 암호화 업그레이드 지원 소식에 사이버보안주 동반 강세, 프리마켓 약 +9%(12/3) — 업종 뉴스, 숫자 재료 아님",
@@ -101,5 +121,5 @@
    "source": "메디파나 11/29"
   }
  ],
- "updated": "2026-12-03T09:55+09:00"
+ "updated": "2026-12-04T01:43"
 }
