@@ -1,21 +1,21 @@
 {
  "listSample": [
   {
-   "no": 8,
-   "name": "화폐/금융자동화기기(디지털화폐 등)",
-   "totalCount": 0,
-   "changeRate": "0.00",
-   "riseCount": 0,
+   "no": 575,
+   "name": "지역화폐",
+   "totalCount": 5,
+   "changeRate": "22.30",
+   "riseCount": 5,
    "fallCount": 0,
    "steadyCount": 0
   },
   {
-   "no": 9,
-   "name": "OLED(유기 발광 다이오드)",
-   "totalCount": 0,
-   "changeRate": "0.00",
-   "riseCount": 0,
-   "fallCount": 0,
+   "no": 580,
+   "name": "유심(USIM)",
+   "totalCount": 5,
+   "changeRate": "5.35",
+   "riseCount": 3,
+   "fallCount": 2,
    "steadyCount": 0
   }
  ],
@@ -36,25 +36,25 @@
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "206640",
-    "reutersCode": "206640",
-    "stockName": "바디텍메드",
+    "itemCode": "052400",
+    "reutersCode": "052400",
+    "stockName": "코나아이",
     "sosok": "1",
-    "closePrice": "9,990",
-    "compareToPreviousClosePrice": "0",
+    "closePrice": "25,150",
+    "compareToPreviousClosePrice": "5,790",
     "compareToPreviousPrice": {
-     "code": "3",
-     "text": "보합",
-     "name": "UNCHANGED"
+     "code": "1",
+     "text": "상한",
+     "name": "UPPER_LIMIT"
     },
-    "fluctuationsRatio": "0.00",
-    "accumulatedTradingVolume": "-",
-    "accumulatedTradingValue": "-",
-    "localTradedAt": "2026-12-03T00:00:00+09:00",
-    "marketValue": "2,149",
+    "fluctuationsRatio": "29.91",
+    "accumulatedTradingVolume": "24,580",
+    "accumulatedTradingValue": "618",
+    "localTradedAt": "2026-12-03T09:20:19+09:00",
+    "marketValue": "5,363",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
-    "marketStatus": "PREOPEN",
+    "marketStatus": "OPEN",
     "tradeStopType": {
      "code": "1",
      "text": "운영.Trading",
@@ -62,7 +62,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-03T08:02:33.406+09:00",
+    "tradableStatusUpdatedAt": "2026-12-03T08:02:09.19+09:00",
     "stockExchangeType": {
      "code": "KQ",
      "zoneId": "Asia/Seoul",
@@ -78,37 +78,37 @@
      "nationName": "대한민국",
      "name": "KOSDAQ"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/206640",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/206640",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/206640_interest_preopen.png",
-    "compareToPreviousClosePriceRaw": "0",
-    "closePriceRaw": "9990",
-    "accumulatedTradingVolumeRaw": "0",
-    "accumulatedTradingValueRaw": "0",
-    "marketValueRaw": "214864130790"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/052400",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/052400",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/052400_interest.png",
+    "closePriceRaw": "25150",
+    "accumulatedTradingValueRaw": "618000000",
+    "marketValueRaw": "536262283400",
+    "accumulatedTradingVolumeRaw": "24580",
+    "compareToPreviousClosePriceRaw": "5790"
    },
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "064550",
-    "reutersCode": "064550",
-    "stockName": "바이오니아",
+    "itemCode": "088340",
+    "reutersCode": "088340",
+    "stockName": "유라클",
     "sosok": "1",
-    "closePrice": "7,150",
-    "compareToPreviousClosePrice": "0",
+    "closePrice": "6,310",
+    "compareToPreviousClosePrice": "1,450",
     "compareToPreviousPrice": {
-     "code": "3",
-     "text": "보합",
-     "name": "UNCHANGED"
+     "code": "1",
+     "text": "상한",
+     "name": "UPPER_LIMIT"
     },
-    "fluctuationsRatio": "0.00",
-    "accumulatedTradingVolume": "-",
-    "accumulatedTradingValue": "-",
-    "localTradedAt": "2026-12-03T00:00:00+09:00",
-    "marketValue": "1,845",
+    "fluctuationsRatio": "29.84",
+    "accumulatedTradingVolume": "80,443",
+    "accumulatedTradingValue": "507",
+    "localTradedAt": "2026-12-03T09:20:20+09:00",
+    "marketValue": "275",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
-    "marketStatus": "PREOPEN",
+    "marketStatus": "OPEN",
     "tradeStopType": {
      "code": "1",
      "text": "운영.Trading",
@@ -116,7 +116,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-03T08:02:12.034+09:00",
+    "tradableStatusUpdatedAt": "2026-12-03T08:02:17.632+09:00",
     "stockExchangeType": {
      "code": "KQ",
      "zoneId": "Asia/Seoul",
@@ -132,14 +132,14 @@
      "nationName": "대한민국",
      "name": "KOSDAQ"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/064550",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/064550",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/064550_interest_preopen.png",
-    "compareToPreviousClosePriceRaw": "0",
-    "closePriceRaw": "7150",
-    "accumulatedTradingVolumeRaw": "0",
-    "accumulatedTradingValueRaw": "0",
-    "marketValueRaw": "184543580650"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/088340",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/088340",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/088340_interest.png",
+    "closePriceRaw": "6310",
+    "accumulatedTradingValueRaw": "507000000",
+    "marketValueRaw": "27539162080",
+    "accumulatedTradingVolumeRaw": "80443",
+    "compareToPreviousClosePriceRaw": "1450"
    }
   ]
  }
