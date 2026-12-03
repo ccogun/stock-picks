@@ -264,11 +264,13 @@ async function drawChart(host,p){
   if(p.chartNote) host.append(el("div","note",p.chartNote));
   let j; try{ j=await fetch("data/prices/"+p.ticker.replace("^","IDX_")+".json?t="+Date.now()).then(r=>r.json()); }
   catch(e){ box.replaceWith(el("div","empty","차트 데이터가 아직 없습니다. 다음 갱신 때 채워집니다.")); return; }
-  buildChart(box,p,j,260,false);
-  // 차트를 누르면 크게 보기(확대·이동·가격 확인)
-  box.style.cursor="zoom-in";
-  const hint=el("div","note","차트를 누르면 크게 볼 수 있어요"); hint.style.marginTop="4px"; box.after(hint);
-  box.addEventListener("click",()=>openChartZoom(p,j));
+  box.style.height="300px"; box.style.position="relative";
+  buildChart(box,p,j,300,false);
+  // 차트 어디를 눌러도 크게 보기: 차트 라이브러리가 터치를 가로채므로 투명 덮개를 위에 올린다
+  const cover=el("div"); Object.assign(cover.style,{position:"absolute",inset:"0",zIndex:"3",cursor:"zoom-in",background:"transparent"});
+  const badge=el("span",null,"⤢ 크게 보기"); Object.assign(badge.style,{position:"absolute",left:"8px",top:"8px",padding:"3px 9px",borderRadius:"99px",fontSize:"12px",background:"rgba(0,0,0,.45)",color:"#fff"});
+  cover.append(badge); box.append(cover);
+  cover.addEventListener("click",e=>{ e.stopPropagation(); openChartZoom(p,j); });
 }
 function openChartZoom(p,j){
   const {sh}=makeSheet(p.name+" 차트");
@@ -305,8 +307,9 @@ function buildChart(box,p,j,height,big,leg){
   // 추천 시점 ▲: 오른쪽 끝 손절·목표 글자에 가리지 않도록 차트 오른쪽에 여백(rightOffset)을 둔다
   if(rec) cs.setMarkers([{time:rec.time,position:"belowBar",color:"#a78bfa",shape:"arrowUp",text:"추천",size:big?1.5:1.3}]);
   const n=d.length;
-  if(big){ ch.timeScale().setVisibleLogicalRange({from:Math.max(0,n-120),to:n+4}); }
-  else { ch.timeScale().fitContent(); ch.timeScale().setVisibleLogicalRange({from:0,to:n-1+Math.max(7,Math.round(n*0.06))}); }
+  // 작은 차트도 큰 차트처럼 최근 구간(약 3개월)을 크게 보여주고, 오른쪽 여백을 둬 ▲가 가리지 않게 한다
+  const ri=rec?d.indexOf(rec):n-1;   // 오래된 추천이면 추천 시점이 보이도록 더 앞에서 시작
+  ch.timeScale().setVisibleLogicalRange({from:Math.max(0,Math.min(n-(big?120:65),ri-15)),to:n+4});
   if(leg){
     const show=x=>{ if(!x){ leg.textContent=""; return; }
       const i=d.findIndex(y=>y.time===x.time), pv=i>0?d[i-1].close:x.open, c=(x.close/pv-1)*100;
