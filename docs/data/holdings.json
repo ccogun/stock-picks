@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:49",
+ "updated": "2026-12-03T05:28",
  "items": [
   {
    "id": "2026-11-27-KOSPI-combined-003490.KS",
@@ -242,10 +242,19 @@
    "at": "2026-12-02",
    "ticker": "078600.KQ",
    "name": "대주전자재료"
+  },
+  "2026-12-03-KOSDAQ-theme_cand-042510.KQ": {
+   "price": null,
+   "at": "2026-12-03",
+   "u": 1796275700487,
+   "ticker": "042510.KQ",
+   "name": "라온시큐어"
   }
  },
+ "deleted": {},
  "hidden": [
   "2026-11-30-KOSDAQ-swing-073490.KQ",
   "2026-11-30-KOSDAQ-combined-073490.KQ"
- ]
+ ],
+ "hiddenU": 0
 }
