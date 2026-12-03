@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 147.65,
-   "lastAt": "2026-12-03T17:53:40-05:00"
+   "last": 147.8,
+   "lastAt": "2026-12-03T18:02:32-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 147.65,
-   "lastAt": "2026-12-03T17:53:40-05:00"
+   "last": 147.8,
+   "lastAt": "2026-12-03T18:02:32-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 147.65,
-   "lastAt": "2026-12-03T17:53:40-05:00"
+   "last": 147.8,
+   "lastAt": "2026-12-03T18:02:32-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 47.93,
-   "lastAt": "2026-12-03T17:53:37-05:00"
+   "last": 48.1,
+   "lastAt": "2026-12-03T18:03:32-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 491.21,
-   "lastAt": "2026-12-03T17:51:32-05:00"
+   "last": 491.92,
+   "lastAt": "2026-12-03T18:03:12-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 491.21,
-   "lastAt": "2026-12-03T17:51:32-05:00"
+   "last": 491.92,
+   "lastAt": "2026-12-03T18:03:12-05:00"
   },
   {
    "id": "hold-2026-12-02-KOSPI-theme-103590.KS-12031549",
@@ -122,7 +122,18 @@
    "hitAt": "2026-12-03T18:31+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-02-KOSDAQ-theme_cand-065350.KQ-12040803",
+   "kind": "holding",
+   "ticker": "065350.KQ",
+   "name": "신성델타테크",
+   "msg": "신성델타테크 — 보유 · 손절선을 매수가로 올리기: 현재 34,000원(+5.9%) · 손절선 32,099원(매수가) — 최고 종가 34,000원(+5.9%)",
+   "active": false,
+   "hitAt": "2026-12-04T08:03+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-04T07:53+09:00"
+ "checkedAt": "2026-12-04T08:03+09:00"
 }
