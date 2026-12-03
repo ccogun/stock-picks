@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-03T15:20+09:00",
+ "updated": "2026-12-03T16:20+09:00",
  "markets": {
   "KOSPI": {
-   "phase": "regular",
+   "phase": "after",
    "items": [
     {
      "ticker": "181710.KS",
      "name": "NHN",
-     "price": 67400.0,
+     "price": 67500.0,
      "signals": [
       "macd"
      ],
      "why": [
       "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
      ],
-     "rs_pct": 72.0,
+     "rs_pct": 71.5,
      "flow": "한쪽 순매수",
      "f5": -129611.0,
      "i5": 343593.0,
-     "stop": 54229.71,
-     "target": 93740.57,
+     "stop": 54186.86,
+     "target": 94126.28,
      "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
-     "score": 22.2
+     "score": 22.1
     }
    ]
   },
   "KOSDAQ": {
-   "phase": "regular",
+   "phase": "after",
    "items": []
   },
   "SP500": {
