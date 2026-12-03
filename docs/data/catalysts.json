@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "ticker": "OKTA",
+   "name": "Okta",
+   "date": "2026-12-01",
+   "type": "실적",
+   "summary": "3Q FY27 매출 +12%·순이익 1.21억$(전년 0.43억$)로 예상 상회, 4Q 가이던스·마진 전망 약해 발표 후 하락(12/1 발표)",
+   "strength": "중",
+   "upcoming": false,
+   "source": "Okta 보도자료/Yahoo Finance"
+  },
+  {
    "ticker": "052400.KQ",
    "name": "코나아이",
    "date": "2026-12-03",
