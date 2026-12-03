@@ -312,8 +312,6 @@ function buildChart(box,p,j,height,big,leg){
   // 추천: 손절·목표처럼 가격 앞에 '추천' 가로선 + 추천 시점 세로선, 두 선이 만나는 곳에 점
   const RC="#a78bfa", rp=+p.recPrice;
   if(rp) cs.createPriceLine({price:rp,color:RC,lineStyle:2,lineWidth:1,title:"추천"});
-  // 내가 산 종목이면 매수가도 같은 방식으로 표시
-  try{ const hd=getHold()[p.id]; if(hd&&+hd.price&&!hd.sold) cs.createPriceLine({price:+hd.price,color:dark?"#e5e7eb":"#374151",lineStyle:2,lineWidth:1,title:"매수"}); }catch(e){}
   let place=()=>{};
   if(rec){
     box.style.position="relative";
@@ -344,9 +342,9 @@ function buildChart(box,p,j,height,big,leg){
   }
   if(big){
     // 위아래 이동: 한 손가락으로 위아래로 끌면 가격 범위를 옮긴다. 단 이 종목의 실제 가격 범위
-    // (전체 기간 최저가~최고가, 손절·목표·추천·매수 선 포함) 밖으로는 나가지 않는다.
+    // (전체 기간 최저가~최고가, 손절·목표·추천 선 포함) 밖으로는 나가지 않는다.
     let off=0;
-    const lines=[p.stop,p.target,rp,(()=>{ try{ const hd=getHold()[p.id]; return hd&&!hd.sold?hd.price:0; }catch(e){ return 0; } })()].map(Number).filter(v=>v>0);
+    const lines=[p.stop,p.target,rp].map(Number).filter(v=>v>0);
     const gMin=Math.min(...d.map(x=>x.low),...lines), gMax=Math.max(...d.map(x=>x.high),...lines);
     const prov=base=>{ const r=base(); if(!r||!r.priceRange) return r;
       const lo=r.priceRange.minValue, hi=r.priceRange.maxValue;
