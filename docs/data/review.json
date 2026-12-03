@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:22+09:00",
+ "updated": "2026-12-04T00:21+09:00",
  "metric": "10거래일 시점 지수 대비 초과수익(%p), 손절 종료는 종료 시점 값",
  "overall": {
   "combined": {
@@ -35,26 +35,26 @@
    "worst": -11.31
   },
   "chart": {
-   "n": 4,
+   "n": 5,
    "open": 25,
    "hit": 0.0,
-   "avg": -8.39,
+   "avg": -8.68,
    "best": -5.2,
    "worst": -11.34
   },
   "strategy": {
-   "n": 6,
-   "open": 71,
+   "n": 7,
+   "open": 76,
    "hit": 0.0,
-   "avg": -9.71,
+   "avg": -9.98,
    "best": -4.01,
    "worst": -14.35
   },
   "swing": {
-   "n": 6,
+   "n": 7,
    "open": 3,
    "hit": 0.0,
-   "avg": -11.8,
+   "avg": -11.15,
    "best": -6.42,
    "worst": -19.43
   }
@@ -171,27 +171,27 @@
    },
    "chart": {
     "n": 4,
-    "open": 17,
+    "open": 18,
     "hit": 0.0,
     "avg": -8.39,
     "best": -5.2,
     "worst": -11.34
    },
    "strategy": {
-    "n": 2,
-    "open": 22,
+    "n": 3,
+    "open": 24,
     "hit": 0.0,
-    "avg": -8.8,
+    "avg": -9.74,
     "best": -7.57,
-    "worst": -10.04
+    "worst": -11.6
    },
    "swing": {
-    "n": 1,
+    "n": 2,
     "open": 3,
     "hit": 0.0,
-    "avg": -6.42,
+    "avg": -6.81,
     "best": -6.42,
-    "worst": -6.42
+    "worst": -7.21
    }
   },
   "NASDAQ": {
@@ -212,12 +212,16 @@
     "open": 3
    },
    "chart": {
-    "n": 0,
-    "open": 4
+    "n": 1,
+    "open": 3,
+    "hit": 0.0,
+    "avg": -9.83,
+    "best": -9.83,
+    "worst": -9.83
    },
    "strategy": {
     "n": 2,
-    "open": 22,
+    "open": 25,
     "hit": 0.0,
     "avg": -11.31,
     "best": -8.28,
@@ -291,16 +295,16 @@
  },
  "bySignal": {
   "breakout": {
-   "n": 1,
-   "open": 13,
+   "n": 2,
+   "open": 12,
    "hit": 0.0,
-   "avg": -11.34,
-   "best": -11.34,
+   "avg": -10.59,
+   "best": -9.83,
    "worst": -11.34
   },
   "pullback": {
    "n": 2,
-   "open": 11,
+   "open": 12,
    "hit": 0.0,
    "avg": -8.51,
    "best": -7.55,
@@ -324,15 +328,19 @@
   },
   "macd": {
    "n": 2,
-   "open": 20,
+   "open": 22,
    "hit": 0.0,
    "avg": -12.2,
    "best": -10.04,
    "worst": -14.35
   },
   "value": {
-   "n": 0,
-   "open": 4
+   "n": 1,
+   "open": 3,
+   "hit": 0.0,
+   "avg": -11.6,
+   "best": -11.6,
+   "worst": -11.6
   },
   "dividend": {
    "n": 0,
@@ -352,7 +360,7 @@
   },
   "trendline": {
    "n": 1,
-   "open": 20,
+   "open": 22,
    "hit": 0.0,
    "avg": -4.01,
    "best": -4.01,
@@ -368,7 +376,7 @@
   },
   "book_granville4": {
    "n": 0,
-   "open": 1
+   "open": 3
   },
   "book_granville1": {
    "n": 0,
@@ -379,10 +387,10 @@
    "open": 2
   },
   "swing": {
-   "n": 6,
+   "n": 7,
    "open": 3,
    "hit": 0.0,
-   "avg": -11.8,
+   "avg": -11.15,
    "best": -6.42,
    "worst": -19.43
   }
@@ -397,10 +405,10 @@
    "worst": -26.98
   },
   "조정": {
-   "n": 9,
-   "open": 80,
+   "n": 12,
+   "open": 85,
    "hit": 0.0,
-   "avg": -8.91,
+   "avg": -9.07,
    "best": -5.2,
    "worst": -14.35
   }
@@ -507,7 +515,7 @@
    "worst": -26.98
   }
  },
- "stopOuts": 20,
+ "stopOuts": 23,
  "params": {
   "rs_min": 70,
   "rs_min_bear": 85,

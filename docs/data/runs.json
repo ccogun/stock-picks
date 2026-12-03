@@ -1903,5 +1903,23 @@
    "ETF_US"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-04T00:20+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": [
+   "SP500:Thermo Fisher Scientific",
+   "SP500:Dexcom(strategy)",
+   "SP500:Mettler Toledo(strategy)",
+   "SP500:Intuit(strategy)",
+   "SP500:IBM(swing)",
+   "NASDAQ:Starbucks Corporation(strategy)",
+   "NASDAQ:Costco Wholesale Corporation(strategy)",
+   "NASDAQ:Constellation Energy Corporation(strategy)"
+  ]
  }
 ]
