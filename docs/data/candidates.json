@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:20+09:00",
+ "updated": "2026-12-04T01:22+09:00",
  "markets": {
   "KOSPI": {
    "phase": "after",
@@ -37,7 +37,7 @@
     {
      "ticker": "BIIB",
      "name": "Biogen",
-     "price": 300.57,
+     "price": 299.68,
      "signals": [
       "breakout",
       "macd"
@@ -48,8 +48,8 @@
      ],
      "rs_pct": 99.2,
      "flow": null,
-     "stop": 279.55,
-     "target": 342.62,
+     "stop": 278.51,
+     "target": 342.03,
      "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 2,
      "support": 0,
@@ -58,7 +58,7 @@
     {
      "ticker": "OKTA",
      "name": "Okta, Inc.",
-     "price": 238.54,
+     "price": 241.24,
      "signals": [
       "breakout"
      ],
@@ -70,8 +70,8 @@
       "실적(중) 3Q FY27 매출 +12%·순이익 1.21억$(전년 0.43억$)로 예상 상회, 4Q 가이던스·마진 전망 약해 발표 후 하락(12/"
      ],
      "flow": null,
-     "stop": 205.66,
-     "target": 304.3,
+     "stop": 208.2,
+     "target": 307.32,
      "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
@@ -80,7 +80,7 @@
     {
      "ticker": "PANW",
      "name": "Palo Alto Networks",
-     "price": 464.455,
+     "price": 467.15,
      "signals": [
       "breakout"
      ],
@@ -92,17 +92,74 @@
       "기타(약) NSA 암호화 보안 경고·빅테크 암호화 업그레이드 지원 소식에 사이버보안주 동반 강세, 프리마켓 약 +9%(12/3) — 업종 뉴스,"
      ],
      "flow": null,
-     "stop": 414.1,
-     "target": 565.17,
+     "stop": 416.07,
+     "target": 569.3,
      "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
      "score": 19.9
     },
     {
+     "ticker": "IDXX",
+     "name": "Idexx Laboratories",
+     "price": 704.765,
+     "signals": [
+      "trendline"
+     ],
+     "why": [
+      "빗각 지지선 반등 — 09/11·11/20 저점을 이은 상승 빗각 지지선(700)에서 양봉 반등"
+     ],
+     "rs_pct": 99.0,
+     "flow": null,
+     "stop": 682.75,
+     "target": 741.14,
+     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 0,
+     "support": 1,
+     "score": 19.9
+    },
+    {
+     "ticker": "CRWD",
+     "name": "CrowdStrike",
+     "price": 271.54,
+     "signals": [
+      "breakout"
+     ],
+     "why": [
+      "20일 고점 돌파"
+     ],
+     "rs_pct": 98.2,
+     "flow": null,
+     "stop": 238.82,
+     "target": 336.98,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.8
+    },
+    {
+     "ticker": "RCL",
+     "name": "Royal Caribbean Group",
+     "price": 333.54,
+     "signals": [
+      "macd"
+     ],
+     "why": [
+      "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
+     ],
+     "rs_pct": 97.6,
+     "flow": null,
+     "stop": 309.88,
+     "target": 380.87,
+     "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.8
+    },
+    {
      "ticker": "MAR",
      "name": "Marriott International",
-     "price": 425.85,
+     "price": 425.41,
      "signals": [
       "trendline"
      ],
@@ -111,84 +168,46 @@
      ],
      "rs_pct": 98.4,
      "flow": null,
-     "stop": 408.42,
-     "target": 460.71,
+     "stop": 407.98,
+     "target": 460.27,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
      "score": 19.8
     },
     {
-     "ticker": "RCL",
-     "name": "Royal Caribbean Group",
-     "price": 332.205,
-     "signals": [
-      "macd"
-     ],
-     "why": [
-      "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
-     ],
-     "rs_pct": 97.8,
-     "flow": null,
-     "stop": 308.65,
-     "target": 379.32,
-     "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 0,
-     "score": 19.8
-    },
-    {
-     "ticker": "CRWD",
-     "name": "CrowdStrike",
-     "price": 268.49,
-     "signals": [
-      "breakout"
-     ],
-     "why": [
-      "20일 고점 돌파"
-     ],
-     "rs_pct": 97.4,
-     "flow": null,
-     "stop": 236.87,
-     "target": 331.72,
-     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 0,
-     "score": 19.7
-    },
-    {
      "ticker": "MAS",
      "name": "Masco",
-     "price": 86.55,
+     "price": 86.34,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 10/01·11/19 저점을 이은 상승 빗각 지지선(86)에서 양봉 반등"
      ],
-     "rs_pct": 95.6,
+     "rs_pct": 95.4,
      "flow": null,
-     "stop": 83.95,
-     "target": 91.74,
+     "stop": 83.75,
+     "target": 91.52,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 19.6
+     "score": 19.5
     },
     {
      "ticker": "BBY",
      "name": "Best Buy",
-     "price": 104.475,
+     "price": 104.54,
      "signals": [
       "macd"
      ],
      "why": [
       "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
      ],
-     "rs_pct": 93.8,
+     "rs_pct": 94.0,
      "flow": null,
      "stop": 100.32,
-     "target": 112.79,
+     "target": 112.99,
      "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
@@ -197,216 +216,140 @@
     {
      "ticker": "COST",
      "name": "Costco",
-     "price": 1101.745,
+     "price": 1097.92,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 09/25·11/24 저점을 이은 상승 빗각 지지선(1,094)에서 양봉 반등"
      ],
-     "rs_pct": 93.6,
+     "rs_pct": 93.2,
      "flow": null,
-     "stop": 1066.96,
+     "stop": 1064.98,
      "target": 1181.59,
-     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 19.4
-    },
-    {
-     "ticker": "PG",
-     "name": "Procter & Gamble",
-     "price": 173.95,
-     "signals": [
-      "trendline"
-     ],
-     "why": [
-      "빗각 지지선 반등 — 09/10·11/19 저점을 이은 상승 빗각 지지선(171)에서 양봉 반등"
-     ],
-     "rs_pct": 93.0,
-     "flow": null,
-     "stop": 168.44,
-     "target": 184.97,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
      "score": 19.3
     },
     {
+     "ticker": "PG",
+     "name": "Procter & Gamble",
+     "price": 173.86,
+     "signals": [
+      "trendline"
+     ],
+     "why": [
+      "빗각 지지선 반등 — 09/10·11/19 저점을 이은 상승 빗각 지지선(171)에서 양봉 반등"
+     ],
+     "rs_pct": 92.6,
+     "flow": null,
+     "stop": 168.34,
+     "target": 184.89,
+     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 0,
+     "support": 1,
+     "score": 19.3
+    },
+    {
+     "ticker": "CDW",
+     "name": "CDW Corporation",
+     "price": 180.59,
+     "signals": [
+      "macd"
+     ],
+     "why": [
+      "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
+     ],
+     "rs_pct": 91.4,
+     "flow": null,
+     "stop": 167.03,
+     "target": 207.7,
+     "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.1
+    },
+    {
      "ticker": "IBM",
      "name": "IBM",
-     "price": 269.32,
+     "price": 272.055,
      "signals": [
       "swing"
      ],
      "why": [
       "전일 고가 돌파(단기)"
      ],
-     "rs_pct": 90.2,
+     "rs_pct": 91.0,
      "flow": null,
-     "stop": 261.63,
-     "target": 284.7,
+     "stop": 264.07,
+     "target": 288.03,
      "chartNote": "거래량이 붙으며 전일 고가를 넘어선 자리(▲)입니다. 단기 매매라 손절선(빨간 점선)을 이탈하거나 5거래일이 지나면 종료합니다.",
      "trend": 1,
      "support": 0,
-     "score": 19.0
+     "score": 19.1
     },
     {
-     "ticker": "CDW",
-     "name": "CDW Corporation",
-     "price": 176.2251,
+     "ticker": "TXN",
+     "name": "Texas Instruments",
+     "price": 294.94,
      "signals": [
       "macd"
      ],
      "why": [
       "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
      ],
-     "rs_pct": 88.0,
+     "rs_pct": 89.6,
      "flow": null,
-     "stop": 167.03,
-     "target": 194.61,
+     "stop": 266.96,
+     "target": 350.89,
      "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
-     "score": 18.8
-    },
-    {
-     "ticker": "LH",
-     "name": "Labcorp",
-     "price": 379.73,
-     "signals": [
-      "trendline"
-     ],
-     "why": [
-      "빗각 지지선 반등 — 10/02·11/27 저점을 이은 상승 빗각 지지선(373)에서 양봉 반등"
-     ],
-     "rs_pct": 88.2,
-     "flow": null,
-     "stop": 364.21,
-     "target": 410.78,
-     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 18.8
-    },
-    {
-     "ticker": "TXN",
-     "name": "Texas Instruments",
-     "price": 289.9,
-     "signals": [
-      "pullback"
-     ],
-     "why": [
-      "20일선 눌림 반등"
-     ],
-     "rs_pct": 87.0,
-     "flow": null,
-     "stop": 281.2,
-     "target": 307.29,
-     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 0,
-     "score": 18.7
-    },
-    {
-     "ticker": "CHD",
-     "name": "Church & Dwight",
-     "price": 112.725,
-     "signals": [
-      "trendline"
-     ],
-     "why": [
-      "빗각 지지선 반등 — 09/11·11/19 저점을 이은 상승 빗각 지지선(112)에서 양봉 반등"
-     ],
-     "rs_pct": 87.4,
-     "flow": null,
-     "stop": 108.8,
-     "target": 120.58,
-     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 18.7
+     "score": 19.0
     },
     {
      "ticker": "ROP",
      "name": "Roper Technologies",
-     "price": 481.64,
+     "price": 481.87,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 09/29·11/23 저점을 이은 상승 빗각 지지선(473)에서 양봉 반등"
      ],
-     "rs_pct": 86.8,
+     "rs_pct": 87.0,
      "flow": null,
      "stop": 460.97,
-     "target": 522.97,
+     "target": 523.66,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
      "score": 18.7
     },
     {
-     "ticker": "TMO",
-     "name": "Thermo Fisher Scientific",
-     "price": 703.235,
+     "ticker": "SWKS",
+     "name": "Skyworks Solutions",
+     "price": 80.63,
      "signals": [
-      "pullback"
+      "bollinger"
      ],
      "why": [
-      "20일선 눌림 반등"
+      "볼린저 하단 반등 — 볼린저밴드 하단을 찍고 다시 밴드 안으로 반등"
      ],
-     "rs_pct": 86.2,
+     "rs_pct": 84.2,
      "flow": null,
-     "stop": 671.33,
-     "target": 767.04,
-     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 0,
-     "score": 18.6
-    },
-    {
-     "ticker": "DGX",
-     "name": "Quest Diagnostics",
-     "price": 267.725,
-     "signals": [
-      "macd"
-     ],
-     "why": [
-      "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
-     ],
-     "rs_pct": 83.2,
-     "flow": null,
-     "stop": 257.58,
-     "target": 288.02,
-     "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 0,
-     "score": 18.3
-    },
-    {
-     "ticker": "ECL",
-     "name": "Ecolab",
-     "price": 311.95,
-     "signals": [
-      "macd"
-     ],
-     "why": [
-      "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
-     ],
-     "rs_pct": 83.0,
-     "flow": null,
-     "stop": 302.33,
-     "target": 331.2,
-     "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 0,
-     "score": 18.3
+     "stop": 73.81,
+     "target": 94.26,
+     "chartNote": "변동성 하단(볼린저밴드 하단)까지 밀렸다가 되돌아온 자리입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 0,
+     "support": 1,
+     "score": 18.4
     },
     {
      "ticker": "ISRG",
      "name": "Intuitive Surgical",
-     "price": 414.1301,
+     "price": 415.26,
      "signals": [
       "trendline"
      ],
@@ -416,121 +359,64 @@
      "rs_pct": 83.4,
      "flow": null,
      "stop": 395.87,
-     "target": 450.65,
+     "target": 454.04,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
      "score": 18.3
     },
     {
-     "ticker": "SWKS",
-     "name": "Skyworks Solutions",
-     "price": 79.61,
-     "signals": [
-      "bollinger"
-     ],
-     "why": [
-      "볼린저 하단 반등 — 볼린저밴드 하단을 찍고 다시 밴드 안으로 반등"
-     ],
-     "rs_pct": 82.2,
-     "flow": null,
-     "stop": 73.81,
-     "target": 91.2,
-     "chartNote": "변동성 하단(볼린저밴드 하단)까지 밀렸다가 되돌아온 자리입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 18.2
-    },
-    {
      "ticker": "STZ",
      "name": "Constellation Brands",
-     "price": 142.63,
+     "price": 143.06,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 10/05·11/24 저점을 이은 상승 빗각 지지선(140)에서 양봉 반등"
      ],
-     "rs_pct": 80.6,
+     "rs_pct": 81.0,
      "flow": null,
      "stop": 136.95,
-     "target": 146.98,
+     "target": 155.27,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
      "score": 18.1
     },
     {
-     "ticker": "ABBV",
-     "name": "AbbVie",
-     "price": 286.645,
-     "signals": [
-      "bollinger"
-     ],
-     "why": [
-      "볼린저 하단 반등 — 볼린저밴드 하단을 찍고 다시 밴드 안으로 반등"
-     ],
-     "rs_pct": 80.0,
-     "flow": null,
-     "stop": 278.05,
-     "target": 303.84,
-     "chartNote": "변동성 하단(볼린저밴드 하단)까지 밀렸다가 되돌아온 자리입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 18.0
-    },
-    {
-     "ticker": "ED",
-     "name": "Consolidated Edison",
-     "price": 119.79,
-     "signals": [
-      "bollinger"
-     ],
-     "why": [
-      "볼린저 하단 반등 — 볼린저밴드 하단을 찍고 다시 밴드 안으로 반등"
-     ],
-     "rs_pct": 79.8,
-     "flow": null,
-     "stop": 116.12,
-     "target": 127.14,
-     "chartNote": "변동성 하단(볼린저밴드 하단)까지 밀렸다가 되돌아온 자리입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 18.0
-    },
-    {
-     "ticker": "WM",
-     "name": "Waste Management",
-     "price": 242.96,
+     "ticker": "ADP",
+     "name": "Automatic Data Processing",
+     "price": 312.6,
      "signals": [
       "trendline"
      ],
      "why": [
-      "빗각 지지선 반등 — 10/02·11/23 저점을 이은 상승 빗각 지지선(242)에서 양봉 반등"
+      "빗각 지지선 반등 — 10/05·11/23 저점을 이은 상승 빗각 지지선(307)에서 양봉 반등"
      ],
-     "rs_pct": 79.0,
+     "rs_pct": 79.6,
      "flow": null,
-     "stop": 235.67,
-     "target": 252.06,
+     "stop": 299.75,
+     "target": 338.3,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 17.9
+     "score": 18.0
     },
     {
      "ticker": "TYL",
      "name": "Tyler Technologies",
-     "price": 411.845,
+     "price": 413.17,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 08/06·11/23 저점을 이은 상승 빗각 지지선(408)에서 양봉 반등"
      ],
-     "rs_pct": 76.8,
+     "rs_pct": 77.4,
      "flow": null,
      "stop": 397.74,
-     "target": 440.06,
+     "target": 444.04,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
@@ -539,151 +425,113 @@
     {
      "ticker": "DHR",
      "name": "Danaher Corporation",
-     "price": 228.455,
+     "price": 228.69,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 09/14·11/20 저점을 이은 상승 빗각 지지선(223)에서 양봉 반등"
      ],
-     "rs_pct": 76.2,
+     "rs_pct": 76.4,
      "flow": null,
      "stop": 217.74,
-     "target": 249.89,
+     "target": 250.59,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
      "score": 17.6
     },
     {
-     "ticker": "SO",
-     "name": "Southern Company",
-     "price": 95.96,
-     "signals": [
-      "macd"
-     ],
-     "why": [
-      "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
-     ],
-     "rs_pct": 75.2,
-     "flow": null,
-     "stop": 92.76,
-     "target": 102.36,
-     "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 0,
-     "score": 17.5
-    },
-    {
-     "ticker": "LNT",
-     "name": "Alliant Energy",
-     "price": 73.52,
-     "signals": [
-      "trendline"
-     ],
-     "why": [
-      "빗각 지지선 반등 — 10/01·11/18 저점을 이은 상승 빗각 지지선(73)에서 양봉 반등"
-     ],
-     "rs_pct": 75.4,
-     "flow": null,
-     "stop": 71.29,
-     "target": 77.99,
-     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 17.5
-    },
-    {
      "ticker": "CCI",
      "name": "Crown Castle",
-     "price": 83.415,
+     "price": 83.41,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 10/05·11/24 저점을 이은 상승 빗각 지지선(83)에서 양봉 반등"
      ],
-     "rs_pct": 74.9,
+     "rs_pct": 75.4,
      "flow": null,
      "stop": 80.82,
-     "target": 88.61,
+     "target": 88.59,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
      "score": 17.5
     },
     {
-     "ticker": "EVRG",
-     "name": "Evergy",
-     "price": 88.395,
-     "signals": [
-      "trendline"
-     ],
-     "why": [
-      "빗각 지지선 반등 — 09/25·11/20 저점을 이은 상승 빗각 지지선(88)에서 양봉 반등"
-     ],
-     "rs_pct": 74.5,
-     "flow": null,
-     "stop": 85.74,
-     "target": 93.7,
-     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 17.4
-    },
-    {
      "ticker": "YUM",
      "name": "Yum! Brands",
-     "price": 164.56,
+     "price": 164.565,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 09/18·11/19 저점을 이은 상승 빗각 지지선(162)에서 양봉 반등"
      ],
-     "rs_pct": 74.3,
+     "rs_pct": 74.9,
      "flow": null,
      "stop": 157.92,
      "target": 170.63,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
+     "score": 17.5
+    },
+    {
+     "ticker": "SO",
+     "name": "Southern Company",
+     "price": 95.68,
+     "signals": [
+      "macd"
+     ],
+     "why": [
+      "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
+     ],
+     "rs_pct": 73.9,
+     "flow": null,
+     "stop": 92.62,
+     "target": 101.79,
+     "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
      "score": 17.4
     },
     {
-     "ticker": "XEL",
-     "name": "Xcel Energy",
-     "price": 82.3325,
+     "ticker": "FTNT",
+     "name": "Fortinet",
+     "price": 168.18,
+     "signals": [
+      "breakout"
+     ],
+     "why": [
+      "20일 고점 돌파"
+     ],
+     "rs_pct": 73.3,
+     "flow": null,
+     "stop": 151.96,
+     "target": 200.63,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 17.3
+    },
+    {
+     "ticker": "AVY",
+     "name": "Avery Dennison",
+     "price": 184.54,
      "signals": [
       "trendline"
      ],
      "why": [
-      "빗각 지지선 반등 — 09/25·11/19 저점을 이은 상승 빗각 지지선(81)에서 양봉 반등"
+      "빗각 지지선 반등 — 10/08·11/23 저점을 이은 상승 빗각 지지선(184)에서 양봉 반등"
      ],
-     "rs_pct": 74.1,
+     "rs_pct": 69.3,
      "flow": null,
-     "stop": 79.83,
-     "target": 87.33,
+     "stop": 179.0,
+     "target": 194.19,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 17.4
-    },
-    {
-     "ticker": "KO",
-     "name": "Coca-Cola Company (The)",
-     "price": 94.725,
-     "signals": [
-      "bollinger"
-     ],
-     "why": [
-      "볼린저 하단 반등 — 볼린저밴드 하단을 찍고 다시 밴드 안으로 반등"
-     ],
-     "rs_pct": 69.1,
-     "flow": null,
-     "stop": 91.88,
-     "target": 100.41,
-     "chartNote": "변동성 하단(볼린저밴드 하단)까지 밀렸다가 되돌아온 자리입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
      "score": 16.9
@@ -691,7 +539,7 @@
     {
      "ticker": "ECHO",
      "name": "EchoStar",
-     "price": 95.455,
+     "price": 95.57,
      "signals": [
       "macd"
      ],
@@ -700,8 +548,8 @@
      ],
      "rs_pct": 68.1,
      "flow": null,
-     "stop": 86.21,
-     "target": 113.95,
+     "stop": 86.29,
+     "target": 114.13,
      "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
@@ -710,7 +558,7 @@
     {
      "ticker": "ZBH",
      "name": "Zimmer Biomet",
-     "price": 105.245,
+     "price": 105.3,
      "signals": [
       "trendline"
      ],
@@ -727,351 +575,237 @@
      "score": 16.8
     },
     {
-     "ticker": "PNW",
-     "name": "Pinnacle West Capital",
-     "price": 103.99,
-     "signals": [
-      "trendline"
-     ],
-     "why": [
-      "빗각 지지선 반등 — 09/25·11/23 저점을 이은 상승 빗각 지지선(102)에서 양봉 반등"
-     ],
-     "rs_pct": 67.1,
-     "flow": null,
-     "stop": 100.06,
-     "target": 110.32,
-     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 16.7
-    },
-    {
-     "ticker": "BALL",
-     "name": "Ball Corporation",
-     "price": 66.485,
-     "signals": [
-      "trendline"
-     ],
-     "why": [
-      "빗각 지지선 반등 — 10/01·11/19 저점을 이은 상승 빗각 지지선(65)에서 양봉 반등"
-     ],
-     "rs_pct": 66.1,
-     "flow": null,
-     "stop": 63.49,
-     "target": 72.47,
-     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 16.6
-    },
-    {
-     "ticker": "SBUX",
-     "name": "Starbucks",
-     "price": 110.27,
-     "signals": [
-      "macd"
-     ],
-     "why": [
-      "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
-     ],
-     "rs_pct": 63.3,
-     "flow": null,
-     "stop": 106.67,
-     "target": 117.46,
-     "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 0,
-     "score": 16.3
-    },
-    {
-     "ticker": "NEE",
-     "name": "NextEra Energy",
-     "price": 87.52,
-     "signals": [
-      "macd"
-     ],
-     "why": [
-      "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
-     ],
-     "rs_pct": 62.7,
-     "flow": null,
-     "stop": 84.46,
-     "target": 93.64,
-     "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 0,
-     "score": 16.3
-    },
-    {
      "ticker": "EXC",
      "name": "Exelon",
-     "price": 46.2451,
+     "price": 46.29,
      "signals": [
       "bollinger"
      ],
      "why": [
       "볼린저 하단 반등 — 볼린저밴드 하단을 찍고 다시 밴드 안으로 반등"
      ],
-     "rs_pct": 61.9,
+     "rs_pct": 60.7,
      "flow": null,
-     "stop": 44.86,
-     "target": 49.02,
+     "stop": 44.9,
+     "target": 49.08,
      "chartNote": "변동성 하단(볼린저밴드 하단)까지 밀렸다가 되돌아온 자리입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 16.2
+     "score": 16.1
     },
     {
-     "ticker": "CMS",
-     "name": "CMS Energy",
-     "price": 71.03,
+     "ticker": "NEE",
+     "name": "NextEra Energy",
+     "price": 87.3623,
      "signals": [
-      "trendline"
+      "macd"
      ],
      "why": [
-      "빗각 지지선 반등 — 09/29·11/19 저점을 이은 상승 빗각 지지선(70)에서 양봉 반등"
+      "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
      ],
-     "rs_pct": 60.1,
+     "rs_pct": 60.3,
      "flow": null,
-     "stop": 68.73,
-     "target": 75.62,
-     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
+     "stop": 84.3,
+     "target": 93.48,
+     "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 16.0
+    },
+    {
+     "ticker": "SBUX",
+     "name": "Starbucks",
+     "price": 109.825,
+     "signals": [
+      "macd"
+     ],
+     "why": [
+      "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
+     ],
+     "rs_pct": 59.9,
+     "flow": null,
+     "stop": 106.53,
+     "target": 116.41,
+     "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
      "score": 16.0
     },
     {
      "ticker": "WELL",
      "name": "Welltower",
-     "price": 249.14,
+     "price": 247.72,
      "signals": [
       "bollinger"
      ],
      "why": [
       "볼린저 하단 반등 — 볼린저밴드 하단을 찍고 다시 밴드 안으로 반등"
      ],
-     "rs_pct": 59.3,
+     "rs_pct": 56.7,
      "flow": null,
-     "stop": 238.13,
-     "target": 271.16,
+     "stop": 237.95,
+     "target": 267.27,
      "chartNote": "변동성 하단(볼린저밴드 하단)까지 밀렸다가 되돌아온 자리입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 15.9
+     "score": 15.7
     },
     {
      "ticker": "ETR",
      "name": "Entergy",
-     "price": 111.27,
+     "price": 110.2,
      "signals": [
       "macd"
      ],
      "why": [
       "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
      ],
-     "rs_pct": 59.1,
+     "rs_pct": 55.7,
      "flow": null,
-     "stop": 107.09,
-     "target": 119.63,
+     "stop": 106.36,
+     "target": 117.89,
      "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
-     "score": 15.9
-    },
-    {
-     "ticker": "PHM",
-     "name": "PulteGroup",
-     "price": 127.08,
-     "signals": [
-      "trendline"
-     ],
-     "why": [
-      "빗각 지지선 반등 — 10/14·11/19 저점을 이은 상승 빗각 지지선(127)에서 양봉 반등"
-     ],
-     "rs_pct": 56.1,
-     "flow": null,
-     "stop": 123.27,
-     "target": 134.22,
-     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
      "score": 15.6
-    },
-    {
-     "ticker": "DHI",
-     "name": "D. R. Horton",
-     "price": 147.225,
-     "signals": [
-      "trendline"
-     ],
-     "why": [
-      "빗각 지지선 반등 — 10/14·11/19 저점을 이은 상승 빗각 지지선(144)에서 양봉 반등"
-     ],
-     "rs_pct": 54.9,
-     "flow": null,
-     "stop": 140.4,
-     "target": 157.48,
-     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 15.5
-    },
-    {
-     "ticker": "PPL",
-     "name": "PPL Corporation",
-     "price": 35.685,
-     "signals": [
-      "trendline"
-     ],
-     "why": [
-      "빗각 지지선 반등 — 09/25·11/19 저점을 이은 상승 빗각 지지선(35)에서 양봉 반등"
-     ],
-     "rs_pct": 53.9,
-     "flow": null,
-     "stop": 34.61,
-     "target": 37.83,
-     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 15.4
     },
     {
      "ticker": "UDR",
      "name": "UDR, Inc.",
-     "price": 36.87,
+     "price": 36.655,
      "signals": [
       "macd"
      ],
      "why": [
       "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
      ],
-     "rs_pct": 53.1,
+     "rs_pct": 49.9,
      "flow": null,
-     "stop": 35.59,
-     "target": 39.43,
+     "stop": 35.37,
+     "target": 39.22,
      "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
-     "score": 15.3
+     "score": 15.0
     },
     {
      "ticker": "DPZ",
      "name": "Domino's",
-     "price": 350.18,
+     "price": 349.38,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 10/13·11/30 저점을 이은 상승 빗각 지지선(348)에서 양봉 반등"
      ],
-     "rs_pct": 50.7,
+     "rs_pct": 49.3,
      "flow": null,
      "stop": 338.89,
      "target": 372.82,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 15.1
+     "score": 14.9
     },
     {
-     "ticker": "PM",
-     "name": "Philip Morris International",
-     "price": 184.19,
+     "ticker": "HSY",
+     "name": "Hershey Company (The)",
+     "price": 174.51,
      "signals": [
       "trendline"
      ],
      "why": [
-      "빗각 지지선 반등 — 09/08·11/24 저점을 이은 상승 빗각 지지선(181)에서 양봉 반등"
+      "빗각 지지선 반등 — 10/01·11/19 저점을 이은 상승 빗각 지지선(174)에서 양봉 반등"
      ],
-     "rs_pct": 44.7,
+     "rs_pct": 45.1,
      "flow": null,
-     "stop": 176.95,
-     "target": 198.67,
+     "stop": 169.27,
+     "target": 187.01,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
      "score": 14.5
     },
     {
-     "ticker": "VTR",
-     "name": "Ventas",
-     "price": 88.715,
-     "signals": [
-      "bollinger"
-     ],
-     "why": [
-      "볼린저 하단 반등 — 볼린저밴드 하단을 찍고 다시 밴드 안으로 반등"
-     ],
-     "rs_pct": 38.5,
-     "flow": null,
-     "stop": 85.08,
-     "target": 95.99,
-     "chartNote": "변동성 하단(볼린저밴드 하단)까지 밀렸다가 되돌아온 자리입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 13.8
-    },
-    {
-     "ticker": "O",
-     "name": "Realty Income",
-     "price": 59.335,
+     "ticker": "PM",
+     "name": "Philip Morris International",
+     "price": 185.16,
      "signals": [
       "trendline"
      ],
      "why": [
-      "빗각 지지선 반등 — 10/08·11/19 저점을 이은 상승 빗각 지지선(58)에서 양봉 반등"
+      "빗각 지지선 반등 — 09/08·11/24 저점을 이은 상승 빗각 지지선(181)에서 양봉 반등"
      ],
-     "rs_pct": 38.3,
+     "rs_pct": 44.5,
      "flow": null,
-     "stop": 57.51,
-     "target": 62.98,
+     "stop": 176.95,
+     "target": 201.58,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 13.8
+     "score": 14.4
+    },
+    {
+     "ticker": "MCO",
+     "name": "Moody's Corporation",
+     "price": 480.1,
+     "signals": [
+      "trendline"
+     ],
+     "why": [
+      "빗각 지지선 반등 — 10/02·11/20 저점을 이은 상승 빗각 지지선(472)에서 양봉 반등"
+     ],
+     "rs_pct": 35.5,
+     "flow": null,
+     "stop": 459.9,
+     "target": 520.49,
+     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 0,
+     "support": 1,
+     "score": 13.6
     },
     {
      "ticker": "CEG",
      "name": "Constellation Energy",
-     "price": 266.975,
+     "price": 267.065,
      "signals": [
       "macd"
      ],
      "why": [
       "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
      ],
-     "rs_pct": 32.7,
+     "rs_pct": 32.3,
      "flow": null,
-     "stop": 241.97,
-     "target": 316.99,
+     "stop": 241.85,
+     "target": 317.49,
      "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
-     "score": 13.3
+     "score": 13.2
     },
     {
-     "ticker": "HSIC",
-     "name": "Henry Schein",
-     "price": 83.205,
+     "ticker": "VEEV",
+     "name": "Veeva Systems",
+     "price": 267.14,
      "signals": [
       "trendline"
      ],
      "why": [
-      "빗각 지지선 반등 — 10/08·11/18 저점을 이은 상승 빗각 지지선(83)에서 양봉 반등"
+      "빗각 지지선 반등 — 08/26·11/20 저점을 이은 상승 빗각 지지선(262)에서 양봉 반등"
      ],
-     "rs_pct": 27.1,
+     "rs_pct": 32.5,
      "flow": null,
-     "stop": 80.71,
-     "target": 89.88,
+     "stop": 255.37,
+     "target": 290.69,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 12.7
+     "score": 13.2
     },
     {
      "ticker": "XYL",
      "name": "Xylem Inc.",
-     "price": 98.74,
+     "price": 98.84,
      "signals": [
       "trendline"
      ],
@@ -1080,46 +814,103 @@
      ],
      "rs_pct": 26.9,
      "flow": null,
-     "stop": 93.5,
-     "target": 109.22,
+     "stop": 93.57,
+     "target": 109.39,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
      "score": 12.7
     },
     {
-     "ticker": "TMUS",
-     "name": "T-Mobile US",
-     "price": 170.72,
+     "ticker": "NTRS",
+     "name": "Northern Trust",
+     "price": 171.09,
+     "signals": [
+      "macd"
+     ],
+     "why": [
+      "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
+     ],
+     "rs_pct": 25.7,
+     "flow": null,
+     "stop": 165.96,
+     "target": 181.36,
+     "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 12.6
+    },
+    {
+     "ticker": "PAYX",
+     "name": "Paychex",
+     "price": 114.24,
      "signals": [
       "trendline"
      ],
      "why": [
-      "빗각 지지선 반등 — 10/28·11/19 저점을 이은 상승 빗각 지지선(169)에서 양봉 반등"
+      "빗각 지지선 반등 — 09/29·11/19 저점을 이은 상승 빗각 지지선(113)에서 양봉 반등"
      ],
-     "rs_pct": 25.0,
+     "rs_pct": 26.1,
      "flow": null,
-     "stop": 165.11,
-     "target": 181.94,
+     "stop": 110.61,
+     "target": 120.07,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 12.5
+     "score": 12.6
+    },
+    {
+     "ticker": "INCY",
+     "name": "Incyte",
+     "price": 116.43,
+     "signals": [
+      "bollinger"
+     ],
+     "why": [
+      "볼린저 하단 반등 — 볼린저밴드 하단을 찍고 다시 밴드 안으로 반등"
+     ],
+     "rs_pct": 24.0,
+     "flow": null,
+     "stop": 112.94,
+     "target": 123.42,
+     "chartNote": "변동성 하단(볼린저밴드 하단)까지 밀렸다가 되돌아온 자리입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 0,
+     "support": 1,
+     "score": 12.4
     },
     {
      "ticker": "WFC",
      "name": "Wells Fargo",
-     "price": 80.49,
+     "price": 80.9,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 10/01·11/20 저점을 이은 상승 빗각 지지선(78)에서 양봉 반등"
      ],
+     "rs_pct": 23.2,
+     "flow": null,
+     "stop": 76.79,
+     "target": 89.13,
+     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 0,
+     "support": 1,
+     "score": 12.3
+    },
+    {
+     "ticker": "TMUS",
+     "name": "T-Mobile US",
+     "price": 170.405,
+     "signals": [
+      "trendline"
+     ],
+     "why": [
+      "빗각 지지선 반등 — 10/28·11/19 저점을 이은 상승 빗각 지지선(169)에서 양봉 반등"
+     ],
      "rs_pct": 23.0,
      "flow": null,
-     "stop": 76.38,
-     "target": 88.72,
+     "stop": 165.11,
+     "target": 180.99,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
@@ -1128,7 +919,7 @@
     {
      "ticker": "FITB",
      "name": "Fifth Third Bancorp",
-     "price": 49.44,
+     "price": 49.6,
      "signals": [
       "trendline"
      ],
@@ -1137,7 +928,7 @@
      ],
      "rs_pct": 22.0,
      "flow": null,
-     "stop": 47.96,
+     "stop": 48.08,
      "target": 51.44,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
@@ -1145,20 +936,77 @@
      "score": 12.2
     },
     {
-     "ticker": "RJF",
-     "name": "Raymond James Financial",
-     "price": 160.265,
+     "ticker": "USB",
+     "name": "U.S. Bancorp",
+     "price": 56.98,
      "signals": [
       "trendline"
      ],
      "why": [
-      "빗각 지지선 반등 — 10/20·11/20 저점을 이은 상승 빗각 지지선(156)에서 양봉 반등"
+      "빗각 지지선 반등 — 10/08·11/20 저점을 이은 상승 빗각 지지선(56)에서 양봉 반등"
      ],
-     "rs_pct": 20.2,
+     "rs_pct": 21.2,
      "flow": null,
-     "stop": 151.91,
-     "target": 176.98,
+     "stop": 54.52,
+     "target": 58.9,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 0,
+     "support": 1,
+     "score": 12.1
+    },
+    {
+     "ticker": "TFC",
+     "name": "Truist Financial",
+     "price": 46.17,
+     "signals": [
+      "trendline"
+     ],
+     "why": [
+      "빗각 지지선 반등 — 10/01·11/20 저점을 이은 상승 빗각 지지선(46)에서 양봉 반등"
+     ],
+     "rs_pct": 21.0,
+     "flow": null,
+     "stop": 44.65,
+     "target": 47.79,
+     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 0,
+     "support": 1,
+     "score": 12.1
+    },
+    {
+     "ticker": "ROST",
+     "name": "Ross Stores",
+     "price": 206.75,
+     "signals": [
+      "trendline"
+     ],
+     "why": [
+      "빗각 지지선 반등 — 10/09·11/20 저점을 이은 하락 빗각 지지선(205)에서 양봉 반등"
+     ],
+     "rs_pct": 20.6,
+     "flow": null,
+     "stop": 199.93,
+     "target": 228.29,
+     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 0,
+     "support": 1,
+     "score": 12.1
+    },
+    {
+     "ticker": "RJF",
+     "name": "Raymond James Financial",
+     "price": 161.34,
+     "signals": [
+      "bollinger"
+     ],
+     "why": [
+      "볼린저 하단 반등 — 볼린저밴드 하단을 찍고 다시 밴드 안으로 반등"
+     ],
+     "rs_pct": 20.4,
+     "flow": null,
+     "stop": 153.62,
+     "target": 176.77,
+     "chartNote": "변동성 하단(볼린저밴드 하단)까지 밀렸다가 되돌아온 자리입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
      "score": 12.0
@@ -1166,14 +1014,14 @@
     {
      "ticker": "KEY",
      "name": "KeyCorp",
-     "price": 19.525,
+     "price": 19.5453,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 10/14·11/20 저점을 이은 하락 빗각 지지선(19)에서 양봉 반등"
      ],
-     "rs_pct": 19.0,
+     "rs_pct": 18.8,
      "flow": null,
      "stop": 18.89,
      "target": 20.19,
@@ -1183,37 +1031,75 @@
      "score": 11.9
     },
     {
+     "ticker": "PNC",
+     "name": "PNC Financial Services",
+     "price": 214.56,
+     "signals": [
+      "trendline"
+     ],
+     "why": [
+      "빗각 지지선 반등 — 10/15·11/20 저점을 이은 상승 빗각 지지선(213)에서 양봉 반등"
+     ],
+     "rs_pct": 17.8,
+     "flow": null,
+     "stop": 208.06,
+     "target": 264.25,
+     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 0,
+     "support": 1,
+     "score": 11.8
+    },
+    {
      "ticker": "AMP",
      "name": "Ameriprise Financial",
-     "price": 491.32,
+     "price": 493.835,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 09/24·11/20 저점을 이은 상승 빗각 지지선(479)에서 양봉 반등"
      ],
-     "rs_pct": 17.0,
+     "rs_pct": 17.4,
      "flow": null,
-     "stop": 467.14,
-     "target": 507.71,
+     "stop": 467.29,
+     "target": 546.92,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
      "score": 11.7
     },
     {
+     "ticker": "MTB",
+     "name": "M&T Bank",
+     "price": 207.75,
+     "signals": [
+      "trendline"
+     ],
+     "why": [
+      "빗각 지지선 반등 — 10/01·11/20 저점을 이은 하락 빗각 지지선(206)에서 양봉 반등"
+     ],
+     "rs_pct": 16.2,
+     "flow": null,
+     "stop": 201.3,
+     "target": 216.44,
+     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 0,
+     "support": 1,
+     "score": 11.6
+    },
+    {
      "ticker": "GL",
      "name": "Globe Life",
-     "price": 150.94,
+     "price": 151.74,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 10/23·11/19 저점을 이은 하락 빗각 지지선(150)에서 양봉 반등"
      ],
-     "rs_pct": 15.0,
+     "rs_pct": 15.4,
      "flow": null,
-     "stop": 146.41,
+     "stop": 146.59,
      "target": 156.68,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
@@ -1223,17 +1109,17 @@
     {
      "ticker": "LYB",
      "name": "LyondellBasell",
-     "price": 54.945,
+     "price": 55.19,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 10/01·11/23 저점을 이은 하락 빗각 지지선(54)에서 양봉 반등"
      ],
-     "rs_pct": 13.8,
+     "rs_pct": 14.2,
      "flow": null,
      "stop": 52.33,
-     "target": 56.81,
+     "target": 60.92,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
@@ -1242,7 +1128,7 @@
     {
      "ticker": "HBAN",
      "name": "Huntington Bancshares",
-     "price": 14.32,
+     "price": 14.338,
      "signals": [
       "trendline"
      ],
@@ -1261,7 +1147,7 @@
     {
      "ticker": "SYF",
      "name": "Synchrony Financial",
-     "price": 66.075,
+     "price": 66.38,
      "signals": [
       "trendline"
      ],
@@ -1278,28 +1164,28 @@
      "score": 11.1
     },
     {
-     "ticker": "DXCM",
-     "name": "Dexcom",
-     "price": 71.27,
+     "ticker": "SCHW",
+     "name": "Charles Schwab Corporation",
+     "price": 91.35,
      "signals": [
-      "book_granville4"
+      "trendline"
      ],
      "why": [
-      "『차트의 기술』 그랜빌 ④: 20일선 아래로 크게 벌어진 급락(회귀 매수)"
+      "빗각 지지선 반등 — 10/30·11/20 저점을 이은 상승 빗각 지지선(91)에서 양봉 반등"
      ],
-     "rs_pct": 8.6,
+     "rs_pct": 11.0,
      "flow": null,
-     "stop": 69.13,
-     "target": 75.55,
-     "chartNote": "『차트의 기술』에 나온 매수 기법 중 6년 검증에서 평소보다 성과가 좋았던 신호가 나온 자리(▲)입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "stop": 88.61,
+     "target": 95.69,
+     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 10.9
+     "score": 11.1
     },
     {
      "ticker": "INTU",
      "name": "Intuit",
-     "price": 264.64,
+     "price": 266.5,
      "signals": [
       "book_granville4"
      ],
@@ -1308,8 +1194,8 @@
      ],
      "rs_pct": 6.4,
      "flow": null,
-     "stop": 256.7,
-     "target": 280.52,
+     "stop": 258.5,
+     "target": 282.49,
      "chartNote": "『차트의 기술』에 나온 매수 기법 중 6년 검증에서 평소보다 성과가 좋았던 신호가 나온 자리(▲)입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
@@ -1318,26 +1204,26 @@
     {
      "ticker": "ADBE",
      "name": "Adobe Inc.",
-     "price": 217.005,
+     "price": 217.2,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 09/28·11/20 저점을 이은 하락 빗각 지지선(215)에서 양봉 반등"
      ],
-     "rs_pct": 5.8,
+     "rs_pct": 5.2,
      "flow": null,
      "stop": 209.98,
      "target": 229.83,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 10.6
+     "score": 10.5
     },
     {
      "ticker": "CRM",
      "name": "Salesforce",
-     "price": 172.71,
+     "price": 175.51,
      "signals": [
       "book_granville4"
      ],
@@ -1347,7 +1233,7 @@
      "rs_pct": 2.2,
      "flow": null,
      "stop": 166.2,
-     "target": 185.73,
+     "target": 194.13,
      "chartNote": "『차트의 기술』에 나온 매수 기법 중 6년 검증에서 평소보다 성과가 좋았던 신호가 나온 자리(▲)입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
@@ -1359,30 +1245,9 @@
    "phase": "regular",
    "items": [
     {
-     "ticker": "CCEP",
-     "name": "Coca-Cola Europacific Partners PLC",
-     "price": 118.96,
-     "signals": [
-      "pullback",
-      "trendline"
-     ],
-     "why": [
-      "20일선 눌림 반등",
-      "빗각 지지선 반등 — 09/23·11/30 저점을 이은 상승 빗각 지지선(116)에서 양봉 반등"
-     ],
-     "rs_pct": 78.2,
-     "flow": null,
-     "stop": 114.24,
-     "target": 128.41,
-     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 1,
-     "score": 27.8
-    },
-    {
      "ticker": "PANW",
      "name": "Palo Alto Networks, Inc.",
-     "price": 464.95,
+     "price": 468.52,
      "signals": [
       "breakout"
      ],
@@ -1394,8 +1259,8 @@
       "기타(약) NSA 암호화 보안 경고·빅테크 암호화 업그레이드 지원 소식에 사이버보안주 동반 강세, 프리마켓 약 +9%(12/3) — 업종 뉴스,"
      ],
      "flow": null,
-     "stop": 414.59,
-     "target": 565.67,
+     "stop": 417.44,
+     "target": 570.67,
      "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
@@ -1404,7 +1269,7 @@
     {
      "ticker": "IDXX",
      "name": "IDEXX Laboratories, Inc.",
-     "price": 704.53,
+     "price": 704.77,
      "signals": [
       "trendline"
      ],
@@ -1423,7 +1288,7 @@
     {
      "ticker": "MAR",
      "name": "Marriott International, Inc.",
-     "price": 425.93,
+     "price": 425.44,
      "signals": [
       "trendline"
      ],
@@ -1432,8 +1297,8 @@
      ],
      "rs_pct": 96.0,
      "flow": null,
-     "stop": 408.5,
-     "target": 460.79,
+     "stop": 408.01,
+     "target": 460.3,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
@@ -1442,140 +1307,178 @@
     {
      "ticker": "CRWD",
      "name": "CrowdStrike Holdings, Inc.",
-     "price": 269.0125,
+     "price": 271.4222,
      "signals": [
       "breakout"
      ],
      "why": [
       "20일 고점 돌파"
      ],
-     "rs_pct": 94.1,
+     "rs_pct": 95.0,
      "flow": null,
-     "stop": 236.88,
-     "target": 333.27,
+     "stop": 238.7,
+     "target": 336.86,
      "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
-     "score": 19.4
+     "score": 19.5
     },
     {
      "ticker": "COST",
      "name": "Costco Wholesale Corporation",
-     "price": 1101.48,
+     "price": 1098.25,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 09/25·11/24 저점을 이은 상승 빗각 지지선(1,094)에서 양봉 반등"
      ],
-     "rs_pct": 92.1,
+     "rs_pct": 91.1,
      "flow": null,
-     "stop": 1066.96,
+     "stop": 1065.3,
      "target": 1181.59,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 19.2
+     "score": 19.1
+    },
+    {
+     "ticker": "TXN",
+     "name": "Texas Instruments Incorporated",
+     "price": 295.1,
+     "signals": [
+      "macd"
+     ],
+     "why": [
+      "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
+     ],
+     "rs_pct": 87.1,
+     "flow": null,
+     "stop": 266.96,
+     "target": 351.37,
+     "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.7
     },
     {
      "ticker": "ROP",
      "name": "Roper Technologies, Inc.",
-     "price": 482.47,
+     "price": 481.856,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 09/29·11/23 저점을 이은 상승 빗각 지지선(473)에서 양봉 반등"
      ],
-     "rs_pct": 86.1,
+     "rs_pct": 85.1,
      "flow": null,
      "stop": 460.97,
-     "target": 525.46,
+     "target": 523.62,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 18.6
-    },
-    {
-     "ticker": "TXN",
-     "name": "Texas Instruments Incorporated",
-     "price": 289.58,
-     "signals": [
-      "pullback"
-     ],
-     "why": [
-      "20일선 눌림 반등"
-     ],
-     "rs_pct": 85.1,
-     "flow": null,
-     "stop": 280.89,
-     "target": 306.95,
-     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 0,
      "score": 18.5
     },
     {
-     "ticker": "XEL",
-     "name": "Xcel Energy Inc.",
-     "price": 82.32,
+     "ticker": "ISRG",
+     "name": "Intuitive Surgical, Inc.",
+     "price": 415.72,
      "signals": [
       "trendline"
      ],
      "why": [
-      "빗각 지지선 반등 — 09/25·11/19 저점을 이은 상승 빗각 지지선(81)에서 양봉 반등"
+      "빗각 지지선 반등 — 09/10·11/20 저점을 이은 상승 빗각 지지선(406)에서 양봉 반등"
      ],
-     "rs_pct": 74.3,
+     "rs_pct": 82.2,
      "flow": null,
-     "stop": 79.82,
-     "target": 87.32,
+     "stop": 395.87,
+     "target": 455.42,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 17.4
+     "score": 18.2
+    },
+    {
+     "ticker": "ADP",
+     "name": "Automatic Data Processing, Inc.",
+     "price": 312.72,
+     "signals": [
+      "trendline"
+     ],
+     "why": [
+      "빗각 지지선 반등 — 10/05·11/23 저점을 이은 상승 빗각 지지선(307)에서 양봉 반등"
+     ],
+     "rs_pct": 81.2,
+     "flow": null,
+     "stop": 299.87,
+     "target": 338.42,
+     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 0,
+     "support": 1,
+     "score": 18.1
+    },
+    {
+     "ticker": "CCEP",
+     "name": "Coca-Cola Europacific Partners PLC",
+     "price": 118.95,
+     "signals": [
+      "trendline"
+     ],
+     "why": [
+      "빗각 지지선 반등 — 09/23·11/30 저점을 이은 상승 빗각 지지선(116)에서 양봉 반등"
+     ],
+     "rs_pct": 77.2,
+     "flow": null,
+     "stop": 114.23,
+     "target": 128.4,
+     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 0,
+     "support": 1,
+     "score": 17.7
     },
     {
      "ticker": "FER",
      "name": "Ferrovial N.V.",
-     "price": 62.62,
+     "price": 62.81,
      "signals": [
       "macd"
      ],
      "why": [
       "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
      ],
-     "rs_pct": 73.3,
+     "rs_pct": 76.2,
      "flow": null,
-     "stop": 59.74,
-     "target": 68.37,
+     "stop": 59.9,
+     "target": 68.64,
      "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
-     "score": 17.3
+     "score": 17.6
     },
     {
-     "ticker": "SBUX",
-     "name": "Starbucks Corporation",
-     "price": 110.29,
+     "ticker": "FTNT",
+     "name": "Fortinet, Inc.",
+     "price": 168.46,
      "signals": [
-      "macd"
+      "breakout"
      ],
      "why": [
-      "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
+      "20일 고점 돌파"
      ],
-     "rs_pct": 63.4,
+     "rs_pct": 74.3,
      "flow": null,
-     "stop": 106.67,
-     "target": 117.53,
-     "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "stop": 152.22,
+     "target": 200.95,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
-     "score": 16.3
+     "score": 17.4
     },
     {
      "ticker": "EXC",
      "name": "Exelon Corporation",
-     "price": 46.26,
+     "price": 46.28,
      "signals": [
       "bollinger"
      ],
@@ -1584,17 +1487,36 @@
      ],
      "rs_pct": 61.4,
      "flow": null,
-     "stop": 44.87,
-     "target": 49.04,
+     "stop": 44.89,
+     "target": 49.06,
      "chartNote": "변동성 하단(볼린저밴드 하단)까지 밀렸다가 되돌아온 자리입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
      "score": 16.1
     },
     {
+     "ticker": "SBUX",
+     "name": "Starbucks Corporation",
+     "price": 109.9325,
+     "signals": [
+      "macd"
+     ],
+     "why": [
+      "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
+     ],
+     "rs_pct": 60.4,
+     "flow": null,
+     "stop": 106.63,
+     "target": 116.53,
+     "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 16.0
+    },
+    {
      "ticker": "CEG",
      "name": "Constellation Energy Corporation",
-     "price": 266.38,
+     "price": 267.255,
      "signals": [
       "macd"
      ],
@@ -1603,74 +1525,74 @@
      ],
      "rs_pct": 41.6,
      "flow": null,
-     "stop": 241.37,
-     "target": 316.4,
+     "stop": 242.04,
+     "target": 317.68,
      "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
      "score": 14.2
     },
     {
+     "ticker": "PAYX",
+     "name": "Paychex, Inc.",
+     "price": 114.285,
+     "signals": [
+      "trendline"
+     ],
+     "why": [
+      "빗각 지지선 반등 — 09/29·11/19 저점을 이은 상승 빗각 지지선(113)에서 양봉 반등"
+     ],
+     "rs_pct": 37.6,
+     "flow": null,
+     "stop": 110.61,
+     "target": 120.07,
+     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 0,
+     "support": 1,
+     "score": 13.8
+    },
+    {
      "ticker": "TMUS",
      "name": "T-Mobile US, Inc.",
-     "price": 170.61,
+     "price": 170.29,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 10/28·11/19 저점을 이은 상승 빗각 지지선(169)에서 양봉 반등"
      ],
-     "rs_pct": 35.6,
+     "rs_pct": 33.7,
      "flow": null,
      "stop": 165.11,
-     "target": 181.61,
+     "target": 180.65,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 13.6
+     "score": 13.4
     },
     {
      "ticker": "ROST",
      "name": "Ross Stores, Inc.",
-     "price": 206.36,
+     "price": 206.84,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 10/09·11/20 저점을 이은 하락 빗각 지지선(205)에서 양봉 반등"
      ],
-     "rs_pct": 32.7,
+     "rs_pct": 30.7,
      "flow": null,
      "stop": 199.93,
      "target": 228.29,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 13.3
-    },
-    {
-     "ticker": "DXCM",
-     "name": "DexCom, Inc.",
-     "price": 70.7809,
-     "signals": [
-      "book_granville4"
-     ],
-     "why": [
-      "『차트의 기술』 그랜빌 ④: 20일선 아래로 크게 벌어진 급락(회귀 매수)"
-     ],
-     "rs_pct": 24.8,
-     "flow": null,
-     "stop": 68.66,
-     "target": 75.03,
-     "chartNote": "『차트의 기술』에 나온 매수 기법 중 6년 검증에서 평소보다 성과가 좋았던 신호가 나온 자리(▲)입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 12.5
+     "score": 13.1
     },
     {
      "ticker": "INTU",
      "name": "Intuit Inc.",
-     "price": 264.38,
+     "price": 266.56,
      "signals": [
       "book_granville4"
      ],
@@ -1679,8 +1601,8 @@
      ],
      "rs_pct": 18.8,
      "flow": null,
-     "stop": 256.45,
-     "target": 280.24,
+     "stop": 258.56,
+     "target": 282.55,
      "chartNote": "『차트의 기술』에 나온 매수 기법 중 6년 검증에서 평소보다 성과가 좋았던 신호가 나온 자리(▲)입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
@@ -1689,21 +1611,21 @@
     {
      "ticker": "ADBE",
      "name": "Adobe Inc.",
-     "price": 217.04,
+     "price": 217.36,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 09/28·11/20 저점을 이은 하락 빗각 지지선(215)에서 양봉 반등"
      ],
-     "rs_pct": 17.8,
+     "rs_pct": 13.9,
      "flow": null,
      "stop": 209.98,
      "target": 229.83,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 11.8
+     "score": 11.4
     }
    ]
   }
