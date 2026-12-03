@@ -1725,5 +1725,24 @@
    "ETF_US"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-03T09:32+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "SP500",
+   "NASDAQ",
+   "ETF_KR",
+   "ETF_US"
+  ],
+  "added": [
+   "KOSDAQ:코나아이(테마)",
+   "KOSPI:가온전선(테마)",
+   "KOSDAQ:드림시큐리티(테마)",
+   "KOSDAQ:아톤(테마 후보)",
+   "KOSDAQ:RF머트리얼즈(테마 후보)",
+   "KOSDAQ:헥토파이낸셜(테마 후보)"
+  ]
  }
 ]

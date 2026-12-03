@@ -4717,15 +4717,15 @@
  },
  "055550.KS": {
   "per": null,
-  "fper": 6.5019364,
+  "fper": 6.59246,
   "pbr": null,
-  "dy": 0.036000000000000004,
+  "dy": 0.0354,
   "roe": 0.09193,
   "de": null,
   "payout": 0.2581,
   "om": 0.47591,
   "sector": "Financial Services",
-  "at": "2026-11-23T09:07+09:00"
+  "at": "2026-12-03T09:33+09:00"
  },
  "000270.KS": {
   "per": null,
@@ -4741,15 +4741,15 @@
  },
  "086790.KS": {
   "per": null,
-  "fper": 6.9882364,
+  "fper": 6.816316,
   "pbr": null,
-  "dy": 0.039,
+  "dy": 0.039900000000000005,
   "roe": null,
   "de": null,
-  "payout": 0.2976,
+  "payout": 0.3054,
   "om": 0.46617,
   "sector": "Financial Services",
-  "at": "2026-11-23T09:07+09:00"
+  "at": "2026-12-03T09:33+09:00"
  },
  "034730.KS": {
   "per": null,
@@ -5473,15 +5473,15 @@
  },
  "071050.KS": {
   "per": null,
-  "fper": 3.2276378,
+  "fper": 4.2492805,
   "pbr": null,
-  "dy": 0.0718,
+  "dy": 0.0538,
   "roe": 0.20087999,
   "de": null,
-  "payout": 0.173,
+  "payout": 0.1997,
   "om": 0.65775,
   "sector": "Financial Services",
-  "at": "2026-11-23T09:07+09:00"
+  "at": "2026-12-03T09:33+09:00"
  },
  "064350.KS": {
   "per": null,
@@ -5593,15 +5593,15 @@
  },
  "039490.KS": {
   "per": null,
-  "fper": 3.8554218,
+  "fper": 4.9783463,
   "pbr": null,
-  "dy": 0.061,
-  "roe": 0.25375,
-  "de": 6.26619,
-  "payout": 0.176,
-  "om": 0.31171,
+  "dy": 0.0466,
+  "roe": 0.21568,
+  "de": 5.16444,
+  "payout": 0.1909,
+  "om": 0.29517,
   "sector": "Financial Services",
-  "at": "2026-11-23T09:07+09:00"
+  "at": "2026-12-03T09:33+09:00"
  },
  "241560.KS": {
   "per": null,
@@ -5665,7 +5665,7 @@
  },
  "377300.KS": {
   "per": null,
-  "fper": 33.319073,
+  "fper": 36.728336,
   "pbr": null,
   "dy": 0.0,
   "roe": 0.065019995,
@@ -5673,7 +5673,7 @@
   "payout": 0.0,
   "om": 0.11939,
   "sector": "Technology",
-  "at": "2026-11-23T09:07+09:00"
+  "at": "2026-12-03T09:33+09:00"
  },
  "009830.KS": {
   "per": null,
@@ -17698,5 +17698,233 @@
   "om": -0.65116,
   "sector": "Communication Services",
   "at": "2026-12-02T13:21+09:00"
+ },
+ "052400.KQ": {
+  "per": null,
+  "fper": 6.196871,
+  "pbr": null,
+  "dy": 0.0704,
+  "roe": 0.29907,
+  "de": 0.13704,
+  "payout": 0.3759,
+  "om": 0.29482,
+  "sector": "Technology",
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "088340.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": -0.2975,
+  "de": 0.25806,
+  "payout": 0.31149998,
+  "om": -0.14015001,
+  "sector": "Technology",
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "294570.KQ": {
+  "per": null,
+  "fper": 8.958114,
+  "pbr": null,
+  "dy": 0.0146,
+  "roe": 0.04382,
+  "de": 0.05181,
+  "payout": 0.1467,
+  "om": 0.20989001,
+  "sector": "Technology",
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "053580.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": null,
+  "roe": null,
+  "de": null,
+  "payout": null,
+  "om": null,
+  "sector": null,
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "199480.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": -0.12943,
+  "de": 0.3114,
+  "payout": 0.0,
+  "om": -0.048649997,
+  "sector": "Technology",
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "234340.KQ": {
+  "per": null,
+  "fper": 12.507375,
+  "pbr": null,
+  "dy": 0.011000000000000001,
+  "roe": 0.0845,
+  "de": 0.06902,
+  "payout": 0.17969999,
+  "om": 0.1041,
+  "sector": "Technology",
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "064260.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": -0.19379999,
+  "de": 1.01497,
+  "payout": 0.0,
+  "om": -0.06292,
+  "sector": "Technology",
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "063170.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": null,
+  "roe": null,
+  "de": null,
+  "payout": null,
+  "om": null,
+  "sector": null,
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "163730.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0092,
+  "roe": -0.071729995,
+  "de": 0.83176,
+  "payout": 0.18020001,
+  "om": -0.00662,
+  "sector": "Technology",
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "003530.KS": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": 0.03484,
+  "de": 5.04556,
+  "payout": 0.0,
+  "om": 0.23956,
+  "sector": "Financial Services",
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "190650.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0935,
+  "roe": 0.07873,
+  "de": 1.66013,
+  "payout": 0.3884,
+  "om": 0.61762,
+  "sector": "Financial Services",
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "372800.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": null,
+  "roe": null,
+  "de": null,
+  "payout": null,
+  "om": null,
+  "sector": null,
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "001200.KS": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0481,
+  "roe": 0.12461001,
+  "de": 4.46757,
+  "payout": 0.113900006,
+  "om": 0.43716,
+  "sector": "Financial Services",
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "041190.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": 0.04792,
+  "de": null,
+  "payout": 0.0,
+  "om": -4.32322,
+  "sector": "Financial Services",
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "102370.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": -0.03828,
+  "de": 0.73919,
+  "payout": 0.8077,
+  "om": -0.16525999,
+  "sector": "Industrials",
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "042000.KQ": {
+  "per": null,
+  "fper": 10.128923,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": 0.12458,
+  "de": 0.06356,
+  "payout": 0.0,
+  "om": 0.102539994,
+  "sector": "Technology",
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "115310.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0278,
+  "roe": 0.083009996,
+  "de": 0.01509,
+  "payout": 0.1543,
+  "om": 0.30139,
+  "sector": "Communication Services",
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "025770.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.037000000000000005,
+  "roe": 0.09584,
+  "de": 0.02727,
+  "payout": 0.31350002,
+  "om": 0.04276,
+  "sector": "Industrials",
+  "at": "2026-12-03T09:33+09:00"
+ },
+ "039290.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": null,
+  "roe": null,
+  "de": null,
+  "payout": null,
+  "om": null,
+  "sector": null,
+  "at": "2026-12-03T09:33+09:00"
  }
 }
