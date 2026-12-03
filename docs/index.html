@@ -261,7 +261,7 @@ function card(p){
 }
 async function drawChart(host,p){
   const box=el("div","chart"); host.append(box);
-  if(p.chartNote) host.append(el("div","note",p.chartNote));
+  if(p.chartNote) host.append(el("div","note",p.chartNote.replace("▲가 추천 시점입니다","보라색 점이 추천 시점·가격입니다")));
   let j; try{ j=await fetch("data/prices/"+p.ticker.replace("^","IDX_")+".json?t="+Date.now()).then(r=>r.json()); }
   catch(e){ box.replaceWith(el("div","empty","차트 데이터가 아직 없습니다. 다음 갱신 때 채워집니다.")); return; }
   box.style.height="300px"; box.style.position="relative";
@@ -278,8 +278,8 @@ function openChartZoom(p,j){
   const box=el("div","chart"); box.style.height="auto"; sh.append(box);
   const h=Math.max(320,Math.min(innerHeight*0.62,620));
   requestAnimationFrame(()=>buildChart(box,p,j,h,true,leg));
-  sh.append(el("div","note","두 손가락으로 확대·축소, 끌어서 이동, 누르고 있으면 그날 가격이 위에 나옵니다. 보라색 ▲가 추천 시점입니다."));
-  if(p.chartNote) sh.append(el("div","note",p.chartNote));
+  sh.append(el("div","note","두 손가락으로 확대·축소, 끌어서 이동, 누르고 있으면 그날 가격이 위에 나옵니다. 보라색 점선이 추천 가격·추천 시점이고, 두 선이 만나는 점이 추천한 자리입니다."));
+  if(p.chartNote) sh.append(el("div","note",p.chartNote.replace("▲가 추천 시점입니다","보라색 점이 추천 시점·가격입니다")));
 }
 function buildChart(box,p,j,height,big,leg){
   const dark = matchMedia("(prefers-color-scheme: dark)").matches;
@@ -304,8 +304,25 @@ function buildChart(box,p,j,height,big,leg){
   if(p.stop) cs.createPriceLine({price:+p.stop,color:"#ef4444",lineStyle:2,lineWidth:1,title:"손절"});
   if(p.target) cs.createPriceLine({price:+p.target,color:"#22c55e",lineStyle:2,lineWidth:1,title:"목표"});
   const rec=d.find(x=>x.time>=p.recDate);
-  // 추천 시점 ▲: 오른쪽 끝 손절·목표 글자에 가리지 않도록 차트 오른쪽에 여백(rightOffset)을 둔다
-  if(rec) cs.setMarkers([{time:rec.time,position:"belowBar",color:"#a78bfa",shape:"arrowUp",text:"추천",size:big?1.5:1.3}]);
+  // 추천: 손절·목표처럼 가격 앞에 '추천' 가로선 + 추천 시점 세로선, 두 선이 만나는 곳에 점
+  const RC="#a78bfa", rp=+p.recPrice;
+  if(rp) cs.createPriceLine({price:rp,color:RC,lineStyle:2,lineWidth:1,title:"추천"});
+  let place=()=>{};
+  if(rec){
+    box.style.position="relative";
+    const vl=el("div"), dot=el("div");
+    Object.assign(vl.style,{position:"absolute",top:"0",width:"0",borderLeft:"1px dashed "+RC,pointerEvents:"none",zIndex:"2",display:"none"});
+    Object.assign(dot.style,{position:"absolute",width:"10px",height:"10px",marginLeft:"-5px",marginTop:"-5px",borderRadius:"50%",background:RC,border:"2px solid "+(dark?"#111318":"#fff"),pointerEvents:"none",zIndex:"2",display:"none"});
+    box.append(vl,dot);
+    place=()=>{ const x=ch.timeScale().timeToCoordinate(rec.time), pane=height-(ch.timeScale().height()||0);
+      if(x==null){ vl.style.display=dot.style.display="none"; return; }
+      Object.assign(vl.style,{left:x+"px",height:pane+"px",display:"block"});
+      const y=rp?cs.priceToCoordinate(rp):null;
+      if(y==null){ dot.style.display="none"; return; }
+      Object.assign(dot.style,{left:x+"px",top:y+"px",display:"block"}); };
+    ch.timeScale().subscribeVisibleLogicalRangeChange(()=>requestAnimationFrame(place));
+    if(big) ch.subscribeCrosshairMove(()=>requestAnimationFrame(place));
+  }
   const n=d.length;
   // 작은 차트도 큰 차트처럼 최근 구간(약 3개월)을 크게 보여주고, 오른쪽 여백을 둬 ▲가 가리지 않게 한다
   const ri=rec?d.indexOf(rec):n-1;   // 오래된 추천이면 추천 시점이 보이도록 더 앞에서 시작
@@ -317,7 +334,8 @@ function buildChart(box,p,j,height,big,leg){
     show(d[n-1]);
     ch.subscribeCrosshairMove(e=>{ const t=e&&e.time; show(t?d.find(y=>y.time===t):d[n-1]); });
   }
-  new ResizeObserver(()=>ch.applyOptions({width:box.clientWidth})).observe(box);
+  new ResizeObserver(()=>{ ch.applyOptions({width:box.clientWidth}); requestAnimationFrame(place); }).observe(box);
+  setTimeout(place,50);
   return ch;
 }
 function outcomeOf(p){

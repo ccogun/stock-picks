@@ -467,7 +467,7 @@ def describe_chart(df: pd.DataFrame, currency: str) -> str:
     long = "" if math.isnan(ma200) else (" · 200일선 위" if last > ma200 else " · 200일선 아래")
     heat = "과열권" if r >= 70 else ("침체권" if r <= 30 else "중립")
     return (f"차트 상태: {pos}{long}. RSI {r:.0f}({heat}), 52주 고점 대비 {(last / hi - 1) * 100:+.1f}%. "
-            f"주황선 20일선({fmt_price(ma20, currency)}), 파란선 50일선({fmt_price(ma50, currency)}), ▲가 추천 시점입니다.")
+            f"주황선 20일선({fmt_price(ma20, currency)}), 파란선 50일선({fmt_price(ma50, currency)}), 보라색 점이 추천 시점·가격입니다.")
 
 
 def write_prices(ticker: str, df: pd.DataFrame, keep: int = 160) -> None:
