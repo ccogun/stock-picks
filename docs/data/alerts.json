@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 147.2,
-   "lastAt": "2026-12-03T18:18:54-05:00"
+   "last": 147.39,
+   "lastAt": "2026-12-03T18:23:33-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 147.2,
-   "lastAt": "2026-12-03T18:18:54-05:00"
+   "last": 147.39,
+   "lastAt": "2026-12-03T18:23:33-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 147.2,
-   "lastAt": "2026-12-03T18:18:54-05:00"
+   "last": 147.39,
+   "lastAt": "2026-12-03T18:23:33-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 47.49,
-   "lastAt": "2026-12-03T18:19:30-05:00"
+   "last": 47.55,
+   "lastAt": "2026-12-03T18:25:30-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 489.0,
-   "lastAt": "2026-12-03T18:19:27-05:00"
+   "last": 489.91,
+   "lastAt": "2026-12-03T18:25:07-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 489.0,
-   "lastAt": "2026-12-03T18:19:27-05:00"
+   "last": 489.91,
+   "lastAt": "2026-12-03T18:25:07-05:00"
   },
   {
    "id": "hold-2026-12-02-KOSPI-theme-103590.KS-12031549",
@@ -155,7 +155,18 @@
    "hitAt": "2026-12-04T08:19+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-02-KOSDAQ-theme_cand-065350.KQ-12040825",
+   "kind": "holding",
+   "ticker": "065350.KQ",
+   "name": "신성델타테크",
+   "msg": "신성델타테크 — 1/4 추가 익절, 나머지는 추적: 현재 42,500원(+32.4%) · 매도 1/4 · 42,500원 부근(지정가) | 2차 목표 42,037원(+31.0%) 도달, 추적 손절선 37,707원",
+   "active": false,
+   "hitAt": "2026-12-04T08:25+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-04T08:19+09:00"
+ "checkedAt": "2026-12-04T08:25+09:00"
 }
