@@ -107,11 +107,8 @@ async function load(){
   try{ state.cat=(await fetch("data/catalysts.json"+bust).then(r=>r.ok?r.json():{})).items||[]; }catch(e){ state.cat=[]; }
   try{ state.gate=(await fetch("data/gate.json"+bust).then(r=>r.ok?r.json():{})).items||{}; }catch(e){ state.gate={}; }
   try{ state.appr=(await fetch("data/approvals.json"+bust).then(r=>r.ok?r.json():{})).items||{}; }catch(e){ state.appr={}; }
-  try{ const hj=await fetch("data/holdings.json"+bust).then(r=>r.ok?r.json():{}); const hist=hj.history||{};
-    const local=getHold(), del=getDeleted(); let n=0;
-    Object.entries(hist).forEach(([id,v])=>{ if(!local[id]&&!del.has(id)&&v&&v.price){ const {ticker,name,...rest}=v; local[id]=rest; n++; } });
-    if(n){ localStorage.setItem(HKEY,JSON.stringify(local)); kwToast("매수 이력 "+n+"건을 백업에서 복원했어요"); }
-    if(localStorage.getItem(XKEY)===null&&Array.isArray(hj.hidden)&&hj.hidden.length) setHidden(new Set(hj.hidden));
+  try{ await mergeHistory(); }catch(e){}
+  try{ const hj=state._hj||{}; const local=getHold();
     if(ghToken()&&!hj.history&&Object.keys(local).length) syncHoldings();   // 첫 백업
   }catch(e){}
   // 10분 시세 덮어쓰기(분석 갱신보다 새 시세면 현재가·수익률·지수 대비를 다시 계산)
@@ -646,7 +643,7 @@ function getHold(){ try{ return JSON.parse(localStorage.getItem(HKEY)||"{}"); }c
 // 목록에서 삭제(숨기기): 이 폰에만 저장. 추천 기록·성과 집계는 그대로 남는다.
 const XKEY="sp_hidden_v1";
 function getHidden(){ try{ return new Set(JSON.parse(localStorage.getItem(XKEY)||"[]")); }catch(e){ return new Set(); } }
-function setHidden(set){ try{ localStorage.setItem(XKEY,JSON.stringify([...set])); }catch(e){} }
+function setHidden(set,at){ try{ localStorage.setItem(XKEY,JSON.stringify([...set])); localStorage.setItem(XKEY+"_u",String(at||Date.now())); }catch(e){} }
 function longPress(node, fn){ let t=null, fired=false;
   const start=()=>{ fired=false; t=setTimeout(()=>{ fired=true; if(navigator.vibrate) navigator.vibrate(30); fn(); },600); };
   const stop=()=>{ clearTimeout(t); };
@@ -660,10 +657,33 @@ function askHide(g){ const hold=getHold(), mine=g.filter(x=>hold[x.id]);
     mine.forEach(x=>setHold(x.id,null)); if(ghToken()) syncHoldings(); }
   const h=getHidden(); g.forEach(x=>h.add(x.id)); setHidden(h); if(ghToken()) syncHoldings(); kwToast(g[0].name+" 삭제됨"); drawList(); }
 const DKEY="sp_hold_deleted_v1";
-function getDeleted(){ try{ return new Set(JSON.parse(localStorage.getItem(DKEY)||"[]")); }catch(e){ return new Set(); } }
-function setHold(id,v){ const all=getHold(); if(v) all[id]=v; else delete all[id];
-  try{ const d=getDeleted(); if(v) d.delete(id); else d.add(id); localStorage.setItem(DKEY,JSON.stringify([...d])); }catch(e){}
+function getDeleted(){ try{ const j=JSON.parse(localStorage.getItem(DKEY)||"{}");
+  if(Array.isArray(j)){ const m={}; j.forEach(id=>m[id]=1); return m; } return j||{}; }catch(e){ return {}; } }   // {id: 삭제 시각}
+function setHold(id,v,keepTime){ const all=getHold(); if(v){ all[id]=keepTime?v:{...v,u:Date.now()}; } else delete all[id];
+  try{ const d=getDeleted(); if(v) delete d[id]; else d[id]=Date.now(); localStorage.setItem(DKEY,JSON.stringify(d)); }catch(e){}
   try{ localStorage.setItem(HKEY,JSON.stringify(all)); return true; }catch(e){ return false; } }
+// 기기 간 매수·매도 이력 맞추기. 토큰이 있으면 GitHub에서 바로(최신), 없으면 화면 서버 사본(1~2분 늦을 수 있음)
+async function mergeHistory(){
+  let hj=null; const tk=ghToken();
+  if(tk) try{ hj=await fetch("https://api.github.com/repos/"+REPO+"/contents/"+HPATH+"?ref=main&t="+Date.now(),
+      {headers:{Authorization:"Bearer "+tk, Accept:"application/vnd.github.raw+json"}, cache:"no-store"}).then(r=>r.ok?r.json():null); }catch(e){}
+  if(!hj) hj=await fetch("data/holdings.json?t="+Date.now()).then(r=>r.ok?r.json():{});
+  state._hj=hj;
+  const hist=hj.history||{}, rdel=hj.deleted||{}, local=getHold(), ldel=getDeleted();
+  const score=v=>[(v&&v.u)||0, v&&v.sold?1:0, ((v&&v.sells)||[]).length];
+  const newer=(a,b)=>{ const x=score(a), y=score(b); for(let i=0;i<3;i++){ if(x[i]!==y[i]) return x[i]>y[i]; } return false; };
+  let add=0, upd=0, del=0;
+  Object.entries(hist).forEach(([id,v])=>{ if(!v||!v.price) return; const {ticker,name,...rest}=v;
+    if(ldel[id]&&ldel[id]>=(rest.u||0)) return;                       // 이 기기에서 더 나중에 지움
+    if(!local[id]){ local[id]=rest; add++; } else if(newer(rest,local[id])){ local[id]=rest; upd++; } });
+  Object.entries(rdel).forEach(([id,t])=>{ if(local[id]&&t>((local[id].u)||0)){ delete local[id]; ldel[id]=t; del++; } });
+  if(add||upd||del){ localStorage.setItem(HKEY,JSON.stringify(local)); localStorage.setItem(DKEY,JSON.stringify(ldel));
+    kwToast("다른 기기의 기록 반영: 추가 "+add+" · 변경 "+upd+" · 삭제 "+del); }
+  // 이 기기 쪽이 더 최신이거나 백업에 없는 기록이 있으면 올려서 다른 기기도 받게 함
+  if(tk&&hj.history&&Object.entries(local).some(([id,v])=>!hist[id]||newer(v,hist[id]))) syncHoldings();
+  let lu=0; try{ lu=+(localStorage.getItem(XKEY+"_u")||0); }catch(e){}
+  if(Array.isArray(hj.hidden)&&((hj.hiddenU||0)>lu||localStorage.getItem(XKEY)===null)) setHidden(new Set(hj.hidden), hj.hiddenU||1);
+}
 // 처음 열 때 지금 열려 있는 장을 기본으로: 한국 07~17시(평일)는 한국, 미국 거래시간(프리·애프터 포함, 평일 04~20시 ET)은 미국
 function defaultRegion(){ const now=new Date();
   const part=(tz)=>{ const f=new Intl.DateTimeFormat("en-US",{timeZone:tz,weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(now);
@@ -686,7 +706,8 @@ async function syncHoldings(){
   // 전체 이력 백업(매도 기록 포함) — 앱을 다시 깔거나 다른 기기에서 열면 여기서 복원
   const history={}; Object.entries(hold).forEach(([id,v])=>{ if(!v) return; const pk=state.picks.find(x=>x.id===id)||{};
     history[id]={...v, ticker:pk.ticker, name:pk.name}; });
-  const body=JSON.stringify({updated:new Date().toISOString().slice(0,16), items, history, hidden:[...getHidden()]},null,1);
+  let hu=0; try{ hu=+(localStorage.getItem(XKEY+"_u")||0); }catch(e){}
+  const body=JSON.stringify({updated:new Date().toISOString().slice(0,16), items, history, deleted:getDeleted(), hidden:[...getHidden()], hiddenU:hu},null,1);
   const api="https://api.github.com/repos/"+REPO+"/contents/"+HPATH, H={Authorization:"Bearer "+tk, Accept:"application/vnd.github+json"};
   for(let i=0;i<2;i++){
     let sha; const g=await fetch(api+"?ref=main",{headers:H}); if(g.status===401||g.status===403) return {ok:false, why:"auth"};
