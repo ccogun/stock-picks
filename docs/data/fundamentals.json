@@ -10557,7 +10557,7 @@
   "payout": null,
   "om": null,
   "sector": null,
-  "at": "2026-11-26T09:52+09:00"
+  "at": "2026-12-03T12:21+09:00"
  },
  "488900.KQ": {
   "per": null,
@@ -10693,7 +10693,7 @@
  },
  "044490.KQ": {
   "per": null,
-  "fper": 6.441496,
+  "fper": 8.222758,
   "pbr": null,
   "dy": 0.0,
   "roe": -0.01273,
@@ -10701,7 +10701,7 @@
   "payout": 0.0,
   "om": -0.0098,
   "sector": "Industrials",
-  "at": "2026-11-26T09:52+09:00"
+  "at": "2026-12-03T12:21+09:00"
  },
  "042370.KQ": {
   "per": null,
@@ -10749,7 +10749,7 @@
   "payout": null,
   "om": null,
   "sector": null,
-  "at": "2026-11-26T09:52+09:00"
+  "at": "2026-12-03T12:21+09:00"
  },
  "030520.KQ": {
   "per": null,
@@ -10893,7 +10893,7 @@
   "payout": 0.8621,
   "om": 0.07852,
   "sector": "Technology",
-  "at": "2026-11-26T09:52+09:00"
+  "at": "2026-12-03T12:21+09:00"
  },
  "323350.KQ": {
   "per": null,
@@ -10905,7 +10905,7 @@
   "payout": 0.0,
   "om": 0.22857,
   "sector": "Industrials",
-  "at": "2026-11-26T09:52+09:00"
+  "at": "2026-12-03T12:21+09:00"
  },
  "085910.KQ": {
   "per": null,
@@ -10917,7 +10917,7 @@
   "payout": null,
   "om": null,
   "sector": null,
-  "at": "2026-11-26T09:52+09:00"
+  "at": "2026-12-03T12:21+09:00"
  },
  "170920.KQ": {
   "per": null,
@@ -10941,7 +10941,7 @@
   "payout": null,
   "om": null,
   "sector": null,
-  "at": "2026-11-26T09:52+09:00"
+  "at": "2026-12-03T12:21+09:00"
  },
  "452280.KQ": {
   "per": null,
@@ -10977,7 +10977,7 @@
   "payout": null,
   "om": null,
   "sector": null,
-  "at": "2026-11-26T09:52+09:00"
+  "at": "2026-12-03T12:21+09:00"
  },
  "475150.KS": {
   "per": null,
@@ -18118,5 +18118,149 @@
   "om": null,
   "sector": null,
   "at": "2026-12-03T11:21+09:00"
+ },
+ "457550.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0222,
+  "roe": 0.09009,
+  "de": 0.01158,
+  "payout": 0.303,
+  "om": 0.10326,
+  "sector": "Utilities",
+  "at": "2026-12-03T12:21+09:00"
+ },
+ "019990.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": null,
+  "roe": null,
+  "de": null,
+  "payout": null,
+  "om": null,
+  "sector": null,
+  "at": "2026-12-03T12:21+09:00"
+ },
+ "054540.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0348,
+  "roe": 0.039619997,
+  "de": 0.8365900000000001,
+  "payout": 0.3191,
+  "om": 0.03247,
+  "sector": "Basic Materials",
+  "at": "2026-12-03T12:21+09:00"
+ },
+ "012210.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": 0.0469,
+  "de": null,
+  "payout": 0.0,
+  "om": 0.05322,
+  "sector": "Consumer Cyclical",
+  "at": "2026-12-03T12:21+09:00"
+ },
+ "011700.KS": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.01,
+  "roe": -0.0345,
+  "de": 0.22074000000000002,
+  "payout": 0.13159999,
+  "om": -0.048410002,
+  "sector": "Industrials",
+  "at": "2026-12-03T12:21+09:00"
+ },
+ "053690.KS": {
+  "per": null,
+  "fper": 5.994318,
+  "pbr": null,
+  "dy": 0.0256,
+  "roe": 0.04032,
+  "de": 0.38799,
+  "payout": 0.4269,
+  "om": 0.045560002,
+  "sector": "Industrials",
+  "at": "2026-12-03T12:21+09:00"
+ },
+ "126720.KS": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.048,
+  "roe": 0.1016,
+  "de": 0.06674000000000001,
+  "payout": 0.22469999,
+  "om": 0.10272,
+  "sector": "Industrials",
+  "at": "2026-12-03T12:21+09:00"
+ },
+ "007460.KS": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": -0.39810002,
+  "de": 0.45399999999999996,
+  "payout": 0.0,
+  "om": -0.60315,
+  "sector": "Industrials",
+  "at": "2026-12-03T12:21+09:00"
+ },
+ "038010.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.021400000000000002,
+  "roe": 0.05455,
+  "de": 0.07289,
+  "payout": 0.1384,
+  "om": 0.03892,
+  "sector": "Basic Materials",
+  "at": "2026-12-03T12:21+09:00"
+ },
+ "140520.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0803,
+  "roe": 0.028870001,
+  "de": 0.55785,
+  "payout": 0.7426,
+  "om": 0.016339999,
+  "sector": "Basic Materials",
+  "at": "2026-12-03T12:21+09:00"
+ },
+ "081150.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": null,
+  "roe": null,
+  "de": null,
+  "payout": null,
+  "om": null,
+  "sector": null,
+  "at": "2026-12-03T12:21+09:00"
+ },
+ "187220.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.051500000000000004,
+  "roe": -0.04419,
+  "de": 0.92822,
+  "payout": 0.5236,
+  "om": -0.056599997,
+  "sector": "Technology",
+  "at": "2026-12-03T12:21+09:00"
  }
 }
