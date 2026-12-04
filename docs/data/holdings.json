@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:54",
+ "updated": "2026-12-04T02:55",
  "items": [
   {
    "id": "2026-11-27-KOSPI-combined-003490.KS",
@@ -98,6 +98,15 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 2691,
+   "at": "2026-12-04"
+  },
+  {
+   "id": "2026-12-04-KOSPI-strategy-097950.KS",
+   "ticker": "097950.KS",
+   "name": "CJ제일제당",
+   "market": "KOSPI",
+   "currency": "KRW",
+   "price": 186429,
    "at": "2026-12-04"
   }
  ],
@@ -302,6 +311,13 @@
    "u": 1796352208375,
    "ticker": "201490.KQ",
    "name": "미투온"
+  },
+  "2026-12-04-KOSPI-strategy-097950.KS": {
+   "price": 186429,
+   "at": "2026-12-04",
+   "u": 1796352919705,
+   "ticker": "097950.KS",
+   "name": "CJ제일제당"
   }
  },
  "deleted": {},
