@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 147.07,
-   "lastAt": "2026-12-03T19:00:36-05:00"
+   "last": 147.04,
+   "lastAt": "2026-12-03T19:03:41-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 147.07,
-   "lastAt": "2026-12-03T19:00:36-05:00"
+   "last": 147.04,
+   "lastAt": "2026-12-03T19:03:41-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 147.07,
-   "lastAt": "2026-12-03T19:00:36-05:00"
+   "last": 147.04,
+   "lastAt": "2026-12-03T19:03:41-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 47.34,
-   "lastAt": "2026-12-03T19:01:45-05:00"
+   "last": 47.24,
+   "lastAt": "2026-12-03T19:03:53-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 489.53,
-   "lastAt": "2026-12-03T19:01:33-05:00"
+   "last": 489.59,
+   "lastAt": "2026-12-03T19:03:07-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 489.53,
-   "lastAt": "2026-12-03T19:01:33-05:00"
+   "last": 489.59,
+   "lastAt": "2026-12-03T19:03:07-05:00"
   },
   {
    "id": "hold-2026-12-02-KOSPI-theme-103590.KS-12031549",
@@ -199,7 +199,18 @@
    "hitAt": "2026-12-04T09:01+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-03-KOSDAQ-theme_cand-042510.KQ-12040903",
+   "kind": "holding",
+   "ticker": "042510.KQ",
+   "name": "라온시큐어",
+   "msg": "라온시큐어 — 보유 · 손절선을 매수가로 올리기: 현재 22,800원(+6.0%) · 손절선 21,500원(매수가) — 최고 종가 22,800원(+6.0%)",
+   "active": false,
+   "hitAt": "2026-12-04T09:03+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-04T09:01+09:00"
+ "checkedAt": "2026-12-04T09:03+09:00"
 }
