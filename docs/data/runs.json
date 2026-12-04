@@ -1,13 +1,5 @@
 [
  {
-  "at": "2026-11-20T17:34+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ"
-  ],
-  "added": []
- },
- {
   "at": "2026-11-20T19:26+09:00",
   "scanned": [
    "KOSPI",
@@ -1964,5 +1956,19 @@
    "ETF_US"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-04T09:20+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "SP500",
+   "NASDAQ",
+   "ETF_KR",
+   "ETF_US"
+  ],
+  "added": [
+   "KOSPI:CJ제일제당(strategy)"
+  ]
  }
 ]
