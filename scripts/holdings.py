@@ -150,7 +150,8 @@ def main() -> None:
         cur = nv["p"] if nv else float(df["Close"].iloc[-1])   # 네이버 실시간(장전·장후 포함), 실패 시 일봉 마지막 값
         key = f"{h['id']}|{h['price']}"
         mem = dict(state.get(key, {}).get("mem") or {})
-        if not mem:   # 처음이면 이미 보낸 알림에서 진행 단계를 되살림
+        if not mem.get("v"):   # 처음이면 이미 보낸 알림에서 진행 단계를 되살림
+            mem["v"] = 2
             for al in alerts.get("alerts", []):
                 if al.get("kind") != "holding" or al.get("ticker") != h["ticker"] or (al.get("hitAt") or "") < (h.get("at") or ""):
                     continue
