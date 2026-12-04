@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:04",
+ "updated": "2026-12-04T15:05",
  "items": [
   {
    "id": "2026-11-27-KOSPI-combined-003490.KS",
@@ -116,6 +116,15 @@
    "market": "KOSPI",
    "currency": "KRW",
    "price": 273808,
+   "at": "2026-12-04"
+  },
+  {
+   "id": "2026-12-03-SP500-chart-FTNT",
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "market": "SP500",
+   "currency": "USD",
+   "price": 166.7433,
    "at": "2026-12-04"
   }
  ],
@@ -336,11 +345,18 @@
    "name": "가온전선"
   },
   "2026-12-03-SP500-chart-FTNT": {
-   "price": null,
+   "price": 166.7433,
    "at": "2026-12-04",
-   "u": 1796396645056,
+   "u": 1796396658368,
    "ticker": "FTNT",
    "name": "Fortinet"
+  },
+  "2026-12-02-NASDAQ-strategy-AEP": {
+   "price": null,
+   "at": "2026-12-04",
+   "u": 1796396720353,
+   "ticker": "AEP",
+   "name": "American Electric Power Company, Inc."
   }
  },
  "deleted": {},
