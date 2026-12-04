@@ -17,7 +17,8 @@ HOLD = DATA / "holdings.json"
 STATE = DATA / "holdings_state.json"
 ALERTS = DATA / "alerts.json"
 SHORT = {"swing", "theme", "theme_cand"}
-QUIET = {"보유", "보유 · 추가 매수 금지", "보유 (추적 손절)"}   # 이 상태로 바뀔 때는 알리지 않음
+QUIET = {"보유", "보유 · 추가 매수 금지", "보유 (추적 손절)", "경계 · 손절선 이탈 확인 중"}   # 이 상태로 바뀔 때는 알리지 않음
+EXIT = {"전량 손절", "본전 정리", "남은 물량 정리", "절반 부분 손절"}
 
 
 def fmt(v: float, cur: str) -> str:
@@ -100,6 +101,26 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None, mem: dict | N
             a, why = "경계 · 추가 매수 금지", f"손절선 {P(stop)}까지 {(cur / stop - 1) * 100:.1f}% 남음"
         else:
             a, why = "보유 · 추가 매수 금지", f"손절 {P(stop)}({pc(stop)})"
+    # ── 오락가락 방지 ──
+    # 1) 정리·손절 안내는 한 번 나가면 번복하지 않음(반등해도 유지). 매도 기록을 남기면 그때 멈춤.
+    # 2) 손절선 근처 잔흔들림에 바로 정리하지 않음: 2번 연속(약 4분) 이탈하거나, 손절선보다 0.5ATR 넘게 깨질 때만 확정.
+    today = str(df.index[-1].date())
+    ex = mem.get("exit")
+    if ex:
+        a = ex["a"]
+        why = f"{ex['at']} {ex.get('px', '')} 정리 안내 — 반등해도 번복하지 않아요. 매도했으면 앱에 매도 기록을 남겨주세요"
+        return a, f"현재 {P(cur)}({(cur / b - 1) * 100:+.1f}%) · {why}"
+    if a in EXIT and a != "절반 부분 손절":
+        line = trail if a == "남은 물량 정리" else stop
+        mem["below"] = int(mem.get("below") or 0) + 1
+        if mem["below"] < 2 and cur > line - 0.5 * atr:
+            a, why = "경계 · 손절선 이탈 확인 중", f"{P(line)} 살짝 아래 — 2분 뒤에도 아래면 정리 안내(잔흔들림 거르기)"
+            return a, f"현재 {P(cur)}({(cur / b - 1) * 100:+.1f}%) · {why}"
+        mem["exit"] = {"a": a, "at": today[5:].replace("-", "/"), "px": P(cur)}
+    elif a == "절반 부분 손절":
+        pass
+    else:
+        mem["below"] = 0
     step = {"1/4 추가 익절, 나머지는 추적": "t2", "절반 익절": "t1", "1/3 부분 익절": "hot"}.get(a)
     if step:
         mem["done"] = sorted(done | {step} | ({"t1"} if step == "t2" else set()))
@@ -167,7 +188,7 @@ def main() -> None:
         prev = state.get(key, {}).get("action")
         state[key] = {"action": action, "detail": detail, "at": now.isoformat(timespec="minutes"), "mem": mem,
                       "ticker": h["ticker"], "id": h["id"]}
-        back = prev == "1차 익절 근접" and action.startswith("보유")   # 근접했다가 살짝 밀린 건 알리지 않음
+        back = (prev in ("1차 익절 근접", "경계 · 손절선 이탈 확인 중")) and action.startswith("보유")   # 살짝 오갔다 돌아온 건 알리지 않음
         dup = (h["ticker"], f"{h.get('name')} — {action}") in recent_sent   # 20시간 안에 같은 안내를 이미 보냄
         if action != prev and not (prev is None and action in QUIET) and action not in QUIET and not back and not dup:
             alerts.setdefault("alerts", []).append({
