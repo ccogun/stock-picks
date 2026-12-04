@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:07",
+ "updated": "2026-12-04T15:04",
  "items": [
   {
    "id": "2026-11-27-KOSPI-combined-003490.KS",
@@ -334,6 +334,13 @@
    "u": 1796364221969,
    "ticker": "000500.KS",
    "name": "가온전선"
+  },
+  "2026-12-03-SP500-chart-FTNT": {
+   "price": null,
+   "at": "2026-12-04",
+   "u": 1796396645056,
+   "ticker": "FTNT",
+   "name": "Fortinet"
   }
  },
  "deleted": {},
