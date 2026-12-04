@@ -16,12 +16,12 @@ FILE = DATA / "alerts.json"
 APP = "https://ccogun.github.io/stock-picks/"
 
 
-def actions(ticker, name):
-    """알림 아래 버튼: 종목 분석창 열기(알림 본문을 누르면 ntfy 앱에서 전체 내용을 본다)."""
+def link(ticker=None):
+    """알림을 누르면 열 주소: 그 종목 분석창(종목이 없으면 앱 첫 화면)."""
     if not ticker:
-        return [{"action": "view", "label": "📊 앱 열기", "url": APP}]
+        return APP
     from urllib.parse import quote
-    return [{"action": "view", "label": f"📊 {name or ticker} 분석"[:40], "url": APP + "?s=" + quote(ticker)}]
+    return APP + "?s=" + quote(ticker)
 
 
 # 알림 모양: 제목 "[성격/할 일] 종목명", 그림은 성격별 하나, 본문 1줄 가격(%) · 2줄부터 상세
@@ -76,7 +76,7 @@ def main() -> None:
         try:
             r = requests.post("https://ntfy.sh/", json={"topic": TOPIC, "title": title, "message": msg,
                                                         "tags": tags, "priority": pr,
-                                                        "actions": actions(a.get("ticker"), a.get("name"))}, timeout=15)
+                                                        "click": link(a.get("ticker"))}, timeout=15)
             if r.ok:
                 a["notified"], a["notifiedBy"] = True, "ntfy"
                 sent += 1
