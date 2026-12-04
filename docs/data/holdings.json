@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:39",
+ "updated": "2026-12-04T02:40",
  "items": [
   {
    "id": "2026-11-27-KOSPI-combined-003490.KS",
@@ -9,15 +9,6 @@
    "currency": "KRW",
    "price": 30075,
    "at": "2026-11-27"
-  },
-  {
-   "id": "2026-11-30-KOSDAQ-theme-050890.KQ",
-   "ticker": "050890.KQ",
-   "name": "쏠리드",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 9865,
-   "at": "2026-11-30"
   },
   {
    "id": "2026-11-30-KOSDAQ-theme-368770.KQ",
@@ -81,6 +72,15 @@
    "currency": "KRW",
    "price": 21500,
    "at": "2026-12-03"
+  },
+  {
+   "id": "2026-12-04-KOSDAQ-theme-054920.KQ",
+   "ticker": "054920.KQ",
+   "name": "한컴위드",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 5363,
+   "at": "2026-12-04"
   }
  ],
  "history": {
@@ -193,6 +193,11 @@
   "2026-11-30-KOSDAQ-theme-050890.KQ": {
    "price": 9865,
    "at": "2026-11-30",
+   "sold": {
+    "price": 9830,
+    "at": "2026-12-04"
+   },
+   "u": 1796352052901,
    "ticker": "050890.KQ",
    "name": "쏠리드"
   },
@@ -260,9 +265,9 @@
    "name": "라온시큐어"
   },
   "2026-12-04-KOSDAQ-theme-054920.KQ": {
-   "price": null,
+   "price": 5363,
    "at": "2026-12-04",
-   "u": 1796351957619,
+   "u": 1796351962438,
    "ticker": "054920.KQ",
    "name": "한컴위드"
   }
