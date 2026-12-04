@@ -1,15 +1,5 @@
 [
  {
-  "at": "2026-11-20T19:26+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": []
- },
- {
   "at": "2026-11-20T21:16+09:00",
   "scanned": [
    "SP500",
@@ -1969,6 +1959,20 @@
   ],
   "added": [
    "KOSPI:CJ제일제당(strategy)"
+  ]
+ },
+ {
+  "at": "2026-12-04T10:20+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": [
+   "KOSDAQ:LK삼양(swing)",
+   "KOSDAQ:한컴위드(테마)",
+   "KOSDAQ:아이티센글로벌(테마)",
+   "KOSDAQ:샌즈랩(테마 후보)"
   ]
  }
 ]
