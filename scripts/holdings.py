@@ -150,6 +150,18 @@ def main() -> None:
         cur = nv["p"] if nv else float(df["Close"].iloc[-1])   # 네이버 실시간(장전·장후 포함), 실패 시 일봉 마지막 값
         key = f"{h['id']}|{h['price']}"
         mem = dict(state.get(key, {}).get("mem") or {})
+        if not mem:   # 처음이면 이미 보낸 알림에서 진행 단계를 되살림
+            for al in alerts.get("alerts", []):
+                if al.get("kind") != "holding" or al.get("ticker") != h["ticker"] or (al.get("hitAt") or "") < (h.get("at") or ""):
+                    continue
+                m = al.get("msg", "")
+                if "손절선을 매수가로" in m or "익절" in m:
+                    mem["be"] = True
+                for k2, tag in (("1/3 부분 익절", "hot"), ("절반 익절:", "t1"), ("1/4 추가 익절", "t2")):
+                    if k2 in m:
+                        mem["done"] = sorted(set(mem.get("done", [])) | {tag})
+        if nv and nv.get("hi") and nv.get("at", "")[:10] == now.strftime("%Y-%m-%d"):
+            mem["peak"] = max(float(mem.get("peak") or 0), float(nv["hi"]))   # 오늘 장중 고가도 최고가로
         action, detail = plan(df, cur, h, pick, mem)
         prev = state.get(key, {}).get("action")
         state[key] = {"action": action, "detail": detail, "at": now.isoformat(timespec="minutes"), "mem": mem,
