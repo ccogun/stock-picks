@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T15:01:13+09:00",
+ "updated": "2026-12-04T15:22:04+09:00",
  "markets": {
   "KOSPI": [
    [
@@ -3425,24 +3425,24 @@
     "Apple Inc."
    ],
    [
-    "MSFT",
-    "Microsoft Corporation"
-   ],
-   [
     "NVDA",
     "NVIDIA Corporation"
+   ],
+   [
+    "MSFT",
+    "Microsoft Corporation"
    ],
    [
     "AMZN",
     "Amazon.com, Inc."
    ],
    [
-    "TSLA",
-    "Tesla, Inc."
-   ],
-   [
     "MU",
     "Micron Technology, Inc."
+   ],
+   [
+    "TSLA",
+    "Tesla, Inc."
    ],
    [
     "AMD",
@@ -3453,36 +3453,36 @@
     "Meta Platforms, Inc."
    ],
    [
-    "WMT",
-    "Walmart Inc."
-   ],
-   [
     "GOOGL",
     "Alphabet Inc."
+   ],
+   [
+    "WMT",
+    "Walmart Inc."
    ],
    [
     "SPCX",
     "Space Exploration Technologies Corp."
    ],
    [
-    "GOOG",
-    "Alphabet Inc."
-   ],
-   [
     "AVGO",
     "Broadcom Inc."
+   ],
+   [
+    "GOOG",
+    "Alphabet Inc."
    ],
    [
     "COST",
     "Costco Wholesale Corporation"
    ],
    [
-    "PLTR",
-    "Palantir Technologies Inc."
-   ],
-   [
     "CSCO",
     "Cisco Systems, Inc."
+   ],
+   [
+    "PLTR",
+    "Palantir Technologies Inc."
    ],
    [
     "PANW",
@@ -3493,12 +3493,8 @@
     "Intel Corporation"
    ],
    [
-    "AMGN",
-    "Amgen Inc."
-   ],
-   [
-    "NFLX",
-    "Netflix, Inc."
+    "CRWD",
+    "CrowdStrike Holdings, Inc."
    ],
    [
     "AMAT",
@@ -3509,20 +3505,28 @@
     "Texas Instruments Incorporated"
    ],
    [
-    "LIN",
-    "Linde plc"
-   ],
-   [
     "LRCX",
     "Lam Research Corporation"
+   ],
+   [
+    "AMGN",
+    "Amgen Inc."
+   ],
+   [
+    "NFLX",
+    "Netflix, Inc."
+   ],
+   [
+    "LIN",
+    "Linde plc"
    ],
    [
     "GILD",
     "Gilead Sciences, Inc."
    ],
    [
-    "CRWD",
-    "CrowdStrike Holdings, Inc."
+    "KLAC",
+    "KLA Corporation"
    ],
    [
     "PEP",
@@ -3537,10 +3541,6 @@
     "QUALCOMM Incorporated"
    ],
    [
-    "KLAC",
-    "KLA Corporation"
-   ],
-   [
     "ADI",
     "Analog Devices, Inc."
    ],
@@ -3553,8 +3553,20 @@
     "Intuitive Surgical, Inc."
    ],
    [
+    "MRVL",
+    "Marvell Technology, Inc."
+   ],
+   [
     "VRTX",
     "Vertex Pharmaceuticals Incorporated"
+   ],
+   [
+    "STX",
+    "Seagate Technology Holdings plc"
+   ],
+   [
+    "ASML",
+    "ASML Holding N.V."
    ],
    [
     "ADP",
@@ -3565,32 +3577,8 @@
     "Starbucks Corporation"
    ],
    [
-    "ASML",
-    "ASML Holding N.V."
-   ],
-   [
     "APP",
     "AppLovin Corporation"
-   ],
-   [
-    "MRVL",
-    "Marvell Technology, Inc."
-   ],
-   [
-    "BKNG",
-    "Booking Holdings Inc."
-   ],
-   [
-    "MAR",
-    "Marriott International, Inc."
-   ],
-   [
-    "STX",
-    "Seagate Technology Holdings plc"
-   ],
-   [
-    "REGN",
-    "Regeneron Pharmaceuticals, Inc."
    ],
    [
     "FTNT",
@@ -3601,116 +3589,132 @@
     "Western Digital Corporation"
    ],
    [
-    "CSX",
-    "CSX Corporation"
+    "SNDK",
+    "Sandisk Corporation"
    ],
    [
-    "ADBE",
-    "Adobe Inc."
+    "BKNG",
+    "Booking Holdings Inc."
    ],
    [
-    "CTAS",
-    "Cintas Corporation"
+    "MAR",
+    "Marriott International, Inc."
    ],
    [
-    "CMCSA",
-    "Comcast Corporation"
+    "REGN",
+    "Regeneron Pharmaceuticals, Inc."
    ],
    [
     "MRNA",
     "Moderna, Inc."
    ],
    [
-    "MDLZ",
-    "Mondelez International, Inc."
-   ],
-   [
-    "SNDK",
-    "Sandisk Corporation"
+    "CSX",
+    "CSX Corporation"
    ],
    [
     "CEG",
     "Constellation Energy Corporation"
    ],
    [
+    "CMCSA",
+    "Comcast Corporation"
+   ],
+   [
+    "CTAS",
+    "Cintas Corporation"
+   ],
+   [
+    "ADBE",
+    "Adobe Inc."
+   ],
+   [
     "MNST",
     "Monster Beverage Corporation"
+   ],
+   [
+    "MDLZ",
+    "Mondelez International, Inc."
    ],
    [
     "CDNS",
     "Cadence Design Systems, Inc."
    ],
    [
-    "ORLY",
-    "O'Reilly Automotive, Inc."
-   ],
-   [
     "SNPS",
     "Synopsys, Inc."
-   ],
-   [
-    "MELI",
-    "MercadoLibre, Inc."
-   ],
-   [
-    "INTU",
-    "Intuit Inc."
-   ],
-   [
-    "ABNB",
-    "Airbnb, Inc."
-   ],
-   [
-    "ROST",
-    "Ross Stores, Inc."
-   ],
-   [
-    "HON",
-    "Honeywell International Inc."
    ],
    [
     "ARM",
     "Arm Holdings plc"
    ],
    [
-    "AEP",
-    "American Electric Power Company, Inc."
+    "ABNB",
+    "Airbnb, Inc."
    ],
    [
-    "DASH",
-    "DoorDash, Inc."
+    "MELI",
+    "MercadoLibre, Inc."
+   ],
+   [
+    "HON",
+    "Honeywell International Inc."
+   ],
+   [
+    "INTU",
+    "Intuit Inc."
+   ],
+   [
+    "ORLY",
+    "O'Reilly Automotive, Inc."
    ],
    [
     "NXPI",
     "NXP Semiconductors N.V."
    ],
    [
-    "FAST",
-    "Fastenal Company"
-   ],
-   [
     "MPWR",
     "Monolithic Power Systems, Inc."
    ],
    [
-    "PDD",
-    "PDD Holdings Inc."
+    "DASH",
+    "DoorDash, Inc."
    ],
    [
-    "PCAR",
-    "PACCAR Inc"
+    "AEP",
+    "American Electric Power Company, Inc."
    ],
    [
-    "IDXX",
-    "IDEXX Laboratories, Inc."
+    "ROST",
+    "Ross Stores, Inc."
    ],
    [
     "DDOG",
     "Datadog, Inc."
    ],
    [
-    "ADSK",
-    "Autodesk, Inc."
+    "FAST",
+    "Fastenal Company"
+   ],
+   [
+    "PCAR",
+    "PACCAR Inc"
+   ],
+   [
+    "PDD",
+    "PDD Holdings Inc."
+   ],
+   [
+    "IDXX",
+    "IDEXX Laboratories, Inc."
+   ],
+   [
+    "LITE",
+    "Lumentum Holdings Inc."
+   ],
+   [
+    "HONA",
+    "Honeywell Aerospace Inc."
    ],
    [
     "CCEP",
@@ -3725,36 +3729,32 @@
     "Diamondback Energy, Inc."
    ],
    [
-    "HONA",
-    "Honeywell Aerospace Inc."
-   ],
-   [
     "PYPL",
     "PayPal Holdings, Inc."
    ],
    [
-    "KDP",
-    "Keurig Dr Pepper Inc."
-   ],
-   [
-    "EXC",
-    "Exelon Corporation"
-   ],
-   [
-    "ROP",
-    "Roper Technologies, Inc."
+    "ADSK",
+    "Autodesk, Inc."
    ],
    [
     "BKR",
     "Baker Hughes Company"
    ],
    [
-    "FER",
-    "Ferrovial N.V."
+    "ROP",
+    "Roper Technologies, Inc."
    ],
    [
-    "LITE",
-    "Lumentum Holdings Inc."
+    "EXC",
+    "Exelon Corporation"
+   ],
+   [
+    "KDP",
+    "Keurig Dr Pepper Inc."
+   ],
+   [
+    "FER",
+    "Ferrovial N.V."
    ],
    [
     "TTWO",
@@ -3769,60 +3769,60 @@
     "Thomson Reuters Corporation"
    ],
    [
-    "GEHC",
-    "GE HealthCare Technologies Inc."
+    "TER",
+    "Teradyne, Inc."
    ],
    [
     "ODFL",
     "Old Dominion Freight Line, Inc."
    ],
    [
-    "WDAY",
-    "Workday, Inc."
-   ],
-   [
-    "TER",
-    "Teradyne, Inc."
-   ],
-   [
     "ALAB",
     "Astera Labs, Inc."
    ],
    [
-    "DXCM",
-    "DexCom, Inc."
+    "GEHC",
+    "GE HealthCare Technologies Inc."
    ],
    [
     "MCHP",
     "Microchip Technology Incorporated"
    ],
    [
-    "CPRT",
-    "Copart, Inc."
-   ],
-   [
-    "MSTR",
-    "Strategy Inc"
-   ],
-   [
     "RKLB",
     "Rocket Lab Corporation"
+   ],
+   [
+    "WDAY",
+    "Workday, Inc."
    ],
    [
     "AXON",
     "Axon Enterprise, Inc."
    ],
    [
-    "ALNY",
-    "Alnylam Pharmaceuticals, Inc."
-   ],
-   [
     "NBIS",
     "Nebius Group N.V."
    ],
    [
+    "DXCM",
+    "DexCom, Inc."
+   ],
+   [
+    "MSTR",
+    "Strategy Inc"
+   ],
+   [
+    "CPRT",
+    "Copart, Inc."
+   ],
+   [
     "CRWV",
     "CoreWeave, Inc."
+   ],
+   [
+    "ALNY",
+    "Alnylam Pharmaceuticals, Inc."
    ]
   ]
  }
