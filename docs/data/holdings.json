@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:40",
+ "updated": "2026-12-04T02:43",
  "items": [
   {
    "id": "2026-11-27-KOSPI-combined-003490.KS",
@@ -80,6 +80,15 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 5363,
+   "at": "2026-12-04"
+  },
+  {
+   "id": "2026-12-04-KOSDAQ-theme-124500.KQ",
+   "ticker": "124500.KQ",
+   "name": "아이티센글로벌",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 23025,
    "at": "2026-12-04"
   }
  ],
@@ -270,6 +279,20 @@
    "u": 1796351962438,
    "ticker": "054920.KQ",
    "name": "한컴위드"
+  },
+  "2026-12-04-KOSDAQ-theme-124500.KQ": {
+   "price": 23025,
+   "at": "2026-12-04",
+   "u": 1796352079374,
+   "ticker": "124500.KQ",
+   "name": "아이티센글로벌"
+  },
+  "2026-12-03-KOSDAQ-theme_cand-201490.KQ": {
+   "price": null,
+   "at": "2026-12-04",
+   "u": 1796352205008,
+   "ticker": "201490.KQ",
+   "name": "미투온"
   }
  },
  "deleted": {},
