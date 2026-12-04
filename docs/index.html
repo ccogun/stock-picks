@@ -910,7 +910,9 @@ function openDetail(p){
     Object.assign(b.style,{width:"100%",margin:"-4px 0 10px",padding:"10px",borderRadius:"10px",border:"1px solid var(--line)",background:"transparent",color:"var(--text)",fontSize:"15px",fontWeight:"700"});
     b.addEventListener("click",()=>openAsk(p)); sh.append(b); }
   { const d=el("div","meta"); d.append(mkb(p.market)); d.firstChild.style.marginLeft="0";
-    d.append(document.createTextNode(" "+p.ticker+" · "+(METHOD[p.method]||p.method))); sh.append(d); }
+    d.append(document.createTextNode(" "+p.ticker+" · "+(METHOD[p.method]||p.method))); sh.append(d);
+    const pf=(state.prof||{})[p.ticker]; const sec=pf&&[pf.sector,pf.industry].filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i).join(" · ");
+    if(sec){ const s2=el("div","meta",String(sec).replace(/^코스닥 |^코스피 /,"")); s2.style.marginTop="2px"; sh.append(s2); } }
   const info=el("div","card");
   kv(info,"추천 일시",p.recAt.replace("T"," ").slice(0,16)+(p.recDate!==p.recAt.slice(0,10)?" (기준일 "+p.recDate+")":""));
   kv(info,"추천 가격",p.entry==="pending"?"진입 대기":price(p.recPrice,p.currency));
@@ -1128,7 +1130,7 @@ function drawHistory(box){
     const nm=el("td",null,(rv.badge?rv.badge+" ":"")+(mine?(hold[mine.id].sold?"💰 ":"✓ "):"")+p.name); if(mine) nm.style.fontWeight="700"; nm.append(mkb(p.market));
     if(!rv.main && !g.some(x=>MAINM.has(x.method))) r.style.opacity=".5";
     { const pf=(state.prof||{})[p.ticker]; const sec=pf&&(p.currency==="KRW"?(pf.industry||pf.sector):(pf.sector||pf.industry));
-      if(sec){ const x=el("span",null," "+String(sec).replace(/^코스닥 |^코스피 /,"")); Object.assign(x.style,{fontSize:"11px",color:"var(--sub)",fontWeight:"400"}); nm.append(x); } }
+      if(sec){ const x=el("div",null,String(sec).replace(/^코스닥 |^코스피 /,"")); Object.assign(x.style,{fontSize:"11px",color:"var(--sub)",fontWeight:"400",marginTop:"2px",lineHeight:"1.2"}); nm.append(x); } }
     const label=(ML[p.method]||p.method)+(new Set(g.map(x=>x.method)).size>1||g.length>1?" 외":"");
     r.append(nm, el("td",null,label),
       el("td",null,p.recDate.slice(5)), el("td","r "+(counting(p)?cls(p.ret):""),counting(p)?pct(p.ret):(p.entry==="pending"?"진입 대기":"집계 전")), el("td","r "+(counting(p)?cls(p.excess):""),counting(p)?pct(p.excess):"–"),
