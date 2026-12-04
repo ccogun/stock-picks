@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:05",
+ "updated": "2026-12-04T15:06",
  "items": [
   {
    "id": "2026-11-27-KOSPI-combined-003490.KS",
@@ -125,6 +125,15 @@
    "market": "SP500",
    "currency": "USD",
    "price": 166.7433,
+   "at": "2026-12-04"
+  },
+  {
+   "id": "2026-12-02-NASDAQ-strategy-AEP",
+   "ticker": "AEP",
+   "name": "American Electric Power Company, Inc.",
+   "market": "NASDAQ",
+   "currency": "USD",
+   "price": 130.095,
    "at": "2026-12-04"
   }
  ],
@@ -352,9 +361,9 @@
    "name": "Fortinet"
   },
   "2026-12-02-NASDAQ-strategy-AEP": {
-   "price": null,
+   "price": 130.095,
    "at": "2026-12-04",
-   "u": 1796396720353,
+   "u": 1796396730592,
    "ticker": "AEP",
    "name": "American Electric Power Company, Inc."
   }
