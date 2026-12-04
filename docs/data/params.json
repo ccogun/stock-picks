@@ -1,5 +1,39 @@
 {
- "values": {},
- "history": [],
- "lastChange": {}
+ "values": {
+  "swing_vol": 2.25,
+  "weight": {
+   "breakout": 10,
+   "pullback": 0,
+   "ext": 0,
+   "value": 0,
+   "dividend": 0,
+   "quality": 0,
+   "reversal": 0,
+   "macd": 0,
+   "bollinger": 0,
+   "swing": -5,
+   "trendline": 0,
+   "zone": 0
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-04T12:21+09:00",
+   "param": "swing_vol",
+   "old": 2.0,
+   "new": 2.25,
+   "reason": "swing 신호 최근 8건 적중 0.0%, 평균 -11.22%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-04T12:21+09:00",
+   "param": "weight.swing",
+   "old": 0,
+   "new": -5,
+   "reason": "swing 신호 최근 8건 적중 0.0%, 평균 -11.22%p → 기준 강화"
+  }
+ ],
+ "lastChange": {
+  "swing_vol": "2026-12-04T12:21+09:00",
+  "weight.swing": "2026-12-04T12:21+09:00"
+ }
 }

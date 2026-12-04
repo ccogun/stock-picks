@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:09+09:00",
+ "updated": "2026-12-04T12:21+09:00",
  "metric": "10거래일 시점 지수 대비 초과수익(%p), 손절 종료는 종료 시점 값",
  "overall": {
   "combined": {
@@ -11,18 +11,18 @@
    "worst": -26.98
   },
   "theme": {
-   "n": 5,
-   "open": 9,
+   "n": 6,
+   "open": 8,
    "hit": 0.0,
-   "avg": -11.29,
+   "avg": -10.65,
    "best": -1.84,
    "worst": -19.02
   },
   "theme_cand": {
-   "n": 3,
-   "open": 15,
-   "hit": 33.3,
-   "avg": -4.91,
+   "n": 4,
+   "open": 14,
+   "hit": 25.0,
+   "avg": -6.75,
    "best": 7.05,
    "worst": -16.51
   },
@@ -51,10 +51,10 @@
    "worst": -21.74
   },
   "swing": {
-   "n": 7,
-   "open": 4,
+   "n": 8,
+   "open": 3,
    "hit": 0.0,
-   "avg": -11.19,
+   "avg": -11.22,
    "best": -6.42,
    "worst": -19.43
   }
@@ -112,18 +112,18 @@
     "worst": -26.98
    },
    "theme": {
-    "n": 4,
-    "open": 7,
+    "n": 5,
+    "open": 6,
     "hit": 0.0,
-    "avg": -13.65,
+    "avg": -12.41,
     "best": -7.25,
     "worst": -19.02
    },
    "theme_cand": {
-    "n": 3,
-    "open": 12,
-    "hit": 33.3,
-    "avg": -4.91,
+    "n": 4,
+    "open": 11,
+    "hit": 25.0,
+    "avg": -6.75,
     "best": 7.05,
     "worst": -16.51
    },
@@ -148,10 +148,10 @@
     "worst": -14.0
    },
    "swing": {
-    "n": 5,
-    "open": 1,
+    "n": 6,
+    "open": 0,
     "hit": 0.0,
-    "avg": -12.88,
+    "avg": -12.64,
     "best": -9.53,
     "worst": -19.43
    }
@@ -391,28 +391,28 @@
    "open": 2
   },
   "swing": {
-   "n": 7,
-   "open": 4,
+   "n": 8,
+   "open": 3,
    "hit": 0.0,
-   "avg": -11.19,
+   "avg": -11.22,
    "best": -6.42,
    "worst": -19.43
   }
  },
  "byRegime": {
   "하락": {
-   "n": 23,
-   "open": 56,
-   "hit": 4.3,
-   "avg": -11.88,
+   "n": 24,
+   "open": 55,
+   "hit": 4.2,
+   "avg": -11.89,
    "best": 7.05,
    "worst": -26.98
   },
   "조정": {
-   "n": 12,
-   "open": 90,
+   "n": 14,
+   "open": 88,
    "hit": 0.0,
-   "avg": -9.17,
+   "avg": -9.21,
    "best": -5.2,
    "worst": -14.35
   }
@@ -437,20 +437,20 @@
    "worst": -16.51
   },
   "이어진 테마(3일 +)": {
-   "n": 6,
-   "open": 24,
-   "hit": 16.7,
-   "avg": -8.8,
+   "n": 8,
+   "open": 22,
+   "hit": 12.5,
+   "avg": -9.07,
    "best": 7.05,
    "worst": -19.02
   }
  },
  "byThemeKind": {
   "산업·기술": {
-   "n": 7,
-   "open": 18,
-   "hit": 14.3,
-   "avg": -8.31,
+   "n": 8,
+   "open": 17,
+   "hit": 12.5,
+   "avg": -8.8,
    "best": 7.05,
    "worst": -19.02
   },
@@ -463,8 +463,12 @@
    "worst": -13.01
   },
   "정책·제도": {
-   "n": 0,
-   "open": 4
+   "n": 1,
+   "open": 3,
+   "hit": 0.0,
+   "avg": -7.46,
+   "best": -7.46,
+   "worst": -7.46
   },
   "문화·소비": {
    "n": 0,
@@ -511,23 +515,23 @@
  },
  "byFlow": {
   "한쪽 순매수": {
-   "n": 9,
-   "open": 24,
-   "hit": 11.1,
-   "avg": -9.11,
+   "n": 10,
+   "open": 23,
+   "hit": 10.0,
+   "avg": -9.35,
    "best": 7.05,
    "worst": -21.74
   },
   "동반 순매수": {
-   "n": 5,
-   "open": 27,
+   "n": 7,
+   "open": 25,
    "hit": 0.0,
-   "avg": -16.21,
-   "best": -9.86,
+   "avg": -14.39,
+   "best": -7.46,
    "worst": -26.98
   }
  },
- "stopOuts": 24,
+ "stopOuts": 27,
  "params": {
   "rs_min": 70,
   "rs_min_bear": 85,
@@ -548,7 +552,7 @@
    "reversal": 0,
    "macd": 0,
    "bollinger": 0,
-   "swing": 0,
+   "swing": -5,
    "trendline": 0,
    "zone": 0
   },
@@ -560,12 +564,27 @@
   "div_min_us": 0.03,
   "quality_roe_min": 0.15,
   "reversal_rsi": 30,
-  "swing_vol": 2.0,
+  "swing_vol": 2.25,
   "flow_bonus": 10,
   "pullback_in_bear": false,
   "investor_stop": 0.08,
   "investor_target": 0.15,
   "theme_max": 3
  },
- "recentChanges": []
+ "recentChanges": [
+  {
+   "at": "2026-12-04T12:21+09:00",
+   "param": "swing_vol",
+   "old": 2.0,
+   "new": 2.25,
+   "reason": "swing 신호 최근 8건 적중 0.0%, 평균 -11.22%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-04T12:21+09:00",
+   "param": "weight.swing",
+   "old": 0,
+   "new": -5,
+   "reason": "swing 신호 최근 8건 적중 0.0%, 평균 -11.22%p → 기준 강화"
+  }
+ ]
 }
