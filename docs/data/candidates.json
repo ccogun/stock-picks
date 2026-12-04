@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:50+09:00",
+ "updated": "2026-12-04T18:20+09:00",
  "markets": {
   "KOSPI": {
    "phase": "after",
@@ -32,11 +32,11 @@
    "items": []
   },
   "SP500": {
-   "phase": "after",
+   "phase": "pre",
    "items": []
   },
   "NASDAQ": {
-   "phase": "after",
+   "phase": "pre",
    "items": []
   }
  }
