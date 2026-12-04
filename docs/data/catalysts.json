@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "ticker": "DGX",
+   "name": "Quest Diagnostics",
+   "date": "2026-12-01",
+   "type": "내부자",
+   "summary": "CEO J.E. Davis 1만주(약 265만$) 매도 Form 4(12/3 제출) — 매수 아님, 오늘 차트 후보지만 투자자 근거 없음",
+   "strength": "약",
+   "upcoming": false,
+   "source": "Form 4/finviz"
+  },
+  {
    "ticker": "054920.KQ",
    "name": "한컴위드",
    "date": "2026-12-04",
