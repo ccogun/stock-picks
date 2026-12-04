@@ -364,7 +364,18 @@
    "hitAt": "2026-12-04T13:33+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-04-KOSDAQ-theme-054920.KQ-12041447",
+   "kind": "holding",
+   "ticker": "054920.KQ",
+   "name": "한컴위드",
+   "msg": "한컴위드 — 1/3 부분 익절: 현재 5,960원(+11.1%) · 매도 1/3 · 5,960원 부근(지정가) | 단기 과열(RSI 81, 20일선 위 2.5ATR 이상) | 나머지: 1차 목표 6,224원, 손절선은 매수가 5,363원로",
+   "active": false,
+   "hitAt": "2026-12-04T14:47+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-04T14:39+09:00"
+ "checkedAt": "2026-12-04T14:47+09:00"
 }
