@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:21+09:00",
+ "updated": "2026-12-04T13:21+09:00",
  "metric": "10거래일 시점 지수 대비 초과수익(%p), 손절 종료는 종료 시점 값",
  "overall": {
   "combined": {
@@ -11,10 +11,10 @@
    "worst": -26.98
   },
   "theme": {
-   "n": 6,
-   "open": 8,
+   "n": 7,
+   "open": 7,
    "hit": 0.0,
-   "avg": -10.65,
+   "avg": -10.59,
    "best": -1.84,
    "worst": -19.02
   },
@@ -66,12 +66,12 @@
     "open": 4
    },
    "theme": {
-    "n": 1,
-    "open": 2,
+    "n": 2,
+    "open": 1,
     "hit": 0.0,
-    "avg": -1.84,
+    "avg": -6.03,
     "best": -1.84,
-    "worst": -1.84
+    "worst": -10.22
    },
    "theme_cand": {
     "n": 0,
@@ -401,10 +401,10 @@
  },
  "byRegime": {
   "하락": {
-   "n": 24,
-   "open": 55,
-   "hit": 4.2,
-   "avg": -11.89,
+   "n": 25,
+   "open": 54,
+   "hit": 4.0,
+   "avg": -11.83,
    "best": 7.05,
    "worst": -26.98
   },
@@ -437,20 +437,20 @@
    "worst": -16.51
   },
   "이어진 테마(3일 +)": {
-   "n": 8,
-   "open": 22,
-   "hit": 12.5,
-   "avg": -9.07,
+   "n": 9,
+   "open": 21,
+   "hit": 11.1,
+   "avg": -9.2,
    "best": 7.05,
    "worst": -19.02
   }
  },
  "byThemeKind": {
   "산업·기술": {
-   "n": 8,
-   "open": 17,
-   "hit": 12.5,
-   "avg": -8.8,
+   "n": 9,
+   "open": 16,
+   "hit": 11.1,
+   "avg": -8.96,
    "best": 7.05,
    "worst": -19.02
   },
@@ -523,15 +523,15 @@
    "worst": -21.74
   },
   "동반 순매수": {
-   "n": 7,
-   "open": 25,
+   "n": 8,
+   "open": 24,
    "hit": 0.0,
-   "avg": -14.39,
+   "avg": -13.87,
    "best": -7.46,
    "worst": -26.98
   }
  },
- "stopOuts": 27,
+ "stopOuts": 28,
  "params": {
   "rs_min": 70,
   "rs_min_bear": 85,
@@ -565,7 +565,7 @@
   "quality_roe_min": 0.15,
   "reversal_rsi": 30,
   "swing_vol": 2.25,
-  "flow_bonus": 10,
+  "flow_bonus": 5,
   "pullback_in_bear": false,
   "investor_stop": 0.08,
   "investor_target": 0.15,
@@ -585,6 +585,13 @@
    "old": 0,
    "new": -5,
    "reason": "swing 신호 최근 8건 적중 0.0%, 평균 -11.22%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-04T13:21+09:00",
+   "param": "flow_bonus",
+   "old": 10,
+   "new": 5,
+   "reason": "수급 동반 종목이 평균 -5.9%p 열위 → 가산점 하향"
   }
  ]
 }

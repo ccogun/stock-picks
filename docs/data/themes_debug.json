@@ -1,22 +1,22 @@
 {
  "listSample": [
   {
-   "no": 591,
-   "name": "서울고속버스터미널 재개발 수혜",
-   "totalCount": 5,
-   "changeRate": "6.64",
-   "riseCount": 2,
-   "fallCount": 3,
-   "steadyCount": 0
-  },
-  {
    "no": 537,
    "name": "초전도체",
    "totalCount": 16,
-   "changeRate": "5.88",
-   "riseCount": 10,
-   "fallCount": 6,
+   "changeRate": "5.69",
+   "riseCount": 9,
+   "fallCount": 7,
    "steadyCount": 0
+  },
+  {
+   "no": 426,
+   "name": "양자암호/양자컴퓨팅",
+   "totalCount": 26,
+   "changeRate": "4.90",
+   "riseCount": 17,
+   "fallCount": 7,
+   "steadyCount": 2
   }
  ],
  "detailSample": {
@@ -48,9 +48,9 @@
      "name": "UPPER_LIMIT"
     },
     "fluctuationsRatio": "29.99",
-    "accumulatedTradingVolume": "767,513",
-    "accumulatedTradingValue": "1,334",
-    "localTradedAt": "2026-12-04T12:20:19+09:00",
+    "accumulatedTradingVolume": "788,922",
+    "accumulatedTradingValue": "1,371",
+    "localTradedAt": "2026-12-04T13:20:19+09:00",
     "marketValue": "265",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/317120",
     "newPcUrl": "https://stock.naver.com/domestic/stock/317120",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/317120_interest.png",
-    "marketValueRaw": "26521880000",
-    "accumulatedTradingValueRaw": "1334000000",
     "compareToPreviousClosePriceRaw": "401",
     "closePriceRaw": "1738",
-    "accumulatedTradingVolumeRaw": "767513"
+    "marketValueRaw": "26521880000",
+    "accumulatedTradingVolumeRaw": "788922",
+    "accumulatedTradingValueRaw": "1371000000"
    },
    {
     "stockType": "domestic",
@@ -102,9 +102,9 @@
      "name": "UPPER_LIMIT"
     },
     "fluctuationsRatio": "29.98",
-    "accumulatedTradingVolume": "1,021,730",
-    "accumulatedTradingValue": "1,409",
-    "localTradedAt": "2026-12-04T12:20:24+09:00",
+    "accumulatedTradingVolume": "1,028,247",
+    "accumulatedTradingValue": "1,418",
+    "localTradedAt": "2026-12-04T13:20:24+09:00",
     "marketValue": "128",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/131760",
     "newPcUrl": "https://stock.naver.com/domestic/stock/131760",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/131760_interest.png",
-    "marketValueRaw": "12803629784",
-    "accumulatedTradingValueRaw": "1409000000",
     "compareToPreviousClosePriceRaw": "340",
     "closePriceRaw": "1474",
-    "accumulatedTradingVolumeRaw": "1021730"
+    "marketValueRaw": "12803629784",
+    "accumulatedTradingVolumeRaw": "1028247",
+    "accumulatedTradingValueRaw": "1418000000"
    }
   ]
  }

@@ -14,7 +14,8 @@
    "swing": -5,
    "trendline": 0,
    "zone": 0
-  }
+  },
+  "flow_bonus": 5
  },
  "history": [
   {
@@ -30,10 +31,18 @@
    "old": 0,
    "new": -5,
    "reason": "swing 신호 최근 8건 적중 0.0%, 평균 -11.22%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-04T13:21+09:00",
+   "param": "flow_bonus",
+   "old": 10,
+   "new": 5,
+   "reason": "수급 동반 종목이 평균 -5.9%p 열위 → 가산점 하향"
   }
  ],
  "lastChange": {
   "swing_vol": "2026-12-04T12:21+09:00",
-  "weight.swing": "2026-12-04T12:21+09:00"
+  "weight.swing": "2026-12-04T12:21+09:00",
+  "flow_bonus": "2026-12-04T13:21+09:00"
  }
 }
