@@ -1,17 +1,5 @@
 [
  {
-  "at": "2026-11-21T00:45+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": [
-   "SP500:Intercontinental Exchange",
-   "SP500:Mastercard",
-   "NASDAQ:Coca-Cola Europacific Partners PLC"
-  ]
- },
- {
   "at": "2026-11-21T01:18+09:00",
   "scanned": [
    "SP500",
@@ -1965,6 +1953,15 @@
  },
  {
   "at": "2026-12-04T13:36+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-04T13:42+09:00",
   "scanned": [
    "KOSPI",
    "KOSDAQ",

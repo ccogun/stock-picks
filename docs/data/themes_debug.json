@@ -4,7 +4,7 @@
    "no": 537,
    "name": "초전도체",
    "totalCount": 16,
-   "changeRate": "5.57",
+   "changeRate": "5.67",
    "riseCount": 9,
    "fallCount": 7,
    "steadyCount": 0
@@ -13,7 +13,7 @@
    "no": 426,
    "name": "양자암호/양자컴퓨팅",
    "totalCount": 26,
-   "changeRate": "4.99",
+   "changeRate": "4.90",
    "riseCount": 20,
    "fallCount": 6,
    "steadyCount": 0
@@ -48,9 +48,9 @@
      "name": "UPPER_LIMIT"
     },
     "fluctuationsRatio": "29.99",
-    "accumulatedTradingVolume": "789,625",
-    "accumulatedTradingValue": "1,372",
-    "localTradedAt": "2026-12-04T13:37:14+09:00",
+    "accumulatedTradingVolume": "789,872",
+    "accumulatedTradingValue": "1,373",
+    "localTradedAt": "2026-12-04T13:43:19+09:00",
     "marketValue": "265",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/317120",
     "newPcUrl": "https://stock.naver.com/domestic/stock/317120",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/317120_interest.png",
-    "marketValueRaw": "26521880000",
-    "accumulatedTradingValueRaw": "1372000000",
+    "accumulatedTradingVolumeRaw": "789872",
     "compareToPreviousClosePriceRaw": "401",
     "closePriceRaw": "1738",
-    "accumulatedTradingVolumeRaw": "789625"
+    "accumulatedTradingValueRaw": "1373000000",
+    "marketValueRaw": "26521880000"
    },
    {
     "stockType": "domestic",
@@ -104,7 +104,7 @@
     "fluctuationsRatio": "29.98",
     "accumulatedTradingVolume": "1,029,722",
     "accumulatedTradingValue": "1,420",
-    "localTradedAt": "2026-12-04T13:28:57+09:00",
+    "localTradedAt": "2026-12-04T13:43:23+09:00",
     "marketValue": "128",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/131760",
     "newPcUrl": "https://stock.naver.com/domestic/stock/131760",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/131760_interest.png",
-    "marketValueRaw": "12803629784",
-    "accumulatedTradingValueRaw": "1420000000",
+    "accumulatedTradingVolumeRaw": "1029722",
     "compareToPreviousClosePriceRaw": "340",
     "closePriceRaw": "1474",
-    "accumulatedTradingVolumeRaw": "1029722"
+    "accumulatedTradingValueRaw": "1420000000",
+    "marketValueRaw": "12803629784"
    }
   ]
  }
