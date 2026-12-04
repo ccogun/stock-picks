@@ -342,7 +342,18 @@
    "hitAt": "2026-12-04T12:45+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-04-KOSDAQ-theme-054920.KQ-12041327",
+   "kind": "holding",
+   "ticker": "054920.KQ",
+   "name": "한컴위드",
+   "msg": "한컴위드 — 본전 정리: 현재 5,330원(-0.6%) · 매도 전량 · 5,330원 부근(지정가) | 매수가로 올린 손절선 5,363원 이탈 — 최고 종가 5,850원(+9.1%)에서 되돌림",
+   "active": false,
+   "hitAt": "2026-12-04T13:27+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-04T13:25+09:00"
+ "checkedAt": "2026-12-04T13:27+09:00"
 }
