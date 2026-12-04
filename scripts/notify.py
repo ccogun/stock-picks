@@ -24,17 +24,55 @@ def actions(ticker, name):
     return [{"action": "view", "label": f"📊 {name or ticker} 분석"[:40], "url": APP + "?s=" + quote(ticker)}]
 
 
+# 알림 모양: 제목 "[성격/할 일] 종목명", 그림은 성격별 하나, 본문 1줄 가격(%) · 2줄부터 상세
+CATS = [  # (행동에 들어 있는 말, 제목 구분, 그림(ntfy 태그), 우선순위)
+    ("전량 손절", "손절/전량 매도", "small_red_triangle_down", 5),
+    ("절반 부분 손절", "손절/절반 매도", "small_red_triangle_down", 5),
+    ("본전 정리", "정리/전량 매도", "small_red_triangle_down", 5),
+    ("남은 물량 정리", "익절 마무리/남은 물량 매도", "moneybag", 5),
+    ("1/4 추가 익절", "익절/1/4 매도", "moneybag", 5),
+    ("절반 익절", "익절/절반 매도", "moneybag", 5),
+    ("1/3 부분 익절", "익절/1/3 매도", "moneybag", 5),
+    ("1차 익절 근접", "익절 근접/매도 준비", "moneybag", 4),
+    ("경계", "경고/손절선 접근", "warning", 4),
+    ("손절선을 매수가로", "관리/손절선 올리기", "arrow_up", 3),
+    ("추적 손절", "보유/추적 손절", "white_check_mark", 3),
+    ("보유", "보유/유지", "white_check_mark", 3),
+]
+
+
+def holding_card(a: dict) -> tuple[str, str, list, int]:
+    """'이름 — 행동: 현재 X(+y%) · 상세 | 상세' → (제목, 본문, 태그, 우선순위)"""
+    name = a.get("name", "")
+    m = a.get("msg", "")
+    head, _, rest = m.partition(": ")
+    action = head.split(" — ", 1)[-1]
+    label, tag, pr = "알림/확인", "bell", 3
+    for key, lb, tg, p in CATS:
+        if key in action:
+            label, tag, pr = lb, tg, p
+            break
+    price, _, body = rest.partition(" · ")
+    price = price.replace("현재 ", "").replace("(", " (")
+    lines = [price] + [x.strip() for x in body.split(" | ") if x.strip()]
+    if "보유 기한" in action:
+        lines.append("보유 기한(5거래일) 지남 — 단기 추천이라 정리 시점을 함께 고려")
+    return f"[{label}] {name}", "\n".join(lines), [tag], pr
+
+
+def level_card(a: dict) -> tuple[str, str, list, int]:
+    lv, last = a.get("level"), a.get("last")
+    line1 = f"{lv} 도달" + (f" (현재 {last})" if last else "")
+    return (f"[가격 도달/관심] {a.get('name')}", line1 + "\n" + (a.get("note") or ""), ["bell"], 5)
+
+
 def main() -> None:
     j = load_json(FILE, {"alerts": []})
     sent = 0
     for a in j.get("alerts", []):
         if not a.get("hitAt") or a.get("notified"):
             continue
-        if a.get("kind") == "holding":
-            title, msg, tags, pr = "📌 내 종목", a.get("msg", ""), ["pushpin"], 4
-        else:
-            title = f"🔔 {a.get('name')} {a.get('level')} 도달"
-            msg, tags, pr = f"{a.get('hitAt', '')[5:16].replace('T', ' ')} · {a.get('note', '')}", ["bell"], 5
+        title, msg, tags, pr = holding_card(a) if a.get("kind") == "holding" else level_card(a)
         try:
             r = requests.post("https://ntfy.sh/", json={"topic": TOPIC, "title": title, "message": msg,
                                                         "tags": tags, "priority": pr,

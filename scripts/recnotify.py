@@ -80,15 +80,20 @@ def main(init=False) -> None:
         if g["r"] == "fail" or not recent(p["recAt"], 6):
             continue
         cur = p.get("currency")
-        warn = (" · 주의: " + g["why"][0]) if g["r"] == "warn" and g["why"] else ""
-        msg = (f"추천가 {px(p.get('recPrice'), cur)} · 손절 {px(p.get('stop'), cur)} · 1차 목표 {px(p.get('target'), cur)}"
-               f"{warn}\nClaude 검토 대기(보통 1시간 안) — 승인 알림을 보고 사도 늦지 않으면 그게 더 안전해요.")
-        if send(f"🆕 새 추천({MAIN[p['method']]}) {p['name']}", msg, ["new"], 4, actions(p["ticker"], p["name"])):
+        rp, sp, tp = p.get("recPrice"), p.get("stop"), p.get("target")
+        pct = lambda v: f" ({(v / rp - 1) * 100:+.1f}%)" if v and rp else ""   # noqa: E731
+        lines = [f"추천가 {px(rp, cur)}",
+                 f"손절 {px(sp, cur)}{pct(sp)} · 1차 목표 {px(tp, cur)}{pct(tp)}"]
+        if g["r"] == "warn" and g["why"]:
+            lines.append("주의: " + g["why"][0])
+        lines.append("Claude 검토 대기(보통 1시간 안) — 승인 알림을 보고 사도 늦지 않으면 그게 더 안전해요")
+        if send(f"[{MAIN[p['method']]}/매수] {p['name']}", "\n".join(lines), ["green_circle"], 4,
+                actions(p["ticker"], p["name"])):
             sent += 1
     if learn:
         msg = "\n".join(learn[:12]) + (f"\n외 {len(learn) - 12}개" if len(learn) > 12 else "") \
               + "\n학습용 후보 — 매수 추천 아님, Claude 승인 대상 아님(자동 점검만 통과)"
-        if send(f"📘 학습용 후보 {len(learn)}개", msg, ["blue_book"], 2, learn_acts):
+        if send(f"[학습용 후보/참고] {len(learn)}개", msg, ["blue_book"], 2, learn_acts):
             sent += 1
     byid = {p["id"]: p for p in picks}
     for pid, a in appr.items():
@@ -100,9 +105,11 @@ def main(init=False) -> None:
             continue
         ok = a["v"] == "승인"
         cur = p.get("currency")
-        msg = f"{a['why']}\n추천가 {px(p.get('recPrice'), cur)} · 현재 {px(p.get('lastPrice'), cur)}"
-        if send(f"{'✅ 승인' if ok else '⛔ 보류'}: {p['name']}", msg, ["white_check_mark" if ok else "no_entry"],
-                4 if ok else 3, actions(p["ticker"], p["name"])):
+        rp, lp = p.get("recPrice"), p.get("lastPrice")
+        line1 = f"{px(lp, cur)}" + (f" (추천가 대비 {(lp / rp - 1) * 100:+.1f}%)" if lp and rp else "")
+        msg = f"{line1}\n{a['why']}"
+        if send(f"[{'승인/매수 가능' if ok else '보류/매수 보류'}] {p['name']}", msg,
+                ["white_check_mark" if ok else "no_entry"], 4 if ok else 3, actions(p["ticker"], p["name"])):
             sent += 1
     save_json(STATE, {"rec": sorted(done_rec), "appr": sorted(done_appr)})
     print(f"[recnotify] {sent}건 발송")
