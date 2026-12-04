@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:43",
+ "updated": "2026-12-04T02:54",
  "items": [
   {
    "id": "2026-11-27-KOSPI-combined-003490.KS",
@@ -89,6 +89,15 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 23025,
+   "at": "2026-12-04"
+  },
+  {
+   "id": "2026-12-03-KOSDAQ-theme_cand-201490.KQ",
+   "ticker": "201490.KQ",
+   "name": "미투온",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 2691,
    "at": "2026-12-04"
   }
  ],
@@ -288,9 +297,9 @@
    "name": "아이티센글로벌"
   },
   "2026-12-03-KOSDAQ-theme_cand-201490.KQ": {
-   "price": null,
+   "price": 2691,
    "at": "2026-12-04",
-   "u": 1796352205008,
+   "u": 1796352208375,
    "ticker": "201490.KQ",
    "name": "미투온"
   }
