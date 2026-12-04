@@ -375,7 +375,18 @@
    "hitAt": "2026-12-04T14:47+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-03-KOSDAQ-theme_cand-201490.KQ-12041451",
+   "kind": "holding",
+   "ticker": "201490.KQ",
+   "name": "미투온",
+   "msg": "미투온 — 전량 손절: 현재 2,520원(-6.4%) · 매도 전량 · 2,520원 부근(지정가) | 손절선 2,520원(-6.3%) 이탈",
+   "active": false,
+   "hitAt": "2026-12-04T14:51+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-04T14:47+09:00"
+ "checkedAt": "2026-12-04T14:51+09:00"
 }
