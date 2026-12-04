@@ -300,16 +300,27 @@
    "notifiedBy": "ntfy"
   },
   {
-   "id": "hold-2026-12-03-KOSDAQ-theme_cand-201490.KQ-12041157",
+   "id": "hold-2026-11-30-KOSDAQ-theme-368770.KQ-12041159",
+   "kind": "holding",
+   "ticker": "368770.KQ",
+   "name": "파이버프로",
+   "msg": "파이버프로 — 남은 물량 정리: 현재 12,330원(+8.5%) · 매도 남은 물량 전부 · 12,330원 부근(지정가) | 최고 종가 14,030원에서 2ATR 넘게 하락(추적 손절선 12,366원)",
+   "active": false,
+   "hitAt": "2026-12-04T11:59+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-03-KOSDAQ-theme_cand-201490.KQ-12041159",
    "kind": "holding",
    "ticker": "201490.KQ",
    "name": "미투온",
-   "msg": "미투온 — 경계 · 추가 매수 금지: 현재 2,575원(-4.3%) · 손절선 2,520원까지 2.2% 남음",
+   "msg": "미투온 — 경계 · 추가 매수 금지: 현재 2,580원(-4.1%) · 손절선 2,520원까지 2.4% 남음",
    "active": false,
-   "hitAt": "2026-12-04T11:57+09:00",
+   "hitAt": "2026-12-04T11:59+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-04T11:57+09:00"
+ "checkedAt": "2026-12-04T11:59+09:00"
 }
