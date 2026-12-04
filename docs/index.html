@@ -1034,7 +1034,9 @@ function openDetail(p){
       bar.append(mkB("매도","#2563eb",()=>{ form.style.display=form.style.display==="none"?"":"none"; }));
       sum.append(bar, form); return; }
     sum.append(bar); };
-  const adv=el("div","card"); sh.append(el("h2",null,"대응 방향")); sh.append(adv);
+  const adv=el("div","card"); const advH=el("h2",null,"대응 방향"); advH.style.marginTop="2px";
+  // 대응 방향은 분석창 맨 위(제목 바로 아래)에
+  sh.insertBefore(advH, sh.children[1]||null); sh.insertBefore(adv, advH.nextSibling);
   const drawAdv=async()=>{ adv.replaceChildren(); const hd=getHold()[p.id]; const base=hd&&hd.price?+hd.price:null;
     if(hd&&hd.sold){ const rr=(hd.sold.price/hd.price-1)*100; adv.append(el("div",null,"매도 완료 — 실현 수익률 "+(rr>0?"+":"")+rr.toFixed(1)+"%. 이 종목 대응 알림은 멈췄어요.")); return; }
     if(base){ if(!state.hstate) await liveHoldState().catch(()=>{});
