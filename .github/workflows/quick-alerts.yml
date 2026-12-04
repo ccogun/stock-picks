@@ -1,10 +1,9 @@
 name: quick-alerts
 
-# 매수가 저장·알림 설정 직후 즉시 확인용. 10분 주기 확인은 market-loop가 맡는다.
+# 수동 점검용. 내 종목·가격 알림은 market-loop가 2분마다 맡는다
+# (자동 실행을 끈 이유: 실행기와 동시에 같은 기록을 고치면 '이미 안내한 단계' 기억이 꼬여 알림이 오락가락함)
 on:
   workflow_dispatch:
-  push:
-    paths: ["docs/data/holdings.json"]   # 앱에서 매수가를 저장했을 때만 즉시 확인(나머지는 market-loop)
 
 permissions:
   contents: write

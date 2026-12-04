@@ -114,9 +114,8 @@ def main() -> None:
     for p in picks:
         it = items.get(p["id"])
         # 진행 중 추천은 수급·재무가 바뀌므로 첫 이틀은 매번 다시 본다. 그 뒤는 고정.
-        fresh = p["recDate"] >= (now_kst() - pd.Timedelta(days=2)).strftime("%Y-%m-%d")
-        if it and not (fresh and p.get("status") == "active"):
-            continue
+        if it and not (p.get("invalid") and it.get("r") != "fail"):
+            continue   # 결과는 처음 점검한 그대로 고정(오락가락 방지). 데이터 오류 무효만 나중에 반영
         res, why = check(p, fund, flows)
         items[p["id"]] = {"r": res, "why": why, "at": now}
         n += 1
