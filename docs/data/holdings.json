@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:03",
+ "updated": "2026-12-04T07:07",
  "items": [
   {
    "id": "2026-11-27-KOSPI-combined-003490.KS",
@@ -107,6 +107,15 @@
    "market": "KOSPI",
    "currency": "KRW",
    "price": 186429,
+   "at": "2026-12-04"
+  },
+  {
+   "id": "2026-12-03-KOSPI-theme-000500.KS",
+   "ticker": "000500.KS",
+   "name": "가온전선",
+   "market": "KOSPI",
+   "currency": "KRW",
+   "price": 273808,
    "at": "2026-12-04"
   }
  ],
@@ -320,9 +329,9 @@
    "name": "CJ제일제당"
   },
   "2026-12-03-KOSPI-theme-000500.KS": {
-   "price": null,
+   "price": 273808,
    "at": "2026-12-04",
-   "u": 1796364218380,
+   "u": 1796364221969,
    "ticker": "000500.KS",
    "name": "가온전선"
   }
