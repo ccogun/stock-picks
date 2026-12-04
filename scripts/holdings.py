@@ -161,7 +161,7 @@ def main() -> None:
                 for k2, tag in (("1/3 부분 익절", "hot"), ("절반 익절:", "t1"), ("1/4 추가 익절", "t2")):
                     if k2 in m:
                         mem["done"] = sorted(set(mem.get("done", [])) | {tag})
-        if nv and nv.get("hi") and nv.get("at", "")[:10] == now.strftime("%Y-%m-%d"):
+        if nv and nv.get("hi") and (nv.get("at") or "")[:10] == now.strftime("%Y-%m-%d"):
             mem["peak"] = max(float(mem.get("peak") or 0), float(nv["hi"]))   # 오늘 장중 고가도 최고가로
         action, detail = plan(df, cur, h, pick, mem)
         prev = state.get(key, {}).get("action")
