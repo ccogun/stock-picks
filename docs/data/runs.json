@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-21T03:19+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": [
-   "SP500:Accenture(strategy)",
-   "SP500:TJX Companies(strategy)",
-   "SP500:Arch Capital Group(strategy)",
-   "NASDAQ:Comcast Corporation(strategy)",
-   "NASDAQ:Amgen Inc.(strategy)",
-   "NASDAQ:PepsiCo, Inc.(strategy)"
-  ]
- },
- {
   "at": "2026-11-21T04:27+09:00",
   "scanned": [
    "SP500",
@@ -1966,6 +1951,15 @@
  },
  {
   "at": "2026-12-04T16:20+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-04T16:50+09:00",
   "scanned": [
    "KOSPI",
    "KOSDAQ",
