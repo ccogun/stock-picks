@@ -265,7 +265,18 @@
    "hitAt": "2026-12-04T11:03+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-03-KOSDAQ-theme_cand-042510.KQ-12041123",
+   "kind": "holding",
+   "ticker": "042510.KQ",
+   "name": "라온시큐어",
+   "msg": "라온시큐어 — 남은 물량 정리: 현재 20,750원(-3.5%) · 매도 남은 물량 전부 · 20,750원 부근(지정가) | 최고 종가 25,500원에서 2ATR 넘게 하락(추적 손절선 21,500원)",
+   "active": false,
+   "hitAt": "2026-12-04T11:23+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-04T11:11+09:00"
+ "checkedAt": "2026-12-04T11:23+09:00"
 }
