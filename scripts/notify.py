@@ -16,6 +16,12 @@ FILE = DATA / "alerts.json"
 APP = "https://ccogun.github.io/stock-picks/"
 
 
+def name_button(ticker, name):
+    """ntfy 안에서 종목명을 누르면 분석창: ntfy(안드로이드)는 본문 글자를 링크로 못 만들어서, 종목명 버튼으로 둔다.
+    알림 자체를 누르면 ntfy 앱의 알림 내용 화면이 열린다(click 주소를 두지 않음)."""
+    return [{"action": "view", "label": f"📊 {name or ticker}"[:40], "url": link(ticker), "clear": False}]
+
+
 def link(ticker=None):
     """알림을 누르면 열 주소: 그 종목 분석창(종목이 없으면 앱 첫 화면)."""
     if not ticker:
@@ -76,7 +82,7 @@ def main() -> None:
         try:
             r = requests.post("https://ntfy.sh/", json={"topic": TOPIC, "title": title, "message": msg,
                                                         "tags": tags, "priority": pr,
-                                                        "click": link(a.get("ticker"))}, timeout=15)
+                                                        "actions": name_button(a.get("ticker"), a.get("name"))}, timeout=15)
             if r.ok:
                 a["notified"], a["notifiedBy"] = True, "ntfy"
                 sent += 1

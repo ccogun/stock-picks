@@ -276,12 +276,25 @@ async function drawChart(host,p){
 function openChartZoom(p,j){
   const {sh}=makeSheet(p.name+" 차트");
   const leg=el("div","meta"); leg.style.minHeight="20px"; sh.append(leg);
-  const box=el("div","chart"); box.style.height="auto"; box.style.touchAction="none"; sh.append(box);   // 브라우저 화면 확대·스크롤이 차트 확대를 가로채지 않게
-  const h=Math.max(320,Math.min(innerHeight*0.62,620));
-  const fit=el("button",null,"전체 보기"); Object.assign(fit.style,{margin:"0 0 6px",padding:"5px 12px",borderRadius:"99px",border:"1px solid var(--line)",background:"transparent",color:"var(--sub)",fontSize:"13px"});
-  box.before(fit);
-  requestAnimationFrame(()=>{ const ch=buildChart(box,p,j,h,true,leg); fit.addEventListener("click",()=>{ ch.resetV&&ch.resetV(); ch.timeScale().fitContent(); }); });
-  sh.append(el("div","note","두 손가락으로 확대·축소, 좌우·위아래로 끌어서 이동(위아래는 이 종목 가격 범위 안에서만), '전체 보기'를 누르면 처음 화면으로, 누르고 있으면 그날 가격이 위에 나옵니다. 보라색 점선이 추천 가격·추천 시점이고, 두 선이 만나는 점이 추천한 자리입니다."));
+  // 기간 버튼: 오늘 기준 최근 N개월(거래일). 추천 시점이 범위 밖이면 그만큼 넓힘
+  const bar=el("div"); Object.assign(bar.style,{display:"flex",gap:"6px",flexWrap:"wrap",margin:"0 0 6px"}); sh.append(bar);
+  const rng=el("div","meta"); rng.style.margin="0 0 4px"; sh.append(rng);
+  const box=el("div","chart"); box.style.height="auto"; box.style.touchAction="pan-y"; sh.append(box);   // 세로로 쓸면 창 스크롤, 가로는 차트 이동
+  const h=Math.max(320,Math.min(innerHeight*0.6,600));
+  const PER=[["1개월",22],["3개월",66],["6개월",130],["1년",260],["전체",99999]];
+  let cur=66, ch=null;
+  const paint=()=>[...bar.children].forEach((b,i)=>{ const on=PER[i][1]===cur; b.style.background=on?"var(--accent)":"transparent"; b.style.color=on?"#fff":"var(--sub)"; });
+  const setPer=n=>{ cur=n; paint(); if(!ch) return; const N=j.d.length;
+    ch.timeScale().setVisibleLogicalRange({from:Math.max(-0.5,N-Math.min(n,N)-0.5), to:N+2}); };
+  PER.forEach(([lab,n])=>{ const b=el("button",null,lab); Object.assign(b.style,{padding:"5px 12px",borderRadius:"99px",border:"1px solid var(--line)",fontSize:"13px"});
+    b.addEventListener("click",()=>setPer(n)); bar.append(b); });
+  paint();
+  const showRange=()=>{ if(!ch) return; const r=ch.timeScale().getVisibleRange(); if(!r) return;
+    const a=String(r.from), z=String(r.to); const days=j.d.filter(x=>x[0]>=a&&x[0]<=z).length;
+    rng.textContent="표시 기간 "+a+" ~ "+z+" · "+days+"거래일 (보유 자료 "+j.d[0][0]+"부터)"; };
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{ ch=buildChart(box,p,j,h,true,leg);
+    ch.timeScale().subscribeVisibleTimeRangeChange(()=>requestAnimationFrame(showRange)); setPer(cur); showRange(); }));
+  sh.append(el("div","note","기간 버튼으로 범위를 고르고, 좌우로 끌면 이동, 두 손가락으로 확대·축소해요. 위아래로 쓸면 창이 스크롤돼요. 가격 축은 보이는 기간에 맞춰 자동으로 맞춰져요. 누르고 있으면 그날 가격이 위에 나와요. 보라색 점선이 추천 가격·시점이에요."));
   if(p.chartNote) sh.append(el("div","note",p.chartNote.replace("▲가 추천 시점입니다","보라색 점이 추천 시점·가격입니다")));
 }
 function buildChart(box,p,j,height,big,leg){
@@ -290,10 +303,10 @@ function buildChart(box,p,j,height,big,leg){
   const ch = LightweightCharts.createChart(box,{width:box.clientWidth,height:height,
     layout:{background:{color:"transparent"},textColor:dark?"#9aa1ad":"#6b7280"},
     grid:{vertLines:{visible:false},horzLines:{color:dark?"#262a33":"#eef0f3"}},
-    rightPriceScale:{borderVisible:false,autoScale:true},timeScale:{borderVisible:false,rightOffset:big?4:7,fixLeftEdge:big,lockVisibleTimeRangeOnResize:true,minBarSpacing:0.5},
+    rightPriceScale:{borderVisible:false,autoScale:true},timeScale:{borderVisible:false,rightOffset:big?3:7,fixLeftEdge:big,fixRightEdge:false,lockVisibleTimeRangeOnResize:true,minBarSpacing:0.5,tickMarkFormatter:(t)=>{ const s=typeof t==="string"?t:(t.year?t.year+"-"+String(t.month).padStart(2,"0")+"-"+String(t.day).padStart(2,"0"):""); return s?s.slice(5).replace("-","/"):""; }},
     // 큰 차트: 가로 끌기·두 손가락 확대만 허용(세로 끌기·가격축 끌기는 끔 — 화면 스크롤과 엉키지 않게)
     handleScroll:big?{mouseWheel:true,pressedMouseMove:true,horzTouchDrag:true,vertTouchDrag:false}:false,
-    handleScale:big?{mouseWheel:true,pinch:true,axisPressedMouseMove:{time:true,price:false},axisDoubleClickReset:true}:false,
+    handleScale:big?{mouseWheel:true,pinch:true,axisPressedMouseMove:{time:false,price:false},axisDoubleClickReset:false}:false,
     kineticScroll:{touch:false,mouse:false},
     crosshair:{mode:big?0:1},
     // 가격축·손절/목표 라벨에 천 단위 쉼표
@@ -332,8 +345,7 @@ function buildChart(box,p,j,height,big,leg){
   const n=d.length;
   // 작은 차트도 큰 차트처럼 최근 구간(약 3개월)을 크게 보여주고, 오른쪽 여백을 둬 ▲가 가리지 않게 한다
   const ri=rec?d.indexOf(rec):n-1;   // 오래된 추천이면 추천 시점이 보이도록 더 앞에서 시작
-  if(big) ch.timeScale().fitContent();   // 큰 차트는 전체 기간
-  else ch.timeScale().setVisibleLogicalRange({from:Math.max(0,Math.min(n-65,ri-15)),to:n+4});
+  if(!big) ch.timeScale().setVisibleLogicalRange({from:Math.max(0,Math.min(n-65,ri-15)),to:n+4});
   if(leg){
     const show=x=>{ if(!x){ leg.textContent=""; return; }
       const i=d.findIndex(y=>y.time===x.time), pv=i>0?d[i-1].close:x.open, c=(x.close/pv-1)*100;
@@ -341,34 +353,7 @@ function buildChart(box,p,j,height,big,leg){
     show(d[n-1]);
     ch.subscribeCrosshairMove(e=>{ const t=e&&e.time; show(t?d.find(y=>y.time===t):d[n-1]); });
   }
-  if(big){
-    // 위아래 이동: 한 손가락으로 위아래로 끌면 가격 범위를 옮긴다. 단 이 종목의 실제 가격 범위
-    // (전체 기간 최저가~최고가, 손절·목표·추천 선 포함) 밖으로는 나가지 않는다.
-    let off=0;
-    const lines=[p.stop,p.target,rp].map(Number).filter(v=>v>0);
-    const gMin=Math.min(...d.map(x=>x.low),...lines), gMax=Math.max(...d.map(x=>x.high),...lines);
-    const prov=base=>{ const r=base(); if(!r||!r.priceRange) return r;
-      const lo=r.priceRange.minValue, hi=r.priceRange.maxValue;
-      off=Math.max(Math.min(0,gMin-lo),Math.min(Math.max(0,gMax-hi),off));
-      return {...r,priceRange:{minValue:lo+off,maxValue:hi+off}}; };
-    const apply=()=>{ cs.applyOptions({autoscaleInfoProvider:prov}); requestAnimationFrame(place); };
-    apply();
-    ch.resetV=()=>{ off=0; apply(); };
-    const paneH=()=>height-(ch.timeScale().height()||0);
-    let sx=null, sy=null, ly=null, mode=null;   // mode: 처음 6px 움직인 방향으로 가로/세로 고정
-    const opt={capture:true,passive:true};
-    box.addEventListener("touchstart",e=>{ if(e.touches.length===1){ sx=e.touches[0].clientX; sy=ly=e.touches[0].clientY; mode=null; } else { sy=null; mode="multi"; } },opt);
-    box.addEventListener("touchmove",e=>{
-      if(e.touches.length!==1||sy==null||mode==="multi") return;
-      const x=e.touches[0].clientX, y=e.touches[0].clientY;
-      if(!mode){ if(Math.hypot(x-sx,y-sy)<6) return; mode=Math.abs(y-sy)>Math.abs(x-sx)?"v":"h"; ly=y; return; }
-      if(mode!=="v") return;
-      const top=cs.coordinateToPrice(0), bot=cs.coordinateToPrice(paneH()); if(top==null||bot==null) return;
-      off+=(y-ly)*(top-bot)/paneH(); ly=y; apply(); },opt);
-    box.addEventListener("touchend",()=>{ sy=null; mode=null; },opt);
-    // 마우스로 끌어 자동 맞춤이 꺼지면 다시 켠다(범위 제한 유지)
-    box.addEventListener("mouseup",()=>{ ch.priceScale("right").applyOptions({autoScale:true}); requestAnimationFrame(place); });
-  }
+  if(big) ch.timeScale().subscribeVisibleLogicalRangeChange(()=>ch.priceScale("right").applyOptions({autoScale:true}));   // 가격축은 항상 보이는 기간에 자동 맞춤
   new ResizeObserver(()=>{ ch.applyOptions({width:box.clientWidth}); requestAnimationFrame(place); }).observe(box);
   setTimeout(place,50);
   return ch;

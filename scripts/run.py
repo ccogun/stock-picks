@@ -470,7 +470,7 @@ def describe_chart(df: pd.DataFrame, currency: str) -> str:
             f"주황선 20일선({fmt_price(ma20, currency)}), 파란선 50일선({fmt_price(ma50, currency)}), 보라색 점이 추천 시점·가격입니다.")
 
 
-def write_prices(ticker: str, df: pd.DataFrame, keep: int = 160) -> None:
+def write_prices(ticker: str, df: pd.DataFrame, keep: int = 260) -> None:   # 약 1년(큰 차트 기간 선택용)
     tail = df.tail(keep)
     rows = [[d.strftime("%Y-%m-%d"), *(round(float(x), 4) for x in r)]
             for d, r in zip(tail.index, tail[["Open", "High", "Low", "Close", "Volume"]].values)]
