@@ -68,9 +68,13 @@ def publish_live():
     매번 부모 없는 커밋 1개로 브랜치를 덮어써서 기록이 쌓이지 않게 한다."""
     import base64
     import json
-    try:
-        content = open("docs/data/quotes.json", encoding="utf-8").read()
-    except Exception:  # noqa: BLE001
+    files = {}
+    for name in ("quotes.json", "holdings_state.json", "alerts.json"):   # 시세 + 내 종목 판단 + 알림 기록
+        try:
+            files[name] = open(f"docs/data/{name}", encoding="utf-8").read()
+        except Exception:  # noqa: BLE001
+            pass
+    if "quotes.json" not in files:
         return
 
     def api(args, data=None):
@@ -79,12 +83,15 @@ def publish_live():
         return json.loads(r.stdout) if r.returncode == 0 and r.stdout.strip() else None
 
     repo = os.environ.get("GITHUB_REPOSITORY", "ccogun/stock-picks")
-    blob = api(["-X", "POST", f"repos/{repo}/git/blobs"],
-               {"content": base64.b64encode(content.encode()).decode(), "encoding": "base64"})
-    if not blob:
+    entries = []
+    for name, content in files.items():
+        blob = api(["-X", "POST", f"repos/{repo}/git/blobs"],
+                   {"content": base64.b64encode(content.encode()).decode(), "encoding": "base64"})
+        if blob:
+            entries.append({"path": name, "mode": "100644", "type": "blob", "sha": blob["sha"]})
+    if not entries:
         return
-    tree = api(["-X", "POST", f"repos/{repo}/git/trees"],
-               {"tree": [{"path": "quotes.json", "mode": "100644", "type": "blob", "sha": blob["sha"]}]})
+    tree = api(["-X", "POST", f"repos/{repo}/git/trees"], {"tree": entries})
     commit = tree and api(["-X", "POST", f"repos/{repo}/git/commits"],
                           {"message": "live quotes", "tree": tree["sha"], "parents": []})
     if not commit:
@@ -96,7 +103,6 @@ def publish_live():
 def quick(full):
     # 시세는 매 확인(2분)마다 받아 live 브랜치로 바로 올림 → 앱이 1분마다 읽어 감
     sh("python scripts/quotes.py || echo 'quotes 실패'")
-    publish_live()
     if full:
         sync()
         sh("python scripts/recnotify.py || echo 'recnotify 실패'")   # Claude 승인/보류 알림
@@ -105,6 +111,7 @@ def quick(full):
     before = alert_keys()
     for s in ("alerts", "holdings", "notify"):
         sh(f"python scripts/{s}.py || echo '{s} 실패'")
+    publish_live()   # 판단·알림까지 끝난 뒤 한 번 더(앱 '대응 방향'이 폰 알림과 같도록)
     if full or alert_keys() != before:   # 새 알림이 생겼을 때만 바로 기록
         commit("docs/data/alerts.json docs/data/holdings_state.json docs/data/quotes.json docs/data/rec_notified.json",
                f"data: 알림 확인 {stamp('%m-%d %H:%M')}")

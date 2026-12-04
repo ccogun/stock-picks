@@ -34,7 +34,7 @@ def tick(v: float, cur: str) -> float:
     return v // 1000 * 1000
 
 
-def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None) -> tuple[str, str]:
+def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None, mem: dict | None = None) -> tuple[str, str]:
     C, H, L = df["Close"].to_numpy(), df["High"].to_numpy(), df["Low"].to_numpy()
     n = len(C)
     b = float(h["price"])
@@ -48,7 +48,10 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None) -> tuple[str,
     rsi = 100 - 100 / (1 + g / lo) if lo else 100
     since = h.get("at") or (pick or {}).get("recDate") or str(df.index[-1].date())
     after = df[df.index >= pd.Timestamp(since)]
-    hi_c = max([b, cur, *after["Close"].tolist()])
+    mem = mem if mem is not None else {}
+    # 최고가는 일봉 종가 + 장중에 확인한 가격 중 최고(기억해 둠) — 되돌림이 와도 이미 나온 안내를 뒤집지 않기 위해
+    hi_c = max([b, cur, float(mem.get("peak") or 0), *after["Close"].tolist()])
+    mem["peak"] = hi_c
     # 손절·목표는 차트에 그린 추천 가격 그대로(지지·저항 가격 자리). 매수가가 손절가 아래/목표가 위일 때만 비율 환산. 손절 최대 -8%
     ps = float(pick["stop"]) if pick and pick.get("stop") else None
     pt = float(pick["target"]) if pick and pick.get("target") else None
@@ -60,10 +63,13 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None) -> tuple[str,
     P = lambda v: fmt(v, cu)                                         # noqa: E731
     pc = lambda v: f"{(v / b - 1) * 100:+.1f}%"                      # noqa: E731
     below20 = C[-1] < ma20 and C[-2] < ma20
-    reached = hi_c >= t1
+    done = set(mem.get("done") or [])                  # 이미 안내한 익절 단계(같은 익절을 두 번 시키지 않음)
+    reached = hi_c >= t1 or bool(mem.get("reached"))
     trail = max(b, hi_c - 2 * atr)
-    # 한 번 '손절선을 매수가로 올리기'가 나온 뒤(최고 종가가 손절 폭만큼 올랐던 적이 있으면) 손절선은 매수가로 고정
-    be = hi_c - b >= R and not reached
+    # 한 번 '손절선을 매수가로 올리기'가 나온 뒤에는 손절선을 매수가로 고정(일부라도 익절했으면 마찬가지)
+    be = (hi_c - b >= R or bool(mem.get("be")) or bool(done)) and not reached
+    mem["be"] = bool(mem.get("be")) or hi_c - b >= R or bool(done)
+    mem["reached"] = reached
     if be:
         stop = max(stop, b)
     if be and cur <= stop:
@@ -72,11 +78,11 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None) -> tuple[str,
         a, why = "전량 손절", f"손절선 {P(stop)}({pc(stop)}) 이탈"
     elif reached and cur <= trail:
         a, why = "남은 물량 정리", f"최고 종가 {P(hi_c)}에서 2ATR 넘게 하락(추적 손절선 {P(trail)})"
-    elif cur >= t2:
+    elif cur >= t2 and "t2" not in done:
         a, why = "1/4 추가 익절, 나머지는 추적", f"2차 목표 {P(t2)}({pc(t2)}) 도달, 추적 손절선 {P(trail)}"
-    elif cur >= t1:
+    elif cur >= t1 and "t1" not in done:
         a, why = "절반 익절", f"1차 목표 {P(t1)}({pc(t1)}) 도달 — 나머지는 손절선을 매수가로"
-    elif cur - b >= max(R, 0.5 * (t1 - b)) and rsi > 75 and cur > ma20 + 2.5 * atr:   # 수익이 충분히 났을 때만 과열 익절
+    elif cur - b >= max(R, 0.5 * (t1 - b)) and rsi > 75 and cur > ma20 + 2.5 * atr and not done:   # 수익이 충분할 때 한 번만
         a, why = "1/3 부분 익절", f"단기 과열(RSI {rsi:.0f}, 20일선 위 2.5ATR 이상)"
     elif reached:
         a, why = "보유 (추적 손절)", f"추적 손절선 {P(trail)}"
@@ -94,6 +100,9 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None) -> tuple[str,
             a, why = "경계 · 추가 매수 금지", f"손절선 {P(stop)}까지 {(cur / stop - 1) * 100:.1f}% 남음"
         else:
             a, why = "보유 · 추가 매수 금지", f"손절 {P(stop)}({pc(stop)})"
+    step = {"1/4 추가 익절, 나머지는 추적": "t2", "절반 익절": "t1", "1/3 부분 익절": "hot"}.get(a)
+    if step:
+        mem["done"] = sorted(done | {step} | ({"t1"} if step == "t2" else set()))
     if pick and pick.get("method") in SHORT and len(after) >= 5 and "손절" not in a and "정리" not in a:
         a += " · 보유 기한(5거래일) 지남"
     # 매도 행동이면 수량·가격을 맨 앞에
@@ -139,10 +148,12 @@ def main() -> None:
         pick = picks.get(h["id"])
         nv = live.get(h["ticker"])
         cur = nv["p"] if nv else float(df["Close"].iloc[-1])   # 네이버 실시간(장전·장후 포함), 실패 시 일봉 마지막 값
-        action, detail = plan(df, cur, h, pick)
         key = f"{h['id']}|{h['price']}"
+        mem = dict(state.get(key, {}).get("mem") or {})
+        action, detail = plan(df, cur, h, pick, mem)
         prev = state.get(key, {}).get("action")
-        state[key] = {"action": action, "detail": detail, "at": now.isoformat(timespec="minutes")}
+        state[key] = {"action": action, "detail": detail, "at": now.isoformat(timespec="minutes"), "mem": mem,
+                      "ticker": h["ticker"], "id": h["id"]}
         back = prev == "1차 익절 근접" and action.startswith("보유")   # 근접했다가 살짝 밀린 건 알리지 않음
         dup = (h["ticker"], f"{h.get('name')} — {action}") in recent_sent   # 20시간 안에 같은 안내를 이미 보냄
         if action != prev and not (prev is None and action in QUIET) and action not in QUIET and not back and not dup:

@@ -119,14 +119,18 @@ async function load(){
   drawMarkets(); drawScore(); drawTabs(); drawList();
 }
 // 실시간에 가까운 시세: 실행기가 2분마다 'live' 브랜치에 올리는 시세를 1분마다 읽는다(화면 배포를 기다리지 않음)
+async function liveFile(name){ const tk=ghToken(); let j=null;
+  try{ if(tk) j=await fetch("https://api.github.com/repos/"+REPO+"/contents/"+name+"?ref=live&t="+Date.now(),
+      {headers:{Authorization:"Bearer "+tk, Accept:"application/vnd.github.raw+json"}, cache:"no-store"}).then(r=>r.ok?r.json():null); }catch(e){}
+  if(!j) try{ j=await fetch("https://raw.githubusercontent.com/"+REPO+"/live/"+name+"?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null); }catch(e){}
+  return j; }
+// 폰 알림을 만든 서버 판단(내 종목)과 알림 기록 — 분석창 '대응 방향'에 그대로 보여줌
+async function liveHoldState(){ const [hs,al]=await Promise.all([liveFile("holdings_state.json"), liveFile("alerts.json")]);
+  if(hs) state.hstate=hs; if(al&&al.alerts) state.halerts=al.alerts; }
 async function liveQuotes(){
   if(document.hidden||!state.picks||!state.picks.length) return;
-  let qj=null; const tk=ghToken();
-  try{
-    if(tk) qj=await fetch("https://api.github.com/repos/"+REPO+"/contents/quotes.json?ref=live&t="+Date.now(),
-      {headers:{Authorization:"Bearer "+tk, Accept:"application/vnd.github.raw+json"}, cache:"no-store"}).then(r=>r.ok?r.json():null);
-    if(!qj) qj=await fetch("https://raw.githubusercontent.com/"+REPO+"/live/quotes.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null);
-  }catch(e){ return; }
+  liveHoldState();
+  const qj=await liveFile("quotes.json");
   if(!qj||!qj.q||(qj.updated||"")<=(state.qAt||"")) return;
   state.qAt=qj.updated; applyQuotes(qj.q);
   $("#updated").textContent = "분석 " + (state.anaAt||"–").replace("T"," ").slice(5,16) + " · 시세 "+state.qAt.slice(11,16)+" (한국시간)";
@@ -874,7 +878,9 @@ async function askContext(p){
     +" · 손절 "+(p.stop?price(p.stop,cur):"–")+" · 1차 목표 "+(p.target?price(p.target,cur):"–"));
   if(hd&&hd.price){ const r=p.lastPrice?(p.lastPrice/hd.price-1)*100:null;
     L.push("[내 매수] "+price(+hd.price,cur)+(r!=null?" ("+(r>0?"+":"")+r.toFixed(1)+"%)":"")+(hd.at?" · "+hd.at:""));
-    try{ const plan=await holdingPlan(p,hd); if(plan) L.push("[앱 판단] "+plan.action); }catch(_){} }
+    const sv=(state.hstate||{})[p.id+"|"+hd.price];
+    if(sv&&sv.action) L.push("[앱 판단] "+sv.action+" ("+(sv.at||"").slice(11,16)+")");
+    else try{ const plan=await holdingPlan(p,hd); if(plan) L.push("[앱 판단] "+plan.action); }catch(_){} }
   return L.join("\n")+"\n\n";
 }
 async function openAsk(p){
@@ -1029,7 +1035,19 @@ function openDetail(p){
   const adv=el("div","card"); sh.append(el("h2",null,"대응 방향")); sh.append(adv);
   const drawAdv=async()=>{ adv.replaceChildren(); const hd=getHold()[p.id]; const base=hd&&hd.price?+hd.price:null;
     if(hd&&hd.sold){ const rr=(hd.sold.price/hd.price-1)*100; adv.append(el("div",null,"매도 완료 — 실현 수익률 "+(rr>0?"+":"")+rr.toFixed(1)+"%. 이 종목 대응 알림은 멈췄어요.")); return; }
-    if(base){ const plan=await holdingPlan(p,hd);
+    if(base){ if(!state.hstate) await liveHoldState().catch(()=>{});
+      const sv=(state.hstate||{})[p.id+"|"+hd.price];
+      if(sv&&sv.action){
+        const h=el("div"); Object.assign(h.style,{fontSize:"17px",fontWeight:"800",margin:"2px 0 6px"}); h.textContent="지금: "+sv.action;
+        if(/손절|정리/.test(sv.action)) h.className="down"; else if(/익절/.test(sv.action)) h.className="up"; adv.append(h);
+        sv.detail.split(" | ").forEach(t=>adv.append(el("div",null,"• "+t)));
+        adv.append(el("div","note","📡 "+(sv.at||"").slice(5,16).replace("T"," ")+" 확인 — 폰 알림과 같은 판단이에요(2분마다 갱신)."));
+        const hist=(state.halerts||[]).filter(a=>a.kind==="holding"&&a.ticker===p.ticker).slice(-6).reverse();
+        if(hist.length){ const d=document.createElement("details"); d.style.marginTop="8px";
+          const sm=document.createElement("summary"); sm.textContent="최근 알림 "+hist.length+"건"; sm.className="meta"; d.append(sm);
+          hist.forEach(a=>d.append(el("div","meta",(a.hitAt||"").slice(5,16).replace("T"," ")+" · "+a.msg.replace(/^[^—]*— /,"")))); adv.append(d); }
+        adv.append(el("div","note","규칙에 따른 참고용 안내이며 투자 권유가 아닙니다.")); return; }
+      const plan=await holdingPlan(p,hd);
       if(plan){ const h=el("div"); Object.assign(h.style,{fontSize:"17px",fontWeight:"800",margin:"2px 0 6px"}); h.textContent="지금: "+plan.action;
         if(plan.tone) h.className=plan.tone; adv.append(h); plan.why.forEach(t=>adv.append(el("div",null,"• "+t)));
         adv.append(el("div","note","매수가·현재가·최근 일봉(평균 변동폭 ATR, 20일선, RSI)으로 매번 다시 계산합니다. 손절·분할 매도는 오닐식 손실 제한과 분할 청산 원칙을 따릅니다."));
