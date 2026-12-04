@@ -4,7 +4,7 @@
    "no": 426,
    "name": "양자암호/양자컴퓨팅",
    "totalCount": 26,
-   "changeRate": "5.01",
+   "changeRate": "5.21",
    "riseCount": 17,
    "fallCount": 9,
    "steadyCount": 0
@@ -13,7 +13,7 @@
    "no": 537,
    "name": "초전도체",
    "totalCount": 16,
-   "changeRate": "4.41",
+   "changeRate": "4.03",
    "riseCount": 8,
    "fallCount": 8,
    "steadyCount": 0
@@ -48,9 +48,9 @@
      "name": "RISING"
     },
     "fluctuationsRatio": "3.41",
-    "accumulatedTradingVolume": "74,505",
+    "accumulatedTradingVolume": "74,506",
     "accumulatedTradingValue": "81",
-    "localTradedAt": "2026-12-04T14:48:16+09:00",
+    "localTradedAt": "2026-12-04T14:50:22+09:00",
     "marketValue": "228",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/043200",
     "newPcUrl": "https://stock.naver.com/domestic/stock/043200",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/043200_interest.png",
-    "accumulatedTradingVolumeRaw": "74505",
-    "accumulatedTradingValueRaw": "81000000",
+    "accumulatedTradingVolumeRaw": "74506",
+    "closePriceRaw": "1091",
     "marketValueRaw": "22804253287",
-    "compareToPreviousClosePriceRaw": "36",
-    "closePriceRaw": "1091"
+    "accumulatedTradingValueRaw": "81000000",
+    "compareToPreviousClosePriceRaw": "36"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "033250",
     "stockName": "체시스",
     "sosok": "0",
-    "closePrice": "4,955",
-    "compareToPreviousClosePrice": "95",
+    "closePrice": "4,875",
+    "compareToPreviousClosePrice": "15",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "1.95",
-    "accumulatedTradingVolume": "22,640",
-    "accumulatedTradingValue": "109",
-    "localTradedAt": "2026-12-04T14:48:14+09:00",
-    "marketValue": "317",
+    "fluctuationsRatio": "0.31",
+    "accumulatedTradingVolume": "25,984",
+    "accumulatedTradingValue": "125",
+    "localTradedAt": "2026-12-04T14:50:22+09:00",
+    "marketValue": "312",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -127,19 +127,19 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
-     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSPI"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/033250",
     "newPcUrl": "https://stock.naver.com/domestic/stock/033250",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/033250_interest.png",
-    "accumulatedTradingVolumeRaw": "22640",
-    "accumulatedTradingValueRaw": "109000000",
-    "marketValueRaw": "31712000000",
-    "compareToPreviousClosePriceRaw": "95",
-    "closePriceRaw": "4955"
+    "accumulatedTradingVolumeRaw": "25984",
+    "closePriceRaw": "4875",
+    "marketValueRaw": "31200000000",
+    "accumulatedTradingValueRaw": "125000000",
+    "compareToPreviousClosePriceRaw": "15"
    }
   ]
  }
