@@ -1,15 +1,5 @@
 [
  {
-  "at": "2026-11-21T05:46+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": [
-   "SP500:Elevance Health"
-  ]
- },
- {
   "at": "2026-11-21T06:12+09:00",
   "scanned": [
    "SP500",
@@ -1961,6 +1951,18 @@
  },
  {
   "at": "2026-12-04T18:20+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "SP500",
+   "NASDAQ",
+   "ETF_KR",
+   "ETF_US"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-04T19:22+09:00",
   "scanned": [
    "KOSPI",
    "KOSDAQ",
