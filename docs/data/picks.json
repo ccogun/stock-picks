@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:58+09:00",
+ "updated": "2026-12-07T08:43+09:00",
  "picks": [
   {
    "id": "2026-11-20-KOSPI-investor-015760.KS",
@@ -1762,7 +1762,7 @@
    "excess": 0.08,
    "daysHeld": 8,
    "maxRet": 1.15,
-   "minRet": -10.93,
+   "minRet": -11.45,
    "snap": {
     "5": -5.03
    },
@@ -2055,7 +2055,7 @@
    "excess": -2.09,
    "daysHeld": 8,
    "maxRet": 6.19,
-   "minRet": -3.24,
+   "minRet": -3.23,
    "snap": {
     "5": 0.52
    },
@@ -2523,7 +2523,7 @@
    "benchRet": 1.77,
    "excess": -0.63,
    "daysHeld": 7,
-   "maxRet": 4.01,
+   "maxRet": 4.03,
    "minRet": -6.76,
    "snap": {
     "5": -6.94
@@ -3402,7 +3402,7 @@
    "lastPrice": 79.28,
    "lastDate": "2026-12-04",
    "ret": 4.95,
-   "maxRet": 5.0,
+   "maxRet": 5.02,
    "minRet": -1.64,
    "benchRet": 4.17,
    "excess": 0.78,
@@ -4180,7 +4180,7 @@
    "snap": {
     "5": -0.39
    },
-   "maxRet": 2.33,
+   "maxRet": 2.35,
    "minRet": -0.66,
    "ext": {
     "phase": "after",
@@ -4479,7 +4479,7 @@
     "5": -1.06
    },
    "maxRet": 15.64,
-   "minRet": -0.21,
+   "minRet": -0.25,
    "ext": {
     "phase": "after",
     "price": 381.95,
@@ -7172,7 +7172,7 @@
    "lastPrice": 469.16,
    "lastDate": "2026-12-04",
    "ret": -0.04,
-   "maxRet": 0.9,
+   "maxRet": 0.92,
    "minRet": -2.98,
    "benchRet": -1.35,
    "excess": 1.31,
@@ -7356,7 +7356,7 @@
    "lastPrice": 52.36,
    "lastDate": "2026-12-04",
    "ret": -0.29,
-   "maxRet": 1.31,
+   "maxRet": 1.52,
    "minRet": -1.1,
    "benchRet": -1.77,
    "excess": 1.48,
@@ -7496,7 +7496,7 @@
    "lastPrice": 92.62,
    "lastDate": "2026-12-04",
    "ret": 1.27,
-   "maxRet": 2.5,
+   "maxRet": 2.51,
    "minRet": -0.95,
    "benchRet": -1.35,
    "excess": 2.62,
@@ -8174,14 +8174,14 @@
    "verdict": "판단 중",
    "stop": 14043.0,
    "target": 17214.0,
-   "chartNote": "차트 상태: 20일선·50일선 위에서 오르는 상승 추세 · 200일선 위. RSI 58(중립), 52주 고점 대비 -46.3%. 주황선 20일선(13,720원), 파란선 50일선(12,252원), 보라색 점이 추천 시점·가격입니다.",
-   "lastPrice": 15080.0,
+   "chartNote": "차트 상태: 20일선·50일선 위에서 오르는 상승 추세 · 200일선 위. RSI 58(중립), 52주 고점 대비 -46.4%. 주황선 20일선(13,720원), 파란선 50일선(12,252원), 보라색 점이 추천 시점·가격입니다.",
+   "lastPrice": 15070.0,
    "lastDate": "2026-12-04",
-   "ret": -0.13,
+   "ret": -0.2,
    "maxRet": 7.15,
    "minRet": -7.95,
    "benchRet": -2.84,
-   "excess": 2.71,
+   "excess": 2.64,
    "daysHeld": 1,
    "snap": {}
   },
@@ -8554,7 +8554,7 @@
    "lastPrice": 1711.17,
    "lastDate": "2026-12-04",
    "ret": 0.92,
-   "maxRet": 1.06,
+   "maxRet": 1.07,
    "minRet": -1.2,
    "benchRet": -1.06,
    "excess": 1.98,
@@ -8692,7 +8692,7 @@
    "lastPrice": 109.37,
    "lastDate": "2026-12-04",
    "ret": -0.83,
-   "maxRet": 1.48,
+   "maxRet": 1.49,
    "minRet": -1.82,
    "benchRet": -1.94,
    "excess": 1.11,
@@ -9200,7 +9200,7 @@
    "lastPrice": 108.01,
    "lastDate": "2026-12-04",
    "ret": -0.09,
-   "maxRet": 0.83,
+   "maxRet": 0.82,
    "minRet": -1.15,
    "benchRet": -0.28,
    "excess": 0.19,
@@ -9292,7 +9292,7 @@
    "lastPrice": 470.63,
    "lastDate": "2026-12-04",
    "ret": -0.68,
-   "maxRet": 0.48,
+   "maxRet": 0.49,
    "minRet": -2.07,
    "benchRet": -0.28,
    "excess": -0.4,
@@ -9338,7 +9338,7 @@
    "lastPrice": 320.06,
    "lastDate": "2026-12-04",
    "ret": -1.29,
-   "maxRet": 0.06,
+   "maxRet": 0.07,
    "minRet": -1.83,
    "benchRet": 0.1,
    "excess": -1.39,
