@@ -4,7 +4,7 @@
    "no": 55,
    "name": "보안주(정보)",
    "totalCount": 52,
-   "changeRate": "10.91",
+   "changeRate": "10.94",
    "riseCount": 49,
    "fallCount": 2,
    "steadyCount": 1
@@ -47,11 +47,11 @@
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "13.52",
-    "accumulatedTradingVolume": "28,224",
-    "accumulatedTradingValue": "27,618",
-    "localTradedAt": "2026-12-07T11:38:21+09:00",
-    "marketValue": "212,069",
+    "fluctuationsRatio": "13.74",
+    "accumulatedTradingVolume": "28,445",
+    "accumulatedTradingValue": "27,843",
+    "localTradedAt": "2026-12-07T11:39:16+09:00",
+    "marketValue": "212,487",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/010130",
     "newPcUrl": "https://stock.naver.com/domestic/stock/010130",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/010130_interest.png",
-    "accumulatedTradingValueRaw": "27618000000",
-    "marketValueRaw": "21206936504000",
-    "closePriceRaw": "1016000",
-    "accumulatedTradingVolumeRaw": "28224",
-    "compareToPreviousClosePriceRaw": "121000"
+    "compareToPreviousClosePriceRaw": "123000",
+    "accumulatedTradingValueRaw": "27843000000",
+    "marketValueRaw": "21248682442000",
+    "closePriceRaw": "1018000",
+    "accumulatedTradingVolumeRaw": "28445"
    },
    {
     "stockType": "domestic",
@@ -104,7 +104,7 @@
     "fluctuationsRatio": "6.25",
     "accumulatedTradingVolume": "23,135",
     "accumulatedTradingValue": "657",
-    "localTradedAt": "2026-12-07T11:38:58+09:00",
+    "localTradedAt": "2026-12-07T11:39:21+09:00",
     "marketValue": "5,321",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/000670",
     "newPcUrl": "https://stock.naver.com/domestic/stock/000670",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/000670_interest.png",
+    "compareToPreviousClosePriceRaw": "1700",
     "accumulatedTradingValueRaw": "657000000",
     "marketValueRaw": "532068738700",
     "closePriceRaw": "28900",
-    "accumulatedTradingVolumeRaw": "23135",
-    "compareToPreviousClosePriceRaw": "1700"
+    "accumulatedTradingVolumeRaw": "23135"
    }
   ]
  }
