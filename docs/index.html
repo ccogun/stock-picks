@@ -701,7 +701,7 @@ function defaultRegion(){ const now=new Date();
   if(wk(kr.wd)&&kr.h>=7&&kr.h<17) return "KR";
   if(wk(us.wd)&&us.h>=4&&us.h<20) return "US";
   return "KR"; }
-let histMine=false, histRegion=defaultRegion(), histRec=true;
+let histMine=false, histRegion=defaultRegion(), histRec=false;   // 기본: 학습용 후보 포함
 
 // ── 폰 알림용 동기화: 종목·매수가·날짜만 저장소 docs/data/holdings.json 에 올린다(토큰은 이 기기에만) ──
 const TKEY="sp_gh_token_v1", REPO="ccogun/stock-picks", HPATH="docs/data/holdings.json";
@@ -1119,7 +1119,7 @@ function drawHistory(box){
     b.addEventListener("click",()=>{histRegion=k; drawList();}); seg.append(b); }
   box.append(seg);
   { const s2=el("div"); Object.assign(s2.style,{display:"flex",gap:"6px",margin:"0 0 10px"});
-    for(const [k,lab] of [[true,"✅ 추천만"],[false,"학습용 후보 포함"]]){ const b=el("button",null,lab);
+    for(const [k,lab] of [[false,"학습용 후보 포함"],[true,"✅ 추천만 보기"]]){ const b=el("button",null,lab);
       Object.assign(b.style,{flex:"1",padding:"7px",borderRadius:"10px",border:"1px solid var(--line)",fontSize:"13px",fontWeight:histRec===k?"700":"400",
         background:histRec===k?"var(--accent)":"transparent",color:histRec===k?"#fff":"var(--sub)"});
       b.addEventListener("click",()=>{histRec=k; drawList();}); s2.append(b); }
