@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 135.1,
-   "lastAt": "2026-12-07T00:20:01-05:00"
+   "last": 134.99,
+   "lastAt": "2026-12-07T00:23:22-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 135.1,
-   "lastAt": "2026-12-07T00:20:01-05:00"
+   "last": 134.99,
+   "lastAt": "2026-12-07T00:23:22-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 135.1,
-   "lastAt": "2026-12-07T00:20:01-05:00"
+   "last": 134.99,
+   "lastAt": "2026-12-07T00:23:22-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 36.1,
-   "lastAt": "2026-12-07T00:20:08-05:00"
+   "last": 36.01,
+   "lastAt": "2026-12-07T00:24:07-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 441.96,
-   "lastAt": "2026-12-07T00:18:32-05:00"
+   "last": 441.1,
+   "lastAt": "2026-12-07T00:21:24-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 441.96,
-   "lastAt": "2026-12-07T00:18:32-05:00"
-  },
-  {
-   "id": "hold-2026-12-02-KOSDAQ-theme_cand-065350.KQ-12040819",
-   "kind": "holding",
-   "ticker": "065350.KQ",
-   "name": "신성델타테크",
-   "msg": "신성델타테크 — 절반 익절: 현재 41,150원(+28.2%) · 매도 절반 · 41,150원 부근(지정가) | 1차 목표 37,620원(+17.2%) 도달 — 나머지는 손절선을 매수가로 | 나머지 2차 목표 42,037원",
-   "active": false,
-   "hitAt": "2026-12-04T08:19+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 441.1,
+   "lastAt": "2026-12-07T00:21:24-05:00"
   },
   {
    "id": "hold-2026-12-02-KOSDAQ-theme_cand-065350.KQ-12040825",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-07T14:20+09:00"
+ "checkedAt": "2026-12-07T14:24+09:00"
 }
