@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:14",
+ "updated": "2026-12-07T01:16",
  "items": [
   {
    "id": "2026-11-27-KOSPI-combined-003490.KS",
@@ -134,6 +134,24 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 8461,
+   "at": "2026-12-07"
+  },
+  {
+   "id": "2026-12-07-KOSDAQ-theme-184230.KQ",
+   "ticker": "184230.KQ",
+   "name": "SGA솔루션즈",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 3220,
+   "at": "2026-12-07"
+  },
+  {
+   "id": "2026-12-07-KOSDAQ-theme_cand-046970.KQ",
+   "ticker": "046970.KQ",
+   "name": "우리로",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 6498,
    "at": "2026-12-07"
   }
  ],
@@ -379,11 +397,25 @@
    "name": "이글루"
   },
   "2026-12-07-KOSDAQ-theme-184230.KQ": {
-   "price": null,
+   "price": 3220,
    "at": "2026-12-07",
-   "u": 1796606061730,
+   "u": 1796606063876,
    "ticker": "184230.KQ",
    "name": "SGA솔루션즈"
+  },
+  "2026-12-07-KOSDAQ-theme_cand-046970.KQ": {
+   "price": 6498,
+   "at": "2026-12-07",
+   "u": 1796606089347,
+   "ticker": "046970.KQ",
+   "name": "우리로"
+  },
+  "2026-12-07-KOSDAQ-strategy-035900.KQ": {
+   "price": null,
+   "at": "2026-12-07",
+   "u": 1796606180764,
+   "ticker": "035900.KQ",
+   "name": "JYP Ent."
   }
  },
  "deleted": {},
