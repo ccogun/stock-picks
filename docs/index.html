@@ -49,6 +49,7 @@
   .disc{margin-top:26px;font-size:12px;color:var(--sub);border-top:1px solid var(--line);padding-top:12px}
   table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}
   th{color:var(--sub);font-weight:500}td.r,th.r{text-align:right}
+  table.lst{table-layout:fixed}table.lst td{overflow:hidden}table.lst .nmr{display:flex;align-items:center;min-width:0}table.lst .nmr .nmt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;font-size:14px}table.lst .nmr .mkb{flex:none}table.lst .subl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .linkcell{color:var(--accent);text-decoration:underline;cursor:pointer}
   .modal{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:50;display:flex;align-items:flex-end;justify-content:center}
   @media(min-width:640px){.modal{align-items:center}}
@@ -61,7 +62,7 @@
   #list table td{font-size:12.5px}
   .mkb{display:inline-block;font-size:11px;font-weight:600;padding:1px 6px;border-radius:6px;margin-left:6px;vertical-align:2px;white-space:nowrap}
   .mkb-KOSPI{background:rgba(59,130,246,.15);color:#3b82f6}.mkb-KOSDAQ{background:rgba(139,124,246,.18);color:#8b7cf6}
-  .mkb-SP500{background:rgba(34,197,94,.15);color:#16a34a}.mkb-NASDAQ{background:rgba(20,184,166,.15);color:#0d9488}
+  .mkb-ETF_KR,.mkb-ETF_US{background:rgba(234,179,8,.15);color:#ca8a04}.mkb-SP500{background:rgba(34,197,94,.15);color:#16a34a}.mkb-NASDAQ{background:rgba(20,184,166,.15);color:#0d9488}
   .themerec{margin:4px 0 2px;display:flex;flex-wrap:wrap;gap:6px}.themerec span{font-size:13px;padding:2px 9px;border-radius:99px;border:1px solid var(--line)}.themerec span.main{font-weight:700;border-color:#ef4444;color:#ef4444}
 .name.kw{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;cursor:pointer}
 details.cands{margin-top:18px;border-top:1px solid #ddd;padding-top:6px}details.cands>summary{cursor:pointer;font-weight:600;padding:10px 0;color:#555}
@@ -248,8 +249,8 @@ function drawList(){
     const near=wait.map(a=>({a,g:Math.abs(a.level/a.last-1)*100})).sort((x,y)=>x.g-y.g)[0];
     const sm=document.createElement("summary"); sm.style.cursor="pointer"; sm.style.fontSize="13px";
     sm.append(el("b",null,"🔔 가격 알림 "+al.length+"개"));
-    sm.append(document.createTextNode(near?" · 가장 가까운 "+near.a.name+" "+near.a.level+" ("+near.g.toFixed(1)+"% 남음)":"")
-      +(hit.length?" · 도달 "+hit.length:""));
+    sm.append(document.createTextNode((near?" · 가장 가까운 "+near.a.name+" "+near.a.level+" ("+near.g.toFixed(1)+"% 남음)":"")
+      +(hit.length?" · 도달 "+hit.length:"")));
     c.append(sm);
     al.forEach(a=>{ const d=el("div","meta"); const gap=a.last?((a.level/a.last-1)*100):null;
       d.textContent=(a.hitAt?"✅ 도달 ":"⏳ 대기 ")+a.name+" "+(a.dir==="above"?"≥ ":"≤ ")+a.level
@@ -829,6 +830,7 @@ function openNotifySetup(after){
 // 긴 종목명 줄이기: 회사 형태 꼬리(Inc., Corporation, PLC 등) 제거 — 원래 이름은 제목을 누르면 보임
 function shortName(n){ let t=String(n||"");
   for(let i=0;i<3;i++) t=t.replace(/,?\s+(Inc\.?|Incorporated|Corporation|Corp\.?|Company|Co\.?|PLC|plc|Ltd\.?|Limited|N\.V\.|S\.A\.|AG|SE|Holdings?|Group|Class [A-C]|& Co\.?)$/,"").trim();
+  t=t.replace(/\s*[&,]$/,"").trim();
   return t||String(n||""); }
 function makeSheet(title, full){
   const bg=el("div","modal"); const sh=el("div","sheet"); bg.append(sh);
@@ -1229,8 +1231,8 @@ function drawHistory(box){
     const near=wait.map(a=>({a,g:Math.abs(a.level/a.last-1)*100})).sort((x,y)=>x.g-y.g)[0];
     const sm=document.createElement("summary"); sm.style.cursor="pointer"; sm.style.fontSize="13px";
     sm.append(el("b",null,"🔔 가격 알림 "+al.length+"개"));
-    sm.append(document.createTextNode(near?" · 가장 가까운 "+near.a.name+" "+near.a.level+" ("+near.g.toFixed(1)+"% 남음)":"")
-      +(hit.length?" · 도달 "+hit.length:""));
+    sm.append(document.createTextNode((near?" · 가장 가까운 "+near.a.name+" "+near.a.level+" ("+near.g.toFixed(1)+"% 남음)":"")
+      +(hit.length?" · 도달 "+hit.length:"")));
     c.append(sm);
     al.forEach(a=>{ const d=el("div","meta"); const gap=a.last?((a.level/a.last-1)*100):null;
       d.textContent=(a.hitAt?"✅ 도달 ":"⏳ 대기 ")+a.name+" "+(a.dir==="above"?"≥ ":"≤ ")+a.level
@@ -1247,8 +1249,8 @@ function drawHistory(box){
     sb.append(c2, document.createTextNode("💰 매도 완료만 보기 ("+soldN+"개)")); box.append(tg, sb); }
   if(window._histSold){ drawSold(box, hold); return; }
   box.append(el("div","note","행을 누르면 분석창, 길게 누르면 목록에서 삭제해요."));
-  const t=el("table"); const h=el("tr");
-  ["종목","등락률","수익률","추천일"].forEach((x,i)=>h.append(el("th",i>=1?"r":"",x)));
+  const t=el("table","lst"); const h=el("tr");
+  ["종목","등락률","수익률","추천일"].forEach((x,i)=>{ const c=el("th",i>=1?"r":"",x); if(i) c.style.width=["","62px","64px","46px"][i]; h.append(c); });
   t.append(h);
   // 같은 종목은 한 줄로: 먼저 추천된 건을 대표로, 방식은 "테마 외"처럼 표기
   const ML={combined:"종합",theme:"테마",theme_cand:"테마후보",chart:"차트",investor:"투자자",strategy:"전략",swing:"스윙"};
@@ -1260,9 +1262,10 @@ function drawHistory(box){
     const p=g[0], mine=g.find(x=>hold[x.id]);
     const r=el("tr"); r.style.cursor="pointer";
     const rv=review(p);
-    const nm=el("td"); const line=el("div",null,(rv.badge?rv.badge+" ":"")+(mine?(hold[mine.id].sold?"💰 ":"✓ "):"")+p.name);
-    line.style.whiteSpace="nowrap"; if(p.name.length>=9) line.style.fontSize="13px";   // 종목명은 한 줄로(긴 이름은 글자 조금 작게)
-    if(mine) nm.style.fontWeight="700"; line.append(mkb(p.market)); nm.append(line);
+    // 종목명은 한 줄: 긴 이름은 회사 형태 꼬리를 떼고, 그래도 넘치면 … (시장 표시는 항상 보이게)
+    const nm=el("td"); const line=el("div","nmr"); line.title=p.name;
+    line.append(el("span","nmt",(rv.badge?rv.badge+" ":"")+(mine?(hold[mine.id].sold?"💰 ":"✓ "):"")+shortName(p.name)), mkb(p.market));
+    if(mine) nm.style.fontWeight="700"; nm.append(line);
     if(!rv.main && !g.some(x=>MAINM.has(x.method))) r.style.opacity=".5";
 
     const label=(MLS[p.method]||p.method)+(new Set(g.map(x=>x.method)).size>1||g.length>1?" 외":"");
@@ -1270,7 +1273,7 @@ function drawHistory(box){
     { const th=themeOf(p); const pf=(state.prof||{})[p.ticker];
       const sec=pf&&(p.currency==="KRW"?(pf.industry||pf.sector):(pf.sector||pf.industry));
       const x=el("div",null,(sec?String(sec).replace(/^코스닥 |^코스피 /,"")+" / ":"")+label+(th?" ("+th+")":""));
-      Object.assign(x.style,{fontSize:"11px",color:"var(--sub)",fontWeight:"400",marginTop:"2px",lineHeight:"1.2"});
+      x.className="subl"; Object.assign(x.style,{fontSize:"11px",color:"var(--sub)",fontWeight:"400",marginTop:"2px",lineHeight:"1.2"});
       nm.insertBefore(x, line.nextSibling); }
     r.append(nm,
       el("td","r "+(p.dayChg!=null?cls(p.dayChg):""),p.dayChg!=null?pct(p.dayChg):"–"),   // 실시간 등락률(전일 대비)
