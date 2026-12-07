@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:52+09:00",
+ "updated": "2026-12-07T11:18+09:00",
  "items": {
   "2026-11-20-KOSPI-investor-015760.KS": {
    "r": "pass",
@@ -1300,23 +1300,28 @@
    "r": "pass",
    "why": [],
    "at": "2026-12-07T09:45+09:00"
+  },
+  "2026-12-07-KOSDAQ-theme_cand-124500.KQ": {
+   "r": "pass",
+   "why": [],
+   "at": "2026-12-07T11:18+09:00"
   }
  },
  "stats": {
   "pass": {
    "n": 65,
-   "avgExcess": -2.32,
+   "avgExcess": -2.26,
    "win": 30.8
   },
   "warn": {
    "n": 23,
-   "avgExcess": -1.26,
+   "avgExcess": -1.06,
    "win": 43.5
   },
   "fail": {
    "n": 45,
-   "avgExcess": -1.68,
-   "win": 37.8
+   "avgExcess": -1.52,
+   "win": 42.2
   }
  }
 }

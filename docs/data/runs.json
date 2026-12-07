@@ -1,17 +1,5 @@
 [
  {
-  "at": "2026-11-24T09:09+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": [
-   "KOSDAQ:원익홀딩스(swing)"
-  ]
- },
- {
   "at": "2026-11-24T10:42+09:00",
   "scanned": [
    "KOSPI",
@@ -1996,5 +1984,16 @@
    "ETF_KR"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-07T11:17+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": [
+   "KOSDAQ:아이티센글로벌(테마 후보)"
+  ]
  }
 ]
