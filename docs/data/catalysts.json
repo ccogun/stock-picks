@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "ticker": "010130.KS",
+   "name": "고려아연",
+   "date": "2026-12-07",
+   "type": "기타",
+   "summary": "게르마늄 가격 폭등에 장중 14%↑·100만원 돌파, 귀금속 테마 주도(브릿지경제 12/7) — 가격 기대, 실적 숫자 아님",
+   "strength": "약",
+   "upcoming": false,
+   "source": "브릿지경제"
+  },
+  {
+   "ticker": "097950.KS",
+   "name": "CJ제일제당",
+   "date": "2026-12-04",
+   "type": "기타",
+   "summary": "정기 인사로 식품부문 박린·소재부문 김대현 대표 선임(MTN 12/4) — 경영진 교체, 숫자 재료 아님",
+   "strength": "약",
+   "upcoming": false,
+   "source": "MTN"
+  },
+  {
    "ticker": "LLY",
    "name": "Lilly (Eli)",
    "date": "2026-12-07",
