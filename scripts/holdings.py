@@ -53,10 +53,12 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None, mem: dict | N
     # 최고가는 일봉 종가 + 장중에 확인한 가격 중 최고(기억해 둠) — 되돌림이 와도 이미 나온 안내를 뒤집지 않기 위해
     hi_c = max([b, cur, float(mem.get("peak") or 0), *after["Close"].tolist()])
     mem["peak"] = hi_c
-    # 손절·목표는 차트에 그린 추천 가격 그대로(지지·저항 가격 자리). 매수가가 손절가 아래/목표가 위일 때만 비율 환산. 손절 최대 -8%
+    # 손절·목표는 차트에 그린 추천 가격 그대로(지지·저항 가격 자리). 매수가가 손절가 아래/목표가 위일 때만 비율 환산. 손절 최대 -8%(테마 -10%)
     ps = float(pick["stop"]) if pick and pick.get("stop") else None
     pt = float(pick["target"]) if pick and pick.get("target") else None
-    stop = max((ps if ps < b else ps * k) if ps else b - 2 * atr, b * 0.92)
+    # 테마주는 하루 변동이 커서 손절 한도를 -10%까지(추천 손절선이 -5~-10%), 나머지는 -8%
+    floor = 0.90 if (pick or {}).get("method") in ("theme", "theme_cand") else 0.92
+    stop = max((ps if ps < b else ps * k) if ps else b - 2 * atr, b * floor)
     t1 = max((pt if pt > b else pt * k) if pt else 0, b + 2 * (b - stop))
     t2 = b + (t1 - b) * 1.8
     R = max(b - stop, 1e-9)
