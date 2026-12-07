@@ -71,7 +71,8 @@ details.cands{margin-top:18px;border-top:1px solid #ddd;padding-top:6px}details.
 <div class="wrap">
   <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
     <h1>주식 분석</h1>
-    <button id="updbtn" title="새로고침" style="padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--text);font-size:14px;margin-left:auto">⟳</button>
+    <button id="notibtn" title="알림 기록" style="position:relative;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--text);font-size:14px;margin-left:auto">🔔<span id="notibadge" style="display:none;position:absolute;top:-6px;right:-6px;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:#e11d48;color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center"></span></button>
+    <button id="updbtn" title="새로고침" style="padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--text);font-size:14px">⟳</button>
     <button id="askbtn" style="padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--text);font-size:14px;font-weight:700">💬 Claude에게 묻기</button>
   </div>
   <div class="sub" id="updated">불러오는 중…</div>
@@ -133,9 +134,27 @@ async function liveFile(name){ const tk=ghToken(); let j=null;
   return j; }
 // 폰 알림을 만든 서버 판단(내 종목)과 알림 기록 — 분석창 '대응 방향'에 그대로 보여줌
 async function liveHoldState(){ const [hs,al,nl]=await Promise.all([liveFile("holdings_state.json"), liveFile("alerts.json"), liveFile("notify_log.json")]);
-  if(hs) state.hstate=hs; if(al&&al.alerts) state.halerts=al.alerts; if(nl&&nl.items) state.nlog=nl.items; }
+  if(hs) state.hstate=hs; if(al&&al.alerts) state.halerts=al.alerts; if(nl&&nl.items){ state.nlog=nl.items; notiBadge(); } }
 // 폰 알림과 똑같은 모양으로 그리기(제목 [성격/할 일] 종목명, 첫 줄 가격, 아래 상세)
 const NTAG={small_red_triangle_down:"🔻",moneybag:"💰",warning:"⚠️",arrow_up:"⬆️",white_check_mark:"✅",green_circle:"🟢",no_entry:"⛔",bell:"🔔",blue_book:"📘"};
+// 🔔 알림 기록: 폰(ntfy)으로 보낸 알림 전체를 최신순으로. 종목 알림을 누르면 그 종목 분석창.
+const NSEEN="sp_noti_seen_v1";
+function notiBadge(){ const b=document.getElementById("notibadge"); if(!b) return; let seen="";
+  try{ seen=localStorage.getItem(NSEEN); if(seen===null){ const last=(state.nlog||[]).reduce((m,x)=>(x.at||"")>m?x.at:m,""); localStorage.setItem(NSEEN,last); seen=last; } }catch(e){ seen=""; }   // 처음엔 지난 기록을 '읽음'으로
+  const n=(state.nlog||[]).filter(x=>(x.at||"")>seen).length; b.style.display=n?"":"none"; b.textContent=n>99?"99+":String(n); }
+function openStockByTicker(t){ const hold=getHold(); const ps=(state.picks||[]).filter(p=>p.ticker===t).sort((a,b)=>b.recAt.localeCompare(a.recAt));
+  if(ps.length) openDetail(ps.find(p=>hold[p.id])||ps[0]); else kwToast("이 종목은 추천 기록이 없어요"); }
+async function openNotiLog(){ const {sh}=makeSheet("알림 기록");
+  if(!state.nlog) await liveHoldState().catch(()=>{});
+  const all=[...(state.nlog||[])].sort((a,b)=>(b.at||"").localeCompare(a.at||""));
+  try{ if(all[0]) localStorage.setItem(NSEEN,all[0].at||""); }catch(e){} notiBadge();
+  if(!all.length){ sh.append(el("div","empty","아직 보낸 알림이 없어요.")); return; }
+  // 날짜별로 묶기
+  let day=""; all.forEach(x=>{ const d=(x.at||"").slice(0,10); if(d!==day){ day=d; sh.append(el("h2",null,d.slice(5).replace("-","/"))); }
+    const c=alertCard(x,false); if(x.t){ c.style.cursor="pointer"; c.addEventListener("click",()=>openStockByTicker(x.t)); } sh.append(c); });
+  sh.append(el("div","note","최근 400건까지 보관해요. 종목 알림을 누르면 그 종목 분석창이 열려요."));
+}
+document.addEventListener("DOMContentLoaded",()=>{ const b=document.getElementById("notibtn"); if(b) b.addEventListener("click",openNotiLog); });
 function alertCard(x, focus){ const c=el("div","card"); if(focus){ c.style.outline="2px solid #d97757"; }
   const h=el("div"); Object.assign(h.style,{display:"flex",justifyContent:"space-between",gap:"8px"});
   h.append(el("b",null,(NTAG[x.tag]||"🔔")+" "+x.title), el("span","meta",(x.at||"").slice(5,16).replace("T"," ")));
