@@ -122,6 +122,7 @@ def scan():
     sh("python scripts/run.py --markets auto || echo 'scan 실패'")
     sh("python scripts/gate.py || echo 'gate 실패'")
     sh("python scripts/review.py || echo 'review 실패'")
+    sh("python scripts/rule_sim.py || echo 'rule_sim 실패'")
     sh("python scripts/heatmap.py || echo 'heatmap 실패'")
     sh("python scripts/profiles.py || echo 'profiles 실패'")
     commit("docs/data", f"data: {stamp('%Y-%m-%d %H:%M')} 갱신")

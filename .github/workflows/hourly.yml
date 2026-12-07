@@ -34,6 +34,7 @@ jobs:
           python scripts/run.py --markets "${MK:-auto}"
           python scripts/gate.py || echo "추천 점검 실패"
           python scripts/review.py
+          python scripts/rule_sim.py || echo "규칙 성적표 실패"
           python scripts/heatmap.py || echo "heatmap 실패(다음 실행에 재시도)"
           python scripts/profiles.py || echo "종목 소개 갱신 실패(다음 실행에 재시도)"
       - name: Commit

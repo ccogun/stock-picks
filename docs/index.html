@@ -451,7 +451,26 @@ const SIG={breakout:"고점 돌파",pullback:"눌림 반등",ext:"시간외 갭"
 const BOOKS={"golden_fake":"가짜 골든크로스(비교)","news_gap":"재료 반응 갭","news_follow":"재료 후속 상승","rs_down":"역행 강세","diag_break":"빗각 저항 돌파(듬뿍아범)","box_retest":"박스 상단 지지(듬뿍아범)","fib786":"피보나치 0.786(듬뿍아범)","hvn_bounce":"매물대 지지(듬뿍아범)","trend_template":"미너비니 추세 템플릿","tt_breakout":"템플릿+피벗 돌파","vcp":"VCP","cup_handle":"컵-핸들","flat_base":"플랫 베이스","high_tight_flag":"하이 타이트 플래그","stage2":"와인스타인 2단계","ma100":"100일선 돌파","high52":"52주 신고가","pocket_pivot":"포켓 피벗","darvas":"다바스 박스","psych":"투자심리선","weekly_bottom":"주봉 바닥권(체리형부)","granville1": "그랜빌①", "granville2": "그랜빌②", "granville3": "그랜빌③", "granville4": "그랜빌④", "disparity20": "20일 이격도", "disparity60": "60일 이격도", "golden": "진짜 골든크로스", "align": "정배열 전환", "squeeze": "볼린저 스퀴즈", "bb_reentry": "볼린저 재진입", "sar": "파라볼릭 SAR", "stoch": "스토캐스틱", "cci": "CCI 과매도 탈출", "cci0": "CCI 0선", "rsi50": "RSI 50", "dmi": "DMI 돌파", "ichimoku": "일목균형표", "double_bottom": "이중바닥", "gap": "돌파갭", "hammer": "망치형", "engulfing": "상승장악형", "piercing": "관통형", "morning_star": "샛별형"};
 for(const k in BOOKS) SIG["book_"+k]="책: "+BOOKS[k];
 
+async function drawRuleSim(box){
+  const rs=await fetch("data/rule_sim.json?t="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null); if(!rs) return;
+  const won=v=>(v>=0?"+":"")+Math.round(v/10000).toLocaleString("ko-KR")+"만원";
+  const a=rs.all; const c=el("div","card");
+  c.append(el("b",null,"💵 규칙대로 매매했다면 (추천마다 1,000만원)"));
+  const big=el("div"); Object.assign(big.style,{fontSize:"22px",fontWeight:"800",margin:"6px 0 2px"});
+  big.append(el("span",cls(a.pnl),won(a.pnl)), el("span","meta"," ("+pct(a.avg)+")")); c.append(big);
+  c.append(el("div","meta",a.n+"건 · 투자 "+Math.round(a.n*rs.amt/1e8*10)/10+"억원 · 승률 "+a.win+"% · 아직 보유 중 "+a.open+"건 · 비용 빼면 약 "+won(a.pnlNet)));
+  if(a.bench!=null) c.append(el("div","meta","같은 기간 지수 평균 "+pct(a.bench)+(a.avg<a.bench?" — 지수보다 못함":" — 지수보다 나음")));
+  const t=el("table"); const h=el("tr"); ["방식","건수","손익","평균","승률"].forEach((x,i)=>h.append(el("th",i?"r":"",x))); t.append(h);
+  Object.entries(rs.byMethod).sort((x,y)=>y[1].pnl-x[1].pnl).forEach(([m,v])=>{ const r=el("tr");
+    r.append(el("td",null,MLS[m]||m), el("td","r",v.n), el("td","r "+cls(v.pnl),won(v.pnl)), el("td","r "+cls(v.avg),pct(v.avg)), el("td","r",v.win+"%")); t.append(r); });
+  c.append(t);
+  const rg=rs.byRegion||{}; c.append(el("div","meta",Object.entries(rg).map(([k,v])=>(k==="KR"?"한국":"미국")+" "+v.n+"건 "+won(v.pnl)+" ("+pct(v.avg)+", 지수 "+pct(v.bench)+")").join(" · ")));
+  c.append(el("div","meta","끝난 매매: "+Object.entries(rs.exits).filter(([k])=>k!=="보유 중").map(([k,v])=>k+" "+v).join(" · ")));
+  c.append(el("div","note","추천가에 샀다고 가정, 손절가(최대 -8%)·1차 목표 절반·2차 목표 1/4·손절선 상향·추적 손절을 하루 단위로 적용. 같은 날 손절·익절이 겹치면 손절 먼저. 보유 중인 건 최근 시세로 평가. 매시간 갱신 ("+(rs.updated||"").slice(5,16).replace("T"," ")+")"));
+  box.append(c);
+}
 async function drawLearn(box){
+  await drawRuleSim(box);
   box.append(el("div","note","추천 결과를 분석해 다음 추천 기준을 자동으로 조정합니다. 성과 지표는 추천 후 10거래일(단기 스윙은 5거래일) 시점의 지수 대비 초과수익이며, 표본 8건 이상일 때만 조금씩 바꿉니다."));
   const bust="?t="+Date.now();
   const [rv,ls]=await Promise.all([fetch("data/review.json"+bust).then(r=>r.ok?r.json():null).catch(()=>null),

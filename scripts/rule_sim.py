@@ -1,0 +1,103 @@
+"""'규칙대로 매매했다면' 성적표: 모든 추천을 추천가에 1,000만원씩 샀다고 가정하고
+앱의 손절·익절 규칙(내 종목 대응과 같은 규칙)대로 대응했을 때의 손익. docs/data/rule_sim.json
+
+규칙(일봉 기준 간이 재현)
+- 손절가 = 추천 손절가(최대 -8%), 손절 폭 R
+- 1차 목표 = max(추천 목표가, 추천가 + 2R) → 절반 매도, 2차 목표 = 추천가 + (1차-추천가)×1.8 → 1/4 매도
+- 최고가가 R만큼 오르면 손절선을 추천가 - 0.25ATR로, 1차 목표 뒤에는 최고가 - 2ATR 추적 손절
+- 같은 날 손절가·익절가가 겹치면 손절이 먼저(보수적), 갭 하락이면 시가에 손절
+- 비용(세금·수수료) 미반영, 미국 종목도 환율 변화 없이 같은 비율
+"""
+from __future__ import annotations
+
+import json
+
+import numpy as np
+import pandas as pd
+
+from common import DATA, load_json, now_kst, save_json
+
+AMT = 10_000_000
+COST = {"KR": 0.0023, "US": 0.0010}   # 왕복 대략 비용(한국: 세금 0.15%+수수료, 미국: 수수료) — 참고용 차감
+
+
+def bars(t):
+    d = json.load(open(DATA / "prices" / (t.replace("^", "IDX_") + ".json"), encoding="utf-8"))["d"]
+    return pd.DataFrame(d, columns=["D", "O", "H", "L", "C", "V"]).set_index("D")
+
+
+def atr(df, i):
+    w = df.iloc[max(0, i - 14):i + 1]
+    tr = np.maximum(w.H - w.L, np.maximum(abs(w.H - w.C.shift()), abs(w.L - w.C.shift())))
+    return float(tr.mean())
+
+
+def sim(p):
+    df = bars(p["ticker"])
+    b = float(p["recPrice"])
+    idx = list(df.index)
+    after = [i for i, d in enumerate(idx) if d > p["recDate"]]
+    stop = max(float(p["stop"]) if p.get("stop") else b * 0.92, b * 0.92)
+    R = b - stop
+    t1 = max(float(p["target"]) if p.get("target") else 0, b + 2 * R)
+    t2 = b + (t1 - b) * 1.8
+    pos, cash, hi, be, reached, t2done, last_ev = 1.0, 0.0, b, False, False, False, "보유 중"
+    i0 = idx.index(p["recDate"]) if p["recDate"] in idx else (after[0] - 1 if after else len(idx) - 1)
+    a = atr(df, max(i0, 1))
+    for i in after:
+        o, h, l, c = (float(df.iloc[i][k]) for k in "OHLC")
+        cs = max(stop, b - 0.25 * a) if be else stop
+        if reached:
+            cs = max(cs, hi - 2 * a, b - 0.25 * a)
+        if l <= cs:
+            cash += pos * min(o, cs) / b
+            last_ev = "추적 손절" if reached else ("본전 정리" if be else "손절")
+            pos = 0
+            break
+        if not reached and h >= t1:
+            cash += 0.5 * t1 / b; pos -= 0.5; reached = True; last_ev = "1차 익절 후 보유"
+        if reached and not t2done and h >= t2:
+            cash += 0.25 * t2 / b; pos -= 0.25; t2done = True; last_ev = "2차 익절 후 보유"
+        hi = max(hi, h)
+        if hi - b >= R:
+            be = True
+    val = cash + pos * float(df.C.iloc[-1]) / b
+    return val - 1, pos > 0, last_ev
+
+
+def main():
+    picks = load_json(DATA / "picks.json", {}).get("picks", [])
+    rows = []
+    for p in picks:
+        if p.get("invalid") or p.get("entry") == "pending" or not p.get("recPrice"):
+            continue
+        try:
+            r, open_, ev = sim(p)
+        except Exception:  # noqa: BLE001
+            continue
+        reg = "KR" if p["market"] in ("KOSPI", "KOSDAQ", "ETF_KR") else "US"
+        rows.append({"id": p["id"], "m": p["method"], "reg": reg, "name": p["name"], "r": r,
+                     "net": r - COST[reg], "open": open_, "ev": ev, "bench": p.get("benchRet")})
+    if not rows:
+        return
+
+    def summ(rs):
+        n = len(rs)
+        return {"n": n, "pnl": round(sum(x["r"] for x in rs) * AMT), "pnlNet": round(sum(x["net"] for x in rs) * AMT),
+                "avg": round(sum(x["r"] for x in rs) / n * 100, 2), "win": round(sum(1 for x in rs if x["r"] > 0) / n * 100),
+                "open": sum(1 for x in rs if x["open"]),
+                "bench": round(np.nanmean([x["bench"] for x in rs if x["bench"] is not None] or [np.nan]), 2)}
+
+    out = {"updated": now_kst().isoformat(timespec="minutes"), "amt": AMT, "all": summ(rows),
+           "byMethod": {m: summ([x for x in rows if x["m"] == m]) for m in sorted({x["m"] for x in rows})},
+           "byRegion": {g: summ([x for x in rows if x["reg"] == g]) for g in ("KR", "US") if any(x["reg"] == g for x in rows)},
+           "exits": pd.Series([x["ev"] for x in rows]).value_counts().to_dict(),
+           "best": [{"name": x["name"], "m": x["m"], "r": round(x["r"] * 100, 1)} for x in sorted(rows, key=lambda x: -x["r"])[:5]],
+           "worst": [{"name": x["name"], "m": x["m"], "r": round(x["r"] * 100, 1)} for x in sorted(rows, key=lambda x: x["r"])[:5]]}
+    save_json(DATA / "rule_sim.json", out)
+    a = out["all"]
+    print(f"[rule_sim] {a['n']}건 손익 {a['pnl']:,}원({a['avg']:+.2f}%) 승률 {a['win']}%")
+
+
+if __name__ == "__main__":
+    main()
