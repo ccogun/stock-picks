@@ -91,17 +91,6 @@
    "lastAt": "2026-12-04T16:00:00-05:00"
   },
   {
-   "id": "hold-2026-12-02-KOSPI-theme-103590.KS-12031549",
-   "kind": "holding",
-   "ticker": "103590.KS",
-   "name": "일진전기",
-   "msg": "일진전기 — 보유 · 손절선을 매수가로 올리기: 현재 69,300원(+7.7%) · 손절선 64,332원(매수가) — 최고 종가 69,300원(+7.7%)",
-   "active": false,
-   "hitAt": "2026-12-03T15:49+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
    "id": "hold-2026-12-03-KOSDAQ-theme_cand-042510.KQ-12031549",
    "kind": "holding",
    "ticker": "042510.KQ",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-07T10:18+09:00"
+ "checkedAt": "2026-12-07T10:24+09:00"
 }
