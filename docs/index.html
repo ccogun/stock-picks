@@ -1038,7 +1038,7 @@ function openDetail(p){
         if(/손절|정리/.test(sv.action)) h.className="down"; else if(/익절/.test(sv.action)) h.className="up"; adv.append(h);
         sv.detail.split(" | ").forEach(t=>adv.append(el("div",null,"• "+t)));
         // 시점: 손절선 상향 · 익절선(1차 목표) 도달 · 2차 목표 · 손절선 이탈
-        const ev=(sv.mem&&sv.mem.ev)||[];
+        const ev=[...((sv.mem&&sv.mem.ev)||[])].sort((a,b)=>(a.at||"").localeCompare(b.at||""));
         if(ev.length){ const tl=el("div"); Object.assign(tl.style,{margin:"8px 0 2px",padding:"8px 10px",borderRadius:"10px",background:"var(--card2, rgba(127,127,127,.08))"});
           const ICON={be:"⬆️",t1:"💰",t2:"💰",exit:"🔻"};
           ev.forEach(e=>{ const d=el("div"); d.style.padding="2px 0"; d.append(document.createTextNode((ICON[e.k]||"•")+" "+e.t+" "));
