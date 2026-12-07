@@ -1,17 +1,5 @@
 [
  {
-  "at": "2026-11-25T09:55+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": [
-   "KOSDAQ:CJ ENM(swing)"
-  ]
- },
- {
   "at": "2026-11-25T10:46+09:00",
   "scanned": [
    "KOSPI",
@@ -1985,6 +1973,18 @@
  },
  {
   "at": "2026-12-07T18:20+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "SP500",
+   "NASDAQ",
+   "ETF_KR",
+   "ETF_US"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-07T19:20+09:00",
   "scanned": [
    "KOSPI",
    "KOSDAQ",
