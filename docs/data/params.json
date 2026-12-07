@@ -15,7 +15,8 @@
    "trendline": 0,
    "zone": 0
   },
-  "flow_bonus": 5
+  "flow_bonus": 5,
+  "theme_max": 2
  },
  "history": [
   {
@@ -38,11 +39,19 @@
    "old": 10,
    "new": 5,
    "reason": "수급 동반 종목이 평균 -5.9%p 열위 → 가산점 하향"
+  },
+  {
+   "at": "2026-12-07T09:31+09:00",
+   "param": "theme_max",
+   "old": 3,
+   "new": 2,
+   "reason": "테마 추천 평균 -7.1%p 부진 → 하루 2종목"
   }
  ],
  "lastChange": {
   "swing_vol": "2026-12-04T12:21+09:00",
   "weight.swing": "2026-12-04T12:21+09:00",
-  "flow_bonus": "2026-12-04T13:21+09:00"
+  "flow_bonus": "2026-12-04T13:21+09:00",
+  "theme_max": "2026-12-07T09:31+09:00"
  }
 }
