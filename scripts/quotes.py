@@ -24,7 +24,8 @@ def main() -> None:
     from naver import quotes as nq
     for t, v in nq([x for x in tickers if not x.startswith("^")]).items():
         q[t] = {"p": round(v["p"], 4), "d": (v.get("at") or now_kst().isoformat())[:10],
-                "at": v.get("at"), "s": v.get("session"), "src": "naver"}
+                "at": v.get("at"), "s": v.get("session"), "src": "naver",
+                "c": round((v["p"] / v["prev"] - 1) * 100, 2) if v.get("prev") else None}   # 전일 대비 등락률
     print(f"[quotes] 네이버 {len(q)}종목")
     kr = [t for t in kr if t not in q]
     us = [t for t in us if t not in q]

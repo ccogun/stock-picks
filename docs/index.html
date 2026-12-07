@@ -148,7 +148,7 @@ document.addEventListener("visibilitychange",()=>{ if(!document.hidden) liveQuot
 const IDX={KOSPI:"^KS11",KOSDAQ:"^KQ11",SP500:"^GSPC",NASDAQ:"^IXIC",ETF_KR:"^KS11",ETF_US:"^GSPC"};
 function applyQuotes(q){
   for(const p of state.picks){ const x=q[p.ticker]; if(!x) continue;
-    p.livePrice=x.p;
+    p.livePrice=x.p; if(x.c!=null) p.dayChg=x.c;
     if(p.status!=="active"||p.entry==="pending"||!p.recPrice||!counting(p)) continue;
     p.lastPrice=x.p; p.lastDate=x.d||p.lastDate; p.ret=+((x.p/p.recPrice-1)*100).toFixed(2);
     p.maxRet=Math.max(p.maxRet??p.ret,p.ret); p.minRet=Math.min(p.minRet??p.ret,p.ret);
@@ -1110,7 +1110,7 @@ function drawHistory(box){
   if(window._histSold){ drawSold(box, hold); return; }
   box.append(el("div","note","행을 누르면 분석창, 길게 누르면 목록에서 삭제해요."));
   const t=el("table"); const h=el("tr");
-  ["종목","수익률","평가","추천일"].forEach((x,i)=>h.append(el("th",i===1||i===3?"r":"",x)));
+  ["종목","등락률","수익률","추천일"].forEach((x,i)=>h.append(el("th",i>=1?"r":"",x)));
   t.append(h);
   // 같은 종목은 한 줄로: 먼저 추천된 건을 대표로, 방식은 "테마 외"처럼 표기
   const ML={combined:"종합",theme:"테마",theme_cand:"테마후보",chart:"차트",investor:"투자자",strategy:"전략",swing:"스윙"};
@@ -1134,13 +1134,13 @@ function drawHistory(box){
       Object.assign(x.style,{fontSize:"11px",color:"var(--sub)",fontWeight:"400",marginTop:"2px",lineHeight:"1.2"});
       nm.insertBefore(x, line.nextSibling); }
     r.append(nm,
+      el("td","r "+(p.dayChg!=null?cls(p.dayChg):""),p.dayChg!=null?pct(p.dayChg):"–"),   // 실시간 등락률(전일 대비)
       (()=>{ const td=el("td","r "+(counting(p)?cls(p.ret):""),counting(p)?pct(p.ret):(p.entry==="pending"?"진입 대기":"집계 전"));
-        // 지수 대비는 학습용 — 목록엔 안 보이고, 수익률을 누르면 잠깐 보여줌(분석창은 안 열림)
-        if(counting(p)) td.addEventListener("click",e=>{ e.stopPropagation();
-          kwToast("지수 대비 "+(p.excess!=null?pct(p.excess):"–")+(p.benchRet!=null?" (같은 기간 지수 "+pct(p.benchRet)+")":"")); });
+        // 평가·지수 대비는 학습용 — 목록엔 안 보이고, 수익률을 누르면 잠깐 보여줌(분석창은 안 열림)
+        td.addEventListener("click",e=>{ e.stopPropagation(); const v=p.verdict||"판단 중";
+          kwToast("평가: "+(v.startsWith("잘한")?"잘함":v.startsWith("아쉬운")?"아쉬움":v)+(p.status==="closed"?" · 종료":"")
+            +" · 지수 대비 "+(p.excess!=null?pct(p.excess):"–")+(p.benchRet!=null?" (같은 기간 지수 "+pct(p.benchRet)+")":"")); });
         return td; })(),
-      (()=>{const v=p.verdict||"판단 중"; const td=el("td",null,(v.startsWith("잘한")?"잘함":v.startsWith("아쉬운")?"아쉬움":v)+(p.status==="closed"?"·종료":""));
-        td.style.color=v.startsWith("잘한")?"var(--good)":v.startsWith("아쉬운")?"var(--bad)":""; return td;})(),
       el("td","r",p.recDate.slice(5)));   // 추천일은 맨 오른쪽
     longPress(r,()=>askHide(g));
     r.addEventListener("click",()=>openDetail(mine||p));
