@@ -69,7 +69,7 @@ def publish_live():
     import base64
     import json
     files = {}
-    for name in ("quotes.json", "holdings_state.json", "alerts.json"):   # 시세 + 내 종목 판단 + 알림 기록
+    for name in ("quotes.json", "holdings_state.json", "alerts.json", "notify_log.json"):   # 시세·판단·알림·보낸 알림 기록
         try:
             files[name] = open(f"docs/data/{name}", encoding="utf-8").read()
         except Exception:  # noqa: BLE001
@@ -113,7 +113,7 @@ def quick(full):
         sh(f"python scripts/{s}.py || echo '{s} 실패'")
     publish_live()   # 판단·알림까지 끝난 뒤 한 번 더(앱 '대응 방향'이 폰 알림과 같도록)
     if full or alert_keys() != before:   # 새 알림이 생겼을 때만 바로 기록
-        commit("docs/data/alerts.json docs/data/holdings_state.json docs/data/quotes.json docs/data/rec_notified.json",
+        commit("docs/data/alerts.json docs/data/holdings_state.json docs/data/quotes.json docs/data/rec_notified.json docs/data/notify_log.json",
                f"data: 알림 확인 {stamp('%m-%d %H:%M')}")
 
 
@@ -127,7 +127,7 @@ def scan():
     commit("docs/data", f"data: {stamp('%Y-%m-%d %H:%M')} 갱신")
     # 새 추천 알림은 자료를 올린 뒤에 보낸다(알림을 눌렀을 때 화면에 자료가 있도록)
     sh("python scripts/recnotify.py || echo 'recnotify 실패'")
-    commit("docs/data/rec_notified.json", "data: 새 추천 알림 기록")
+    commit("docs/data/rec_notified.json docs/data/notify_log.json", "data: 새 추천 알림 기록")
 
 
 def main():

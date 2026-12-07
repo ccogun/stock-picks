@@ -47,7 +47,7 @@ jobs:
       - name: New pick alerts (자료를 올린 뒤에 보냄)
         run: |
           python scripts/recnotify.py || echo "새 추천 알림 실패"
-          git add docs/data/rec_notified.json
+          git add docs/data/rec_notified.json docs/data/notify_log.json
           git diff --cached --quiet && exit 0
           git commit -m "data: 새 추천 알림 기록"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done

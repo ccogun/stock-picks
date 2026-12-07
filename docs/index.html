@@ -132,8 +132,15 @@ async function liveFile(name){ const tk=ghToken(); let j=null;
   if(!j) try{ j=await fetch("https://raw.githubusercontent.com/"+REPO+"/live/"+name+"?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null); }catch(e){}
   return j; }
 // 폰 알림을 만든 서버 판단(내 종목)과 알림 기록 — 분석창 '대응 방향'에 그대로 보여줌
-async function liveHoldState(){ const [hs,al]=await Promise.all([liveFile("holdings_state.json"), liveFile("alerts.json")]);
-  if(hs) state.hstate=hs; if(al&&al.alerts) state.halerts=al.alerts; }
+async function liveHoldState(){ const [hs,al,nl]=await Promise.all([liveFile("holdings_state.json"), liveFile("alerts.json"), liveFile("notify_log.json")]);
+  if(hs) state.hstate=hs; if(al&&al.alerts) state.halerts=al.alerts; if(nl&&nl.items) state.nlog=nl.items; }
+// 폰 알림과 똑같은 모양으로 그리기(제목 [성격/할 일] 종목명, 첫 줄 가격, 아래 상세)
+const NTAG={small_red_triangle_down:"🔻",moneybag:"💰",warning:"⚠️",arrow_up:"⬆️",white_check_mark:"✅",green_circle:"🟢",no_entry:"⛔",bell:"🔔",blue_book:"📘"};
+function alertCard(x, focus){ const c=el("div","card"); if(focus){ c.style.outline="2px solid #d97757"; }
+  const h=el("div"); Object.assign(h.style,{display:"flex",justifyContent:"space-between",gap:"8px"});
+  h.append(el("b",null,(NTAG[x.tag]||"🔔")+" "+x.title), el("span","meta",(x.at||"").slice(5,16).replace("T"," ")));
+  c.append(h); (x.body||"").split("\n").forEach((ln,i)=>{ const d=el("div",i===0?null:"meta",ln); if(i===0){ d.style.fontWeight="700"; d.style.marginTop="4px"; } c.append(d); });
+  return c; }
 async function liveQuotes(){
   if(document.hidden||!state.picks||!state.picks.length) return;
   liveHoldState();
@@ -1029,6 +1036,20 @@ function openDetail(p){
   const adv=el("div","card"); const advH=el("h2",null,"대응 방향"); advH.style.marginTop="2px";
   // 대응 방향은 분석창 맨 위(제목 바로 아래)에
   sh.insertBefore(advH, sh.children[1]||null); sh.insertBefore(adv, advH.nextSibling);
+  // 그 위에: 이 종목으로 보낸 폰 알림(같은 내용·모양). 알림을 눌러 들어왔으면 그 알림이 맨 위·강조
+  { const nbox=el("div"); sh.insertBefore(nbox, advH);
+    const drawN=()=>{ nbox.replaceChildren(); const fa=state.focusAlert;
+      const all=(state.nlog||[]).filter(x=>x.t===p.ticker).sort((a,b)=>(b.at||"").localeCompare(a.at||""));
+      if(!all.length) return;
+      const fx=fa?all.find(x=>x.id===fa):null; const rest=all.filter(x=>x!==fx);
+      const hh=el("h2",null,"알림"); hh.style.marginTop="2px"; nbox.append(hh);
+      if(fx) nbox.append(alertCard(fx,true));
+      rest.slice(0,fx?1:2).forEach(x=>nbox.append(alertCard(x,false)));
+      const more=rest.slice(fx?1:2);
+      if(more.length){ const d=document.createElement("details"); const sm=document.createElement("summary"); sm.className="meta"; sm.textContent="이전 알림 "+more.length+"건";
+        d.append(sm); more.forEach(x=>d.append(alertCard(x,false))); nbox.append(d); }
+      state.focusAlert=null; };
+    if(state.nlog) drawN(); else liveHoldState().then(drawN).catch(()=>{}); }
   const drawAdv=async()=>{ adv.replaceChildren(); const hd=getHold()[p.id]; const base=hd&&hd.price?+hd.price:null;
     if(hd&&hd.sold){ const rr=(hd.sold.price/hd.price-1)*100; adv.append(el("div",null,"매도 완료 — 실현 수익률 "+(rr>0?"+":"")+rr.toFixed(1)+"%. 이 종목 대응 알림은 멈췄어요.")); return; }
     if(base){ if(!state.hstate) await liveHoldState().catch(()=>{});
@@ -1063,10 +1084,7 @@ function openDetail(p){
           box.append(tr);
           box.append(el("div","note","손절은 시장가 권장. 손절가가 올라가면 '영웅문 감시가 변경' 알림이 와요 — 그때 영웅문에서 고쳐주세요."));
           adv.append(box); }
-        const hist=(state.halerts||[]).filter(a=>a.kind==="holding"&&a.ticker===p.ticker).slice(-6).reverse();
-        if(hist.length){ const d=document.createElement("details"); d.style.marginTop="8px";
-          const sm=document.createElement("summary"); sm.textContent="최근 알림 "+hist.length+"건"; sm.className="meta"; d.append(sm);
-          hist.forEach(a=>d.append(el("div","meta",(a.hitAt||"").slice(5,16).replace("T"," ")+" · "+a.msg.replace(/^[^—]*— /,"")))); adv.append(d); }
+
         adv.append(el("div","note","규칙에 따른 참고용 안내이며 투자 권유가 아닙니다.")); return; }
       const plan=await holdingPlan(p,hd);
       if(plan){ const h=el("div"); Object.assign(h.style,{fontSize:"17px",fontWeight:"800",margin:"2px 0 6px"}); h.textContent="지금: "+plan.action;
@@ -1239,7 +1257,7 @@ function drawSold(box, hold){
   box.append(t);
 }
 // 알림의 "분석" 버튼: 주소 ?s=종목코드(또는 #s=) → 그 종목 분석창을 바로 연다(산 종목 > 최근 추천 순)
-function openFromHash(){ const q=new URLSearchParams(location.search).get("s"); const m=location.hash.match(/^#s=([^&]+)/);
+function openFromHash(){ const q=new URLSearchParams(location.search).get("s"); { const a=new URLSearchParams(location.search).get("a"); if(a) state.focusAlert=a; } const m=location.hash.match(/^#s=([^&]+)/);
   if(!(q||m)||!state.picks||!state.picks.length) return false;
   const t=q||decodeURIComponent(m[1]); const hold=getHold();
   const ps=state.picks.filter(p=>p.ticker===t).sort((a,b)=>b.recAt.localeCompare(a.recAt));

@@ -12,7 +12,7 @@ from datetime import datetime, timedelta
 import requests
 
 from common import DATA, load_json, now_kst, save_json
-from notify import TOPIC, link, name_button
+from notify import TOPIC, link, name_button, post
 
 STATE = DATA / "rec_notified.json"
 MAIN = {"combined": "종합", "theme": "이슈 테마", "investor": "투자자"}
@@ -26,15 +26,9 @@ def px(v, cur):
     return f"{v:,.0f}원" if cur == "KRW" else f"${v:,.2f}"
 
 
-def send(title, msg, tags, pr=4, acts=None):
-    try:
-        r = requests.post("https://ntfy.sh/", json={"topic": TOPIC, "title": title, "message": msg,
-                                                    "tags": tags, "priority": pr,
-                                                    "actions": acts or [{"action": "view", "label": "📊 앱 열기", "url": link()}]}, timeout=15)
-        return r.ok
-    except Exception as e:  # noqa: BLE001
-        print("[recnotify] 오류", e)
-        return False
+def send(title, msg, tags, pr=4, acts=None, ticker=None, name=None):
+    # 학습용 묶음처럼 여러 종목이면 종목 버튼(acts)을 붙이고, 한 종목이면 알림을 누르면 바로 그 분석창
+    return post(ticker, name, title, msg, tags, pr, acts if not ticker else None)
 
 
 def recent(iso, hours):
@@ -88,7 +82,7 @@ def main(init=False) -> None:
             lines.append("주의: " + g["why"][0])
         lines.append("Claude 검토 대기(보통 1시간 안) — 승인 알림을 보고 사도 늦지 않으면 그게 더 안전해요")
         if send(f"[{MAIN[p['method']]}/매수] {p['name']}", "\n".join(lines), ["green_circle"], 4,
-                name_button(p["ticker"], p["name"])):
+                ticker=p["ticker"], name=p["name"]):
             sent += 1
     if learn:
         msg = "\n".join(learn[:12]) + (f"\n외 {len(learn) - 12}개" if len(learn) > 12 else "") \
@@ -109,7 +103,7 @@ def main(init=False) -> None:
         line1 = f"{px(lp, cur)}" + (f" (추천가 대비 {(lp / rp - 1) * 100:+.1f}%)" if lp and rp else "")
         msg = f"{line1}\n{a['why']}"
         if send(f"[{'승인/매수 가능' if ok else '보류/매수 보류'}] {p['name']}", msg,
-                ["white_check_mark" if ok else "no_entry"], 4 if ok else 3, name_button(p["ticker"], p["name"])):
+                ["white_check_mark" if ok else "no_entry"], 4 if ok else 3, ticker=p["ticker"], name=p["name"]):
             sent += 1
     save_json(STATE, {"rec": sorted(done_rec), "appr": sorted(done_appr)})
     print(f"[recnotify] {sent}건 발송")

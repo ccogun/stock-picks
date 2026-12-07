@@ -73,6 +73,38 @@ def level_card(a: dict) -> tuple[str, str, list, int]:
     return (f"[가격 도달/관심] {a.get('name')}", line1 + "\n" + (a.get("note") or ""), ["bell"], 5)
 
 
+LOG = DATA / "notify_log.json"
+
+
+def log_sent(ticker, name, title, msg, tags) -> str:
+    """보낸 알림을 그대로 남김 → 앱 분석창에 같은 내용으로 보여줌(최근 400건)."""
+    from common import now_kst
+    j = load_json(LOG, {"items": []})
+    now = now_kst()
+    lid = now.strftime("%m%d%H%M%S") + str(len(j["items"]) % 100)
+    j["items"].append({"id": lid, "t": ticker, "n": name, "title": title, "body": msg,
+                       "tag": (tags or [""])[0], "at": now.isoformat(timespec="minutes")})
+    j["items"] = j["items"][-400:]
+    save_json(LOG, j)
+    return lid
+
+
+def post(ticker, name, title, msg, tags, pr, acts=None) -> bool:
+    """ntfy로 보내고 기록. 알림을 누르면 앱의 그 종목 분석창이 열리고, 맨 위에 같은 알림 내용이 보인다."""
+    lid = log_sent(ticker, name, title, msg, tags)
+    url = link(ticker) + ("&" if ticker else "?") + "a=" + lid
+    try:
+        r = requests.post("https://ntfy.sh/", json={"topic": TOPIC, "title": title, "message": msg, "tags": tags,
+                                                    "priority": pr, "click": url, **({"actions": acts} if acts else {})},
+                          timeout=15)
+        if not r.ok:
+            print("[notify] 실패", r.status_code, r.text[:200])
+        return r.ok
+    except Exception as e:  # noqa: BLE001
+        print("[notify] 오류", e)
+        return False
+
+
 def main() -> None:
     j = load_json(FILE, {"alerts": []})
     sent = 0
@@ -80,17 +112,9 @@ def main() -> None:
         if not a.get("hitAt") or a.get("notified"):
             continue
         title, msg, tags, pr = holding_card(a) if a.get("kind") == "holding" else level_card(a)
-        try:
-            r = requests.post("https://ntfy.sh/", json={"topic": TOPIC, "title": title, "message": msg,
-                                                        "tags": tags, "priority": pr,
-                                                        "actions": name_button(a.get("ticker"), a.get("name"))}, timeout=15)
-            if r.ok:
-                a["notified"], a["notifiedBy"] = True, "ntfy"
-                sent += 1
-            else:
-                print("[notify] 실패", r.status_code, r.text[:200])
-        except Exception as e:  # noqa: BLE001
-            print("[notify] 오류", e)
+        if post(a.get("ticker"), a.get("name"), title, msg, tags, pr):
+            a["notified"], a["notifiedBy"] = True, "ntfy"
+            sent += 1
     if sent:
         save_json(FILE, j)
     print(f"[notify] {sent}건 발송")
