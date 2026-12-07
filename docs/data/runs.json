@@ -1,13 +1,5 @@
 [
  {
-  "at": "2026-11-24T02:24+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": []
- },
- {
   "at": "2026-11-24T03:18+09:00",
   "scanned": [
    "SP500",
@@ -1991,6 +1983,22 @@
   "added": [
    "KOSDAQ:JYP Ent.(strategy)",
    "KOSDAQ:JYP Ent.(종합)"
+  ]
+ },
+ {
+  "at": "2026-12-07T09:43+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": [
+   "KOSDAQ:SGA솔루션즈(테마)",
+   "KOSDAQ:라온시큐어(테마)",
+   "KOSDAQ:이글루(테마 후보)",
+   "KOSPI:삼성에스디에스(테마 후보)",
+   "KOSDAQ:우리로(테마 후보)",
+   "KOSDAQ:바이오니아(테마 후보)"
   ]
  }
 ]
