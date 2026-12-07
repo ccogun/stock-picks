@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-07T13:42+09:00",
+ "updated": "2026-12-07T13:54+09:00",
  "amt": 10000000,
  "all": {
-  "n": 201,
-  "pnl": 21571117,
-  "pnlNet": 18352117,
-  "avg": 1.07,
-  "win": 51,
-  "open": 133,
-  "bench": 2.44
+  "n": 202,
+  "pnl": 21955586,
+  "pnlNet": 18713586,
+  "avg": 1.09,
+  "win": 50,
+  "open": 134,
+  "bench": 2.42
  },
  "byMethod": {
   "chart": {
@@ -22,30 +22,30 @@
   },
   "combined": {
    "n": 10,
-   "pnl": 2709677,
-   "pnlNet": 2492677,
-   "avg": 2.71,
+   "pnl": 2992457,
+   "pnlNet": 2775457,
+   "avg": 2.99,
    "win": 80,
    "open": 7,
    "bench": 6.67
   },
   "investor": {
    "n": 14,
-   "pnl": -664147,
-   "pnlNet": -869147,
-   "avg": -0.47,
+   "pnl": -611850,
+   "pnlNet": -816850,
+   "avg": -0.44,
    "win": 57,
    "open": 10,
    "bench": 4.28
   },
   "strategy": {
-   "n": 91,
-   "pnl": 7347701,
-   "pnlNet": 6034701,
-   "avg": 0.81,
+   "n": 92,
+   "pnl": 7704452,
+   "pnlNet": 6368452,
+   "avg": 0.84,
    "win": 49,
-   "open": 64,
-   "bench": 2.4
+   "open": 65,
+   "bench": 2.37
   },
   "swing": {
    "n": 11,
@@ -58,32 +58,32 @@
   },
   "theme": {
    "n": 16,
-   "pnl": 5407644,
-   "pnlNet": 5039644,
-   "avg": 3.38,
+   "pnl": 5549214,
+   "pnlNet": 5181214,
+   "avg": 3.47,
    "win": 44,
    "open": 8,
    "bench": 2.8
   },
   "theme_cand": {
    "n": 24,
-   "pnl": 9698981,
-   "pnlNet": 9146981,
-   "avg": 4.04,
-   "win": 54,
+   "pnl": 9250054,
+   "pnlNet": 8698054,
+   "avg": 3.85,
+   "win": 50,
    "open": 12,
    "bench": 1.13
   }
  },
  "byRegion": {
   "KR": {
-   "n": 93,
-   "pnl": 17594592,
-   "pnlNet": 15455592,
-   "avg": 1.89,
-   "win": 47,
-   "open": 44,
-   "bench": 4.12
+   "n": 94,
+   "pnl": 17979061,
+   "pnlNet": 15817061,
+   "avg": 1.91,
+   "win": 46,
+   "open": 45,
+   "bench": 4.08
   },
   "US": {
    "n": 108,
@@ -96,7 +96,7 @@
   }
  },
  "exits": {
-  "보유 중": 119,
+  "보유 중": 120,
   "손절": 46,
   "본전 정리": 14,
   "2차 익절 후 보유": 8,
@@ -117,12 +117,12 @@
   {
    "name": "아톤",
    "m": "theme_cand",
-   "r": 25.6
+   "r": 25.9
   },
   {
    "name": "한컴위드",
    "m": "theme",
-   "r": 22.3
+   "r": 21.9
   },
   {
    "name": "드림시큐리티",
@@ -164,7 +164,7 @@
   "strategy": 0.9,
   "swing": 0.0,
   "theme": 1.2,
-  "theme_cand": 1.4
+  "theme_cand": 1.3
  },
  "weightNote": "1,000만원 기준 배수. 표본이 적을수록 1배 쪽으로 당겨 계산(최소 0.5배·최대 1.5배).",
  "curve": {
@@ -231,7 +231,7 @@
    ],
    [
     "2026-12-07",
-    20552406,
+    20966487,
     40902356,
     178
    ]
@@ -299,7 +299,7 @@
    ],
    [
     "2026-12-07",
-    16056425,
+    16470506,
     31207606,
     80
    ]
@@ -375,25 +375,25 @@
  },
  "v2": {
   "all": {
-   "n": 201,
-   "old": 1.07,
-   "new": 1.35,
-   "oldWin": 51,
-   "newWin": 55
+   "n": 202,
+   "old": 1.09,
+   "new": 1.4,
+   "oldWin": 50,
+   "newWin": 54
   },
   "good": {
    "n": 35,
-   "old": -1.49,
-   "new": -1.05,
+   "old": -1.41,
+   "new": -0.97,
    "oldWin": 40,
    "newWin": 43
   },
   "weak": {
-   "n": 166,
+   "n": 167,
    "old": 1.61,
-   "new": 1.86,
-   "oldWin": 54,
-   "newWin": 58
+   "new": 1.89,
+   "oldWin": 53,
+   "newWin": 57
   },
   "note": "같은 추천을 옛 손절 규칙 vs 새 규칙(손절 -7% 고정·1차 +14%·본전 상향 없음)으로 계산. 좋은 신호 = RSI≤65 + (돌파·급락회귀·거래량 2배)"
  },
@@ -438,7 +438,7 @@
   "2026-11-25-NASDAQ-strategy-FER": 0.9,
   "2026-11-26-KOSPI-strategy-011200.KS": 0.9,
   "2026-11-26-KOSPI-theme-001430.KS": 1.2,
-  "2026-11-26-KOSDAQ-theme_cand-099320.KQ": 1.4,
+  "2026-11-26-KOSDAQ-theme_cand-099320.KQ": 1.3,
   "2026-11-26-KOSDAQ-combined-086450.KQ": 1.1,
   "2026-11-26-SP500-chart-DIS": 0.9,
   "2026-11-26-SP500-chart-DRI": 0.9,
@@ -455,7 +455,7 @@
   "2026-11-27-KOSDAQ-combined-000250.KQ": 1.1,
   "2026-11-27-KOSDAQ-theme-448900.KQ": 1.2,
   "2026-11-27-KOSDAQ-theme-064550.KQ": 1.2,
-  "2026-11-27-KOSDAQ-theme_cand-218410.KQ": 1.4,
+  "2026-11-27-KOSDAQ-theme_cand-218410.KQ": 1.3,
   "2026-11-27-SP500-combined-WMB": 1.1,
   "2026-11-27-SP500-strategy-VTRS": 0.9,
   "2026-11-27-SP500-strategy-DE": 0.9,
@@ -478,7 +478,7 @@
   "2026-12-02-KOSPI-strategy-051900.KS": 0.9,
   "2026-12-02-KOSDAQ-theme-126340.KQ": 1.2,
   "2026-12-02-KOSPI-strategy-030200.KS": 0.9,
-  "2026-12-02-KOSDAQ-theme_cand-065350.KQ": 1.4,
+  "2026-12-02-KOSDAQ-theme_cand-065350.KQ": 1.3,
   "2026-12-02-SP500-chart-OKTA": 0.9,
   "2026-12-02-SP500-chart-MSCI": 0.9,
   "2026-12-02-SP500-chart-SPGI": 0.9,
@@ -491,9 +491,9 @@
   "2026-12-02-ETF_US-chart-XLP": 0.9,
   "2026-12-02-ETF_US-chart-IBB": 0.9,
   "2026-12-03-KOSPI-strategy-282330.KS": 0.9,
-  "2026-12-03-KOSDAQ-theme_cand-158430.KQ": 1.4,
+  "2026-12-03-KOSDAQ-theme_cand-158430.KQ": 1.3,
   "2026-12-03-KOSPI-strategy-181710.KS": 0.9,
-  "2026-12-03-KOSDAQ-theme_cand-053300.KQ": 1.4,
+  "2026-12-03-KOSDAQ-theme_cand-053300.KQ": 1.3,
   "2026-12-03-SP500-chart-PANW": 0.9,
   "2026-12-03-SP500-chart-TMO": 0.9,
   "2026-12-03-SP500-strategy-DXCM": 0.9,
@@ -505,7 +505,7 @@
   "2026-12-03-SP500-chart-FTNT": 0.9,
   "2026-12-04-KOSPI-strategy-097950.KS": 0.9,
   "2026-12-04-KOSDAQ-theme-054920.KQ": 1.2,
-  "2026-12-04-KOSDAQ-theme_cand-411080.KQ": 1.4,
+  "2026-12-04-KOSDAQ-theme_cand-411080.KQ": 1.3,
   "2026-12-04-SP500-chart-VRSK": 0.9,
   "2026-12-04-SP500-chart-FAST": 0.9,
   "2026-12-04-SP500-strategy-EBAY": 0.9,
@@ -520,12 +520,13 @@
   "2026-12-07-KOSDAQ-combined-035900.KQ": 1.1,
   "2026-12-07-KOSDAQ-theme-184230.KQ": 1.2,
   "2026-12-07-KOSDAQ-theme-042510.KQ": 1.2,
-  "2026-12-07-KOSDAQ-theme_cand-067920.KQ": 1.4,
-  "2026-12-07-KOSPI-theme_cand-018260.KS": 1.4,
-  "2026-12-07-KOSDAQ-theme_cand-046970.KQ": 1.4,
-  "2026-12-07-KOSDAQ-theme_cand-064550.KQ": 1.4,
-  "2026-12-07-KOSDAQ-theme_cand-124500.KQ": 1.4,
-  "2026-12-07-KOSPI-theme_cand-071050.KS": 1.4
+  "2026-12-07-KOSDAQ-theme_cand-067920.KQ": 1.3,
+  "2026-12-07-KOSPI-theme_cand-018260.KS": 1.3,
+  "2026-12-07-KOSDAQ-theme_cand-046970.KQ": 1.3,
+  "2026-12-07-KOSDAQ-theme_cand-064550.KQ": 1.3,
+  "2026-12-07-KOSDAQ-theme_cand-124500.KQ": 1.3,
+  "2026-12-07-KOSPI-theme_cand-071050.KS": 1.3,
+  "2026-12-07-KOSPI-strategy-175330.KS": 0.9
  },
  "pickQ": {
   "2026-11-20-KOSPI-investor-015760.KS": false,
@@ -728,6 +729,7 @@
   "2026-12-07-KOSDAQ-theme_cand-046970.KQ": false,
   "2026-12-07-KOSDAQ-theme_cand-064550.KQ": false,
   "2026-12-07-KOSDAQ-theme_cand-124500.KQ": false,
-  "2026-12-07-KOSPI-theme_cand-071050.KS": false
+  "2026-12-07-KOSPI-theme_cand-071050.KS": false,
+  "2026-12-07-KOSPI-strategy-175330.KS": false
  }
 }
