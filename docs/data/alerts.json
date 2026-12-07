@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 135.07,
-   "lastAt": "2026-12-07T00:16:02-05:00"
+   "last": 135.1,
+   "lastAt": "2026-12-07T00:20:01-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 135.07,
-   "lastAt": "2026-12-07T00:16:02-05:00"
+   "last": 135.1,
+   "lastAt": "2026-12-07T00:20:01-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 135.07,
-   "lastAt": "2026-12-07T00:16:02-05:00"
+   "last": 135.1,
+   "lastAt": "2026-12-07T00:20:01-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 36.06,
-   "lastAt": "2026-12-07T00:16:12-05:00"
+   "last": 36.1,
+   "lastAt": "2026-12-07T00:20:08-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 441.3,
-   "lastAt": "2026-12-07T00:14:59-05:00"
+   "last": 441.96,
+   "lastAt": "2026-12-07T00:18:32-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 441.3,
-   "lastAt": "2026-12-07T00:14:59-05:00"
-  },
-  {
-   "id": "hold-2026-12-02-KOSDAQ-theme_cand-065350.KQ-12040815",
-   "kind": "holding",
-   "ticker": "065350.KQ",
-   "name": "신성델타테크",
-   "msg": "신성델타테크 — 1차 익절 근접: 현재 37,550원(+17.0%) · 지정가 매도 준비 · 절반 37,600원 | 1차 목표 37,620원(+17.2%)까지 0.2% — 닿으면 절반 익절 준비",
-   "active": false,
-   "hitAt": "2026-12-04T08:15+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 441.96,
+   "lastAt": "2026-12-07T00:18:32-05:00"
   },
   {
    "id": "hold-2026-12-02-KOSDAQ-theme_cand-065350.KQ-12040819",
@@ -430,7 +419,18 @@
    "hitAt": "2026-12-07T14:16+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-02-KOSPI-theme-103590.KS-12071420",
+   "kind": "holding",
+   "ticker": "103590.KS",
+   "name": "일진전기",
+   "msg": "일진전기 — 본전 정리: 현재 62,800원(-2.4%) · 매도 전량 · 62,800원 부근(지정가) | 매수가로 올린 손절선 63,100원 이탈 — 최고가 70,600원(+9.7%)에서 되돌림",
+   "active": false,
+   "hitAt": "2026-12-07T14:20+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-07T14:16+09:00"
+ "checkedAt": "2026-12-07T14:20+09:00"
 }
