@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-07T12:05+09:00",
+ "updated": "2026-12-07T12:08+09:00",
  "split": "2024-07-22",
  "events": 41587,
  "bySignal": {
   "breakout": {
-   "n": 4792,
-   "avg": 0.355,
+   "n": 4790,
+   "avg": 0.347,
    "win": 31.0,
    "pf": 1.12,
-   "early": 0.372,
+   "early": 0.36,
    "earlyWin": 31.7,
-   "late": 0.341,
+   "late": 0.336,
    "lateWin": 30.4
   },
   "granville3": {
-   "n": 18685,
+   "n": 18686,
    "avg": 0.071,
    "win": 29.9,
    "pf": 1.02,
    "early": -0.023,
    "earlyWin": 28.5,
-   "late": 0.172,
+   "late": 0.173,
    "lateWin": 31.5
   },
   "granville4": {
@@ -30,17 +30,17 @@
    "pf": 1.43,
    "early": 1.642,
    "earlyWin": 36.8,
-   "late": 1.692,
+   "late": 1.69,
    "lateWin": 37.3
   },
   "pullback": {
-   "n": 12168,
+   "n": 12169,
    "avg": 0.144,
    "win": 30.4,
    "pf": 1.06,
-   "early": 0.025,
+   "early": 0.022,
    "earlyWin": 29.5,
-   "late": 0.263,
+   "late": 0.265,
    "lateWin": 31.3
   }
  },
@@ -48,12 +48,12 @@
   {
    "name": "지금 규칙",
    "n": 41587,
-   "avg": 0.353,
+   "avg": 0.352,
    "win": 31.2,
    "pf": 1.12,
-   "early": 0.254,
+   "early": 0.251,
    "earlyWin": 30.2,
-   "late": 0.452,
+   "late": 0.453,
    "lateWin": 32.2,
    "V": {
     "stop": [
@@ -71,13 +71,13 @@
   {
    "name": "손절 ATR×1.5",
    "n": 41587,
-   "avg": 0.273,
+   "avg": 0.272,
    "win": 30.4,
    "pf": 1.11,
-   "early": 0.24,
+   "early": 0.238,
    "earlyWin": 29.9,
-   "late": 0.307,
-   "lateWin": 30.9,
+   "late": 0.306,
+   "lateWin": 31.0,
    "V": {
     "stop": [
      "atr",
@@ -94,12 +94,12 @@
   {
    "name": "손절 ATR×2.5",
    "n": 41587,
-   "avg": 0.381,
+   "avg": 0.379,
    "win": 32.6,
    "pf": 1.11,
-   "early": 0.235,
+   "early": 0.233,
    "earlyWin": 31.5,
-   "late": 0.527,
+   "late": 0.526,
    "lateWin": 33.7,
    "V": {
     "stop": [
@@ -117,12 +117,12 @@
   {
    "name": "손절 ATR×3.0",
    "n": 41587,
-   "avg": 0.432,
+   "avg": 0.43,
    "win": 34.6,
    "pf": 1.12,
-   "early": 0.272,
+   "early": 0.27,
    "earlyWin": 33.7,
-   "late": 0.591,
+   "late": 0.59,
    "lateWin": 35.5,
    "V": {
     "stop": [
@@ -140,12 +140,12 @@
   {
    "name": "손절 5%",
    "n": 41587,
-   "avg": 0.297,
+   "avg": 0.296,
    "win": 32.3,
    "pf": 1.11,
-   "early": 0.244,
+   "early": 0.242,
    "earlyWin": 31.8,
-   "late": 0.35,
+   "late": 0.349,
    "lateWin": 32.8,
    "V": {
     "stop": [
@@ -163,12 +163,12 @@
   {
    "name": "손절 7%",
    "n": 41587,
-   "avg": 0.498,
+   "avg": 0.497,
    "win": 36.4,
    "pf": 1.15,
-   "early": 0.4,
-   "earlyWin": 36.3,
-   "late": 0.596,
+   "early": 0.398,
+   "earlyWin": 36.2,
+   "late": 0.595,
    "lateWin": 36.5,
    "V": {
     "stop": [
@@ -186,11 +186,11 @@
   {
    "name": "1차 목표 손절폭×1.5",
    "n": 41587,
-   "avg": 0.302,
+   "avg": 0.301,
    "win": 38.3,
    "pf": 1.1,
-   "early": 0.223,
-   "earlyWin": 37.5,
+   "early": 0.221,
+   "earlyWin": 37.4,
    "late": 0.38,
    "lateWin": 39.1,
    "V": {
@@ -209,10 +209,10 @@
   {
    "name": "1차 목표 손절폭×2.5",
    "n": 41587,
-   "avg": 0.373,
+   "avg": 0.372,
    "win": 27.1,
    "pf": 1.12,
-   "early": 0.239,
+   "early": 0.237,
    "earlyWin": 26.1,
    "late": 0.508,
    "lateWin": 28.2,
@@ -232,10 +232,10 @@
   {
    "name": "1차 목표 손절폭×3.0",
    "n": 41587,
-   "avg": 0.414,
+   "avg": 0.413,
    "win": 25.0,
    "pf": 1.13,
-   "early": 0.255,
+   "early": 0.253,
    "earlyWin": 24.0,
    "late": 0.573,
    "lateWin": 26.0,
@@ -255,12 +255,12 @@
   {
    "name": "분할 없이 목표가 전량",
    "n": 41587,
-   "avg": 0.339,
+   "avg": 0.338,
    "win": 31.2,
    "pf": 1.11,
-   "early": 0.26,
+   "early": 0.258,
    "earlyWin": 30.2,
-   "late": 0.416,
+   "late": 0.417,
    "lateWin": 32.2,
    "V": {
     "stop": [
@@ -278,10 +278,10 @@
   {
    "name": "손절선 상향 없음",
    "n": 41587,
-   "avg": 0.412,
+   "avg": 0.41,
    "win": 38.3,
    "pf": 1.12,
-   "early": 0.28,
+   "early": 0.277,
    "earlyWin": 37.1,
    "late": 0.543,
    "lateWin": 39.4,
@@ -301,12 +301,12 @@
   {
    "name": "손절선 상향 1.5R",
    "n": 41587,
-   "avg": 0.391,
+   "avg": 0.39,
    "win": 35.6,
    "pf": 1.12,
-   "early": 0.266,
+   "early": 0.264,
    "earlyWin": 34.4,
-   "late": 0.517,
+   "late": 0.516,
    "lateWin": 36.7,
    "V": {
     "stop": [
@@ -327,7 +327,7 @@
    "avg": 0.373,
    "win": 31.2,
    "pf": 1.12,
-   "early": 0.245,
+   "early": 0.243,
    "earlyWin": 30.2,
    "late": 0.501,
    "lateWin": 32.2,
@@ -350,10 +350,10 @@
    "avg": 0.332,
    "win": 44.3,
    "pf": 1.14,
-   "early": 0.274,
+   "early": 0.273,
    "earlyWin": 44.3,
-   "late": 0.391,
-   "lateWin": 44.3,
+   "late": 0.39,
+   "lateWin": 44.4,
    "V": {
     "stop": [
      "atr",
@@ -370,13 +370,13 @@
   {
    "name": "기한 정리 20일",
    "n": 41587,
-   "avg": 0.366,
+   "avg": 0.364,
    "win": 36.8,
    "pf": 1.13,
-   "early": 0.296,
+   "early": 0.293,
    "earlyWin": 36.2,
-   "late": 0.435,
-   "lateWin": 37.3,
+   "late": 0.434,
+   "lateWin": 37.4,
    "V": {
     "stop": [
      "atr",
@@ -393,10 +393,10 @@
   {
    "name": "손절 상한 10%",
    "n": 41587,
-   "avg": 0.396,
+   "avg": 0.395,
    "win": 31.4,
    "pf": 1.12,
-   "early": 0.26,
+   "early": 0.257,
    "earlyWin": 30.2,
    "late": 0.533,
    "lateWin": 32.5,
@@ -412,17 +412,109 @@
     "trail": 2.0,
     "time": 0
    }
+  },
+  {
+   "name": "조합: 손절 7% + 상향 없음",
+   "n": 41587,
+   "avg": 0.576,
+   "win": 42.6,
+   "pf": 1.15,
+   "early": 0.448,
+   "earlyWin": 42.3,
+   "late": 0.704,
+   "lateWin": 42.9,
+   "V": {
+    "stop": [
+     "pct",
+     0.07
+    ],
+    "cap": 0.08,
+    "tR": 2.0,
+    "split": true,
+    "be": 0,
+    "trail": 2.0,
+    "time": 0
+   }
+  },
+  {
+   "name": "조합: 손절 7% + 상향 1.5R",
+   "n": 41587,
+   "avg": 0.551,
+   "win": 40.7,
+   "pf": 1.15,
+   "early": 0.439,
+   "earlyWin": 40.5,
+   "late": 0.663,
+   "lateWin": 40.8,
+   "V": {
+    "stop": [
+     "pct",
+     0.07
+    ],
+    "cap": 0.08,
+    "tR": 2.0,
+    "split": true,
+    "be": 1.5,
+    "trail": 2.0,
+    "time": 0
+   }
+  },
+  {
+   "name": "조합: 손절 ATR×3(상한10%) + 상향 1.5R",
+   "n": 41587,
+   "avg": 0.601,
+   "win": 40.2,
+   "pf": 1.14,
+   "early": 0.347,
+   "earlyWin": 39.1,
+   "late": 0.853,
+   "lateWin": 41.3,
+   "V": {
+    "stop": [
+     "atr",
+     3.0
+    ],
+    "cap": 0.1,
+    "tR": 2.0,
+    "split": true,
+    "be": 1.5,
+    "trail": 2.0,
+    "time": 0
+   }
+  },
+  {
+   "name": "조합: 손절 7% + 상향 1.5R + 기한 20일",
+   "n": 41587,
+   "avg": 0.451,
+   "win": 45.2,
+   "pf": 1.14,
+   "early": 0.333,
+   "earlyWin": 45.1,
+   "late": 0.568,
+   "lateWin": 45.3,
+   "V": {
+    "stop": [
+     "pct",
+     0.07
+    ],
+    "cap": 0.08,
+    "tR": 2.0,
+    "split": true,
+    "be": 1.5,
+    "trail": 2.0,
+    "time": 20
+   }
   }
  ],
  "filters": [
   {
    "name": "지수 200일선 위(상승장)에서만",
    "adoptable": true,
-   "n": 30418,
-   "avg": 0.163,
+   "n": 30413,
+   "avg": 0.162,
    "win": 30.3,
    "pf": 1.06,
-   "early": 0.037,
+   "early": 0.036,
    "earlyWin": 29.3,
    "late": 0.261,
    "lateWin": 31.1
@@ -430,107 +522,143 @@
   {
    "name": "지수 200일선 아래(하락장)에서만 — 비교용",
    "adoptable": false,
-   "n": 11169,
-   "avg": 0.872,
+   "n": 11174,
+   "avg": 0.87,
    "win": 33.6,
    "pf": 1.26,
-   "early": 0.645,
-   "earlyWin": 31.9,
-   "late": 1.317,
-   "lateWin": 37.1
+   "early": 0.641,
+   "earlyWin": 31.8,
+   "late": 1.319,
+   "lateWin": 37.2
   },
   {
    "name": "상대강도 상위 30%",
    "adoptable": true,
    "n": 12476,
-   "avg": -0.091,
+   "avg": -0.094,
    "win": 28.7,
    "pf": 0.97,
-   "early": -0.277,
+   "early": -0.282,
    "earlyWin": 27.8,
-   "late": 0.068,
+   "late": 0.066,
    "lateWin": 29.4
   },
   {
    "name": "상대강도 상위 50%",
    "adoptable": true,
    "n": 20792,
-   "avg": -0.043,
-   "win": 29.0,
+   "avg": -0.045,
+   "win": 28.9,
    "pf": 0.99,
-   "early": -0.228,
+   "early": -0.231,
    "earlyWin": 27.7,
-   "late": 0.129,
+   "late": 0.128,
    "lateWin": 30.1
   },
   {
    "name": "RSI 65 이하",
    "adoptable": true,
    "n": 31849,
-   "avg": 0.439,
+   "avg": 0.438,
    "win": 31.8,
    "pf": 1.14,
-   "early": 0.321,
+   "early": 0.319,
    "earlyWin": 30.8,
    "late": 0.555,
-   "lateWin": 32.8
+   "lateWin": 32.9
   },
   {
    "name": "20일선 위 5% 이내",
    "adoptable": true,
-   "n": 35580,
-   "avg": 0.354,
+   "n": 35581,
+   "avg": 0.353,
    "win": 31.3,
    "pf": 1.12,
-   "early": 0.234,
-   "earlyWin": 30.1,
+   "early": 0.232,
+   "earlyWin": 30.0,
    "late": 0.478,
-   "lateWin": 32.5
+   "lateWin": 32.6
   },
   {
    "name": "거래량 평소 2배 이상",
    "adoptable": true,
-   "n": 6439,
-   "avg": 0.755,
-   "win": 33.2,
+   "n": 6440,
+   "avg": 0.758,
+   "win": 33.3,
    "pf": 1.24,
-   "early": 0.378,
+   "early": 0.383,
    "earlyWin": 32.0,
-   "late": 1.103,
+   "late": 1.102,
    "lateWin": 34.4
   },
   {
    "name": "재료 급등 직후 제외",
    "adoptable": true,
    "n": 41397,
-   "avg": 0.354,
+   "avg": 0.353,
    "win": 31.2,
    "pf": 1.12,
-   "early": 0.248,
+   "early": 0.246,
    "earlyWin": 30.2,
    "late": 0.459,
    "lateWin": 32.2
   },
   {
+   "name": "그랜빌④·돌파 신호만",
+   "adoptable": true,
+   "n": 10732,
+   "avg": 1.078,
+   "win": 34.4,
+   "pf": 1.31,
+   "early": 1.071,
+   "earlyWin": 34.5,
+   "late": 1.084,
+   "lateWin": 34.2
+  },
+  {
+   "name": "눌림·그랜빌③은 거래량 2배 이상일 때만",
+   "adoptable": true,
+   "n": 13013,
+   "avg": 0.915,
+   "win": 33.7,
+   "pf": 1.27,
+   "early": 0.812,
+   "earlyWin": 33.3,
+   "late": 1.007,
+   "lateWin": 34.0
+  },
+  {
+   "name": "RSI 65 이하 + (그랜빌④·돌파 또는 거래량 2배)",
+   "adoptable": true,
+   "n": 9014,
+   "avg": 1.254,
+   "win": 35.2,
+   "pf": 1.36,
+   "early": 1.147,
+   "earlyWin": 34.7,
+   "late": 1.348,
+   "lateWin": 35.7
+  },
+  {
    "name": "한국 신호만 — 비교용",
    "adoptable": false,
-   "n": 13724,
-   "avg": 0.392,
+   "n": 13721,
+   "avg": 0.391,
    "win": 30.9,
    "pf": 1.11,
-   "early": 0.329,
+   "early": 0.327,
    "earlyWin": 30.6,
-   "late": 0.45,
-   "lateWin": 31.2
+   "late": 0.451,
+   "lateWin": 31.3
   },
   {
    "name": "미국 신호만 — 비교용",
    "adoptable": false,
-   "n": 27863,
-   "avg": 0.334,
+   "n": 27866,
+   "avg": 0.333,
    "win": 31.4,
-   "pf": 1.13,
-   "early": 0.218,
+   "pf": 1.12,
+   "early": 0.216,
    "earlyWin": 30.1,
    "late": 0.454,
    "lateWin": 32.7
@@ -538,16 +666,31 @@
  ],
  "adopt": {
   "exit": null,
-  "filters": []
+  "filters": [
+   "그랜빌④·돌파 신호만",
+   "눌림·그랜빌③은 거래량 2배 이상일 때만",
+   "RSI 65 이하 + (그랜빌④·돌파 또는 거래량 2배)"
+  ]
+ },
+ "combo": {
+  "exit": "조합: 손절 7% + 상향 없음",
+  "n": 9014,
+  "avg": 1.403,
+  "win": 43.4,
+  "pf": 1.36,
+  "early": 1.417,
+  "earlyWin": 43.9,
+  "late": 1.39,
+  "lateWin": 43.0
  },
  "base": {
   "n": 41587,
-  "avg": 0.353,
+  "avg": 0.352,
   "win": 31.2,
   "pf": 1.12,
-  "early": 0.254,
+  "early": 0.251,
   "earlyWin": 30.2,
-  "late": 0.452,
+  "late": 0.453,
   "lateWin": 32.2
  }
 }
