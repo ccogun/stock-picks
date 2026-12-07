@@ -11,6 +11,8 @@ from datetime import timedelta
 
 import pandas as pd
 
+from quality import V2_STOP, V2_T1, is_v2
+
 from common import DATA, load_json, now_kst, save_json
 
 HOLD = DATA / "holdings.json"
@@ -58,6 +60,9 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None, mem: dict | N
     pt = float(pick["target"]) if pick and pick.get("target") else None
     stop = max((ps if ps < b else ps * k) if ps else b - 2 * atr, b * 0.92)
     t1 = max((pt if pt > b else pt * k) if pt else 0, b + 2 * (b - stop))
+    v2 = is_v2(h.get("at")) or (pick or {}).get("rule") == "v2"
+    if v2:   # 12/8 이후 매수분: 손절 -7% 고정, 1차 +14%, 손절선을 매수가로 올리지 않음(6년 백테스트 결과)
+        stop, t1 = b * (1 - V2_STOP), b * (1 + V2_T1)
     t2 = b + (t1 - b) * 1.8
     R = max(b - stop, 1e-9)
     cu = h.get("currency", "KRW")
@@ -69,8 +74,8 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None, mem: dict | N
     trail = max(b - 0.25 * atr, hi_c - 2 * atr)
     # 한 번 '손절선을 매수가로 올리기'가 나온 뒤에는 손절선을 매수가로 고정(일부라도 익절했으면 마찬가지)
     gain_done = bool(done & {"t1", "t2", "hot"})
-    be = (hi_c - b >= R or bool(mem.get("be")) or gain_done) and not reached
-    mem["be"] = bool(mem.get("be")) or hi_c - b >= R or gain_done
+    be = (hi_c - b >= R or bool(mem.get("be")) or gain_done) and not reached and not v2
+    mem["be"] = (bool(mem.get("be")) or hi_c - b >= R or gain_done) and not v2
     mem["reached"] = reached
     bline = b - 0.25 * atr   # '매수가' 손절선은 매수가보다 평균 변동폭의 1/4 아래 — 매수가 근처 잔흔들림에 털리지 않게
     if be:

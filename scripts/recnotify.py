@@ -11,6 +11,7 @@ from datetime import datetime, timedelta
 
 import requests
 
+from quality import GOOD_W, WEAK_W
 from common import DATA, load_json, now_kst, save_json
 from notify import TOPIC, link, name_button, post
 
@@ -76,8 +77,13 @@ def main(init=False) -> None:
         cur = p.get("currency")
         rp, sp, tp = p.get("recPrice"), p.get("stop"), p.get("target")
         pct = lambda v: f" ({(v / rp - 1) * 100:+.1f}%)" if v and rp else ""   # noqa: E731
-        wt = (load_json(DATA / "rule_sim.json", {}).get("weights") or {}).get(p["method"])
-        lines = [f"추천가 {px(rp, cur)}" + (f" · 권장 비중 {wt:.1f}배" if wt else ""),
+        rsj = load_json(DATA / "rule_sim.json", {})
+        wt = (rsj.get("weights") or {}).get(p["method"])
+        q = (p.get("features") or {}).get("quality")
+        if wt and q:   # 신호 품질 반영(좋음 ×1.2 / 보통 ×0.8)
+            wt = min(1.5, max(0.5, round(wt * (GOOD_W if q["good"] else WEAK_W), 1)))
+        lines = [f"추천가 {px(rp, cur)}" + (f" · 권장 비중 {wt:.1f}배" if wt else "")
+                 + ((" · 좋은 신호" if q["good"] else " · 보통 신호") if q else ""),
                  f"손절 {px(sp, cur)}{pct(sp)} · 1차 목표 {px(tp, cur)}{pct(tp)}"]
         if g["r"] == "warn" and g["why"]:
             lines.append("주의: " + g["why"][0])

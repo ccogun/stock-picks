@@ -756,6 +756,22 @@ def main() -> None:
         for p in us_active:
             p.pop("ext", None)
 
+    # 12/8 이후 추천: 손절 -7%·1차 +14%(규칙 v2) + 신호 품질(좋음/보통) 기록 — scripts/quality.py
+    from quality import V2_STOP, V2_T1, is_v2, quality, why
+    from rule_sim import bars
+    for p in picks:
+        if p.get("rule") == "v2" or not is_v2(p.get("recDate")) or not p.get("recPrice") or p.get("entry") == "pending":
+            continue
+        rp = float(p["recPrice"])
+        p["chartStop"], p["chartTarget"] = p.get("stop"), p.get("target")
+        p["stop"], p["target"], p["rule"] = round(rp * (1 - V2_STOP), 4), round(rp * (1 + V2_T1), 4), "v2"
+        try:
+            q = quality(bars(p["ticker"]), p["recDate"])
+        except Exception:  # noqa: BLE001
+            q = None
+        if q:
+            p.setdefault("features", {})["quality"] = q
+            p["reasons"] = list(p.get("reasons") or []) + [f"신호 품질: {why(q)} · 손익 규칙: 손절 -7%, 1차 목표 +14%(절반), 이후 추적"]
     db = {"updated": now.isoformat(timespec="minutes"), "picks": picks}
     save_json(PICKS_FILE, db)
     save_json(MARKET_FILE, mkt_info)
