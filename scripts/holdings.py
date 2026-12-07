@@ -103,6 +103,17 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None, mem: dict | N
             a, why = "경계 · 추가 매수 금지", f"손절선 {P(stop)}까지 {(cur / stop - 1) * 100:.1f}% 남음"
         else:
             a, why = "보유 · 추가 매수 금지", f"손절 {P(stop)}({pc(stop)})"
+    # ── 시점 기록: 손절선 상향·1차 목표(익절선) 도달·2차 목표 도달·손절선 이탈을 처음 일어난 시각·가격으로 남김 ──
+    ev = mem.setdefault("ev", [])
+    def mark(k, label, px):
+        if not any(e.get("k") == k for e in ev):
+            ev.append({"k": k, "t": label, "at": now_kst().strftime("%m/%d %H:%M"), "px": P(px)})
+    if be or reached:
+        mark("be", "손절선 매수가로 상향", hi_c)
+    if reached:
+        mark("t1", "1차 목표(익절선) 도달", max(hi_c, t1) if hi_c >= t1 else cur)
+    if hi_c >= t2:
+        mark("t2", "2차 목표 도달", hi_c)
     # ── 영웅문 자동감시주문에 넣을 값(앱 분석창에 표시, 손절 감시가가 오르면 알림) ──
     live_stop = max(trail, stop) if reached else stop
     gap = 2 * atr
@@ -128,7 +139,8 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None, mem: dict | N
         if mem["below"] < 2 and cur > line - 0.5 * atr:
             a, why = "경계 · 손절선 이탈 확인 중", f"{P(line)} 살짝 아래 — 2분 뒤에도 아래면 정리 안내(잔흔들림 거르기)"
             return a, f"현재 {P(cur)}({(cur / b - 1) * 100:+.1f}%) · {why}"
-        mem["exit"] = {"a": a, "at": today[5:].replace("-", "/"), "px": P(cur)}
+        mem["exit"] = {"a": a, "at": now_kst().strftime("%m/%d %H:%M"), "px": P(cur)}
+        mark("exit", {"전량 손절": "손절선 이탈", "본전 정리": "본전 손절선 이탈", "남은 물량 정리": "추적 손절선 이탈"}.get(a, a), cur)
     elif a == "절반 부분 손절":
         pass
     else:
@@ -196,6 +208,20 @@ def main() -> None:
                 for k2, tag in (("1/3 부분 익절", "hot"), ("절반 익절:", "t1"), ("1/4 추가 익절", "t2")):
                     if k2 in m:
                         mem["done"] = sorted(set(mem.get("done", [])) | {tag})
+        if "ev" not in mem:   # 시점 기록이 처음이면 이미 보낸 알림에서 되살림
+            import re as _re
+            ev = []
+            for al in alerts.get("alerts", []):
+                if al.get("kind") != "holding" or al.get("ticker") != h["ticker"] or (al.get("hitAt") or "") < (h.get("at") or ""):
+                    continue
+                m = al.get("msg", ""); at = (al.get("hitAt") or "")[5:16].replace("-", "/").replace("T", " ")
+                px = (_re.search(r"현재 ([\d,.$]+원?)", m) or [None, ""])[1]
+                for key2, k, label in (("손절선을 매수가로", "be", "손절선 매수가로 상향"), ("절반 익절", "t1", "1차 목표(익절선) 도달"),
+                                       ("1/4 추가 익절", "t2", "2차 목표 도달"), ("본전 정리", "exit", "본전 손절선 이탈"),
+                                       ("전량 손절", "exit", "손절선 이탈"), ("남은 물량 정리", "exit", "추적 손절선 이탈")):
+                    if key2 in m and not any(e["k"] == k for e in ev):
+                        ev.append({"k": k, "t": label, "at": at, "px": px})
+            mem["ev"] = ev
         if nv and nv.get("hi") and (nv.get("at") or "")[:10] == now.strftime("%Y-%m-%d"):
             mem["peak"] = max(float(mem.get("peak") or 0), float(nv["hi"]))   # 오늘 장중 고가도 최고가로
         sess = nv.get("session") or "regular"

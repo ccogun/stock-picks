@@ -1037,6 +1037,13 @@ function openDetail(p){
         const h=el("div"); Object.assign(h.style,{fontSize:"17px",fontWeight:"800",margin:"2px 0 6px"}); h.textContent="지금: "+sv.action;
         if(/손절|정리/.test(sv.action)) h.className="down"; else if(/익절/.test(sv.action)) h.className="up"; adv.append(h);
         sv.detail.split(" | ").forEach(t=>adv.append(el("div",null,"• "+t)));
+        // 시점: 손절선 상향 · 익절선(1차 목표) 도달 · 2차 목표 · 손절선 이탈
+        const ev=(sv.mem&&sv.mem.ev)||[];
+        if(ev.length){ const tl=el("div"); Object.assign(tl.style,{margin:"8px 0 2px",padding:"8px 10px",borderRadius:"10px",background:"var(--card2, rgba(127,127,127,.08))"});
+          const ICON={be:"⬆️",t1:"💰",t2:"💰",exit:"🔻"};
+          ev.forEach(e=>{ const d=el("div"); d.style.padding="2px 0"; d.append(document.createTextNode((ICON[e.k]||"•")+" "+e.t+" "));
+            d.append(el("b",e.k==="exit"?"down":e.k==="be"?"":"up",e.at)); if(e.px) d.append(el("span","meta"," · "+e.px)); tl.append(d); });
+          adv.append(tl); }
         adv.append(el("div","note","📡 "+(sv.at||"").slice(5,16).replace("T"," ")+" 확인 — 폰 알림과 같은 판단이에요(2분마다 갱신)."));
         // 영웅문 자동감시주문에 넣을 값(복사 버튼)
         const kw=sv.mem&&sv.mem.kw;
