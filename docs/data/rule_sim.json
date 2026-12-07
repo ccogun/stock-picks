@@ -1,60 +1,60 @@
 {
- "updated": "2026-12-07T23:20+09:00",
+ "updated": "2026-12-08T00:22+09:00",
  "amt": 10000000,
  "all": {
-  "n": 202,
-  "pnl": 22713979,
-  "pnlNet": 19471979,
-  "avg": 1.12,
-  "win": 51,
-  "open": 134,
-  "bench": 2.24
+  "n": 207,
+  "pnl": 24913144,
+  "pnlNet": 21621144,
+  "avg": 1.2,
+  "win": 52,
+  "open": 136,
+  "bench": 1.79
  },
  "byMethod": {
   "chart": {
-   "n": 35,
-   "pnl": 2218612,
-   "pnlNet": 1842612,
-   "avg": 0.63,
-   "win": 57,
+   "n": 36,
+   "pnl": 2391726,
+   "pnlNet": 2005726,
+   "avg": 0.66,
+   "win": 61,
    "open": 27,
-   "bench": 0.97
+   "bench": 0.38
   },
   "combined": {
    "n": 10,
-   "pnl": 2996370,
-   "pnlNet": 2779370,
-   "avg": 3.0,
+   "pnl": 3031941,
+   "pnlNet": 2814941,
+   "avg": 3.03,
    "win": 80,
    "open": 7,
-   "bench": 6.23
+   "bench": 6.16
   },
   "investor": {
    "n": 14,
-   "pnl": -683422,
-   "pnlNet": -888422,
-   "avg": -0.49,
+   "pnl": 243539,
+   "pnlNet": 38539,
+   "avg": 0.17,
    "win": 57,
    "open": 10,
-   "bench": 4.12
+   "bench": 3.65
   },
   "strategy": {
-   "n": 92,
-   "pnl": 7415916,
-   "pnlNet": 6079916,
-   "avg": 0.81,
-   "win": 49,
-   "open": 65,
-   "bench": 2.18
+   "n": 96,
+   "pnl": 8529728,
+   "pnlNet": 7153728,
+   "avg": 0.89,
+   "win": 51,
+   "open": 68,
+   "bench": 1.55
   },
   "swing": {
    "n": 11,
-   "pnl": -5147352,
-   "pnlNet": -5335352,
-   "avg": -4.68,
-   "win": 18,
-   "open": 5,
-   "bench": 3.43
+   "pnl": -5197643,
+   "pnlNet": -5385643,
+   "avg": -4.73,
+   "win": 9,
+   "open": 4,
+   "bench": 3.31
   },
   "theme": {
    "n": 16,
@@ -86,21 +86,21 @@
    "bench": 3.67
   },
   "US": {
-   "n": 108,
-   "pnl": 3976525,
-   "pnlNet": 2896525,
-   "avg": 0.37,
-   "win": 55,
-   "open": 89,
-   "bench": 0.98
+   "n": 113,
+   "pnl": 6175690,
+   "pnlNet": 5045690,
+   "avg": 0.55,
+   "win": 57,
+   "open": 91,
+   "bench": 0.23
   }
  },
  "exits": {
-  "보유 중": 120,
-  "손절": 46,
-  "본전 정리": 14,
-  "2차 익절 후 보유": 8,
-  "추적 손절": 8,
+  "보유 중": 123,
+  "손절": 47,
+  "본전 정리": 15,
+  "추적 손절": 9,
+  "2차 익절 후 보유": 7,
   "1차 익절 후 보유": 6
  },
  "best": [
@@ -147,12 +147,12 @@
    "r": -10.1
   },
   {
-   "name": "알테오젠",
-   "m": "investor",
-   "r": -8.0
+   "name": "Constellation Energy Corporation",
+   "m": "strategy",
+   "r": -9.0
   },
   {
-   "name": "글로벌텍스프리",
+   "name": "알테오젠",
    "m": "investor",
    "r": -8.0
   }
@@ -231,9 +231,9 @@
    ],
    [
     "2026-12-07",
-    21394670,
-    35621980,
-    178
+    23070181,
+    26208222,
+    188
    ]
   ],
   "KR": [
@@ -367,33 +367,33 @@
    ],
    [
     "2026-12-07",
-    4495981,
-    9694750,
-    98
+    6171492,
+    280991,
+    108
    ]
   ]
  },
  "v2": {
   "all": {
-   "n": 202,
-   "old": 1.12,
-   "new": 1.42,
-   "oldWin": 51,
-   "newWin": 55
+   "n": 207,
+   "old": 1.2,
+   "new": 1.46,
+   "oldWin": 52,
+   "newWin": 56
   },
   "good": {
-   "n": 35,
-   "old": -1.36,
-   "new": -0.9,
-   "oldWin": 40,
-   "newWin": 43
+   "n": 37,
+   "old": -1.18,
+   "new": -0.76,
+   "oldWin": 38,
+   "newWin": 41
   },
   "weak": {
-   "n": 167,
-   "old": 1.64,
-   "new": 1.9,
-   "oldWin": 53,
-   "newWin": 57
+   "n": 170,
+   "old": 1.72,
+   "new": 1.95,
+   "oldWin": 55,
+   "newWin": 59
   },
   "note": "같은 추천을 옛 손절 규칙 vs 새 규칙(손절 -7% 고정·1차 +14%·본전 상향 없음)으로 계산. 좋은 신호 = RSI≤65 + (돌파·급락회귀·거래량 2배)"
  },
@@ -419,7 +419,6 @@
   "2026-11-21-SP500-investor-ELV": 0.9,
   "2026-11-21-NASDAQ-investor-IRTC": 0.9,
   "2026-11-23-KOSPI-strategy-028050.KS": 0.9,
-  "2026-11-24-SP500-chart-BIIB": 0.9,
   "2026-11-24-SP500-chart-PG": 0.9,
   "2026-11-24-SP500-strategy-RVTY": 0.9,
   "2026-11-24-SP500-strategy-EXPD": 0.9,
@@ -501,7 +500,6 @@
   "2026-12-03-SP500-strategy-INTU": 0.9,
   "2026-12-03-NASDAQ-strategy-SBUX": 0.9,
   "2026-12-03-NASDAQ-strategy-COST": 0.9,
-  "2026-12-03-NASDAQ-strategy-CEG": 0.9,
   "2026-12-03-SP500-chart-FTNT": 0.9,
   "2026-12-04-KOSPI-strategy-097950.KS": 0.9,
   "2026-12-04-KOSDAQ-theme-054920.KQ": 1.2,
@@ -526,7 +524,12 @@
   "2026-12-07-KOSDAQ-theme_cand-064550.KQ": 1.4,
   "2026-12-07-KOSDAQ-theme_cand-124500.KQ": 1.4,
   "2026-12-07-KOSPI-theme_cand-071050.KS": 1.4,
-  "2026-12-07-KOSPI-strategy-175330.KS": 0.9
+  "2026-12-07-KOSPI-strategy-175330.KS": 0.9,
+  "2026-12-07-SP500-strategy-ULTA": 0.9,
+  "2026-12-07-SP500-strategy-MSFT": 0.9,
+  "2026-12-07-SP500-strategy-STZ": 0.9,
+  "2026-12-07-NASDAQ-chart-SHOP": 0.9,
+  "2026-12-07-NASDAQ-strategy-PAYX": 0.9
  },
  "pickQ": {
   "2026-11-20-KOSPI-investor-015760.KS": false,
@@ -730,6 +733,11 @@
   "2026-12-07-KOSDAQ-theme_cand-064550.KQ": false,
   "2026-12-07-KOSDAQ-theme_cand-124500.KQ": false,
   "2026-12-07-KOSPI-theme_cand-071050.KS": false,
-  "2026-12-07-KOSPI-strategy-175330.KS": false
+  "2026-12-07-KOSPI-strategy-175330.KS": false,
+  "2026-12-07-SP500-strategy-ULTA": false,
+  "2026-12-07-SP500-strategy-MSFT": false,
+  "2026-12-07-SP500-strategy-STZ": true,
+  "2026-12-07-NASDAQ-chart-SHOP": true,
+  "2026-12-07-NASDAQ-strategy-PAYX": false
  }
 }

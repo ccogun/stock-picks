@@ -1,15 +1,5 @@
 [
  {
-  "at": "2026-11-25T18:39+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": []
- },
- {
   "at": "2026-11-25T19:00+09:00",
   "scanned": [
    "KOSPI",
@@ -2000,5 +1990,20 @@
    "ETF_US"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-08T00:22+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": [
+   "SP500:Ulta Beauty(strategy)",
+   "SP500:Microsoft(strategy)",
+   "SP500:Constellation Brands(strategy)",
+   "NASDAQ:Shopify Inc.",
+   "NASDAQ:Paychex, Inc.(strategy)"
+  ]
  }
 ]
