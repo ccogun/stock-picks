@@ -16,7 +16,7 @@ from notify import TOPIC, link, name_button, post
 
 STATE = DATA / "rec_notified.json"
 MAIN = {"combined": "종합", "theme": "이슈 테마", "investor": "투자자"}
-LEARN = {"chart": "차트", "strategy": "전략", "swing": "스윙", "theme_cand": "테마 후보"}
+LEARN = {"chart": "차트", "strategy": "전략", "theme_cand": "테마 후보"}   # 단기 스윙은 숨김 모의 기록이라 알리지 않음
 URL = "https://ccogun.github.io/stock-picks/"
 
 

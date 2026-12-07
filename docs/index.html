@@ -1203,7 +1203,8 @@ function drawHistory(box){
   const ML={combined:"종합",theme:"테마",theme_cand:"테마후보",chart:"차트",investor:"투자자",strategy:"전략",swing:"스윙"};
   const groups={};
   const hidden=getHidden();
-  [...state.picks].filter(p=>!hidden.has(p.id)&&REGION[histRegion].mk.includes(p.market)&&(histMine||!histRec||review(p).ok)).sort((a,b)=>a.recAt.localeCompare(b.recAt)).forEach(p=>{ (groups[p.ticker]=groups[p.ticker]||[]).push(p); });
+  // 단기 스윙은 숨김 모의 기록(성적 부진) — 내가 산 적 있는 것만 보임
+  [...state.picks].filter(p=>(p.method!=="swing"||hold[p.id])&&!hidden.has(p.id)&&REGION[histRegion].mk.includes(p.market)&&(histMine||!histRec||review(p).ok)).sort((a,b)=>a.recAt.localeCompare(b.recAt)).forEach(p=>{ (groups[p.ticker]=groups[p.ticker]||[]).push(p); });
   Object.values(groups).filter(g=>!histMine||g.some(x=>hold[x.id]&&!hold[x.id].sold)).sort((a,b)=>b[0].recAt.localeCompare(a[0].recAt)).forEach(g=>{
     const p=g[0], mine=g.find(x=>hold[x.id]);
     const r=el("tr"); r.style.cursor="pointer";

@@ -657,10 +657,12 @@ def main() -> None:
             fund = {} if is_etf else refresh([t for t, _ in uni[m]])   # ETF는 재무 정보 없음
             groups = [] if ext_us else ([
                 ("swing", screen_swing(m, uni[m], data, mkt_info[m], P, frac if open_ else 1.0)
-                 if phase == "regular" else [], swing_reasons, "단기 스윙(1~5일, 모의 검증)")] if is_etf else [
+                 if phase == "regular" and mkt_info[m].get("regime") != "하락" else [],   # 하락장에선 스윙 안 고름(성적 나쁨, 12/7)
+                 swing_reasons, "단기 스윙(1~5일, 숨김 모의 기록)")] if is_etf else [
                 ("strategy", screen_strategies(m, uni[m], data, mkt_info[m], P, fund), strategy_reasons, "전통 투자 전략"),
                 ("swing", screen_swing(m, uni[m], data, mkt_info[m], P, frac if open_ else 1.0)
-                 if phase == "regular" else [], swing_reasons, "단기 스윙(1~5일, 모의 검증)")])
+                 if phase == "regular" and mkt_info[m].get("regime") != "하락" else [],   # 하락장에선 스윙 안 고름(성적 나쁨, 12/7)
+                 swing_reasons, "단기 스윙(1~5일, 숨김 모의 기록)")])
             if cfg["region"] == "KR":   # 전통 전략·단기 스윙도 동반 순매도 종목 제외
                 groups = [(mth, [o for o in lst if flow_tag(flows.get(o["ticker"])) != "동반 순매도"], fn, sr)
                           for mth, lst, fn, sr in groups]
