@@ -1191,6 +1191,14 @@ function openReturn(g, hold){
     kv(c,"내 매수가",price(+hd.price,cu)+(hd.at?" ("+hd.at.slice(5)+")":""));
     kv(c,hd.sold?"매도가":"현재가",price(cur,cu)+(hd.sold?" ("+hd.sold.at.slice(5)+")":""));
     kv(c,hd.sold?"실현 수익률":"내 수익률",pct(r),cls(r));
+    // 내 종목 손절 알림이 나간 시점(폰 알림 기록)
+    { const box=el("div"); c.append(box);
+      (state.halerts?Promise.resolve(state.halerts):fetch("data/alerts.json?t="+Date.now()).then(r=>r.ok?r.json():{}).then(j=>(j&&j.alerts)||[]).catch(()=>[])).then(all=>{
+      const hs=(all||[]).filter(x=>x.kind==="holding"&&x.hitAt&&(x.id||"").startsWith("hold-"+mine.id+"-")&&/^(전량 손절|절반 부분 손절|본전 정리|남은 물량 정리)/.test(((x.msg||"").split("—")[1]||"").trim()))
+        .sort((a,b)=>a.hitAt.localeCompare(b.hitAt));
+      hs.forEach(x=>{ const m=(x.msg||"").split("—")[1]||x.msg; const act=(m.split(":")[0]||"").trim();
+        const pm=(x.msg||"").match(/현재 ([\d,.$]+원?)/);
+        kv(box,act+" 알림",x.hitAt.slice(5,16).replace("T"," ")+(pm?" · "+pm[1]:""),"bad"); }); }); }
     sh.append(c); }
   [...g].reverse().forEach(p=>{ const c=el("div","card"); const cnt=counting(p);
     const hdr=el("b",null,p.recDate.slice(5)+" "+(MLS[p.method]||p.method)+" 추천"+(p.status==="closed"?" · 종료":" · 진행 중")); c.append(hdr);
@@ -1201,6 +1209,10 @@ function openReturn(g, hold){
     if(p.benchRet!=null) kv(c,"같은 기간 지수",pct(p.benchRet),cls(p.benchRet));
     kv(c,"손절가 / 1차 목표가",(p.stop?price(p.stop,cu):"–")+" / "+(p.target?price(p.target,cu):"–"));
     kv(c,"평가",(p.verdict||"판단 중")+(p.closeReason?" ("+p.closeReason+")":""),vcls(p.verdict));
+    if(p.closeReason==="손절선 이탈"){
+      const t=p.stopHitAt?p.stopHitAt.slice(5,16).replace("T"," "):(p.closedAt||p.lastDate||"").slice(5)+" 종가";
+      const px=p.stopHitPrice||p.exitPrice;
+      kv(c,"손절선 이탈",t+(px?" · "+price(px,cu)+" ("+pct((px/p.recPrice-1)*100)+")":""),"bad"); }
     sh.append(c); });
   sh.append(el("div","note","수익률은 추천 가격 대비, '지수 대비'는 같은 기간 지수 수익률과의 차이입니다. 추천이 종료돼도 내 보유 수익률은 따로 계산돼요."));
   { const b=el("button",null,"분석창 열기"); Object.assign(b.style,{width:"100%",marginTop:"8px",padding:"10px",borderRadius:"10px",border:"1px solid var(--line)",background:"transparent",color:"var(--text)",fontSize:"15px",fontWeight:"700"});

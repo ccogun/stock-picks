@@ -404,6 +404,9 @@ def track(p: dict, df: pd.DataFrame | None, idx: pd.DataFrame | None) -> None:
     target_hit = p.get("target") and len(after) and float(after["High"].max()) >= float(p["target"])
     if stop_hit:
         p["status"], p["verdict"], p["closeReason"] = "closed", "아쉬운 추천", "손절선 이탈"
+        # 손절선 이탈 시점(판정한 실행 시각, 한국시간)과 그때 가격 — 화면 수익률 창에 표시
+        p["stopHitAt"] = datetime.now(KST).isoformat(timespec="minutes")
+        p["stopHitPrice"] = round(last, 4)
     elif days >= hold:
         p["status"] = "closed"
         p["verdict"] = "잘한 추천" if exc > 0 else "아쉬운 추천"
