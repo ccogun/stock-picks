@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:11",
+ "updated": "2026-12-07T01:14",
  "items": [
   {
    "id": "2026-11-27-KOSPI-combined-003490.KS",
@@ -126,6 +126,15 @@
    "currency": "USD",
    "price": 130.095,
    "at": "2026-12-04"
+  },
+  {
+   "id": "2026-12-07-KOSDAQ-theme_cand-067920.KQ",
+   "ticker": "067920.KQ",
+   "name": "이글루",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 8461,
+   "at": "2026-12-07"
   }
  ],
  "history": {
@@ -363,11 +372,18 @@
    "name": "American Electric Power Company, Inc."
   },
   "2026-12-07-KOSDAQ-theme_cand-067920.KQ": {
-   "price": null,
+   "price": 8461,
    "at": "2026-12-07",
-   "u": 1796605919371,
+   "u": 1796605921739,
    "ticker": "067920.KQ",
    "name": "이글루"
+  },
+  "2026-12-07-KOSDAQ-theme-184230.KQ": {
+   "price": null,
+   "at": "2026-12-07",
+   "u": 1796606061730,
+   "ticker": "184230.KQ",
+   "name": "SGA솔루션즈"
   }
  },
  "deleted": {},
