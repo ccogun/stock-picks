@@ -1038,6 +1038,24 @@ function openDetail(p){
         if(/손절|정리/.test(sv.action)) h.className="down"; else if(/익절/.test(sv.action)) h.className="up"; adv.append(h);
         sv.detail.split(" | ").forEach(t=>adv.append(el("div",null,"• "+t)));
         adv.append(el("div","note","📡 "+(sv.at||"").slice(5,16).replace("T"," ")+" 확인 — 폰 알림과 같은 판단이에요(2분마다 갱신)."));
+        // 영웅문 자동감시주문에 넣을 값(복사 버튼)
+        const kw=sv.mem&&sv.mem.kw;
+        if(kw&&!(sv.mem&&sv.mem.exit)){ const box=el("div","card"); box.style.marginTop="8px";
+          box.append(el("b",null,"영웅문 자동감시주문 설정값"));
+          const row=(lab,val,sub)=>{ const r=el("div"); Object.assign(r.style,{display:"flex",alignItems:"center",gap:"8px",padding:"6px 0",borderBottom:"1px solid var(--line)"});
+            const t=el("div"); t.style.flex="1"; t.append(el("div",null,lab)); if(sub) t.append(el("div","meta",sub));
+            const v=el("b",null,price(val,p.currency)); const b=el("button",null,"복사");
+            Object.assign(b.style,{padding:"5px 10px",borderRadius:"8px",border:"1px solid var(--line)",background:"transparent",color:"var(--text)",fontSize:"13px"});
+            b.addEventListener("click",()=>{ copyText(String(val)); kwToast(lab+" "+price(val,p.currency)+" 복사됨"); });
+            r.append(t,v,b); box.append(r); };
+          row("손실제한(스탑로스) · 전량", kw.stop, kw.reached?"1차 목표 도달 후 추적 손절선":kw.be?"매수가 바로 아래(본전 지키기)":"추천 손절가(매수가 기준)");
+          if(!kw.reached){ row("이익실현 1 · 절반", kw.t1, "1차 목표"); }
+          row("이익실현 2 · 1/4", kw.t2, "2차 목표");
+          const tr=el("div","meta"); tr.style.marginTop="6px";
+          tr.textContent="트레일링 스탑을 쓰면: 고점 대비 "+price(kw.trailGap,p.currency)+"(약 "+kw.trailPct+"%) 하락 시 매도 — 1차 목표 도달 뒤에 거세요.";
+          box.append(tr);
+          box.append(el("div","note","손절은 시장가 권장. 손절가가 올라가면 '영웅문 감시가 변경' 알림이 와요 — 그때 영웅문에서 고쳐주세요."));
+          adv.append(box); }
         const hist=(state.halerts||[]).filter(a=>a.kind==="holding"&&a.ticker===p.ticker).slice(-6).reverse();
         if(hist.length){ const d=document.createElement("details"); d.style.marginTop="8px";
           const sm=document.createElement("summary"); sm.textContent="최근 알림 "+hist.length+"건"; sm.className="meta"; d.append(sm);

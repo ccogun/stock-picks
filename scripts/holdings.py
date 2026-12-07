@@ -103,6 +103,12 @@ def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None, mem: dict | N
             a, why = "경계 · 추가 매수 금지", f"손절선 {P(stop)}까지 {(cur / stop - 1) * 100:.1f}% 남음"
         else:
             a, why = "보유 · 추가 매수 금지", f"손절 {P(stop)}({pc(stop)})"
+    # ── 영웅문 자동감시주문에 넣을 값(앱 분석창에 표시, 손절 감시가가 오르면 알림) ──
+    live_stop = max(trail, stop) if reached else stop
+    gap = 2 * atr
+    mem["kw"] = {"stop": float(tick(live_stop, cu)), "t1": float(tick(t1, cu)), "t2": float(tick(t2, cu)),
+                 "trailGap": float(round(gap, 2)), "trailPct": float(round(gap / max(hi_c, 1e-9) * 100, 1)),
+                 "reached": bool(reached), "be": bool(be or reached)}
     # ── 오락가락 방지 ──
     # 1) 정리·손절 안내는 한 번 나가면 번복하지 않음(반등해도 유지). 매도 기록을 남기면 그때 멈춤.
     # 2) 손절선 근처 잔흔들림에 바로 정리하지 않음: 2번 연속(약 4분) 이탈하거나, 손절선보다 0.5ATR 넘게 깨질 때만 확정.
@@ -200,6 +206,23 @@ def main() -> None:
         back = (prev in ("1차 익절 근접", "경계 · 손절선 이탈 확인 중")) and action.startswith("보유")   # 살짝 오갔다 돌아온 건 알리지 않음
         dup = (h["ticker"], f"{h.get('name')} — {action}") in recent_sent   # 20시간 안에 같은 안내를 이미 보냄
         thin = sess in ("pre", "after")   # 시간외: 거래가 적어 가격이 튐 → 화면 판단만 갱신, 폰 알림은 정규장에서만
+        # 영웅문 손절 감시가가 1.5% 넘게 올라가면 바꾸라고 알림(처음 값은 앱에만 표시)
+        kw = mem.get("kw") or {}
+        if kw.get("stop") and action not in EXIT and not mem.get("exit"):
+            last_kw = mem.get("kwSent")
+            if last_kw is None:
+                mem["kwSent"] = kw["stop"]
+            elif kw["stop"] >= last_kw * 1.015 and not thin:
+                cu2 = h.get("currency", "KRW")
+                alerts.setdefault("alerts", []).append({
+                    "id": f"hold-kw-{h['id']}-{now.strftime('%m%d%H%M')}", "kind": "holding", "ticker": h["ticker"],
+                    "name": h.get("name", h["ticker"]),
+                    "msg": f"{h.get('name')} — 영웅문 감시가 변경({fmt(kw['stop'], cu2)}): 현재 {fmt(cur, cu2)}({(cur / float(h['price']) - 1) * 100:+.1f}%)"
+                           f" · 자동감시주문 손절가 {fmt(last_kw, cu2)} → {fmt(kw['stop'], cu2)}로 수정하세요",
+                    "active": False, "hitAt": now.isoformat(timespec="minutes"), "notified": False})
+                mem["kwSent"] = kw["stop"]
+                new += 1
+                state[key]["mem"] = mem
         if action != prev and not (prev is None and action in QUIET) and action not in QUIET and not back and not dup and not thin:
             alerts.setdefault("alerts", []).append({
                 "id": f"hold-{h['id']}-{now.strftime('%m%d%H%M')}", "kind": "holding", "ticker": h["ticker"],

@@ -32,6 +32,7 @@ def link(ticker=None):
 
 # 알림 모양: 제목 "[성격/할 일] 종목명", 그림은 성격별 하나, 본문 1줄 가격(%) · 2줄부터 상세
 CATS = [  # (행동에 들어 있는 말, 제목 구분, 그림(ntfy 태그), 우선순위)
+    ("영웅문 감시가", "관리/영웅문 감시가 변경", "arrow_up", 4),
     ("전량 손절", "손절/전량 매도", "small_red_triangle_down", 5),
     ("절반 부분 손절", "손절/절반 매도", "small_red_triangle_down", 5),
     ("본전 정리", "정리/전량 매도", "small_red_triangle_down", 5),
