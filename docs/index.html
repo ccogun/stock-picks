@@ -88,7 +88,8 @@ if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch
 document.addEventListener("DOMContentLoaded",()=>{ const b=document.getElementById("askbtn"); if(b) b.addEventListener("click",()=>openAsk(null)); });
 const MK = {KOSPI:"코스피",KOSDAQ:"코스닥",SP500:"S&P 500",NASDAQ:"나스닥",ETF_KR:"한국 ETF",ETF_US:"미국 ETF"};
 // 테마 추천이면 어떤 테마인지: 저장된 이름(없으면 사유 첫 줄 '테마: 이름(분류) 오늘…'에서 꺼냄)
-function themeOf(p){ if(!p||(p.method!=="theme"&&p.method!=="theme_cand")) return "";
+function themeOf(p){ const t=themeRaw(p); return t.replace(/\(([^()]*)\)/g,"-$1").trim(); }   // 보안주(정보) → 보안주-정보
+function themeRaw(p){ if(!p||(p.method!=="theme"&&p.method!=="theme_cand")) return "";
   if(p.theme) return p.theme; const r=(p.reasons||[])[0]||""; const m=r.match(/^테마: (.+?) 오늘/); if(!m) return "";
   return m[1].replace(/\((산업·기술|정치·선거|전쟁·안보|계절·날씨|문화·소비|정책·제도|사회·이슈|[^()]*·[^()]*)\)$/,""); }
 const MLS={combined:"종합",theme:"테마",theme_cand:"테마후보",chart:"차트",investor:"투자자",strategy:"전략",swing:"스윙"};
