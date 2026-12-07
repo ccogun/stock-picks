@@ -1,15 +1,5 @@
 [
  {
-  "at": "2026-11-25T19:00+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": []
- },
- {
   "at": "2026-11-25T19:07+09:00",
   "scanned": [
    "KOSPI",
@@ -2004,6 +1994,18 @@
    "SP500:Constellation Brands(strategy)",
    "NASDAQ:Shopify Inc.",
    "NASDAQ:Paychex, Inc.(strategy)"
+  ]
+ },
+ {
+  "at": "2026-12-08T01:22+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": [
+   "NASDAQ:Astera Labs, Inc.(strategy)",
+   "NASDAQ:Arm Holdings plc(strategy)"
   ]
  }
 ]
