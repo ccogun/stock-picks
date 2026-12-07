@@ -87,6 +87,12 @@ details.cands{margin-top:18px;border-top:1px solid #ddd;padding-top:6px}details.
 if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
 document.addEventListener("DOMContentLoaded",()=>{ const b=document.getElementById("askbtn"); if(b) b.addEventListener("click",()=>openAsk(null)); });
 const MK = {KOSPI:"코스피",KOSDAQ:"코스닥",SP500:"S&P 500",NASDAQ:"나스닥",ETF_KR:"한국 ETF",ETF_US:"미국 ETF"};
+// 테마 추천이면 어떤 테마인지: 저장된 이름(없으면 사유 첫 줄 '테마: 이름(분류) 오늘…'에서 꺼냄)
+function themeOf(p){ if(!p||(p.method!=="theme"&&p.method!=="theme_cand")) return "";
+  if(p.theme) return p.theme; const r=(p.reasons||[])[0]||""; const m=r.match(/^테마: (.+?) 오늘/); if(!m) return "";
+  return m[1].replace(/\((산업·기술|정치·선거|전쟁·안보|계절·날씨|문화·소비|정책·제도|사회·이슈|[^()]*·[^()]*)\)$/,""); }
+const MLS={combined:"종합",theme:"테마",theme_cand:"테마후보",chart:"차트",investor:"투자자",strategy:"전략",swing:"스윙"};
+function methodLabel(p, short){ const base=short?(MLS[p.method]||p.method):(METHOD[p.method]||p.method); const t=themeOf(p); return t?base+"("+t+")":base; }
 const METHOD = {combined:"종합 추천",theme:"이슈 테마",theme_cand:"테마 후보",investor:"투자자 방식",chart:"차트 분석",strategy:"전통 전략",swing:"단기 스윙"};
 let state = {picks:[], market:{}, tab:"ALL"};
 const $ = (s)=>document.querySelector(s);
@@ -858,7 +864,7 @@ function copyText(t){ let ok=false;
 async function askContext(p){
   if(!p) return "";
   const L=[], cur=p.currency, hd=getHold()[p.id];
-  L.push("[종목] "+p.name+" ("+p.ticker+") · "+(METHOD[p.method]||p.method)+" · 추천 "+p.recAt.slice(0,16).replace("T"," "));
+  L.push("[종목] "+p.name+" ("+p.ticker+") · "+methodLabel(p)+" · 추천 "+p.recAt.slice(0,16).replace("T"," "));
   L.push("[추천가] "+price(p.recPrice,cur)+" · 현재가 "+price(p.lastPrice,cur)+(p.lastDate?" ("+p.lastDate.slice(5)+")":"")
     +" · 손절 "+(p.stop?price(p.stop,cur):"–")+" · 1차 목표 "+(p.target?price(p.target,cur):"–"));
   if(hd&&hd.price){ const r=p.lastPrice?(p.lastPrice/hd.price-1)*100:null;
@@ -895,7 +901,7 @@ function openDetail(p){
     Object.assign(b.style,{width:"100%",margin:"-4px 0 10px",padding:"10px",borderRadius:"10px",border:"1px solid var(--line)",background:"transparent",color:"var(--text)",fontSize:"15px",fontWeight:"700"});
     b.addEventListener("click",()=>openAsk(p)); sh.append(b); }
   { const d=el("div","meta"); d.append(mkb(p.market)); d.firstChild.style.marginLeft="0";
-    d.append(document.createTextNode(" "+p.ticker+" · "+(METHOD[p.method]||p.method))); sh.append(d);
+    d.append(document.createTextNode(" "+p.ticker+" · "+methodLabel(p))); sh.append(d);
     const pf=(state.prof||{})[p.ticker]; const sec=pf&&[pf.sector,pf.industry].filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i).join(" · ");
     if(sec){ const s2=el("div","meta",String(sec).replace(/^코스닥 |^코스피 /,"")); s2.style.marginTop="2px"; sh.append(s2); } }
   const info=el("div","card");
@@ -1118,7 +1124,7 @@ function drawHistory(box){
     if(!rv.main && !g.some(x=>MAINM.has(x.method))) r.style.opacity=".5";
     { const pf=(state.prof||{})[p.ticker]; const sec=pf&&(p.currency==="KRW"?(pf.industry||pf.sector):(pf.sector||pf.industry));
       if(sec){ const x=el("div",null,String(sec).replace(/^코스닥 |^코스피 /,"")); Object.assign(x.style,{fontSize:"11px",color:"var(--sub)",fontWeight:"400",marginTop:"2px",lineHeight:"1.2"}); nm.append(x); } }
-    const label=(ML[p.method]||p.method)+(new Set(g.map(x=>x.method)).size>1||g.length>1?" 외":"");
+    const label=methodLabel(p,true)+(new Set(g.map(x=>x.method)).size>1||g.length>1?" 외":"");
     r.append(nm, el("td",null,label),
       el("td",null,p.recDate.slice(5)), el("td","r "+(counting(p)?cls(p.ret):""),counting(p)?pct(p.ret):(p.entry==="pending"?"진입 대기":"집계 전")), el("td","r "+(counting(p)?cls(p.excess):""),counting(p)?pct(p.excess):"–"),
       (()=>{const v=p.verdict||"판단 중"; const td=el("td",null,(v.startsWith("잘한")?"잘함":v.startsWith("아쉬운")?"아쉬움":v)+(p.status==="closed"?"·종료":""));

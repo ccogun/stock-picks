@@ -295,7 +295,7 @@ def run(picks: list[dict], now, idx_data: dict, mkt_info: dict, regular: bool, f
             today = market_date(m, now)
             idx = idx_data.get(MARKETS[m]["index"])
             p = {"id": f"{today}-{m}-{method}-{s['ticker']}", "market": m, "method": method,
-                 "ticker": s["ticker"], "name": s["name"], "currency": cur,
+                 "ticker": s["ticker"], "name": s["name"], "currency": cur, "theme": t["name"],
                  "recAt": now.isoformat(timespec="minutes"), "recDate": today, "recPrice": round(x["c"], 2),
                  "recIndex": float(idx["Close"].iloc[-1]) if idx is not None else None,
                  "reasons": [
