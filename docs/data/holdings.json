@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:47",
+ "updated": "2026-12-07T04:48",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -44,15 +44,6 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 2691,
-   "at": "2026-12-04"
-  },
-  {
-   "id": "2026-12-04-KOSPI-strategy-097950.KS",
-   "ticker": "097950.KS",
-   "name": "CJ제일제당",
-   "market": "KOSPI",
-   "currency": "KRW",
-   "price": 186429,
    "at": "2026-12-04"
   },
   {
@@ -342,7 +333,11 @@
   "2026-12-04-KOSPI-strategy-097950.KS": {
    "price": 186429,
    "at": "2026-12-04",
-   "u": 1796352919705,
+   "u": 1796618933028,
+   "sold": {
+    "price": 188635,
+    "at": "2026-12-07"
+   },
    "ticker": "097950.KS",
    "name": "CJ제일제당"
   },
@@ -398,16 +393,11 @@
    "u": 1796606183121,
    "ticker": "035900.KQ",
    "name": "JYP Ent."
-  },
-  "2026-12-03-KOSPI-strategy-175330.KS": {
-   "price": null,
-   "at": "2026-12-07",
-   "u": 1796615556663,
-   "ticker": "175330.KS",
-   "name": "JB금융지주"
   }
  },
- "deleted": {},
+ "deleted": {
+  "2026-12-03-KOSPI-strategy-175330.KS": 1796618835302
+ },
  "hidden": [
   "2026-11-30-KOSDAQ-swing-073490.KQ",
   "2026-11-30-KOSDAQ-combined-073490.KQ"
