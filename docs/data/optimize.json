@@ -1,0 +1,553 @@
+{
+ "updated": "2026-12-07T12:05+09:00",
+ "split": "2024-07-22",
+ "events": 41587,
+ "bySignal": {
+  "breakout": {
+   "n": 4792,
+   "avg": 0.355,
+   "win": 31.0,
+   "pf": 1.12,
+   "early": 0.372,
+   "earlyWin": 31.7,
+   "late": 0.341,
+   "lateWin": 30.4
+  },
+  "granville3": {
+   "n": 18685,
+   "avg": 0.071,
+   "win": 29.9,
+   "pf": 1.02,
+   "early": -0.023,
+   "earlyWin": 28.5,
+   "late": 0.172,
+   "lateWin": 31.5
+  },
+  "granville4": {
+   "n": 5942,
+   "avg": 1.668,
+   "win": 37.1,
+   "pf": 1.43,
+   "early": 1.642,
+   "earlyWin": 36.8,
+   "late": 1.692,
+   "lateWin": 37.3
+  },
+  "pullback": {
+   "n": 12168,
+   "avg": 0.144,
+   "win": 30.4,
+   "pf": 1.06,
+   "early": 0.025,
+   "earlyWin": 29.5,
+   "late": 0.263,
+   "lateWin": 31.3
+  }
+ },
+ "exits": [
+  {
+   "name": "지금 규칙",
+   "n": 41587,
+   "avg": 0.353,
+   "win": 31.2,
+   "pf": 1.12,
+   "early": 0.254,
+   "earlyWin": 30.2,
+   "late": 0.452,
+   "lateWin": 32.2,
+   "V": {
+    "stop": [
+     "atr",
+     2.0
+    ],
+    "cap": 0.08,
+    "tR": 2.0,
+    "split": true,
+    "be": 1.0,
+    "trail": 2.0,
+    "time": 0
+   }
+  },
+  {
+   "name": "손절 ATR×1.5",
+   "n": 41587,
+   "avg": 0.273,
+   "win": 30.4,
+   "pf": 1.11,
+   "early": 0.24,
+   "earlyWin": 29.9,
+   "late": 0.307,
+   "lateWin": 30.9,
+   "V": {
+    "stop": [
+     "atr",
+     1.5
+    ],
+    "cap": 0.08,
+    "tR": 2.0,
+    "split": true,
+    "be": 1.0,
+    "trail": 2.0,
+    "time": 0
+   }
+  },
+  {
+   "name": "손절 ATR×2.5",
+   "n": 41587,
+   "avg": 0.381,
+   "win": 32.6,
+   "pf": 1.11,
+   "early": 0.235,
+   "earlyWin": 31.5,
+   "late": 0.527,
+   "lateWin": 33.7,
+   "V": {
+    "stop": [
+     "atr",
+     2.5
+    ],
+    "cap": 0.08,
+    "tR": 2.0,
+    "split": true,
+    "be": 1.0,
+    "trail": 2.0,
+    "time": 0
+   }
+  },
+  {
+   "name": "손절 ATR×3.0",
+   "n": 41587,
+   "avg": 0.432,
+   "win": 34.6,
+   "pf": 1.12,
+   "early": 0.272,
+   "earlyWin": 33.7,
+   "late": 0.591,
+   "lateWin": 35.5,
+   "V": {
+    "stop": [
+     "atr",
+     3.0
+    ],
+    "cap": 0.08,
+    "tR": 2.0,
+    "split": true,
+    "be": 1.0,
+    "trail": 2.0,
+    "time": 0
+   }
+  },
+  {
+   "name": "손절 5%",
+   "n": 41587,
+   "avg": 0.297,
+   "win": 32.3,
+   "pf": 1.11,
+   "early": 0.244,
+   "earlyWin": 31.8,
+   "late": 0.35,
+   "lateWin": 32.8,
+   "V": {
+    "stop": [
+     "pct",
+     0.05
+    ],
+    "cap": 0.08,
+    "tR": 2.0,
+    "split": true,
+    "be": 1.0,
+    "trail": 2.0,
+    "time": 0
+   }
+  },
+  {
+   "name": "손절 7%",
+   "n": 41587,
+   "avg": 0.498,
+   "win": 36.4,
+   "pf": 1.15,
+   "early": 0.4,
+   "earlyWin": 36.3,
+   "late": 0.596,
+   "lateWin": 36.5,
+   "V": {
+    "stop": [
+     "pct",
+     0.07
+    ],
+    "cap": 0.08,
+    "tR": 2.0,
+    "split": true,
+    "be": 1.0,
+    "trail": 2.0,
+    "time": 0
+   }
+  },
+  {
+   "name": "1차 목표 손절폭×1.5",
+   "n": 41587,
+   "avg": 0.302,
+   "win": 38.3,
+   "pf": 1.1,
+   "early": 0.223,
+   "earlyWin": 37.5,
+   "late": 0.38,
+   "lateWin": 39.1,
+   "V": {
+    "stop": [
+     "atr",
+     2.0
+    ],
+    "cap": 0.08,
+    "tR": 1.5,
+    "split": true,
+    "be": 1.0,
+    "trail": 2.0,
+    "time": 0
+   }
+  },
+  {
+   "name": "1차 목표 손절폭×2.5",
+   "n": 41587,
+   "avg": 0.373,
+   "win": 27.1,
+   "pf": 1.12,
+   "early": 0.239,
+   "earlyWin": 26.1,
+   "late": 0.508,
+   "lateWin": 28.2,
+   "V": {
+    "stop": [
+     "atr",
+     2.0
+    ],
+    "cap": 0.08,
+    "tR": 2.5,
+    "split": true,
+    "be": 1.0,
+    "trail": 2.0,
+    "time": 0
+   }
+  },
+  {
+   "name": "1차 목표 손절폭×3.0",
+   "n": 41587,
+   "avg": 0.414,
+   "win": 25.0,
+   "pf": 1.13,
+   "early": 0.255,
+   "earlyWin": 24.0,
+   "late": 0.573,
+   "lateWin": 26.0,
+   "V": {
+    "stop": [
+     "atr",
+     2.0
+    ],
+    "cap": 0.08,
+    "tR": 3.0,
+    "split": true,
+    "be": 1.0,
+    "trail": 2.0,
+    "time": 0
+   }
+  },
+  {
+   "name": "분할 없이 목표가 전량",
+   "n": 41587,
+   "avg": 0.339,
+   "win": 31.2,
+   "pf": 1.11,
+   "early": 0.26,
+   "earlyWin": 30.2,
+   "late": 0.416,
+   "lateWin": 32.2,
+   "V": {
+    "stop": [
+     "atr",
+     2.0
+    ],
+    "cap": 0.08,
+    "tR": 2.0,
+    "split": false,
+    "be": 1.0,
+    "trail": 2.0,
+    "time": 0
+   }
+  },
+  {
+   "name": "손절선 상향 없음",
+   "n": 41587,
+   "avg": 0.412,
+   "win": 38.3,
+   "pf": 1.12,
+   "early": 0.28,
+   "earlyWin": 37.1,
+   "late": 0.543,
+   "lateWin": 39.4,
+   "V": {
+    "stop": [
+     "atr",
+     2.0
+    ],
+    "cap": 0.08,
+    "tR": 2.0,
+    "split": true,
+    "be": 0,
+    "trail": 2.0,
+    "time": 0
+   }
+  },
+  {
+   "name": "손절선 상향 1.5R",
+   "n": 41587,
+   "avg": 0.391,
+   "win": 35.6,
+   "pf": 1.12,
+   "early": 0.266,
+   "earlyWin": 34.4,
+   "late": 0.517,
+   "lateWin": 36.7,
+   "V": {
+    "stop": [
+     "atr",
+     2.0
+    ],
+    "cap": 0.08,
+    "tR": 2.0,
+    "split": true,
+    "be": 1.5,
+    "trail": 2.0,
+    "time": 0
+   }
+  },
+  {
+   "name": "추적 손절 ATR×3",
+   "n": 41587,
+   "avg": 0.373,
+   "win": 31.2,
+   "pf": 1.12,
+   "early": 0.245,
+   "earlyWin": 30.2,
+   "late": 0.501,
+   "lateWin": 32.2,
+   "V": {
+    "stop": [
+     "atr",
+     2.0
+    ],
+    "cap": 0.08,
+    "tR": 2.0,
+    "split": true,
+    "be": 1.0,
+    "trail": 3.0,
+    "time": 0
+   }
+  },
+  {
+   "name": "기한 정리 10일",
+   "n": 41587,
+   "avg": 0.332,
+   "win": 44.3,
+   "pf": 1.14,
+   "early": 0.274,
+   "earlyWin": 44.3,
+   "late": 0.391,
+   "lateWin": 44.3,
+   "V": {
+    "stop": [
+     "atr",
+     2.0
+    ],
+    "cap": 0.08,
+    "tR": 2.0,
+    "split": true,
+    "be": 1.0,
+    "trail": 2.0,
+    "time": 10
+   }
+  },
+  {
+   "name": "기한 정리 20일",
+   "n": 41587,
+   "avg": 0.366,
+   "win": 36.8,
+   "pf": 1.13,
+   "early": 0.296,
+   "earlyWin": 36.2,
+   "late": 0.435,
+   "lateWin": 37.3,
+   "V": {
+    "stop": [
+     "atr",
+     2.0
+    ],
+    "cap": 0.08,
+    "tR": 2.0,
+    "split": true,
+    "be": 1.0,
+    "trail": 2.0,
+    "time": 20
+   }
+  },
+  {
+   "name": "손절 상한 10%",
+   "n": 41587,
+   "avg": 0.396,
+   "win": 31.4,
+   "pf": 1.12,
+   "early": 0.26,
+   "earlyWin": 30.2,
+   "late": 0.533,
+   "lateWin": 32.5,
+   "V": {
+    "stop": [
+     "atr",
+     2.0
+    ],
+    "cap": 0.1,
+    "tR": 2.0,
+    "split": true,
+    "be": 1.0,
+    "trail": 2.0,
+    "time": 0
+   }
+  }
+ ],
+ "filters": [
+  {
+   "name": "지수 200일선 위(상승장)에서만",
+   "adoptable": true,
+   "n": 30418,
+   "avg": 0.163,
+   "win": 30.3,
+   "pf": 1.06,
+   "early": 0.037,
+   "earlyWin": 29.3,
+   "late": 0.261,
+   "lateWin": 31.1
+  },
+  {
+   "name": "지수 200일선 아래(하락장)에서만 — 비교용",
+   "adoptable": false,
+   "n": 11169,
+   "avg": 0.872,
+   "win": 33.6,
+   "pf": 1.26,
+   "early": 0.645,
+   "earlyWin": 31.9,
+   "late": 1.317,
+   "lateWin": 37.1
+  },
+  {
+   "name": "상대강도 상위 30%",
+   "adoptable": true,
+   "n": 12476,
+   "avg": -0.091,
+   "win": 28.7,
+   "pf": 0.97,
+   "early": -0.277,
+   "earlyWin": 27.8,
+   "late": 0.068,
+   "lateWin": 29.4
+  },
+  {
+   "name": "상대강도 상위 50%",
+   "adoptable": true,
+   "n": 20792,
+   "avg": -0.043,
+   "win": 29.0,
+   "pf": 0.99,
+   "early": -0.228,
+   "earlyWin": 27.7,
+   "late": 0.129,
+   "lateWin": 30.1
+  },
+  {
+   "name": "RSI 65 이하",
+   "adoptable": true,
+   "n": 31849,
+   "avg": 0.439,
+   "win": 31.8,
+   "pf": 1.14,
+   "early": 0.321,
+   "earlyWin": 30.8,
+   "late": 0.555,
+   "lateWin": 32.8
+  },
+  {
+   "name": "20일선 위 5% 이내",
+   "adoptable": true,
+   "n": 35580,
+   "avg": 0.354,
+   "win": 31.3,
+   "pf": 1.12,
+   "early": 0.234,
+   "earlyWin": 30.1,
+   "late": 0.478,
+   "lateWin": 32.5
+  },
+  {
+   "name": "거래량 평소 2배 이상",
+   "adoptable": true,
+   "n": 6439,
+   "avg": 0.755,
+   "win": 33.2,
+   "pf": 1.24,
+   "early": 0.378,
+   "earlyWin": 32.0,
+   "late": 1.103,
+   "lateWin": 34.4
+  },
+  {
+   "name": "재료 급등 직후 제외",
+   "adoptable": true,
+   "n": 41397,
+   "avg": 0.354,
+   "win": 31.2,
+   "pf": 1.12,
+   "early": 0.248,
+   "earlyWin": 30.2,
+   "late": 0.459,
+   "lateWin": 32.2
+  },
+  {
+   "name": "한국 신호만 — 비교용",
+   "adoptable": false,
+   "n": 13724,
+   "avg": 0.392,
+   "win": 30.9,
+   "pf": 1.11,
+   "early": 0.329,
+   "earlyWin": 30.6,
+   "late": 0.45,
+   "lateWin": 31.2
+  },
+  {
+   "name": "미국 신호만 — 비교용",
+   "adoptable": false,
+   "n": 27863,
+   "avg": 0.334,
+   "win": 31.4,
+   "pf": 1.13,
+   "early": 0.218,
+   "earlyWin": 30.1,
+   "late": 0.454,
+   "lateWin": 32.7
+  }
+ ],
+ "adopt": {
+  "exit": null,
+  "filters": []
+ },
+ "base": {
+  "n": 41587,
+  "avg": 0.353,
+  "win": 31.2,
+  "pf": 1.12,
+  "early": 0.254,
+  "earlyWin": 30.2,
+  "late": 0.452,
+  "lateWin": 32.2
+ }
+}
