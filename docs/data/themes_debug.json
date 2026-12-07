@@ -4,7 +4,7 @@
    "no": 55,
    "name": "보안주(정보)",
    "totalCount": 52,
-   "changeRate": "10.72",
+   "changeRate": "10.66",
    "riseCount": 47,
    "fallCount": 4,
    "steadyCount": 1
@@ -13,10 +13,10 @@
    "no": 342,
    "name": "핀테크(FinTech)",
    "totalCount": 33,
-   "changeRate": "7.44",
-   "riseCount": 29,
+   "changeRate": "7.52",
+   "riseCount": 30,
    "fallCount": 3,
-   "steadyCount": 1
+   "steadyCount": 0
   }
  ],
  "detailSample": {
@@ -40,18 +40,18 @@
     "reutersCode": "078930",
     "stockName": "GS",
     "sosok": "0",
-    "closePrice": "92,100",
-    "compareToPreviousClosePrice": "12,100",
+    "closePrice": "92,000",
+    "compareToPreviousClosePrice": "12,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "15.13",
-    "accumulatedTradingVolume": "423,817",
-    "accumulatedTradingValue": "37,045",
-    "localTradedAt": "2026-12-07T12:04:14+09:00",
-    "marketValue": "85,557",
+    "fluctuationsRatio": "15.00",
+    "accumulatedTradingVolume": "429,414",
+    "accumulatedTradingValue": "37,561",
+    "localTradedAt": "2026-12-07T12:06:21+09:00",
+    "marketValue": "85,464",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/078930",
     "newPcUrl": "https://stock.naver.com/domestic/stock/078930",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/078930_interest.png",
-    "closePriceRaw": "92100",
-    "accumulatedTradingVolumeRaw": "423817",
-    "compareToPreviousClosePriceRaw": "12100",
-    "accumulatedTradingValueRaw": "37045000000",
-    "marketValueRaw": "8555675089500"
+    "accumulatedTradingVolumeRaw": "429414",
+    "accumulatedTradingValueRaw": "37561000000",
+    "compareToPreviousClosePriceRaw": "12000",
+    "marketValueRaw": "8546385540000",
+    "closePriceRaw": "92000"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "096770",
     "stockName": "SK이노베이션",
     "sosok": "0",
-    "closePrice": "97,800",
-    "compareToPreviousClosePrice": "2,700",
+    "closePrice": "97,900",
+    "compareToPreviousClosePrice": "2,800",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "2.84",
-    "accumulatedTradingVolume": "124,846",
-    "accumulatedTradingValue": "11,996",
-    "localTradedAt": "2026-12-07T12:04:16+09:00",
-    "marketValue": "165,334",
+    "fluctuationsRatio": "2.94",
+    "accumulatedTradingVolume": "125,158",
+    "accumulatedTradingValue": "12,026",
+    "localTradedAt": "2026-12-07T12:06:25+09:00",
+    "marketValue": "165,503",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/096770",
     "newPcUrl": "https://stock.naver.com/domestic/stock/096770",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/096770_interest.png",
-    "closePriceRaw": "97800",
-    "accumulatedTradingVolumeRaw": "124846",
-    "compareToPreviousClosePriceRaw": "2700",
-    "accumulatedTradingValueRaw": "11996000000",
-    "marketValueRaw": "16533362666400"
+    "accumulatedTradingVolumeRaw": "125158",
+    "accumulatedTradingValueRaw": "12026000000",
+    "compareToPreviousClosePriceRaw": "2800",
+    "marketValueRaw": "16550267945200",
+    "closePriceRaw": "97900"
    }
   ]
  }
