@@ -1,0 +1,30 @@
+name: probe-replay
+# 재현 백테스트용 데이터 소스 점검(기록·커밋 안 함)
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: |
+          python - <<'PY'
+          import requests, re, io, pandas as pd, json
+          UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36","Referer":"https://finance.naver.com/"}
+          r=requests.get("https://finance.naver.com/sise/entryJongmok.naver?code=KPI200&page=1",headers=UA,timeout=10); r.encoding="euc-kr"
+          print("K200", r.status_code, len(r.text)); i=r.text.find("code="); print(r.text[i-200:i+300])
+          r=requests.get("https://finance.naver.com/item/frgn.naver?code=005930&page=30",headers=UA,timeout=10); r.encoding="euc-kr"
+          print("FRGN", r.status_code, len(r.text))
+          try:
+              tabs=pd.read_html(io.StringIO(r.text)); print([ (t.shape, list(t.columns)[:9]) for t in tabs[:4]]); print(tabs[2].head(4) if len(tabs)>2 else tabs)
+          except Exception as e: print("read_html", e); print(r.text[:1500])
+          for u in ["https://m.stock.naver.com/api/stock/005930/trend?pageSize=60",
+                    "https://m.stock.naver.com/api/stock/005930/trend?pageSize=60&bizdate=20230102",
+                    "https://m.stock.naver.com/api/index/KPI200/enrollStocks?page=1&pageSize=100",
+                    "https://m.stock.naver.com/api/stocks/index/KPI200?page=1&pageSize=100"]:
+              try:
+                  r=requests.get(u,headers=UA,timeout=10); j=r.json(); print("API",u,r.status_code, (len(j) if isinstance(j,list) else list(j)[:8]), str(j)[:400])
+              except Exception as e: print("API",u,e, r.text[:200] if 'r' in dir() else '')
+          PY
