@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-07T02:28",
+ "updated": "2026-12-07T02:31",
  "items": [
-  {
-   "id": "2026-11-27-KOSPI-combined-003490.KS",
-   "ticker": "003490.KS",
-   "name": "대한항공",
-   "market": "KOSPI",
-   "currency": "KRW",
-   "price": 30075,
-   "at": "2026-11-27"
-  },
   {
    "id": "2026-12-01-SP500-chart-LLY",
    "ticker": "LLY",
@@ -27,15 +18,6 @@
    "currency": "USD",
    "price": 471.6,
    "at": "2026-12-01"
-  },
-  {
-   "id": "2026-12-02-KOSDAQ-theme_cand-065350.KQ",
-   "ticker": "065350.KQ",
-   "name": "신성델타테크",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 32099,
-   "at": "2026-12-02"
   },
   {
    "id": "2026-12-02-KOSPI-theme-103590.KS",
@@ -229,6 +211,11 @@
   "2026-11-27-KOSPI-combined-003490.KS": {
    "price": 30075,
    "at": "2026-11-27",
+   "sold": {
+    "price": 30900,
+    "at": "2026-12-07"
+   },
+   "u": 1796610597547,
    "ticker": "003490.KS",
    "name": "대한항공"
   },
@@ -299,6 +286,11 @@
   "2026-12-02-KOSDAQ-theme_cand-065350.KQ": {
    "price": 32099,
    "at": "2026-12-02",
+   "sold": {
+    "price": 42500,
+    "at": "2026-12-07"
+   },
+   "u": 1796610672755,
    "ticker": "065350.KQ",
    "name": "신성델타테크"
   },
