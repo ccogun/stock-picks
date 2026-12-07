@@ -1096,7 +1096,7 @@ function openDetail(p){
         b.addEventListener("click",()=>{ part=k; paint(); }); return b; });
       const paint=()=>segs.forEach((b,i)=>{ const on=(i===0)===(part==="전량"); b.style.background=on?"var(--accent)":"transparent"; b.style.color=on?"#fff":"var(--sub)"; });
       paint(); seg.append(...segs);
-      const ok=mkB("매도 기록","#2563eb",()=>{ const v=parseFloat(pi.value.replace(/,/g,"")); if(!v){ pi.focus(); return; }
+      const ok=mkB("저장","#2563eb",()=>{ const v=parseFloat(pi.value.replace(/,/g,"")); if(!v){ pi.focus(); return; }
         const cur={...getHold()[p.id]}; const rec={price:v, at:new Date().toISOString().slice(0,10)};
         if(part==="전량"){ cur.sold=rec;
           // 같은 종목을 여러 추천에서 '샀어요'로 기록했으면(중복 기록·추가 매수) 전량 매도는 모두에 적용
