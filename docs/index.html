@@ -1141,7 +1141,7 @@ function drawHistory(box){
           kwToast("평가: "+(v.startsWith("잘한")?"잘함":v.startsWith("아쉬운")?"아쉬움":v)+(p.status==="closed"?" · 종료":"")
             +" · 지수 대비 "+(p.excess!=null?pct(p.excess):"–")+(p.benchRet!=null?" (같은 기간 지수 "+pct(p.benchRet)+")":"")); });
         return td; })(),
-      el("td","r",p.recDate.slice(5)));   // 추천일은 맨 오른쪽
+      (()=>{ const td=el("td","r",p.recDate.slice(5)); if(p.status==="closed"){ td.style.opacity=".4"; td.title="종료된 추천"; } return td; })());   // 추천일은 맨 오른쪽, 종료된 추천은 흐리게
     longPress(r,()=>askHide(g));
     r.addEventListener("click",()=>openDetail(mine||p));
     t.append(r);
