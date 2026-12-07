@@ -1124,8 +1124,10 @@ function drawHistory(box){
     if(!rv.main && !g.some(x=>MAINM.has(x.method))) r.style.opacity=".5";
     { const pf=(state.prof||{})[p.ticker]; const sec=pf&&(p.currency==="KRW"?(pf.industry||pf.sector):(pf.sector||pf.industry));
       if(sec){ const x=el("div",null,String(sec).replace(/^코스닥 |^코스피 /,"")); Object.assign(x.style,{fontSize:"11px",color:"var(--sub)",fontWeight:"400",marginTop:"2px",lineHeight:"1.2"}); nm.append(x); } }
-    const label=methodLabel(p,true)+(new Set(g.map(x=>x.method)).size>1||g.length>1?" 외":"");
-    r.append(nm, el("td",null,label),
+    const label=(MLS[p.method]||p.method)+(new Set(g.map(x=>x.method)).size>1||g.length>1?" 외":"");
+    const lt=el("td",null,label); { const th=themeOf(p); if(th){ const x=el("div",null,"("+th+")");
+      Object.assign(x.style,{fontSize:"11px",color:"var(--sub)",marginTop:"2px",lineHeight:"1.2"}); lt.append(x); } }
+    r.append(nm, lt,
       el("td",null,p.recDate.slice(5)), el("td","r "+(counting(p)?cls(p.ret):""),counting(p)?pct(p.ret):(p.entry==="pending"?"진입 대기":"집계 전")), el("td","r "+(counting(p)?cls(p.excess):""),counting(p)?pct(p.excess):"–"),
       (()=>{const v=p.verdict||"판단 중"; const td=el("td",null,(v.startsWith("잘한")?"잘함":v.startsWith("아쉬운")?"아쉬움":v)+(p.status==="closed"?"·종료":""));
         td.style.color=v.startsWith("잘한")?"var(--good)":v.startsWith("아쉬운")?"var(--bad)":""; return td;})());
