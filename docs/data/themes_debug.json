@@ -4,7 +4,7 @@
    "no": 55,
    "name": "보안주(정보)",
    "totalCount": 52,
-   "changeRate": "10.50",
+   "changeRate": "10.73",
    "riseCount": 47,
    "fallCount": 4,
    "steadyCount": 1
@@ -13,10 +13,10 @@
    "no": 342,
    "name": "핀테크(FinTech)",
    "totalCount": 33,
-   "changeRate": "7.08",
-   "riseCount": 29,
-   "fallCount": 3,
-   "steadyCount": 1
+   "changeRate": "7.38",
+   "riseCount": 31,
+   "fallCount": 2,
+   "steadyCount": 0
   }
  ],
  "detailSample": {
@@ -40,18 +40,18 @@
     "reutersCode": "078930",
     "stockName": "GS",
     "sosok": "0",
-    "closePrice": "91,300",
-    "compareToPreviousClosePrice": "11,300",
+    "closePrice": "1,018,000",
+    "compareToPreviousClosePrice": "123,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "14.13",
-    "accumulatedTradingVolume": "446,919",
-    "accumulatedTradingValue": "39,162",
-    "localTradedAt": "2026-12-07T12:19:03+09:00",
-    "marketValue": "84,814",
+    "fluctuationsRatio": "13.74",
+    "accumulatedTradingVolume": "34,346",
+    "accumulatedTradingValue": "33,843",
+    "localTradedAt": "2026-12-07T12:19:20+09:00",
+    "marketValue": "212,487",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -78,14 +78,14 @@
      "nationCode": "KOR",
      "nationName": "대한민국"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/078930",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/078930",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/078930_interest.png",
-    "accumulatedTradingVolumeRaw": "446919",
-    "accumulatedTradingValueRaw": "39162000000",
-    "marketValueRaw": "8481358693500",
-    "compareToPreviousClosePriceRaw": "11300",
-    "closePriceRaw": "91300"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/010130",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/010130",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/010130_interest.png",
+    "marketValueRaw": "21248682442000",
+    "accumulatedTradingValueRaw": "33843000000",
+    "compareToPreviousClosePriceRaw": "123000",
+    "closePriceRaw": "1018000",
+    "accumulatedTradingVolumeRaw": "34346"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "096770",
     "stockName": "SK이노베이션",
     "sosok": "0",
-    "closePrice": "97,600",
-    "compareToPreviousClosePrice": "2,500",
+    "closePrice": "29,200",
+    "compareToPreviousClosePrice": "2,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "2.63",
-    "accumulatedTradingVolume": "135,094",
-    "accumulatedTradingValue": "12,998",
-    "localTradedAt": "2026-12-07T12:18:24+09:00",
-    "marketValue": "164,996",
+    "fluctuationsRatio": "7.35",
+    "accumulatedTradingVolume": "28,043",
+    "accumulatedTradingValue": "800",
+    "localTradedAt": "2026-12-07T12:19:25+09:00",
+    "marketValue": "5,376",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -132,14 +132,14 @@
      "nationCode": "KOR",
      "nationName": "대한민국"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/096770",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/096770",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/096770_interest.png",
-    "accumulatedTradingVolumeRaw": "135094",
-    "accumulatedTradingValueRaw": "12998000000",
-    "marketValueRaw": "16499552108800",
-    "compareToPreviousClosePriceRaw": "2500",
-    "closePriceRaw": "97600"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/000670",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/000670",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/000670_interest.png",
+    "marketValueRaw": "537591943600",
+    "accumulatedTradingValueRaw": "800000000",
+    "compareToPreviousClosePriceRaw": "2000",
+    "closePriceRaw": "29200",
+    "accumulatedTradingVolumeRaw": "28043"
    }
   ]
  }
