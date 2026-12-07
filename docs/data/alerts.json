@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 136.78,
-   "lastAt": "2026-12-06T21:08:13-05:00"
+   "last": 137.79,
+   "lastAt": "2026-12-06T21:12:10-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 136.78,
-   "lastAt": "2026-12-06T21:08:13-05:00"
+   "last": 137.79,
+   "lastAt": "2026-12-06T21:12:10-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 136.78,
-   "lastAt": "2026-12-06T21:08:13-05:00"
+   "last": 137.79,
+   "lastAt": "2026-12-06T21:12:10-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.6,
-   "lastAt": "2026-12-06T21:08:15-05:00"
+   "last": 38.36,
+   "lastAt": "2026-12-06T21:12:17-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 450.01,
-   "lastAt": "2026-12-06T21:08:11-05:00"
+   "last": 453.0,
+   "lastAt": "2026-12-06T21:12:01-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 450.01,
-   "lastAt": "2026-12-06T21:08:11-05:00"
-  },
-  {
-   "id": "hold-2026-11-30-KOSDAQ-theme-368770.KQ-12031831",
-   "kind": "holding",
-   "ticker": "368770.KQ",
-   "name": "파이버프로",
-   "msg": "파이버프로 — 보유 · 손절선을 매수가로 올리기: 현재 12,200원(+7.4%) · 손절선 11,363원(매수가) — 최고 종가 12,220원(+7.5%)",
-   "active": false,
-   "hitAt": "2026-12-03T18:31+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 453.0,
+   "lastAt": "2026-12-06T21:12:01-05:00"
   },
   {
    "id": "hold-2026-12-02-KOSDAQ-theme_cand-065350.KQ-12040803",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-07T11:08+09:00"
+ "checkedAt": "2026-12-07T11:12+09:00"
 }
