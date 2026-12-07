@@ -1,0 +1,29 @@
+name: factor-bt
+# 월간 팩터 포트폴리오 백테스트(10년). 수동 실행 + 매주 일요일.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "50 23 * * 6"   # 일요일 08:50 KST
+permissions:
+  contents: write
+concurrency:
+  group: factor-bt
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: python scripts/factor_bt.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/factor_bt.json
+          git diff --cached --quiet && exit 0
+          git commit -m "data: 월간 팩터 백테스트 $(TZ=Asia/Seoul date '+%Y-%m-%d')"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
