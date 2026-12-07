@@ -4,16 +4,16 @@
    "no": 55,
    "name": "보안주(정보)",
    "totalCount": 52,
-   "changeRate": "10.56",
+   "changeRate": "10.57",
    "riseCount": 47,
-   "fallCount": 4,
-   "steadyCount": 1
+   "fallCount": 3,
+   "steadyCount": 2
   },
   {
    "no": 342,
    "name": "핀테크(FinTech)",
    "totalCount": 33,
-   "changeRate": "7.23",
+   "changeRate": "7.09",
    "riseCount": 30,
    "fallCount": 3,
    "steadyCount": 0
@@ -40,18 +40,18 @@
     "reutersCode": "010130",
     "stockName": "고려아연",
     "sosok": "0",
-    "closePrice": "1,017,000",
-    "compareToPreviousClosePrice": "122,000",
+    "closePrice": "1,015,000",
+    "compareToPreviousClosePrice": "120,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "13.63",
-    "accumulatedTradingVolume": "34,738",
-    "accumulatedTradingValue": "34,242",
-    "localTradedAt": "2026-12-07T12:23:08+09:00",
-    "marketValue": "212,278",
+    "fluctuationsRatio": "13.41",
+    "accumulatedTradingVolume": "34,970",
+    "accumulatedTradingValue": "34,478",
+    "localTradedAt": "2026-12-07T12:25:20+09:00",
+    "marketValue": "211,861",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/010130",
     "newPcUrl": "https://stock.naver.com/domestic/stock/010130",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/010130_interest.png",
-    "compareToPreviousClosePriceRaw": "122000",
-    "closePriceRaw": "1017000",
-    "accumulatedTradingValueRaw": "34242000000",
-    "marketValueRaw": "21227809473000",
-    "accumulatedTradingVolumeRaw": "34738"
+    "closePriceRaw": "1015000",
+    "accumulatedTradingValueRaw": "34478000000",
+    "marketValueRaw": "21186063535000",
+    "compareToPreviousClosePriceRaw": "120000",
+    "accumulatedTradingVolumeRaw": "34970"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "000670",
     "stockName": "영풍",
     "sosok": "0",
-    "closePrice": "29,250",
-    "compareToPreviousClosePrice": "2,050",
+    "closePrice": "29,150",
+    "compareToPreviousClosePrice": "1,950",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "7.54",
-    "accumulatedTradingVolume": "28,414",
-    "accumulatedTradingValue": "810",
-    "localTradedAt": "2026-12-07T12:22:23+09:00",
-    "marketValue": "5,385",
+    "fluctuationsRatio": "7.17",
+    "accumulatedTradingVolume": "28,501",
+    "accumulatedTradingValue": "813",
+    "localTradedAt": "2026-12-07T12:25:24+09:00",
+    "marketValue": "5,367",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/000670",
     "newPcUrl": "https://stock.naver.com/domestic/stock/000670",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/000670_interest.png",
-    "compareToPreviousClosePriceRaw": "2050",
-    "closePriceRaw": "29250",
-    "accumulatedTradingValueRaw": "810000000",
-    "marketValueRaw": "538512477750",
-    "accumulatedTradingVolumeRaw": "28414"
+    "closePriceRaw": "29150",
+    "accumulatedTradingValueRaw": "813000000",
+    "marketValueRaw": "536671409450",
+    "compareToPreviousClosePriceRaw": "1950",
+    "accumulatedTradingVolumeRaw": "28501"
    }
   ]
  }
