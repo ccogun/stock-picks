@@ -1322,17 +1322,17 @@
  "stats": {
   "pass": {
    "n": 65,
-   "avgExcess": -2.29,
-   "win": 32.3
+   "avgExcess": -2.3,
+   "win": 30.8
   },
   "warn": {
    "n": 23,
-   "avgExcess": -1.15,
+   "avgExcess": -1.14,
    "win": 43.5
   },
   "fail": {
    "n": 45,
-   "avgExcess": -1.66,
+   "avgExcess": -1.65,
    "win": 40.0
   }
  }
