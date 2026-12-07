@@ -1,17 +1,5 @@
 [
  {
-  "at": "2026-11-25T09:07+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": [
-   "KOSDAQ:안랩(strategy)"
-  ]
- },
- {
   "at": "2026-11-25T09:55+09:00",
   "scanned": [
    "KOSPI",
@@ -1992,6 +1980,18 @@
    "KOSPI",
    "KOSDAQ",
    "ETF_KR"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-07T18:20+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "SP500",
+   "NASDAQ",
+   "ETF_KR",
+   "ETF_US"
   ],
   "added": []
  }
