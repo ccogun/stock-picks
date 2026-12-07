@@ -190,7 +190,10 @@ function drawTabs(){
   const box=$("#tabs"); box.replaceChildren();
   for(const k of ["ALL","THEME","MAP","PAT","LEARN"]){
     const b=el("button", state.tab===k?"on":"", k==="THEME"?"테마":k==="ALL"?"전체 기록":k==="LEARN"?"학습":k==="PAT"?"가격대 패턴":k==="MAP"?"섹터 지도":REGION[k].label);
-    b.addEventListener("click",()=>{state.tab=k; drawTabs(); drawList();}); box.append(b);
+    b.addEventListener("click",()=>{ if(state.tab===k) return;
+      // 탭 이동도 '뒤로 가기' 기록에 남김: 뒤로 → 이전 탭 → … → 전체 기록 → 한 번 더 뒤로 = 앱 종료
+      try{ history.pushState({spTab:k},""); }catch(e){}
+      state.tab=k; drawTabs(); drawList(); window.scrollTo(0,0); }); box.append(b);
   }
 }
 function drawList(){
@@ -396,7 +399,10 @@ function mountModal(bg){
   document.body.style.overflow="hidden"; document.body.append(bg);
   return requestClose;
 }
-window.addEventListener("popstate",()=>{ const m=MODALS.pop(); if(m) m.remove(); });
+window.addEventListener("popstate",e=>{ const m=MODALS.pop(); if(m){ m.remove(); return; }
+  // 창이 없으면 탭 뒤로: 기록에 남은 탭으로, 기록이 없으면(맨 처음) 전체 기록
+  const k=(e.state&&e.state.spTab)||"ALL";
+  if(state.tab!==k){ state.tab=k; drawTabs(); drawList(); window.scrollTo(0,0); } });
 
 function openGroup(title,list,mode){
   const ev=list.filter(p=>outcomeOf(p)!=null).sort((a,b)=>outcomeOf(b)-outcomeOf(a));
