@@ -1125,11 +1125,12 @@ function drawHistory(box){
     line.style.whiteSpace="nowrap"; if(p.name.length>=9) line.style.fontSize="13px";   // 종목명은 한 줄로(긴 이름은 글자 조금 작게)
     if(mine) nm.style.fontWeight="700"; line.append(mkb(p.market)); nm.append(line);
     if(!rv.main && !g.some(x=>MAINM.has(x.method))) r.style.opacity=".5";
-    { const pf=(state.prof||{})[p.ticker]; const sec=pf&&(p.currency==="KRW"?(pf.industry||pf.sector):(pf.sector||pf.industry));
-      if(sec){ const x=el("div",null,String(sec).replace(/^코스닥 |^코스피 /,"")); Object.assign(x.style,{fontSize:"11px",color:"var(--sub)",fontWeight:"400",marginTop:"2px",lineHeight:"1.2"}); nm.append(x); } }
+
     const label=(MLS[p.method]||p.method)+(new Set(g.map(x=>x.method)).size>1||g.length>1?" 외":"");
-    // 방식(테마면 테마명)은 종목명 아래 줄로
-    { const th=themeOf(p); const x=el("div",null,label+(th?" ("+th+")":""));
+    // 종목명 아래 한 줄: 섹터 / 방식(테마면 테마명)
+    { const th=themeOf(p); const pf=(state.prof||{})[p.ticker];
+      const sec=pf&&(p.currency==="KRW"?(pf.industry||pf.sector):(pf.sector||pf.industry));
+      const x=el("div",null,(sec?String(sec).replace(/^코스닥 |^코스피 /,"")+" / ":"")+label+(th?" ("+th+")":""));
       Object.assign(x.style,{fontSize:"11px",color:"var(--sub)",fontWeight:"400",marginTop:"2px",lineHeight:"1.2"});
       nm.insertBefore(x, line.nextSibling); }
     r.append(nm,
