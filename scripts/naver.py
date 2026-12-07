@@ -79,7 +79,9 @@ def quote(t: str) -> dict | None:
            "lo": _num(d.get("lowPriceRaw") or d.get("lowPrice")), "at": d.get("localTradedAt"),
            "session": "regular" if d.get("marketStatus") == "OPEN" else "closed"}
     om = d.get("overMarketPriceInfo") or {}
-    if om.get("overMarketStatus") == "OPEN" and _num(om.get("overPriceRaw") or om.get("overPrice")):
+    # 정규장(KRX·미국 본장)이 열려 있으면 정규장 가격·세션 사용. 한국은 장중에도 넥스트레이드(NXT)가 함께 열려
+    # overMarket이 OPEN으로 오는데, 이걸 시간외로 보면 장중 손절 확정·알림이 막힘(12/7 일진전기)
+    if out["session"] != "regular" and om.get("overMarketStatus") == "OPEN" and _num(om.get("overPriceRaw") or om.get("overPrice")):
         out["p"] = _num(om.get("overPriceRaw") or om.get("overPrice"))
         out["session"] = "pre" if "PRE" in str(om.get("tradingSessionType", "")).upper() else "after"
         out["at"] = om.get("localTradedAt") or out["at"]
