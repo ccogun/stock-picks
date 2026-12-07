@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:20+09:00",
+ "updated": "2026-12-08T04:20+09:00",
  "metric": "10거래일 시점 지수 대비 초과수익(%p), 손절 종료는 종료 시점 값",
  "overall": {
   "combined": {
@@ -35,10 +35,10 @@
    "worst": -16.31
   },
   "chart": {
-   "n": 10,
-   "open": 26,
-   "hit": 20.0,
-   "avg": -4.63,
+   "n": 11,
+   "open": 25,
+   "hit": 18.2,
+   "avg": -4.57,
    "best": 1.45,
    "worst": -11.34
   },
@@ -228,10 +228,10 @@
     "worst": -11.09
    },
    "chart": {
-    "n": 3,
-    "open": 2,
-    "hit": 33.3,
-    "avg": -3.67,
+    "n": 4,
+    "open": 1,
+    "hit": 25.0,
+    "avg": -3.73,
     "best": 1.45,
     "worst": -10.31
    },
@@ -311,10 +311,10 @@
  },
  "bySignal": {
   "breakout": {
-   "n": 7,
-   "open": 9,
-   "hit": 28.6,
-   "avg": -3.44,
+   "n": 8,
+   "open": 8,
+   "hit": 25.0,
+   "avg": -3.5,
    "best": 1.45,
    "worst": -11.34
   },
@@ -425,10 +425,10 @@
    "worst": -26.98
   },
   "조정": {
-   "n": 34,
-   "open": 85,
-   "hit": 26.5,
-   "avg": -4.25,
+   "n": 35,
+   "open": 84,
+   "hit": 25.7,
+   "avg": -4.24,
    "best": 11.73,
    "worst": -14.35
   }
@@ -559,11 +559,11 @@
    "worst": -26.98
   }
  },
- "stopOuts": 39,
+ "stopOuts": 40,
  "params": {
   "rs_min": 70,
   "rs_min_bear": 85,
-  "breakout_vol": 1.5,
+  "breakout_vol": 1.75,
   "pullback_vol": 1.0,
   "pullback_rsi_lo": 45,
   "pullback_rsi_hi": 62,
@@ -571,7 +571,7 @@
   "ext_gap_min": 0.02,
   "ext_gap_max": 0.15,
   "weight": {
-   "breakout": 10,
+   "breakout": 5,
    "pullback": 0,
    "ext": 0,
    "value": 0,
@@ -627,6 +627,20 @@
    "old": 3,
    "new": 2,
    "reason": "테마 추천 평균 -7.1%p 부진 → 하루 2종목"
+  },
+  {
+   "at": "2026-12-08T04:20+09:00",
+   "param": "breakout_vol",
+   "old": 1.5,
+   "new": 1.75,
+   "reason": "breakout 신호 최근 8건 적중 25.0%, 평균 -3.5%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-08T04:20+09:00",
+   "param": "weight.breakout",
+   "old": 10,
+   "new": 5,
+   "reason": "breakout 신호 최근 8건 적중 25.0%, 평균 -3.5%p → 기준 강화"
   }
  ]
 }
