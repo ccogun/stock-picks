@@ -1,15 +1,5 @@
 [
  {
-  "at": "2026-11-25T19:07+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": []
- },
- {
   "at": "2026-11-25T19:28+09:00",
   "scanned": [
    "KOSPI",
@@ -2007,5 +1997,14 @@
    "NASDAQ:Astera Labs, Inc.(strategy)",
    "NASDAQ:Arm Holdings plc(strategy)"
   ]
+ },
+ {
+  "at": "2026-12-08T02:20+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": []
  }
 ]
