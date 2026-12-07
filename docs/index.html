@@ -1154,10 +1154,9 @@ function drawHistory(box){
     r.append(nm,
       el("td","r "+(p.dayChg!=null?cls(p.dayChg):""),p.dayChg!=null?pct(p.dayChg):"–"),   // 실시간 등락률(전일 대비)
       (()=>{ const td=el("td","r "+(counting(p)?cls(p.ret):""),counting(p)?pct(p.ret):(p.entry==="pending"?"진입 대기":"집계 전"));
-        // 평가·지수 대비는 학습용 — 목록엔 안 보이고, 수익률을 누르면 잠깐 보여줌(분석창은 안 열림)
-        td.addEventListener("click",e=>{ e.stopPropagation(); const v=p.verdict||"판단 중";
-          kwToast("평가: "+(v.startsWith("잘한")?"잘함":v.startsWith("아쉬운")?"아쉬움":v)+(p.status==="closed"?" · 종료":"")
-            +" · 지수 대비 "+(p.excess!=null?pct(p.excess):"–")+(p.benchRet!=null?" (같은 기간 지수 "+pct(p.benchRet)+")":"")); });
+        // 평가·지수 대비는 학습용 — 목록엔 안 보이고, 수익률을 누르면 별도 창(수익률 상세)으로 보여줌
+        td.style.textDecoration="underline dotted"; td.style.textUnderlineOffset="3px";
+        td.addEventListener("click",e=>{ e.stopPropagation(); openReturn(g, hold); });
         return td; })(),
       (()=>{ const td=el("td","r",p.recDate.slice(5)); if(p.status==="closed"){ td.style.opacity=".4"; td.title="종료된 추천"; } return td; })());   // 추천일은 맨 오른쪽, 종료된 추천은 흐리게
     longPress(r,()=>askHide(g));
@@ -1173,6 +1172,32 @@ function drawHistory(box){
       b.addEventListener("click",()=>{ if(!confirm("다시 보이게 할까요?\n"+names.join(", "))) return;
         const h=getHidden(); hp.forEach(p=>h.delete(p.id)); setHidden(h); if(ghToken()) syncHoldings(); drawList(); });
       box.append(b); } }
+}
+// 수익률 상세 창: 같은 종목의 추천 이력(추천별 수익률·평가·지수 대비·종료 사유)과 내 매수 수익률
+function openReturn(g, hold){
+  const p0=g[0], cu=p0.currency;
+  const {sh}=makeSheet(p0.name+" — 수익률");
+  { const d=el("div","meta"); d.append(mkb(p0.market)); d.firstChild.style.marginLeft="0"; d.append(document.createTextNode(" "+p0.ticker+" · 추천 "+g.length+"회")); sh.append(d); }
+  const mine=g.find(x=>hold[x.id]);
+  if(mine){ const hd=hold[mine.id], c=el("div","card"); c.append(el("b",null,hd.sold?"💰 내 매매 (매도 완료)":"✓ 내 보유"));
+    const cur=hd.sold?hd.sold.price:(mine.livePrice||g[g.length-1].lastPrice||mine.lastPrice), r=(cur/hd.price-1)*100;
+    kv(c,"내 매수가",price(+hd.price,cu)+(hd.at?" ("+hd.at.slice(5)+")":""));
+    kv(c,hd.sold?"매도가":"현재가",price(cur,cu)+(hd.sold?" ("+hd.sold.at.slice(5)+")":""));
+    kv(c,hd.sold?"실현 수익률":"내 수익률",pct(r),cls(r));
+    sh.append(c); }
+  [...g].reverse().forEach(p=>{ const c=el("div","card"); const cnt=counting(p);
+    const hdr=el("b",null,p.recDate.slice(5)+" "+(MLS[p.method]||p.method)+" 추천"+(p.status==="closed"?" · 종료":" · 진행 중")); c.append(hdr);
+    kv(c,"추천가 → "+(p.status==="closed"?"종료가":"현재가"),(p.entry==="pending"?"진입 대기":price(p.recPrice,cu))+" → "+price(p.lastPrice,cu)+(p.lastDate?" ("+p.lastDate.slice(5)+")":""));
+    kv(c,"수익률",cnt?pct(p.ret):"집계 전",cnt?cls(p.ret):"");
+    if(cnt) kv(c,"추천 후 최고 / 최저",pct(p.maxRet)+" / "+pct(p.minRet));
+    kv(c,"지수 대비",cnt&&p.excess!=null?pct(p.excess).replace("%","%p"):"–",cnt?cls(p.excess):"");
+    if(p.benchRet!=null) kv(c,"같은 기간 지수",pct(p.benchRet),cls(p.benchRet));
+    kv(c,"손절가 / 1차 목표가",(p.stop?price(p.stop,cu):"–")+" / "+(p.target?price(p.target,cu):"–"));
+    kv(c,"평가",(p.verdict||"판단 중")+(p.closeReason?" ("+p.closeReason+")":""),vcls(p.verdict));
+    sh.append(c); });
+  sh.append(el("div","note","수익률은 추천 가격 대비, '지수 대비'는 같은 기간 지수 수익률과의 차이입니다. 추천이 종료돼도 내 보유 수익률은 따로 계산돼요."));
+  { const b=el("button",null,"분석창 열기"); Object.assign(b.style,{width:"100%",marginTop:"8px",padding:"10px",borderRadius:"10px",border:"1px solid var(--line)",background:"transparent",color:"var(--text)",fontSize:"15px",fontWeight:"700"});
+    b.addEventListener("click",()=>openDetail(mine||p0)); sh.append(b); }
 }
 // 매도 완료 종목 모아보기(한국·미국 모두): 실현 수익률·보유 기간, 위에 합계
 function drawSold(box, hold){
