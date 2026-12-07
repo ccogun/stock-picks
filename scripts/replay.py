@@ -132,41 +132,29 @@ def theme_members() -> list[dict]:
 
 
 def flow_hist(code: str, pages: int) -> pd.DataFrame | None:
-    """네이버 종목별 외국인·기관 순매매(일별) 이력."""
-    rows = []
-    for pg in range(1, pages + 1):
+    """네이버 모바일 API 종목별 외국인·기관 순매수(일별) 이력 — bizdate 기준으로 60거래일씩 거슬러 올라감."""
+    rows, biz = [], None
+    for _ in range(pages):
+        u = f"https://m.stock.naver.com/api/stock/{code}/trend?pageSize=60" + (f"&bizdate={biz}" if biz else "")
         try:
-            r = requests.get(f"https://finance.naver.com/item/frgn.naver?code={code}&page={pg}", headers=UA, timeout=10)
-            r.encoding = "euc-kr"
-            tabs = pd.read_html(io.StringIO(r.text))
+            j = requests.get(u, headers=UA, timeout=10).json()
         except Exception:  # noqa: BLE001
             break
-        t = next((t for t in tabs if t.shape[1] >= 7 and len(t) > 5), None)
-        if t is None:
+        if not isinstance(j, list) or not j:
             break
-        t = t.copy()
-        t.columns = [" ".join(map(str, c)) if isinstance(c, tuple) else str(c) for c in t.columns]
-        dc = t.columns[0]
-        ic = next((c for c in t.columns if "기관" in c and "순매매" in c), None)
-        fc = next((c for c in t.columns if "외국인" in c and "순매매" in c), None)
-        if not (ic and fc):
-            break
-        t = t[t[dc].astype(str).str.match(r"\d{4}\.\d{2}\.\d{2}")]
-        if t.empty:
-            break
-        for _, x in t.iterrows():
+        for x in j:
             try:
-                rows.append((pd.Timestamp(str(x[dc]).replace(".", "-")),
-                             float(str(x[fc]).replace(",", "").replace("+", "")),
-                             float(str(x[ic]).replace(",", "").replace("+", ""))))
-            except ValueError:
+                rows.append((pd.Timestamp(str(x["bizdate"])), float(str(x["foreignerPureBuyQuant"]).replace(",", "").replace("+", "")),
+                             float(str(x["organPureBuyQuant"]).replace(",", "").replace("+", ""))))
+            except (KeyError, ValueError):
                 pass
-        if pd.Timestamp(str(t[dc].iloc[-1]).replace(".", "-")) < pd.Timestamp(START):
+        nb = str(j[-1].get("bizdate"))
+        if nb == biz or pd.Timestamp(nb) < pd.Timestamp(START):
             break
+        biz = nb
     if not rows:
         return None
-    df = pd.DataFrame(rows, columns=["D", "f", "i"]).drop_duplicates("D").set_index("D").sort_index()
-    return df
+    return pd.DataFrame(rows, columns=["D", "f", "i"]).drop_duplicates("D").set_index("D").sort_index()
 
 
 def prep():
@@ -204,9 +192,9 @@ def prep():
             if s.get("ticker"):
                 names.setdefault(s["ticker"], s["name"])
     prices = yf_download(sorted(kr_uni | theme_t) + us_t + ["^KS11", "^KQ11", "^GSPC"])
-    # 수급 이력(코스피200·코스닥150만, 최대 약 4년 = 50페이지)
+    # 수급 이력(코스피200·코스닥150만, 2015년부터)
     flows = {}
-    pages = int(os.environ.get("FLOW_PAGES", "50"))
+    pages = int(os.environ.get("FLOW_PAGES", "45"))   # 1회 60거래일 → 45회 ≈ 10.7년
 
     def one(t):
         try:

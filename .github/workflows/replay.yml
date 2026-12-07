@@ -4,8 +4,8 @@ on:
   workflow_dispatch:
     inputs:
       flow_pages:
-        description: "수급 이력 페이지 수(1페이지=20거래일)"
-        default: "50"
+        description: "수급 이력 요청 횟수(1회=60거래일)"
+        default: "45"
 permissions:
   contents: write
 concurrency:
