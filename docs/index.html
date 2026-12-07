@@ -1121,7 +1121,9 @@ function drawHistory(box){
     const p=g[0], mine=g.find(x=>hold[x.id]);
     const r=el("tr"); r.style.cursor="pointer";
     const rv=review(p);
-    const nm=el("td",null,(rv.badge?rv.badge+" ":"")+(mine?(hold[mine.id].sold?"💰 ":"✓ "):"")+p.name); if(mine) nm.style.fontWeight="700"; nm.append(mkb(p.market));
+    const nm=el("td"); const line=el("div",null,(rv.badge?rv.badge+" ":"")+(mine?(hold[mine.id].sold?"💰 ":"✓ "):"")+p.name);
+    line.style.whiteSpace="nowrap"; if(p.name.length>=9) line.style.fontSize="13px";   // 종목명은 한 줄로(긴 이름은 글자 조금 작게)
+    if(mine) nm.style.fontWeight="700"; line.append(mkb(p.market)); nm.append(line);
     if(!rv.main && !g.some(x=>MAINM.has(x.method))) r.style.opacity=".5";
     { const pf=(state.prof||{})[p.ticker]; const sec=pf&&(p.currency==="KRW"?(pf.industry||pf.sector):(pf.sector||pf.industry));
       if(sec){ const x=el("div",null,String(sec).replace(/^코스닥 |^코스피 /,"")); Object.assign(x.style,{fontSize:"11px",color:"var(--sub)",fontWeight:"400",marginTop:"2px",lineHeight:"1.2"}); nm.append(x); } }
