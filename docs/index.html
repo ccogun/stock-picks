@@ -461,6 +461,27 @@ async function drawRuleSim(box){
   big.append(el("span",cls(a.pnl),won(a.pnl)), el("span","meta"," ("+pct(a.avg)+")")); c.append(big);
   c.append(el("div","meta",a.n+"건 · 투자 "+Math.round(a.n*rs.amt/1e8*10)/10+"억원 · 승률 "+a.win+"% · 아직 보유 중 "+a.open+"건 · 비용 빼면 약 "+won(a.pnlNet)));
   if(a.bench!=null) c.append(el("div","meta","같은 기간 지수 평균 "+pct(a.bench)+(a.avg<a.bench?" — 지수보다 못함":" — 지수보다 나음")));
+  if(rs.curve&&rs.curve.all&&rs.curve.all.length>1){
+    const wrap=el("div"); wrap.style.margin="10px 0 6px";
+    const bar=el("div"); bar.style.cssText="display:flex;gap:6px;margin-bottom:4px";
+    const box2=el("div"); const leg=el("div","meta");
+    const draw=g=>{ const d=rs.curve[g]||[]; box2.innerHTML=""; leg.textContent="";
+      [...bar.children].forEach(b=>b.style.opacity=b.dataset.g===g?"1":"0.45");
+      if(d.length<2){ box2.append(el("div","meta","데이터 부족")); return; }
+      const W=340,H=170,P={l:44,r:8,t:10,b:20};
+      const ys=d.flatMap(x=>[x[1],x[2]]).concat(0); let lo=Math.min(...ys), hi=Math.max(...ys); if(hi===lo) hi=lo+1;
+      const X=i=>P.l+(W-P.l-P.r)*i/(d.length-1), Y=v=>P.t+(H-P.t-P.b)*(hi-v)/(hi-lo);
+      const line=(k,col)=>'<polyline fill="none" stroke="'+col+'" stroke-width="2" points="'+d.map((x,i)=>X(i).toFixed(1)+","+Y(x[k]).toFixed(1)).join(" ")+'"/>';
+      const fm=v=>(v/1e4>=1e4||v/1e4<=-1e4)?(v/1e8).toFixed(1)+"억":Math.round(v/1e4).toLocaleString("ko-KR")+"만";
+      let g2='<line x1="'+P.l+'" x2="'+(W-P.r)+'" y1="'+Y(0)+'" y2="'+Y(0)+'" stroke="#8884" stroke-dasharray="3 3"/>';
+      [hi,(hi+lo)/2,lo].forEach(v=>g2+='<text x="'+(P.l-4)+'" y="'+(Y(v)+4)+'" font-size="10" text-anchor="end" fill="#888">'+fm(v)+'</text>');
+      [0,Math.floor((d.length-1)/2),d.length-1].forEach(i=>g2+='<text x="'+X(i)+'" y="'+(H-4)+'" font-size="10" text-anchor="'+(i===0?"start":i===d.length-1?"end":"middle")+'" fill="#888">'+d[i][0].slice(5).replace("-","/")+'</text>');
+      box2.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;height:auto">'+g2+line(2,"#9aa0a6")+line(1,"#e8453c")+'</svg>';
+      const L=d[d.length-1], diff=L[1]-L[2];
+      leg.innerHTML='<span style="color:#e8453c">━ 추천대로 매매</span> '+fm(L[1])+'원 · <span style="color:#9aa0a6">━ 같은 돈을 지수에</span> '+fm(L[2])+'원<br>지수 대비 <b class="'+(diff>=0?"up":"down")+'">'+(diff>=0?"+":"")+fm(diff)+'원</b> ('+L[3]+'건 누적)'; };
+    [["all","전체"],["KR","한국"],["US","미국"]].forEach(([g,n])=>{ if(!(rs.curve[g]||[]).length) return; const b=el("button",null,n); b.dataset.g=g; Object.assign(b.style,{padding:"4px 12px",borderRadius:"99px",border:"1px solid var(--line)",background:"var(--card)",color:"var(--text)",fontSize:"13px"}); b.addEventListener("click",()=>draw(g)); bar.append(b); });
+    const tt=el("div","meta","누적 손익: 추천마다 1,000만원 vs 같은 날 같은 돈을 그 시장 지수에"); tt.style.marginBottom="4px";
+    wrap.append(tt,bar,box2,leg); c.append(wrap); draw("all"); }
   const t=el("table"); const h=el("tr"); ["방식","건수","손익","평균","승률","비중"].forEach((x,i)=>h.append(el("th",i?"r":"",x))); t.append(h);
   const W=rs.weights||{};
   Object.entries(rs.byMethod).sort((x,y)=>y[1].pnl-x[1].pnl).forEach(([m,v])=>{ const r=el("tr");

@@ -49,6 +49,7 @@ def sim(p, v2=None, df=None):
     pos, cash, hi, be, reached, t2done, last_ev = 1.0, 0.0, b, False, False, False, "보유 중"
     i0 = idx.index(p["recDate"]) if p["recDate"] in idx else (after[0] - 1 if after else len(idx) - 1)
     a = atr(df, max(i0, 1))
+    path = {}
     for i in after:
         o, h, l, c = (float(df.iloc[i][k]) for k in "OHLC")
         cs = max(stop, b - 0.25 * a) if be else stop
@@ -58,6 +59,7 @@ def sim(p, v2=None, df=None):
             cash += pos * min(o, cs) / b
             last_ev = "추적 손절" if reached else ("본전 정리" if be else "손절")
             pos = 0
+            path[idx[i]] = cash
             break
         if not reached and h >= t1:
             cash += 0.5 * t1 / b; pos -= 0.5; reached = True; last_ev = "1차 익절 후 보유"
@@ -66,7 +68,9 @@ def sim(p, v2=None, df=None):
         hi = max(hi, h)
         if hi - b >= R and not v2:
             be = True
+        path[idx[i]] = cash + pos * c / b
     val = cash + pos * float(df.C.iloc[-1]) / b
+    sim.path = path
     return val - 1, pos > 0, last_ev
 
 
@@ -79,13 +83,14 @@ def main():
         try:
             df = bars(p["ticker"])
             r, open_, ev = sim(p, df=df)
+            path = sim.path
             r2, _, _ = sim(p, v2=True, df=df)
             r1, _, _ = sim(p, v2=False, df=df)
             q = quality(df, p["recDate"])
         except Exception:  # noqa: BLE001
             continue
         reg = "KR" if p["market"] in ("KOSPI", "KOSDAQ", "ETF_KR") else "US"
-        rows.append({"id": p["id"], "m": p["method"], "reg": reg, "name": p["name"], "r": r, "r1": r1, "r2": r2, "q": (q or {}).get("good"),
+        rows.append({"id": p["id"], "m": p["method"], "reg": reg, "name": p["name"], "r": r, "path": path, "rd": p["recDate"], "ri": p.get("recIndex"), "mk": p["market"], "r1": r1, "r2": r2, "q": (q or {}).get("good"),
                      "net": r - COST[reg], "open": open_, "ev": ev, "bench": p.get("benchRet")})
     if not rows:
         return
@@ -113,6 +118,36 @@ def main():
     w["swing"] = 0.0   # 숨김 모의 기록
     out["weights"] = w
     out["weightNote"] = "1,000만원 기준 배수. 표본이 적을수록 1배 쪽으로 당겨 계산(최소 0.5배·최대 1.5배)."
+    # 누적 손익 곡선: 추천마다 1,000만원 vs 같은 날 같은 돈을 그 시장 지수에 넣었다면
+    from common import MARKETS
+    ic = {}
+    for t in {MARKETS[x["mk"]]["index"] for x in rows}:
+        try:
+            ic[t] = bars(t)["C"].astype(float)
+        except Exception:  # noqa: BLE001
+            pass
+    days = sorted({d for x in rows for d in x["path"]})
+    curve = {g: [] for g in ("all", "KR", "US")}
+    for d in days:
+        acc = {g: [0.0, 0.0, 0] for g in curve}
+        for x in rows:
+            if x["rd"] >= d or not x["ri"]:
+                continue
+            ser = ic.get(MARKETS[x["mk"]]["index"])
+            if ser is None:
+                continue
+            pv = [v for k, v in x["path"].items() if k <= d]
+            iv = ser[ser.index <= d]
+            if not pv or not len(iv):
+                continue
+            pr, ir = pv[-1] - 1, float(iv.iloc[-1]) / float(x["ri"]) - 1
+            for g in ("all", x["reg"]):
+                acc[g][0] += pr; acc[g][1] += ir; acc[g][2] += 1
+        for g, (pr, ir, n) in acc.items():
+            if n:
+                curve[g].append([d, round(pr * AMT), round(ir * AMT), n])
+    out["curve"] = curve
+    print("[rule_sim] curve", {g: v[-1] if v else None for g, v in curve.items()})
     # 같은 추천을 옛 규칙/새 규칙(손절 7%·본전 상향 없음)으로 각각 돌린 비교 + 신호 품질별 성적
     def cmp(rs):
         n = len(rs) or 1
