@@ -5,15 +5,15 @@
    "name": "보안주(정보)",
    "totalCount": 52,
    "changeRate": "10.65",
-   "riseCount": 49,
-   "fallCount": 2,
+   "riseCount": 50,
+   "fallCount": 1,
    "steadyCount": 1
   },
   {
    "no": 342,
    "name": "핀테크(FinTech)",
    "totalCount": 33,
-   "changeRate": "7.27",
+   "changeRate": "7.12",
    "riseCount": 30,
    "fallCount": 3,
    "steadyCount": 0
@@ -40,18 +40,18 @@
     "reutersCode": "010130",
     "stockName": "고려아연",
     "sosok": "0",
-    "closePrice": "1,011,000",
-    "compareToPreviousClosePrice": "116,000",
+    "closePrice": "1,015,000",
+    "compareToPreviousClosePrice": "120,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "12.96",
-    "accumulatedTradingVolume": "22,876",
-    "accumulatedTradingValue": "22,171",
-    "localTradedAt": "2026-12-07T11:17:22+09:00",
-    "marketValue": "211,026",
+    "fluctuationsRatio": "13.41",
+    "accumulatedTradingVolume": "23,562",
+    "accumulatedTradingValue": "22,865",
+    "localTradedAt": "2026-12-07T11:20:07+09:00",
+    "marketValue": "211,861",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/010130",
     "newPcUrl": "https://stock.naver.com/domestic/stock/010130",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/010130_interest.png",
-    "accumulatedTradingVolumeRaw": "22876",
-    "accumulatedTradingValueRaw": "22171000000",
-    "marketValueRaw": "21102571659000",
-    "compareToPreviousClosePriceRaw": "116000",
-    "closePriceRaw": "1011000"
+    "compareToPreviousClosePriceRaw": "120000",
+    "closePriceRaw": "1015000",
+    "accumulatedTradingVolumeRaw": "23562",
+    "accumulatedTradingValueRaw": "22865000000",
+    "marketValueRaw": "21186063535000"
    },
    {
     "stockType": "domestic",
@@ -102,9 +102,9 @@
      "name": "RISING"
     },
     "fluctuationsRatio": "6.80",
-    "accumulatedTradingVolume": "21,219",
-    "accumulatedTradingValue": "601",
-    "localTradedAt": "2026-12-07T11:17:23+09:00",
+    "accumulatedTradingVolume": "21,444",
+    "accumulatedTradingValue": "608",
+    "localTradedAt": "2026-12-07T11:19:35+09:00",
     "marketValue": "5,348",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/000670",
     "newPcUrl": "https://stock.naver.com/domestic/stock/000670",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/000670_interest.png",
-    "accumulatedTradingVolumeRaw": "21219",
-    "accumulatedTradingValueRaw": "601000000",
-    "marketValueRaw": "534830341150",
     "compareToPreviousClosePriceRaw": "1850",
-    "closePriceRaw": "29050"
+    "closePriceRaw": "29050",
+    "accumulatedTradingVolumeRaw": "21444",
+    "accumulatedTradingValueRaw": "608000000",
+    "marketValueRaw": "534830341150"
    }
   ]
  }
