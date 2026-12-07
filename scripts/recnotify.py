@@ -50,7 +50,7 @@ def main(init=False) -> None:
         done_rec |= {p["id"] for p in picks}
         done_appr |= set(appr)
     sent = 0
-    learn, learn_acts = [], []
+    learn, learn_acts, learn_p = [], [], []
     for p in picks:
         if p["id"] in done_rec or p.get("status") != "active":
             continue
@@ -61,6 +61,7 @@ def main(init=False) -> None:
             done_rec.add(p["id"])
             if g["r"] != "fail" and recent(p["recAt"], 6):
                 cur = p.get("currency")
+                learn_p.append(p)
                 if len(learn_acts) < 3:
                     learn_acts += name_button(p["ticker"], p["name"])
                 learn.append(f"{'⚠ ' if g['r'] == 'warn' else ''}{p['name']}({LEARN[p['method']]}) "
@@ -94,7 +95,9 @@ def main(init=False) -> None:
     if learn:
         msg = "\n".join(learn[:12]) + (f"\n외 {len(learn) - 12}개" if len(learn) > 12 else "") \
               + "\n학습용 후보 — 매수 추천 아님, Claude 승인 대상 아님(자동 점검만 통과)"
-        if send(f"[학습용 후보/참고] {len(learn)}개", msg, ["blue_book"], 2, learn_acts):
+        one = learn_p[0] if len(learn_p) == 1 else {}   # 한 종목이면 알림을 누르면 바로 그 분석창
+        if send(f"[학습용 후보/참고] {len(learn)}개", msg, ["blue_book"], 2, learn_acts,
+                ticker=one.get("ticker"), name=one.get("name")):
             sent += 1
     byid = {p["id"]: p for p in picks}
     for pid, a in appr.items():

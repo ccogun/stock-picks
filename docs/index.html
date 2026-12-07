@@ -145,17 +145,27 @@ function notiBadge(){ const b=document.getElementById("notibadge"); if(!b) retur
   const n=(state.nlog||[]).filter(x=>(x.at||"")>seen).length; b.style.display=n?"":"none"; b.textContent=n>99?"99+":String(n); }
 function openStockByTicker(t){ const hold=getHold(); const ps=(state.picks||[]).filter(p=>p.ticker===t).sort((a,b)=>b.recAt.localeCompare(a.recAt));
   if(ps.length) openDetail(ps.find(p=>hold[p.id])||ps[0]); else kwToast("이 종목은 추천 기록이 없어요"); }
-async function openNotiLog(){ const {sh}=makeSheet("알림 기록");
+async function openNotiLog(focusId){ const {sh}=makeSheet("알림 기록"); if(typeof focusId!=="string") focusId=null;
   if(!state.nlog) await liveHoldState().catch(()=>{});
   const all=[...(state.nlog||[])].sort((a,b)=>(b.at||"").localeCompare(a.at||""));
   try{ if(all[0]) localStorage.setItem(NSEEN,all[0].at||""); }catch(e){} notiBadge();
   if(!all.length){ sh.append(el("div","empty","아직 보낸 알림이 없어요.")); return; }
   // 날짜별로 묶기
   let day=""; all.forEach(x=>{ const d=(x.at||"").slice(0,10); if(d!==day){ day=d; sh.append(el("h2",null,d.slice(5).replace("-","/"))); }
-    const c=alertCard(x,false); if(x.t){ c.style.cursor="pointer"; c.addEventListener("click",()=>openStockByTicker(x.t)); } sh.append(c); });
-  sh.append(el("div","note","최근 400건까지 보관해요. 종목 알림을 누르면 그 종목 분석창이 열려요."));
+    const c=alertCard(x,x.id===focusId);
+    if(x.t){ c.style.cursor="pointer"; c.addEventListener("click",()=>openStockByTicker(x.t)); }
+    else linkNames(c);   // 묶음 알림: 줄마다 종목명을 찾아 누르면 그 종목 분석창
+    if(x.id===focusId) setTimeout(()=>c.scrollIntoView({block:"center"}),50);
+    sh.append(c); });
+  sh.append(el("div","note","최근 400건까지 보관해요. 종목 알림을 누르면 그 종목 분석창이 열려요. 여러 종목 알림은 밑줄 친 종목명을 누르세요."));
 }
 document.addEventListener("DOMContentLoaded",()=>{ const b=document.getElementById("notibtn"); if(b) b.addEventListener("click",openNotiLog); });
+function linkNames(c){ const ps=(state.picks||[]).slice().sort((a,b)=>b.name.length-a.name.length);
+  [...c.children].slice(1).forEach(d=>{ const tx=(d.textContent||"").replace(/^⚠\s*/,""); const p=ps.find(p=>p.name&&tx.startsWith(p.name));
+    if(!p) return; d.style.cursor="pointer"; const i=d.textContent.indexOf(p.name);
+    d.innerHTML=""; d.append(document.createTextNode(tx===d.textContent?"":"⚠ "));
+    const u=el("u",null,p.name); u.style.color="var(--text)"; u.style.fontWeight="700"; d.append(u, document.createTextNode(tx.slice(p.name.length)));
+    d.addEventListener("click",ev=>{ ev.stopPropagation(); openStockByTicker(p.ticker); }); }); }
 function alertCard(x, focus){ const c=el("div","card"); if(focus){ c.style.outline="2px solid #d97757"; }
   const h=el("div"); Object.assign(h.style,{display:"flex",justifyContent:"space-between",gap:"8px"});
   h.append(el("b",null,(NTAG[x.tag]||"🔔")+" "+x.title), el("span","meta",(x.at||"").slice(5,16).replace("T"," ")));
@@ -1337,6 +1347,9 @@ function drawSold(box, hold){
 }
 // 알림의 "분석" 버튼: 주소 ?s=종목코드(또는 #s=) → 그 종목 분석창을 바로 연다(산 종목 > 최근 추천 순)
 function openFromHash(){ const q=new URLSearchParams(location.search).get("s"); { const a=new URLSearchParams(location.search).get("a"); if(a) state.focusAlert=a; } const m=location.hash.match(/^#s=([^&]+)/);
+  // 여러 종목 묶음 알림(종목 없이 a만): 알림 기록을 열고 그 알림을 표시 — 종목명을 누르면 분석창
+  if(!(q||m)&&state.focusAlert&&state.picks&&state.picks.length){ const fa=state.focusAlert; state.focusAlert=null;
+    history.replaceState(null,"",location.pathname); openNotiLog(fa); return true; }
   if(!(q||m)||!state.picks||!state.picks.length) return false;
   const t=q||decodeURIComponent(m[1]); const hold=getHold();
   const ps=state.picks.filter(p=>p.ticker===t).sort((a,b)=>b.recAt.localeCompare(a.recAt));
