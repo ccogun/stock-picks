@@ -55,7 +55,7 @@ def metrics(r: pd.Series) -> dict:
             "sharpe": round(r.mean() / r.std() * np.sqrt(12), 2) if r.std() else None}
 
 
-def region_bt(reg, tickers, data, idx):
+def region_bt(reg, tickers, data, idx, members=None):
     C = pd.DataFrame({t: data[t]["Close"] for t in tickers if t in data}).sort_index()
     H = pd.DataFrame({t: data[t]["High"] for t in tickers if t in data}).reindex(C.index)
     V = pd.DataFrame({t: data[t]["Volume"] for t in tickers if t in data}).reindex(C.index)
@@ -93,7 +93,10 @@ def region_bt(reg, tickers, data, idx):
     for d in months[:-1]:
         e = nxt[d]
         bench.append((e, ix.loc[e] / ix.loc[d] - 1))
-        r = (C.loc[e] / C.loc[d] - 1)[C.loc[d].notna() & tv.loc[d].notna()]
+        okb = C.loc[d].notna() & tv.loc[d].notna()
+        if members is not None:
+            okb = okb & C.columns.isin(list(members(d)))
+        r = (C.loc[e] / C.loc[d] - 1)[okb]
         ew.append((e, r.mean()))
     bench = pd.Series(dict(bench))
     ew = pd.Series(dict(ew))
@@ -105,6 +108,8 @@ def region_bt(reg, tickers, data, idx):
                     e = nxt[d]
                     s = fn(d)
                     ok = C.loc[d].notna() & tv.loc[d].notna() & (C.loc[d] > ma200.loc[d] if "저변동성" != name else True)
+                    if members is not None:
+                        ok = ok & C.columns.isin(list(members(d)))
                     liq = tv.loc[d][ok]
                     ok = ok & (tv.loc[d] >= liq.quantile(0.2))           # 거래대금 하위 20% 제외
                     s = s[ok].dropna()
@@ -160,6 +165,40 @@ def main():
         for k, v in top:
             print(f"  {k}: CAGR {v['cagr']} 지수대비 {v['exIdx']} 동일가중대비 {v['exEw']} MDD {v['mdd']} "
                   f"앞/뒤(동일가중대비) {v['earlyEw']}/{v['lateEw']} 월승률 {v['beatPct']}%")
+    # 미국: 그 당시 실제 S&P 500 구성 종목으로 다시(생존 편향 줄인 검증)
+    try:
+        import io
+        import urllib.request
+        txt = None
+        for br in ("main", "master"):
+            try:
+                txt = urllib.request.urlopen(f"https://raw.githubusercontent.com/hanshof/sp500_constituents/{br}/sp_500_historical_components.csv", timeout=60).read().decode()
+                break
+            except Exception:  # noqa: BLE001
+                pass
+        hist = pd.read_csv(io.StringIO(txt))
+        hist.columns = ["date", "tickers"] + list(hist.columns[2:])
+        hist["date"] = pd.to_datetime(hist["date"])
+        hist = hist[hist["date"] >= "2014-06-01"].sort_values("date")
+        hist["set"] = hist["tickers"].map(lambda x: {t.strip().replace(".", "-") for t in str(x).split(",")})
+        allt = sorted(set().union(*hist["set"]))
+        pdata = download(allt)
+        dates, sets = list(hist["date"]), list(hist["set"])
+
+        def members(d):
+            i = max(0, np.searchsorted(dates, d, side="right") - 1)
+            return sets[i]
+        cov = round(len(pdata) / len(allt) * 100)
+        r = region_bt("US", allt, pdata, idxs["^GSPC"], members)
+        r["coverage"] = f"그 당시 S&P 500 종목 {len(allt)}개 중 시세 확보 {len(pdata)}개({cov}%) — 상장폐지 종목 일부 빠짐"
+        out["regions"]["US_PIT"] = r
+        top = sorted(r["strategies"].items(), key=lambda kv: -min(kv[1]["earlyEw"], kv[1]["lateEw"]))[:10]
+        print(f"[fbt] US_PIT {r['coverage']} 지수 {r['index']} 동일가중 {r['ew']}")
+        for k, v in top:
+            print(f"  {k}: CAGR {v['cagr']} 지수대비 {v['exIdx']} 동일가중대비 {v['exEw']} MDD {v['mdd']} "
+                  f"앞/뒤(동일가중대비) {v['earlyEw']}/{v['lateEw']} 월승률 {v['beatPct']}% 연도 {v['years']}")
+    except Exception as e:  # noqa: BLE001
+        print("[fbt] US_PIT 실패", e)
     save_json(DATA / "factor_bt.json", out)
 
 
