@@ -55,7 +55,7 @@
   .sheet{background:var(--bg);width:100%;max-width:860px;max-height:88vh;overflow:auto;border-radius:16px 16px 0 0;padding:14px 14px 30px}
   @media(min-width:640px){.sheet{border-radius:16px}}
   .sheet-head{display:flex;justify-content:space-between;align-items:center;position:sticky;top:-14px;background:var(--bg);padding:6px 0 10px;z-index:2}
-  .sheet-head b{font-size:16px}.sheet-head button{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:99px;padding:5px 14px;font-size:14px}
+  .sheet-head b{font-size:16px;flex:1;min-width:0;margin-right:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sheet-head button{flex:none}.sheet-head button{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:99px;padding:5px 14px;font-size:14px}
   .score-line{font-size:12.5px;margin:0 0 4px 2px}
   #list table td:not(:first-child),#list table th{white-space:nowrap}
   #list table td{font-size:12.5px}
@@ -826,10 +826,17 @@ function openNotifySetup(after){
     if(r.ok&&after) after(); });
 }
 
-function makeSheet(title){
+// 긴 종목명 줄이기: 회사 형태 꼬리(Inc., Corporation, PLC 등) 제거 — 원래 이름은 제목을 누르면 보임
+function shortName(n){ let t=String(n||"");
+  for(let i=0;i<3;i++) t=t.replace(/,?\s+(Inc\.?|Incorporated|Corporation|Corp\.?|Company|Co\.?|PLC|plc|Ltd\.?|Limited|N\.V\.|S\.A\.|AG|SE|Holdings?|Group|Class [A-C]|& Co\.?)$/,"").trim();
+  return t||String(n||""); }
+function makeSheet(title, full){
   const bg=el("div","modal"); const sh=el("div","sheet"); bg.append(sh);
   const hd=el("div","sheet-head"); const x=el("button",null,"닫기");
-  hd.append(el("b",null,title),x); sh.append(hd);
+  const tb=el("b",null,title); if(String(title).length>16) tb.style.fontSize="15px";
+  if(full&&full!==title){ tb.title=full; tb.style.cursor="pointer"; tb.addEventListener("click",()=>kwToast(full)); }
+  else tb.addEventListener("click",()=>{ if(tb.scrollWidth>tb.clientWidth) kwToast(title); });
+  hd.append(tb,x); sh.append(hd);
   const close=mountModal(bg);
   x.addEventListener("click",()=>close());
   return {sh,close};
@@ -985,7 +992,7 @@ async function openAsk(p){
   sh.append(el("div","note","이 앱을 만든 Claude 대화가 열려요. 앱에서 대화창에 바로 글을 넣을 수는 없어서, 복사한 내용을 붙여넣어 보내는 방식이에요."));
 }
 function openDetail(p){
-  const {sh}=makeSheet(p.name);
+  const {sh}=makeSheet(shortName(p.name), p.name);
   { const b=el("button",null,"영웅문S#에서 주문하기 ↗");
     Object.assign(b.style,{width:"100%",margin:"4px 0 10px",padding:"11px",borderRadius:"10px",border:"1px solid #e11d48",background:"#e11d48",color:"#fff",fontSize:"15px",fontWeight:"700"});
     b.addEventListener("click",()=>openKiwoom(p)); sh.append(b); }
