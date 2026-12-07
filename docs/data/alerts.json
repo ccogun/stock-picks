@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.88,
-   "lastAt": "2026-12-07T15:17:50-05:00"
+   "last": 131.73,
+   "lastAt": "2026-12-07T15:29:48-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.88,
-   "lastAt": "2026-12-07T15:17:50-05:00"
+   "last": 131.73,
+   "lastAt": "2026-12-07T15:29:48-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.88,
-   "lastAt": "2026-12-07T15:17:50-05:00"
+   "last": 131.73,
+   "lastAt": "2026-12-07T15:29:48-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 33.38,
-   "lastAt": "2026-12-07T15:17:48-05:00"
+   "last": 33.27,
+   "lastAt": "2026-12-07T15:29:50-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 427.78,
-   "lastAt": "2026-12-07T15:17:49-05:00"
+   "last": 426.93,
+   "lastAt": "2026-12-07T15:29:49-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 427.78,
-   "lastAt": "2026-12-07T15:17:49-05:00"
+   "last": 426.93,
+   "lastAt": "2026-12-07T15:29:49-05:00"
   },
   {
    "id": "hold-2026-12-02-KOSDAQ-theme_cand-065350.KQ-12040825",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-07T14:20+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-02-NASDAQ-strategy-AEP-12080529",
+   "kind": "holding",
+   "ticker": "AEP",
+   "name": "American Electric Power Company, Inc.",
+   "msg": "American Electric Power Company, Inc. — 경계 · 추가 매수 금지: 현재 $127.54(-2.0%) · 손절선 $125.30까지 1.8% 남음",
+   "active": false,
+   "hitAt": "2026-12-08T05:29+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-08T05:17+09:00"
+ "checkedAt": "2026-12-08T05:29+09:00"
 }
