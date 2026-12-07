@@ -4,18 +4,18 @@
    "no": 55,
    "name": "보안주(정보)",
    "totalCount": 52,
-   "changeRate": "12.71",
-   "riseCount": 48,
-   "fallCount": 3,
+   "changeRate": "13.64",
+   "riseCount": 49,
+   "fallCount": 2,
    "steadyCount": 1
   },
   {
    "no": 342,
    "name": "핀테크(FinTech)",
    "totalCount": 33,
-   "changeRate": "8.40",
-   "riseCount": 28,
-   "fallCount": 5,
+   "changeRate": "9.07",
+   "riseCount": 29,
+   "fallCount": 4,
    "steadyCount": 0
   }
  ],
@@ -48,9 +48,9 @@
      "name": "UPPER_LIMIT"
     },
     "fluctuationsRatio": "30.00",
-    "accumulatedTradingVolume": "1,571,795",
-    "accumulatedTradingValue": "25,682",
-    "localTradedAt": "2026-12-07T13:20:57+09:00",
+    "accumulatedTradingVolume": "1,573,124",
+    "accumulatedTradingValue": "25,704",
+    "localTradedAt": "2026-12-07T13:40:24+09:00",
     "marketValue": "1,065",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/170790",
     "newPcUrl": "https://stock.naver.com/domestic/stock/170790",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/170790_interest.png",
-    "closePriceRaw": "16640",
-    "marketValueRaw": "106451654400",
-    "accumulatedTradingValueRaw": "25682000000",
+    "accumulatedTradingVolumeRaw": "1573124",
     "compareToPreviousClosePriceRaw": "3840",
-    "accumulatedTradingVolumeRaw": "1571795"
+    "closePriceRaw": "16640",
+    "accumulatedTradingValueRaw": "25704000000",
+    "marketValueRaw": "106451654400"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "158430",
     "stockName": "아톤",
     "sosok": "1",
-    "closePrice": "9,040",
-    "compareToPreviousClosePrice": "1,980",
+    "closePrice": "8,975",
+    "compareToPreviousClosePrice": "1,915",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "28.05",
-    "accumulatedTradingVolume": "22,149,816",
-    "accumulatedTradingValue": "185,985",
-    "localTradedAt": "2026-12-07T13:21:00+09:00",
-    "marketValue": "2,213",
+    "fluctuationsRatio": "27.12",
+    "accumulatedTradingVolume": "23,305,306",
+    "accumulatedTradingValue": "196,444",
+    "localTradedAt": "2026-12-07T13:41:04+09:00",
+    "marketValue": "2,197",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/158430",
     "newPcUrl": "https://stock.naver.com/domestic/stock/158430",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/158430_interest.png",
-    "closePriceRaw": "9040",
-    "marketValueRaw": "221318111680",
-    "accumulatedTradingValueRaw": "185985000000",
-    "compareToPreviousClosePriceRaw": "1980",
-    "accumulatedTradingVolumeRaw": "22149816"
+    "accumulatedTradingVolumeRaw": "23305306",
+    "compareToPreviousClosePriceRaw": "1915",
+    "closePriceRaw": "8975",
+    "accumulatedTradingValueRaw": "196444000000",
+    "marketValueRaw": "219726775700"
    }
   ]
  }
