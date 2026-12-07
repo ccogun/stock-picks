@@ -4,7 +4,7 @@
    "no": 55,
    "name": "보안주(정보)",
    "totalCount": 52,
-   "changeRate": "10.53",
+   "changeRate": "10.44",
    "riseCount": 47,
    "fallCount": 4,
    "steadyCount": 1
@@ -13,7 +13,7 @@
    "no": 342,
    "name": "핀테크(FinTech)",
    "totalCount": 33,
-   "changeRate": "7.28",
+   "changeRate": "7.23",
    "riseCount": 29,
    "fallCount": 3,
    "steadyCount": 1
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/010130",
     "newPcUrl": "https://stock.naver.com/domestic/stock/010130",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/010130_interest.png",
-    "accumulatedTradingVolumeRaw": "33698",
+    "compareToPreviousClosePriceRaw": "120000",
+    "closePriceRaw": "1015000",
     "accumulatedTradingValueRaw": "33186000000",
     "marketValueRaw": "21186063535000",
-    "compareToPreviousClosePriceRaw": "120000",
-    "closePriceRaw": "1015000"
+    "accumulatedTradingVolumeRaw": "33698"
    },
    {
     "stockType": "domestic",
@@ -104,7 +104,7 @@
     "fluctuationsRatio": "6.99",
     "accumulatedTradingVolume": "27,702",
     "accumulatedTradingValue": "790",
-    "localTradedAt": "2026-12-07T12:13:18+09:00",
+    "localTradedAt": "2026-12-07T12:13:25+09:00",
     "marketValue": "5,358",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/000670",
     "newPcUrl": "https://stock.naver.com/domestic/stock/000670",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/000670_interest.png",
-    "accumulatedTradingVolumeRaw": "27702",
+    "compareToPreviousClosePriceRaw": "1900",
+    "closePriceRaw": "29100",
     "accumulatedTradingValueRaw": "790000000",
     "marketValueRaw": "535750875300",
-    "compareToPreviousClosePriceRaw": "1900",
-    "closePriceRaw": "29100"
+    "accumulatedTradingVolumeRaw": "27702"
    }
   ]
  }
