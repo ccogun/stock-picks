@@ -4959,13 +4959,13 @@
   "per": null,
   "fper": null,
   "pbr": null,
-  "dy": 0.15,
+  "dy": 0.0016666666666666668,
   "roe": 0.092259996,
   "de": 0.12628999999999999,
   "payout": 0.0754,
   "om": 0.17953,
   "sector": "Real Estate",
-  "at": "2026-11-23T09:07+09:00"
+  "at": "2026-12-07T10:06+09:00"
  },
  "009540.KS": {
   "per": null,
@@ -7761,7 +7761,7 @@
   "payout": 0.0,
   "om": -0.11293,
   "sector": "Industrials",
-  "at": "2026-11-23T10:44+09:00"
+  "at": "2026-12-07T10:06+09:00"
  },
  "139480.KS": {
   "per": null,
@@ -18850,5 +18850,65 @@
   "om": 0.17073,
   "sector": "Technology",
   "at": "2026-12-07T09:45+09:00"
+ },
+ "089590.KS": {
+  "per": null,
+  "fper": 13.157228,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": 0.3684,
+  "de": 1.99671,
+  "payout": 0.0,
+  "om": 0.05011,
+  "sector": "Industrials",
+  "at": "2026-12-07T10:06+09:00"
+ },
+ "272450.KS": {
+  "per": null,
+  "fper": 8.284996,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": 0.17859,
+  "de": null,
+  "payout": 0.0,
+  "om": 0.062319998,
+  "sector": "Industrials",
+  "at": "2026-12-07T10:06+09:00"
+ },
+ "298690.KS": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": -3.0372,
+  "de": null,
+  "payout": 0.0,
+  "om": -1.53344,
+  "sector": "Industrials",
+  "at": "2026-12-07T10:06+09:00"
+ },
+ "091810.KS": {
+  "per": null,
+  "fper": 5.242248,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": -5.0050697,
+  "de": 10.23916,
+  "payout": 0.0,
+  "om": -0.12189999,
+  "sector": "Industrials",
+  "at": "2026-12-07T10:06+09:00"
+ },
+ "004870.KS": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": -1.9294901,
+  "de": 6.33158,
+  "payout": 0.0,
+  "om": -0.57102,
+  "sector": "Basic Materials",
+  "at": "2026-12-07T10:06+09:00"
  }
 }
