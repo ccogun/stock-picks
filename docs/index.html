@@ -113,6 +113,7 @@ async function load(){
   state.picks = p.picks||[]; state.market = m;
   try{ state.prof=await fetch("data/profiles.json"+bust).then(r=>r.ok?r.json():{}); }catch(e){ state.prof={}; }
   try{ state.cat=(await fetch("data/catalysts.json"+bust).then(r=>r.ok?r.json():{})).items||[]; }catch(e){ state.cat=[]; }
+  try{ state.rsim=await fetch("data/rule_sim.json"+bust).then(r=>r.ok?r.json():null); }catch(e){ state.rsim=null; }
   try{ state.gate=(await fetch("data/gate.json"+bust).then(r=>r.ok?r.json():{})).items||{}; }catch(e){ state.gate={}; }
   try{ state.appr=(await fetch("data/approvals.json"+bust).then(r=>r.ok?r.json():{})).items||{}; }catch(e){ state.appr={}; }
   try{ await mergeHistory(); }catch(e){}
@@ -460,12 +461,15 @@ async function drawRuleSim(box){
   big.append(el("span",cls(a.pnl),won(a.pnl)), el("span","meta"," ("+pct(a.avg)+")")); c.append(big);
   c.append(el("div","meta",a.n+"건 · 투자 "+Math.round(a.n*rs.amt/1e8*10)/10+"억원 · 승률 "+a.win+"% · 아직 보유 중 "+a.open+"건 · 비용 빼면 약 "+won(a.pnlNet)));
   if(a.bench!=null) c.append(el("div","meta","같은 기간 지수 평균 "+pct(a.bench)+(a.avg<a.bench?" — 지수보다 못함":" — 지수보다 나음")));
-  const t=el("table"); const h=el("tr"); ["방식","건수","손익","평균","승률"].forEach((x,i)=>h.append(el("th",i?"r":"",x))); t.append(h);
+  const t=el("table"); const h=el("tr"); ["방식","건수","손익","평균","승률","비중"].forEach((x,i)=>h.append(el("th",i?"r":"",x))); t.append(h);
+  const W=rs.weights||{};
   Object.entries(rs.byMethod).sort((x,y)=>y[1].pnl-x[1].pnl).forEach(([m,v])=>{ const r=el("tr");
-    r.append(el("td",null,MLS[m]||m), el("td","r",v.n), el("td","r "+cls(v.pnl),won(v.pnl)), el("td","r "+cls(v.avg),pct(v.avg)), el("td","r",v.win+"%")); t.append(r); });
+    r.append(el("td",null,(MLS[m]||m)+(m==="swing"?"(숨김)":"")), el("td","r",v.n), el("td","r "+cls(v.pnl),won(v.pnl)), el("td","r "+cls(v.avg),pct(v.avg)), el("td","r",v.win+"%"),
+      el("td","r "+((W[m]||0)>1?"up":(W[m]||0)<1?"down":""),W[m]!=null?W[m].toFixed(1)+"배":"–")); t.append(r); });
   c.append(t);
   const rg=rs.byRegion||{}; c.append(el("div","meta",Object.entries(rg).map(([k,v])=>(k==="KR"?"한국":"미국")+" "+v.n+"건 "+won(v.pnl)+" ("+pct(v.avg)+", 지수 "+pct(v.bench)+")").join(" · ")));
   c.append(el("div","meta","끝난 매매: "+Object.entries(rs.exits).filter(([k])=>k!=="보유 중").map(([k,v])=>k+" "+v).join(" · ")));
+  if(rs.weightNote) c.append(el("div","note","비중: "+rs.weightNote));
   c.append(el("div","note","추천가에 샀다고 가정, 손절가(최대 -8%)·1차 목표 절반·2차 목표 1/4·손절선 상향·추적 손절을 하루 단위로 적용. 같은 날 손절·익절이 겹치면 손절 먼저. 보유 중인 건 최근 시세로 평가. 매시간 갱신 ("+(rs.updated||"").slice(5,16).replace("T"," ")+")"));
   box.append(c);
 }
@@ -956,6 +960,10 @@ function openDetail(p){
     d.append(document.createTextNode(" "+p.ticker+" · "+methodLabel(p))); sh.append(d);
     const pf=(state.prof||{})[p.ticker]; const sec=pf&&[pf.sector,pf.industry].filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i).join(" · ");
     if(sec){ const s2=el("div","meta",String(sec).replace(/^코스닥 |^코스피 /,"")); s2.style.marginTop="2px"; sh.append(s2); } }
+  { const w=state.rsim&&state.rsim.weights&&state.rsim.weights[p.method];
+    if(w!=null&&w>0){ const d=el("div","meta"); d.style.marginTop="2px";
+      d.append(document.createTextNode("권장 비중 "), el("b",w>1?"up":w<1?"down":"",w.toFixed(1)+"배"),
+        document.createTextNode(" — 이 방식의 지금까지 성적 기준(1,000만원이면 "+Math.round(w*1000).toLocaleString("ko-KR")+"만원)")); sh.append(d); } }
   const info=el("div","card");
   kv(info,"추천 일시",p.recAt.replace("T"," ").slice(0,16)+(p.recDate!==p.recAt.slice(0,10)?" (기준일 "+p.recDate+")":""));
   kv(info,"추천 가격",p.entry==="pending"?"진입 대기":price(p.recPrice,p.currency));

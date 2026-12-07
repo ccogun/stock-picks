@@ -94,6 +94,16 @@ def main():
            "exits": pd.Series([x["ev"] for x in rows]).value_counts().to_dict(),
            "best": [{"name": x["name"], "m": x["m"], "r": round(x["r"] * 100, 1)} for x in sorted(rows, key=lambda x: -x["r"])[:5]],
            "worst": [{"name": x["name"], "m": x["m"], "r": round(x["r"] * 100, 1)} for x in sorted(rows, key=lambda x: x["r"])[:5]]}
+    # 방식별 권장 비중: 성적이 좋은 방식은 더 크게, 나쁜 방식은 작게. 표본이 적으면 전체 평균 쪽으로 당겨서(과신 방지)
+    K = 40
+    allavg = out["all"]["avg"]
+    w = {}
+    for m, v in out["byMethod"].items():
+        est = (v["n"] * v["avg"] + K * allavg) / (v["n"] + K)
+        w[m] = float(min(1.5, max(0.5, round(1 + (est - allavg) / 3, 1))))
+    w["swing"] = 0.0   # 숨김 모의 기록
+    out["weights"] = w
+    out["weightNote"] = "1,000만원 기준 배수. 표본이 적을수록 1배 쪽으로 당겨 계산(최소 0.5배·최대 1.5배)."
     save_json(DATA / "rule_sim.json", out)
     a = out["all"]
     print(f"[rule_sim] {a['n']}건 손익 {a['pnl']:,}원({a['avg']:+.2f}%) 승률 {a['win']}%")
