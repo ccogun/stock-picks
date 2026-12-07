@@ -163,7 +163,7 @@ function applyQuotes(q){
 }
 function drawMarkets(){
   const box=$("#markets"); box.replaceChildren();
-  for(const k of Object.keys(MK)){
+  for(const k of Object.keys(MK).filter(k=>!k.startsWith("ETF_"))){   // ETF 묶음은 코스피·S&P와 같은 지수라 카드 중복 → 숨김
     const m=state.market[k]; const d=el("div","mk");
     d.append(el("b",null,MK[k]+" "));
     if(m){ d.append(el("span","tag t-"+m.regime,m.regime));
