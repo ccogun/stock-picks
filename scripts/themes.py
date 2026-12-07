@@ -16,6 +16,7 @@ import re
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
+import pandas as pd
 import requests
 
 from common import DATA, MARKETS, fmt_price, load_json, now_kst, save_json
@@ -252,6 +253,10 @@ def run(picks: list[dict], now, idx_data: dict, mkt_info: dict, regular: bool, f
         fund = refresh_fund(list(tick))
         for t in sel:
             lead = t["leaders"][0]["chg"] if t.get("leaders") else 0
+            # 오늘 테마를 끄는 종목들(상위 3개)의 최근 60일 일간 수익률 평균 — 후보가 이들과 같이 움직여 왔는지 확인용
+            lead_r = [data[x["ticker"]]["Close"].pct_change().iloc[-61:-1] for x in (t.get("top") or [])[:3]
+                      if x.get("ticker") in data and data[x["ticker"]] is not None and len(data[x["ticker"]]) >= 62]
+            lead_r = pd.concat(lead_r, axis=1).mean(axis=1) if lead_r else None
             for s in t.get("stocks", []):
                 df = data.get(s.get("ticker"))
                 if df is None or len(df) < 60:
@@ -267,15 +272,26 @@ def run(picks: list[dict], now, idx_data: dict, mkt_info: dict, regular: bool, f
                 if not (lo_chg < chg < 15 and chg <= lead - 5 and c > ma20.iloc[-1] > ma20.iloc[-6]
                         and r < 75 and avg_val >= MARKETS[m]["min_value"] * 0.5):
                     continue
+                # 진짜 후발주인지: ① 오늘 테마 자금이 들어옴(거래량 1.5배↑, 테마 평균 등락의 40% 이상)
+                # ② 평소 대장주들과 같이 움직임(60일 일간 수익률 상관 0.3 이상) — 이름만 테마에 걸친 대형주 제외(12/7 한국금융지주)
+                if not t.get("watch") and (vr < 1.5 or chg < 0.4 * max(t.get("chg") or 0, 0)):
+                    continue
+                corr = None
+                if lead_r is not None:
+                    mine = df["Close"].pct_change().iloc[-61:-1]
+                    jj = pd.concat([mine, lead_r], axis=1).dropna()
+                    corr = float(jj.iloc[:, 0].corr(jj.iloc[:, 1])) if len(jj) >= 40 else None
+                    if s["ticker"] not in {x.get("ticker") for x in (t.get("top") or [])[:3]} and (corr is None or corr < 0.3):
+                        continue
                 tag = flow_tag(flows.get(s["ticker"]))
                 if tag == "동반 순매도" or unsafe(fund.get(s["ticker"])):
                     continue
                 a = float(atr(df).iloc[-1])
                 stop = min(max(c - 1.5 * a, c * 0.93), c * 0.97)   # 손절 -3% ~ -7%
-                cands.append({"t": t, "s": s, "c": c, "chg": chg, "rsi": r, "vr": vr, "flow": tag, "stop": stop,
+                cands.append({"t": t, "s": s, "c": c, "chg": chg, "rsi": r, "vr": vr, "flow": tag, "stop": stop, "corr": corr,
                               "target": c + 2 * (c - stop), "df": df,
                               "score": t["score"] * 2 + min(vr, 4) * 3 + (5 if tag == "동반 순매수" else 0)
-                              + (6 if t.get("watch") else 0)})
+                              + (6 if t.get("watch") else 0) + (corr or 0) * 6})
         cands.sort(key=lambda x: -x["score"])
         notes = load_json(NOTES_FILE, {})
         active = {p["ticker"] for p in picks if p["status"] == "active"}
@@ -302,7 +318,8 @@ def run(picks: list[dict], now, idx_data: dict, mkt_info: dict, regular: bool, f
                      f"테마: {t['name']}({t['kind']}) 오늘 {t['chg']:+.1f}% · 3일 {t['chg3']:+.1f}% · 상승 {t['up']}/하락 {t['down']}"
                      + (f" · 대장주 {ld}" if ld else "") + (" · 예정 이슈 테마" if t.get("watch") else ""),
                      f"재료: {why}"[:220],
-                     f"종목: 오늘 {x['chg']:+.1f}% — 대장주보다 덜 오른 후발주 · 거래량 평소의 {x['vr']:.1f}배(장중 보정)",
+                     f"종목: 오늘 {x['chg']:+.1f}% — 대장주보다 덜 오른 후발주 · 거래량 평소의 {x['vr']:.1f}배(장중 보정)"
+                     + (f" · 대장주들과 동조성 {x['corr']:.2f}(60일)" if x.get("corr") is not None else ""),
                      f"차트·수급: 20일선 위 상승 추세, RSI {x['rsi']:.0f} · 외국인·기관 5일 {x['flow']}",
                      f"리스크: 테마주는 재료가 꺼지면 급락 — 손절 {fmt_price(x['stop'], cur)} ({(x['stop'] / x['c'] - 1) * 100:.1f}%), "
                      f"목표 {fmt_price(x['target'], cur)} ({(x['target'] / x['c'] - 1) * 100:+.1f}%), 최대 5거래일 보유",
