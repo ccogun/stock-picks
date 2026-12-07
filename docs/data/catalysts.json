@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "date": "2026-12-04",
+   "type": "기타",
+   "summary": "Scotiabank 투자의견 '섹터 상회'로 상향·목표가 71% 상향에 장중 +6~8%(MarketBeat 12/4) — 애널리스트 의견, 숫자 재료 아님",
+   "strength": "약",
+   "upcoming": false,
+   "source": "MarketBeat/GuruFocus"
+  },
+  {
    "ticker": "035900.KQ",
    "name": "JYP Ent.",
    "date": "2026-12-02",
@@ -211,5 +221,5 @@
    "source": "메디파나 11/29"
   }
  ],
- "updated": "2026-12-07T13:50+09:00"
+ "updated": "2026-12-07T19:50+09:00"
 }
