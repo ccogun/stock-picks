@@ -111,6 +111,11 @@ def variants():
     vs.append({**BASE, "name": "기한 정리 10일", "time": 10})
     vs.append({**BASE, "name": "기한 정리 20일", "time": 20})
     vs.append({**BASE, "name": "손절 상한 10%", "cap": 0.10})
+    # 조합(1차 결과에서 좋았던 것끼리)
+    vs.append({**BASE, "name": "조합: 손절 7% + 상향 없음", "stop": ("pct", 0.07), "be": 0})
+    vs.append({**BASE, "name": "조합: 손절 7% + 상향 1.5R", "stop": ("pct", 0.07), "be": 1.5})
+    vs.append({**BASE, "name": "조합: 손절 ATR×3(상한10%) + 상향 1.5R", "stop": ("atr", 3.0), "cap": 0.10, "be": 1.5})
+    vs.append({**BASE, "name": "조합: 손절 7% + 상향 1.5R + 기한 20일", "stop": ("pct", 0.07), "be": 1.5, "time": 20})
     return vs
 
 
@@ -202,6 +207,9 @@ def main():
         ("20일선 위 5% 이내", lambda e: e["gap20"] <= 0.05, True),
         ("거래량 평소 2배 이상", lambda e: e["vr"] >= 2, True),
         ("재료 급등 직후 제외", lambda e: not e["spike"], True),
+        ("그랜빌④·돌파 신호만", lambda e: e["k"] in ("granville4", "breakout"), True),
+        ("눌림·그랜빌③은 거래량 2배 이상일 때만", lambda e: e["k"] in ("granville4", "breakout") or e["vr"] >= 2, True),
+        ("RSI 65 이하 + (그랜빌④·돌파 또는 거래량 2배)", lambda e: e["rsi"] <= 65 and (e["k"] in ("granville4", "breakout") or e["vr"] >= 2), True),
         ("한국 신호만 — 비교용", lambda e: e["kr"], False),
         ("미국 신호만 — 비교용", lambda e: not e["kr"], False),
     ]
@@ -210,6 +218,11 @@ def main():
         out["filters"].append({"name": name, "adoptable": ok, **(s or {})})
         print("[opt] 필터", name, s)
 
+    bestV = max(out["exits"], key=lambda x: (min(x["early"], x["late"]), x["avg"]))
+    V2 = {**bestV["V"], "name": "최선 청산 + 신호 선별"}
+    sel = lambda e: e["rsi"] <= 65 and (e["k"] in ("granville4", "breakout") or e["vr"] >= 2)   # noqa: E731
+    out["combo"] = {"exit": bestV["name"], **(run(V2, sel) or {})}
+    print("[opt] 최선 조합", out["combo"])
     # 채택: 앞·뒤 기간 모두 지금 규칙보다 0.3%p 이상 좋고, 승률이 1%p 넘게 떨어지지 않을 것
     def better(s):
         return (s and s.get("early") is not None and s.get("late") is not None
