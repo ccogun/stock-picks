@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:16",
+ "updated": "2026-12-07T01:19",
  "items": [
   {
    "id": "2026-11-27-KOSPI-combined-003490.KS",
@@ -152,6 +152,15 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 6498,
+   "at": "2026-12-07"
+  },
+  {
+   "id": "2026-12-07-KOSDAQ-strategy-035900.KQ",
+   "ticker": "035900.KQ",
+   "name": "JYP Ent.",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 47250,
    "at": "2026-12-07"
   }
  ],
@@ -411,9 +420,9 @@
    "name": "우리로"
   },
   "2026-12-07-KOSDAQ-strategy-035900.KQ": {
-   "price": null,
+   "price": 47250,
    "at": "2026-12-07",
-   "u": 1796606180764,
+   "u": 1796606183121,
    "ticker": "035900.KQ",
    "name": "JYP Ent."
   }
