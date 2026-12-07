@@ -271,9 +271,7 @@ def run(picks: list[dict], now, idx_data: dict, mkt_info: dict, regular: bool, f
                 if tag == "동반 순매도" or unsafe(fund.get(s["ticker"])):
                     continue
                 a = float(atr(df).iloc[-1])
-                # 손절 -5% ~ -10% (2ATR). 테마주 평균 하루 변동폭(ATR)이 가격의 약 8%라 예전 -3~-7%는 1ATR도 안 돼
-                # 흔들림에 털렸음 — 12/7 백테스트(38건): 평균 -0.3% → +3.3%, 손절 20건 → 3건 (표본 적음, 관찰 중)
-                stop = min(max(c - 2 * a, c * 0.90), c * 0.95)
+                stop = min(max(c - 1.5 * a, c * 0.93), c * 0.97)   # 손절 -3% ~ -7%
                 cands.append({"t": t, "s": s, "c": c, "chg": chg, "rsi": r, "vr": vr, "flow": tag, "stop": stop,
                               "target": c + 2 * (c - stop), "df": df,
                               "score": t["score"] * 2 + min(vr, 4) * 3 + (5 if tag == "동반 순매수" else 0)
@@ -316,7 +314,7 @@ def run(picks: list[dict], now, idx_data: dict, mkt_info: dict, regular: bool, f
                  "status": "active", "verdict": "판단 중", "stop": round(x["stop"], 2),
                  "target": round(x["target"], 2),
                  "chartNote": "이슈 테마 안에서 대장주보다 덜 오른 종목을 20일선(주황) 위 추세일 때 잡은 자리(▲)입니다. "
-                              "테마주는 하루 변동이 커서 손절선(빨간 점선)을 평균 변동폭의 2배(-5~-10%)로 넉넉히 잡았고, 대신 비중을 작게 가져가세요. 5거래일이 지나면 종료합니다."}
+                              "테마주는 변동이 커서 손절선(빨간 점선)을 짧게 잡았고 5거래일이 지나면 종료합니다."}
             if method == "theme":
                 p["paper"] = paper
             if (ef := entry_from(m, now)):
