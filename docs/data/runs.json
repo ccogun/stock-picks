@@ -1,13 +1,5 @@
 [
  {
-  "at": "2026-11-26T10:31+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ"
-  ],
-  "added": []
- },
- {
   "at": "2026-11-26T15:03+09:00",
   "scanned": [
    "KOSPI",
@@ -1986,5 +1978,19 @@
    "ETF_KR"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-08T18:20+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "SP500",
+   "NASDAQ",
+   "ETF_KR",
+   "ETF_US"
+  ],
+  "added": [
+   "SP500:Live Nation Entertainment"
+  ]
  }
 ]
