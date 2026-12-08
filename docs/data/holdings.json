@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:38",
+ "updated": "2026-12-08T18:40",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -89,6 +89,15 @@
    "market": "KOSPI",
    "currency": "KRW",
    "price": 38000,
+   "at": "2026-12-08"
+  },
+  {
+   "id": "2026-12-08-SP500-chart-WM",
+   "ticker": "WM",
+   "name": "Waste Management",
+   "market": "SP500",
+   "currency": "USD",
+   "price": 243.81,
    "at": "2026-12-08"
   }
  ],
@@ -417,9 +426,9 @@
    "name": "세아베스틸지주"
   },
   "2026-12-08-SP500-chart-WM": {
-   "price": null,
+   "price": 243.81,
    "at": "2026-12-08",
-   "u": 1796755107375,
+   "u": 1796755111766,
    "ticker": "WM",
    "name": "Waste Management"
   }
