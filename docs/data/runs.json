@@ -1,17 +1,5 @@
 [
  {
-  "at": "2026-11-26T09:57+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": [
-   "KOSDAQ:다원넥스뷰(테마)"
-  ]
- },
- {
   "at": "2026-11-26T10:00+09:00",
   "scanned": [
    "KOSPI",
@@ -1983,6 +1971,15 @@
  },
  {
   "at": "2026-12-08T16:21+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-08T16:22+09:00",
   "scanned": [
    "KOSPI",
    "KOSDAQ",
