@@ -155,6 +155,7 @@ def main():
         groups["직전 20일 하락 후" if x["pre20"] < 0 else "직전 20일 상승 후"].append(x)
         if x["first"]:
             groups["첫 공시·" + x["mk"]].append(x)
+        groups[("2024" if x["y"] == "2024" else "2025~26") + "·" + ("상승 후" if x["pre20"] >= 0 else "하락 후")].append(x)
     res["groups"] = {k: block(v) for k, v in sorted(groups.items())}
     for k, v in [("전체", res["all"])] + list(res["groups"].items()):
         print(f"[vu] {k}: 갭 {(v['gap'] or {}).get('avg')} | " + " | ".join(
