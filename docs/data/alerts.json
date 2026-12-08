@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.63,
-   "lastAt": "2026-12-07T19:14:02-05:00"
+   "last": 132.19,
+   "lastAt": "2026-12-07T19:17:50-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.63,
-   "lastAt": "2026-12-07T19:14:02-05:00"
+   "last": 132.19,
+   "lastAt": "2026-12-07T19:17:50-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.63,
-   "lastAt": "2026-12-07T19:14:02-05:00"
+   "last": 132.19,
+   "lastAt": "2026-12-07T19:17:50-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 33.3,
-   "lastAt": "2026-12-07T19:14:16-05:00"
+   "last": 33.57,
+   "lastAt": "2026-12-07T19:18:17-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 427.75,
-   "lastAt": "2026-12-07T19:13:16-05:00"
+   "last": 428.07,
+   "lastAt": "2026-12-07T19:18:02-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 427.75,
-   "lastAt": "2026-12-07T19:13:16-05:00"
-  },
-  {
-   "id": "hold-2026-11-30-KOSDAQ-theme-368770.KQ-12040901",
-   "kind": "holding",
-   "ticker": "368770.KQ",
-   "name": "파이버프로",
-   "msg": "파이버프로 — 절반 익절 · 보유 기한(5거래일) 지남: 현재 13,150원(+15.7%) · 1차 목표 12,985원(+14.3%) 도달 — 나머지는 손절선을 매수가로",
-   "active": false,
-   "hitAt": "2026-12-04T09:01+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 428.07,
+   "lastAt": "2026-12-07T19:18:02-05:00"
   },
   {
    "id": "hold-2026-12-03-KOSDAQ-theme_cand-042510.KQ-12040903",
@@ -430,7 +419,18 @@
    "hitAt": "2026-12-08T09:14+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12080918",
+   "kind": "holding",
+   "ticker": "067920.KQ",
+   "name": "이글루",
+   "msg": "이글루 — 영웅문 감시가 변경(8,420원): 현재 10,010원(+18.3%) · 자동감시주문 손절가 8,260원 → 8,420원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-08T09:18+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-08T09:14+09:00"
+ "checkedAt": "2026-12-08T09:18+09:00"
 }
