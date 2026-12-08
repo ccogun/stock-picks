@@ -4,7 +4,7 @@
    "no": 62,
    "name": "철강 주요종목",
    "totalCount": 11,
-   "changeRate": "5.02",
+   "changeRate": "5.14",
    "riseCount": 10,
    "fallCount": 1,
    "steadyCount": 0
@@ -13,10 +13,10 @@
    "no": 529,
    "name": "AI 챗봇(챗GPT 등)",
    "totalCount": 31,
-   "changeRate": "5.01",
-   "riseCount": 22,
+   "changeRate": "4.99",
+   "riseCount": 20,
    "fallCount": 9,
-   "steadyCount": 0
+   "steadyCount": 2
   }
  ],
  "detailSample": {
@@ -50,7 +50,7 @@
     "fluctuationsRatio": "7.12",
     "accumulatedTradingVolume": "218,984",
     "accumulatedTradingValue": "69,281",
-    "localTradedAt": "2026-12-08T12:50:14+09:00",
+    "localTradedAt": "2026-12-08T12:50:19+09:00",
     "marketValue": "756,990",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,10 +81,10 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/373220",
     "newPcUrl": "https://stock.naver.com/domestic/stock/373220",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/373220_interest.png",
+    "closePriceRaw": "323500",
+    "accumulatedTradingVolumeRaw": "218984",
     "compareToPreviousClosePriceRaw": "21500",
     "accumulatedTradingValueRaw": "69281000000",
-    "accumulatedTradingVolumeRaw": "218984",
-    "closePriceRaw": "323500",
     "marketValueRaw": "75699000000000"
    },
    {
@@ -104,7 +104,7 @@
     "fluctuationsRatio": "5.32",
     "accumulatedTradingVolume": "280,150",
     "accumulatedTradingValue": "127,200",
-    "localTradedAt": "2026-12-08T12:50:15+09:00",
+    "localTradedAt": "2026-12-08T12:50:21+09:00",
     "marketValue": "374,723",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -135,10 +135,10 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/006400",
     "newPcUrl": "https://stock.naver.com/domestic/stock/006400",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/006400_interest.png",
+    "closePriceRaw": "465000",
+    "accumulatedTradingVolumeRaw": "280150",
     "compareToPreviousClosePriceRaw": "23500",
     "accumulatedTradingValueRaw": "127200000000",
-    "accumulatedTradingVolumeRaw": "280150",
-    "closePriceRaw": "465000",
     "marketValueRaw": "37472271450000"
    }
   ]
