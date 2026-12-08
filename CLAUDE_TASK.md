@@ -141,6 +141,22 @@ n=$(gh run list -w market-loop -L 5 --json status -q '[.[]|select(.status=="in_p
 3. 이 두 파일은 Actions가 쓰지 않으므로 직접 수정해 commit·push 해도 된다(push 전 `git pull --rebase`).
 4. 테마 추천 성적(review.json의 `overall.theme`, `byThemeKind`)이 나쁜 종류는 theme_watch에 올리지 않는다.
 
+## 4-2-b. 정책 감시 (하루 한 번, 한국 시간 08~18시 첫 실행에서)
+주식에 영향을 줄 **정부 정책·제도·일정**을 미리 잡아 `docs/data/policy_watch.json`(관심목록, 최대 10개)에 올린다.
+정책 효과는 **새로 나왔을 때 몇 주~몇 달**에 몰리고 흔해지면 사라진다(밸류업 공시 백테스트 `docs/data/valueup_bt.json`:
+2024년 +7.7%p, 2025~26년 효과 없음). 그래서 **새 정책을 빨리** 올리는 게 핵심이고, 오래된 정책은 일정 관리만 한다.
+1. 웹 검색으로 확인: 금융위원회·한국거래소·기획재정부·산업통상자원부·국토부·국회(법안 통과) 발표, 대통령 지시,
+   세제 개편(배당·양도세), 산업 지원(반도체·원전·방산·조선·바이오), 규제(부동산·가상자산·플랫폼), 밸류업·주주환원(자사주 소각 의무화 등).
+   공식 발표나 확정 일정(시행일·공표일·국회 본회의 등)이 있는 것만 올린다. 루머·검토 단계는 status에 "논의"로 표시하고 신중히.
+2. 형식(기존 항목 형식 그대로):
+   `{"id","title","kind":"정책·제도","status":"시행 중|시행 예정|논의","what":"한두 줄","signal":"주가 영향 근거(과거 사례·백테스트, 없으면 '근거 없음')",
+     "dates":[{"date":"YYYY-MM-DD","event":"..."}],"tickers":[{"t":"티커(.KS/.KQ)","n":"이름","why":"한 줄"}],"source":"기관·날짜","added","until"}`
+   tickers는 정책의 직접 수혜·피해가 뉴스·공시로 확인되는 종목만(최대 8개). 네이버 테마에 맞는 이름이 있으면 theme_watch(4-2)에도 올린다.
+3. 새 항목을 올리면 Actions(`scripts/policynotify.py`)가 '관심목록 추가' 알림을, 일정 3일 전·당일에 '정책 일정' 알림을 자동으로 보낸다.
+4. until 지난 항목·끝난 정책은 지우고, 기존 항목의 일정·종목이 바뀌면 고친다. 관심목록 종목이 실제 주주환원·수주 등을 **공시**하면
+   보고에 적는다(그게 진짜 신호). 이 파일은 Actions가 쓰지 않으므로 직접 commit·push(push 전 `git pull --rebase`).
+5. 관심목록은 매수 추천이 아니다. 정책만으로 추천(picks)을 만들지 않는다.
+
 ## 4-3. 가격 알림 (매 실행 맨 먼저, 거래시간이 아니어도 확인)
 새 가격 알림은 `docs/data/alert_levels.json`의 `levels`에 추가한다(id·ticker·name·level·dir·note·source). 알림 진행 상태는 스크립트가 alerts.json에 관리한다.
 `docs/data/alerts.json`의 `alerts` 중 `hitAt`이 있고 `notified`가 false인 항목이 있으면:

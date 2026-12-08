@@ -571,7 +571,35 @@ function squarify(items,x,y,w,h){
 }
 function heatColor(c){ const a=Math.min(Math.abs(c)/3,1);   // ±3%에서 가장 진함 (한국식: 상승 빨강, 하락 파랑)
   if(c>0) return "rgba(229,72,77,"+(0.25+0.75*a)+")"; if(c<0) return "rgba(59,130,246,"+(0.25+0.75*a)+")"; return "rgba(120,120,130,.45)"; }
+// 정책 관심목록: 주식에 영향을 줄 정부 정책·제도 일정(매일 Claude가 갱신). 매수 신호가 아니라 지켜볼 일정
+async function drawPolicy(box){
+  const pj=await fetch("data/policy_watch.json?t="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
+  const today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
+  const items=((pj&&pj.items)||[]).filter(it=>!it.until||it.until>=today);
+  box.append(el("h2",null,"🏛️ 정책 관심목록"));
+  if(!items.length){ box.append(el("div","empty","지금 지켜볼 정책 일정이 없어요.")); return; }
+  items.forEach(it=>{ const c=el("div","card");
+    const top=el("div"); const b=el("b",null,it.title); top.append(b);
+    const st=el("span","mkb",it.status||it.kind||"정책"); st.style.background="rgba(139,124,246,.18)"; st.style.color="#8b7cf6"; top.append(st); c.append(top);
+    if(it.what) c.append(el("div","meta",it.what));
+    const nxt=(it.dates||[]).filter(d=>d.date>=today).sort((a,b)=>a.date.localeCompare(b.date));
+    nxt.slice(0,3).forEach(d=>{ const left=Math.round((new Date(d.date)-new Date(today))/864e5);
+      const ln=el("div"); ln.style.cssText="margin-top:6px;font-size:14px";
+      const dd=el("b",left<=3?"up":"",left===0?"오늘":"D-"+left); dd.style.marginRight="6px";
+      ln.append(dd, document.createTextNode(d.date.slice(5).replace("-","/")+" "+d.event)); c.append(ln); });
+    if((it.tickers||[]).length){ const w=el("div"); w.style.cssText="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px";
+      it.tickers.forEach(x=>{ const k=el("button",null,x.n); k.title=x.why||"";
+        Object.assign(k.style,{padding:"4px 10px",borderRadius:"99px",border:"1px solid var(--line)",background:"var(--card)",color:"var(--text)",fontSize:"13px"});
+        k.addEventListener("click",()=>{ const has=(state.picks||[]).some(p=>p.ticker===x.t);
+          if(has) openStockByTicker(x.t); else { kwToast(x.n+(x.why?" — "+x.why:"")); window.open("https://m.stock.naver.com/domestic/stock/"+x.t.split(".")[0]+"/total","_blank"); } });
+        w.append(k); }); c.append(w); }
+    if(it.signal){ const sg=el("div","meta","📊 "+it.signal); sg.style.marginTop="8px"; c.append(sg); }
+    if(it.source) c.append(el("div","meta","출처: "+it.source));
+    box.append(c); });
+  box.append(el("div","note","정책은 새로 나왔을 때 몇 주~몇 달만 주가에 힘을 주고 흔해지면 효과가 사라져요(밸류업 공시 백테스트). 일정 3일 전·당일에 알림이 와요. 종목을 누르면 추천 기록이 있으면 분석창, 없으면 네이버 증권이 열려요."));
+}
 async function drawThemes(box){
+  await drawPolicy(box);
   const j=await fetch("data/themes.json?t="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
   box.append(el("h2",null,"테마 추천 (고위험 · 단기)"));
   box.append(el("div","note","강한 이슈 테마(정치·선거·전쟁·계절·문화·질병·정책·산업 모두 포함) 안에서 대장주보다 덜 오른 후발주만 고릅니다. 정식 추천은 이틀 이상 이어진 테마(또는 예정 이슈 테마)에서 테마당 1종목, 하루 최대 "+(j?j.max:3)+"종목. 상한가·급등주는 뒤따라 사지 않고, 최대 5거래일 보유·손절 짧게."

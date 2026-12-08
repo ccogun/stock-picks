@@ -106,6 +106,7 @@ def quick(full):
     if full:
         sync()
         sh("python scripts/recnotify.py || echo 'recnotify 실패'")   # Claude 승인/보류 알림
+        sh("python scripts/policynotify.py || echo 'policynotify 실패'")   # 정책 관심목록 일정 알림
     if not full:   # 매 확인마다 앱에서 바꾼 내 매수 목록(매도·삭제 포함)을 최신으로
         sh("git fetch -q origin main && git checkout origin/main -- docs/data/holdings.json || true")
     before = alert_keys()
@@ -113,7 +114,7 @@ def quick(full):
         sh(f"python scripts/{s}.py || echo '{s} 실패'")
     publish_live()   # 판단·알림까지 끝난 뒤 한 번 더(앱 '대응 방향'이 폰 알림과 같도록)
     if full or alert_keys() != before:   # 새 알림이 생겼을 때만 바로 기록
-        commit("docs/data/alerts.json docs/data/holdings_state.json docs/data/quotes.json docs/data/rec_notified.json docs/data/notify_log.json",
+        commit("docs/data/alerts.json docs/data/holdings_state.json docs/data/quotes.json docs/data/rec_notified.json docs/data/notify_log.json docs/data/policy_notified.json",
                f"data: 알림 확인 {stamp('%m-%d %H:%M')}")
 
 
@@ -128,7 +129,8 @@ def scan():
     commit("docs/data", f"data: {stamp('%Y-%m-%d %H:%M')} 갱신")
     # 새 추천 알림은 자료를 올린 뒤에 보낸다(알림을 눌렀을 때 화면에 자료가 있도록)
     sh("python scripts/recnotify.py || echo 'recnotify 실패'")
-    commit("docs/data/rec_notified.json docs/data/notify_log.json", "data: 새 추천 알림 기록")
+    sh("python scripts/policynotify.py || echo 'policynotify 실패'")
+    commit("docs/data/rec_notified.json docs/data/notify_log.json docs/data/policy_notified.json", "data: 새 추천 알림 기록")
 
 
 def main():
