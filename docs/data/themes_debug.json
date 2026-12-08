@@ -40,18 +40,18 @@
     "reutersCode": "092200",
     "stockName": "디아이씨",
     "sosok": "0",
-    "closePrice": "5,580",
-    "compareToPreviousClosePrice": "1,110",
+    "closePrice": "324,500",
+    "compareToPreviousClosePrice": "22,500",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "24.83",
-    "accumulatedTradingVolume": "3,525,077",
-    "accumulatedTradingValue": "18,717",
-    "localTradedAt": "2026-12-08T17:01:23+09:00",
-    "marketValue": "2,170",
+    "fluctuationsRatio": "7.45",
+    "accumulatedTradingVolume": "404,973",
+    "accumulatedTradingValue": "129,855",
+    "localTradedAt": "2026-12-08T17:01:21+09:00",
+    "marketValue": "759,330",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -78,14 +78,14 @@
      "nationName": "대한민국",
      "name": "KOSPI"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/092200",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/092200",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/092200_interest.png",
-    "marketValueRaw": "216998215020",
-    "accumulatedTradingValueRaw": "18717000000",
-    "compareToPreviousClosePriceRaw": "1110",
-    "closePriceRaw": "5580",
-    "accumulatedTradingVolumeRaw": "3525077"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/373220",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/373220",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/373220_interest.png",
+    "accumulatedTradingValueRaw": "129855000000",
+    "marketValueRaw": "75933000000000",
+    "accumulatedTradingVolumeRaw": "404973",
+    "closePriceRaw": "324500",
+    "compareToPreviousClosePriceRaw": "22500"
    },
    {
     "stockType": "domestic",
@@ -101,11 +101,11 @@
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "6.18",
-    "accumulatedTradingVolume": "11,376",
-    "accumulatedTradingValue": "31",
-    "localTradedAt": "2026-12-08T17:01:23+09:00",
-    "marketValue": "99",
+    "fluctuationsRatio": "7.02",
+    "accumulatedTradingVolume": "478,947",
+    "accumulatedTradingValue": "220,961",
+    "localTradedAt": "2026-12-08T17:01:22+09:00",
+    "marketValue": "380,767",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -132,14 +132,14 @@
      "nationName": "대한민국",
      "name": "KOSDAQ"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/285800",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/285800",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/285800_interest.png",
-    "marketValueRaw": "9882900500",
-    "accumulatedTradingValueRaw": "31000000",
-    "compareToPreviousClosePriceRaw": "160",
-    "closePriceRaw": "2750",
-    "accumulatedTradingVolumeRaw": "11376"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/006400",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/006400",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/006400_interest.png",
+    "accumulatedTradingValueRaw": "220961000000",
+    "marketValueRaw": "38076662925000",
+    "accumulatedTradingVolumeRaw": "478947",
+    "closePriceRaw": "472500",
+    "compareToPreviousClosePriceRaw": "31000"
    }
   ]
  }
