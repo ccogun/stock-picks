@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:07",
+ "updated": "2026-12-08T11:40",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -61,7 +61,7 @@
    "name": "SGA솔루션즈",
    "market": "KOSDAQ",
    "currency": "KRW",
-   "price": 3220,
+   "price": 3207.95,
    "at": "2026-12-07"
   },
   {
@@ -80,6 +80,15 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 47250,
+   "at": "2026-12-07"
+  },
+  {
+   "id": "2026-12-07-KOSPI-strategy-175330.KS",
+   "ticker": "175330.KS",
+   "name": "JB금융지주",
+   "market": "KOSPI",
+   "currency": "KRW",
+   "price": 23725,
    "at": "2026-12-07"
   }
  ],
@@ -366,9 +375,9 @@
    "name": "이글루"
   },
   "2026-12-07-KOSDAQ-theme-184230.KQ": {
-   "price": 3220,
+   "price": 3207.95,
    "at": "2026-12-07",
-   "u": 1796606063876,
+   "u": 1796697610855,
    "ticker": "184230.KQ",
    "name": "SGA솔루션즈"
   },
@@ -385,6 +394,14 @@
    "u": 1796606183121,
    "ticker": "035900.KQ",
    "name": "JYP Ent."
+  },
+  "2026-12-07-KOSPI-strategy-175330.KS": {
+   "price": 23725,
+   "at": "2026-12-07",
+   "u": 1796697610855,
+   "ticker": "175330.KS",
+   "name": "JB금융지주",
+   "by": "체결 수집기"
   }
  },
  "deleted": {
