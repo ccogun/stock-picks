@@ -105,19 +105,43 @@ def post(ticker, name, title, msg, tags, pr, acts=None) -> bool:
         return False
 
 
+def open_tickers() -> set | None:
+    """보내기 직전 최신 내 종목 목록(저장소 main) — 체결 수집기·앱이 매도 처리한 종목엔 알림을 보내지 않기 위해.
+    받지 못하면 None(그때는 그대로 보냄)."""
+    import json
+    import subprocess
+    try:
+        subprocess.run(["git", "fetch", "-q", "origin", "main"], timeout=20, check=True)
+        raw = subprocess.run(["git", "show", "origin/main:docs/data/holdings.json"], timeout=10, check=True,
+                             capture_output=True, text=True).stdout
+        hj = json.loads(raw)
+    except Exception as e:  # noqa: BLE001
+        print("[notify] 최신 내 종목 확인 실패:", e)
+        return None
+    sold = {k for k, v in (hj.get("history") or {}).items() if v and v.get("sold")}
+    return {h.get("ticker") for h in hj.get("items", []) if h.get("id") not in sold}
+
+
 def main() -> None:
     j = load_json(FILE, {"alerts": []})
-    sent = 0
+    sent = skipped = 0
+    pending = [a for a in j.get("alerts", []) if a.get("hitAt") and not a.get("notified")]
+    live = open_tickers() if any(a.get("kind") == "holding" for a in pending) else None
     for a in j.get("alerts", []):
         if not a.get("hitAt") or a.get("notified"):
+            continue
+        if a.get("kind") == "holding" and live is not None and a.get("ticker") not in live:
+            a["notified"], a["notifiedBy"] = True, "skip-sold"   # 그 사이 매도·삭제됨 → 보내지 않음
+            skipped += 1
+            print(f"[notify] {a.get('name')}: 방금 매도·삭제돼 알림 생략")
             continue
         title, msg, tags, pr = holding_card(a) if a.get("kind") == "holding" else level_card(a)
         if post(a.get("ticker"), a.get("name"), title, msg, tags, pr):
             a["notified"], a["notifiedBy"] = True, "ntfy"
             sent += 1
-    if sent:
+    if sent or skipped:
         save_json(FILE, j)
-    print(f"[notify] {sent}건 발송")
+    print(f"[notify] {sent}건 발송" + (f", 매도 확인돼 {skipped}건 생략" if skipped else ""))
 
 
 if __name__ == "__main__":
