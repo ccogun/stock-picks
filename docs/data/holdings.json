@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:05",
+ "updated": "2026-12-08T15:30",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -53,15 +53,6 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 8461,
-   "at": "2026-12-07"
-  },
-  {
-   "id": "2026-12-07-KOSDAQ-theme-184230.KQ",
-   "ticker": "184230.KQ",
-   "name": "SGA솔루션즈",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 3207.95,
    "at": "2026-12-07"
   },
   {
@@ -386,9 +377,14 @@
   "2026-12-07-KOSDAQ-theme-184230.KQ": {
    "price": 3207.95,
    "at": "2026-12-07",
-   "u": 1796697610855,
+   "u": 1796711418890,
    "ticker": "184230.KQ",
-   "name": "SGA솔루션즈"
+   "name": "SGA솔루션즈",
+   "sold": {
+    "price": 3335,
+    "at": "2026-12-08"
+   },
+   "by": "체결 수집기"
   },
   "2026-12-07-KOSDAQ-theme_cand-046970.KQ": {
    "price": 6498,
