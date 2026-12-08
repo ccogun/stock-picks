@@ -1,15 +1,5 @@
 [
  {
-  "at": "2026-11-26T08:41+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": []
- },
- {
   "at": "2026-11-26T09:06+09:00",
   "scanned": [
    "KOSPI",
@@ -2001,5 +1991,16 @@
    "ETF_KR"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-08T11:22+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": [
+   "KOSPI:HD현대마린솔루션(strategy)"
+  ]
  }
 ]
