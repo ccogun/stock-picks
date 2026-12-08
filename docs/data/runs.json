@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-11-28T05:04+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": [
-   "SP500:Viatris(strategy)",
-   "SP500:Deere & Company(strategy)",
-   "SP500:Marathon Petroleum(strategy)",
-   "NASDAQ:Marriott International, Inc.(strategy)",
-   "NASDAQ:NXP Semiconductors N.V.(strategy)",
-   "NASDAQ:PayPal Holdings, Inc.(strategy)"
-  ]
- },
- {
   "at": "2026-11-28T10:44+09:00",
   "scanned": [],
   "added": []
@@ -1979,6 +1964,15 @@
  },
  {
   "at": "2026-12-09T06:20+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-09T07:20+09:00",
   "scanned": [
    "SP500",
    "NASDAQ",
