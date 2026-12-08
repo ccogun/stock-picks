@@ -17,7 +17,8 @@
   },
   "flow_bonus": 5,
   "theme_max": 2,
-  "breakout_vol": 1.75
+  "breakout_vol": 1.75,
+  "rs_min": 75
  },
  "history": [
   {
@@ -61,6 +62,13 @@
    "old": 10,
    "new": 5,
    "reason": "breakout 신호 최근 8건 적중 25.0%, 평균 -3.5%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-09T01:20+09:00",
+   "param": "rs_min",
+   "old": 70,
+   "new": 75,
+   "reason": "조정장 차트 추천 적중 37.5% → 상대강도 기준 상향"
   }
  ],
  "lastChange": {
@@ -69,6 +77,7 @@
   "flow_bonus": "2026-12-04T13:21+09:00",
   "theme_max": "2026-12-07T09:31+09:00",
   "breakout_vol": "2026-12-08T04:20+09:00",
-  "weight.breakout": "2026-12-08T04:20+09:00"
+  "weight.breakout": "2026-12-08T04:20+09:00",
+  "rs_min": "2026-12-09T01:20+09:00"
  }
 }
