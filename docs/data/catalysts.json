@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "ticker": "WMB",
+   "name": "Williams Companies",
+   "date": "2026-12-02",
+   "type": "계약",
+   "summary": "하이퍼스케일러와 20년 계약 텍사스 2.5GW 발전 'Project Argo' 발표, 전력사업 총 투자 약 170억$·2028년 4분기 첫 가동(Business Wire 12/2)",
+   "strength": "중",
+   "upcoming": false,
+   "source": "Business Wire"
+  },
+  {
    "ticker": "LLY",
    "name": "Lilly (Eli)",
    "date": "2026-12-07",
@@ -221,5 +231,5 @@
    "source": "메디파나 11/29"
   }
  ],
- "updated": "2026-12-09T00:55+09:00"
+ "updated": "2026-12-09T06:50+09:00"
 }
