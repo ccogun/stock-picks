@@ -1,0 +1,29 @@
+name: probe-kind
+# 밸류업 공시 이벤트 백테스트용 데이터 소스 점검(기록·커밋 안 함)
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python3 - <<'PY'
+          import requests, re
+          UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36","Referer":"https://kind.krx.co.kr/disclosure/details.do"}
+          s=requests.Session(); s.headers.update(UA)
+          try:
+              r=s.get("https://kind.krx.co.kr/disclosure/details.do?method=searchDetailsMain",timeout=20); print("main",r.status_code,len(r.text))
+          except Exception as e: print("main err",e)
+          data={"method":"searchDetailsSub","currentPageSize":"100","pageIndex":"1","orderMode":"1","orderStat":"D","forward":"details_sub",
+                "disclosureType01":"","disclosureType02":"","disclosureType03":"","disclosureType04":"","disclosureType05":"","disclosureType06":"","disclosureType07":"","disclosureType08":"","disclosureType09":"","disclosureType10":"","disclosureType11":"","disclosureType13":"","disclosureType14":"","disclosureType20":"",
+                "pDisclosureType01":"","pDisclosureType02":"","pDisclosureType03":"","pDisclosureType04":"","pDisclosureType05":"","pDisclosureType06":"","pDisclosureType07":"","pDisclosureType08":"","pDisclosureType09":"","pDisclosureType10":"","pDisclosureType11":"","pDisclosureType13":"","pDisclosureType14":"","pDisclosureType20":"",
+                "searchCodeType":"","repIsuSrtCd":"","allRepIsuSrtCd":"","oldSearchCorpName":"","disclosureType":"","disTypevalue":"","reportNm":"기업가치 제고 계획","reportCd":"","searchCorpName":"","business":"","marketType":"","settlementMonth":"","securities":"","submitOblgNm":"","enterprise":"",
+                "fromDate":"2024-05-01","toDate":"2026-12-08","reportNmTemp":"기업가치 제고 계획","reportNmPop":"","bfrDsclsType":"on"}
+          try:
+              r=s.post("https://kind.krx.co.kr/disclosure/details.do",data=data,timeout=30); print("sub",r.status_code,len(r.text))
+              t=r.text; i=t.find("<tbody"); print(t[i:i+2500])
+              print("total", re.findall(r"전체\s*<em>\s*([\d,]+)",t)[:3], re.findall(r"info type-00[^>]*>\s*<em>([\d,]+)",t)[:3])
+          except Exception as e: print("sub err",e)
+          for u in ["https://opendart.fss.or.kr/api/list.json"]:
+              try: r=requests.get(u,timeout=10); print(u,r.status_code,r.text[:200])
+              except Exception as e: print(u,e)
+          PY
