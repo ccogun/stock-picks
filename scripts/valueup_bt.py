@@ -34,7 +34,11 @@ def kind_events(word="기업가치 제고 계획", frm="2024-05-01"):
     s.headers.update(UA)
     s.get("https://kind.krx.co.kr/disclosure/details.do?method=searchDetailsMain", timeout=20)
     base = {"method": "searchDetailsSub", "currentPageSize": "100", "orderMode": "1", "orderStat": "D", "forward": "details_sub",
-            "reportNm": word, "reportNmTemp": word, "fromDate": frm, "toDate": datetime.now(KST).strftime("%Y-%m-%d"), "bfrDsclsType": "on"}
+            "reportNm": word, "reportNmTemp": word, "fromDate": frm, "toDate": datetime.now(KST).strftime("%Y-%m-%d"), "bfrDsclsType": "on",
+            **{f"{p}isclosureType{n}": "" for p in ("d", "pD") for n in ("01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "13", "14", "20")},
+            **{k: "" for k in ("searchCodeType", "repIsuSrtCd", "allRepIsuSrtCd", "oldSearchCorpName", "disclosureType", "disTypevalue",
+                                "reportCd", "searchCorpName", "business", "marketType", "settlementMonth", "securities", "submitOblgNm",
+                                "enterprise", "reportNmPop")}}
     rows, page = [], 1
     while page < 60:
         r = s.post("https://kind.krx.co.kr/disclosure/details.do", data={**base, "pageIndex": str(page)}, timeout=30)
@@ -50,6 +54,8 @@ def kind_events(word="기업가치 제고 계획", frm="2024-05-01"):
             rows.append({"at": m.group(1), "code": c.group(1) + "0", "name": c.group(2).strip(), "title": t.group(2), "rcp": t.group(1), "mk": mk})
             got += 1
         if got == 0:
+            if page == 1:
+                print("[vu] 첫 페이지 해석 실패:", r.status_code, len(r.text), r.text[r.text.find("<tbody"):][:600])
             break
         page += 1
     print(f"[vu] 공시 {len(rows)}건")
