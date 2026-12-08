@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.81,
-   "lastAt": "2026-12-07T19:24:30-05:00"
+   "last": 132.0,
+   "lastAt": "2026-12-07T19:26:59-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.81,
-   "lastAt": "2026-12-07T19:24:30-05:00"
+   "last": 132.0,
+   "lastAt": "2026-12-07T19:26:59-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.81,
-   "lastAt": "2026-12-07T19:24:30-05:00"
+   "last": 132.0,
+   "lastAt": "2026-12-07T19:26:59-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 33.33,
-   "lastAt": "2026-12-07T19:24:42-05:00"
+   "last": 33.62,
+   "lastAt": "2026-12-07T19:28:16-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 427.45,
-   "lastAt": "2026-12-07T19:22:21-05:00"
+   "last": 428.6,
+   "lastAt": "2026-12-07T19:28:08-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 427.45,
-   "lastAt": "2026-12-07T19:22:21-05:00"
-  },
-  {
-   "id": "hold-2026-11-30-KOSDAQ-theme-050890.KQ-12040907",
-   "kind": "holding",
-   "ticker": "050890.KQ",
-   "name": "쏠리드",
-   "msg": "쏠리드 — 보유 · 보유 기한(5거래일) 지남: 현재 10,550원(+6.9%) · 1차 익절 11,367원, 손절 9,114원",
-   "active": false,
-   "hitAt": "2026-12-04T09:07+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 428.6,
+   "lastAt": "2026-12-07T19:28:08-05:00"
   },
   {
    "id": "hold-2026-12-03-KOSDAQ-theme_cand-042510.KQ-12040907",
@@ -430,7 +419,29 @@
    "hitAt": "2026-12-08T09:24+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12080928",
+   "kind": "holding",
+   "ticker": "067920.KQ",
+   "name": "이글루",
+   "msg": "이글루 — 영웅문 감시가 변경(9,240원): 현재 10,940원(+29.3%) · 자동감시주문 손절가 8,870원 → 9,240원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-08T09:28+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12080928",
+   "kind": "holding",
+   "ticker": "067920.KQ",
+   "name": "이글루",
+   "msg": "이글루 — 1/4 추가 익절, 나머지는 추적: 현재 10,940원(+29.3%) · 매도 1/4 · 10,940원 부근(지정가) | 2차 목표 10,735원(+26.9%) 도달, 추적 손절선 9,241원",
+   "active": false,
+   "hitAt": "2026-12-08T09:28+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-08T09:24+09:00"
+ "checkedAt": "2026-12-08T09:28+09:00"
 }
