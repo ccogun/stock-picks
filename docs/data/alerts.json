@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 132.0,
-   "lastAt": "2026-12-07T19:26:59-05:00"
+   "last": 132.42,
+   "lastAt": "2026-12-07T19:31:43-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 132.0,
-   "lastAt": "2026-12-07T19:26:59-05:00"
+   "last": 132.42,
+   "lastAt": "2026-12-07T19:31:43-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 132.0,
-   "lastAt": "2026-12-07T19:26:59-05:00"
+   "last": 132.42,
+   "lastAt": "2026-12-07T19:31:43-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 33.62,
-   "lastAt": "2026-12-07T19:28:16-05:00"
+   "last": 33.71,
+   "lastAt": "2026-12-07T19:32:13-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 428.6,
-   "lastAt": "2026-12-07T19:28:08-05:00"
+   "last": 428.42,
+   "lastAt": "2026-12-07T19:32:10-05:00"
   },
   {
    "id": "amd-265",
@@ -87,30 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 428.6,
-   "lastAt": "2026-12-07T19:28:08-05:00"
-  },
-  {
-   "id": "hold-2026-12-03-KOSDAQ-theme_cand-042510.KQ-12040907",
-   "kind": "holding",
-   "ticker": "042510.KQ",
-   "name": "라온시큐어",
-   "msg": "라온시큐어 — 1/3 부분 익절: 현재 24,700원(+14.9%) · 매도 1/3 · 24,700원 부근(지정가) | 단기 과열(RSI 76, 20일선 위 2.5ATR 이상) | 나머지: 1차 목표 25,365원, 손절선은 매수가 21,500원로",
-   "active": false,
-   "hitAt": "2026-12-04T09:07+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-03-KOSDAQ-theme_cand-042510.KQ-12040941",
-   "kind": "holding",
-   "ticker": "042510.KQ",
-   "name": "라온시큐어",
-   "msg": "라온시큐어 — 전량 손절: 현재 20,550원(-4.4%) · 매도 전량 · 20,550원 부근(지정가) | 손절선 20,692원(-3.8%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-04T09:41+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 428.42,
+   "lastAt": "2026-12-07T19:32:10-05:00"
   },
   {
    "id": "hold-2026-11-30-KOSDAQ-theme-368770.KQ-12041029",
@@ -441,7 +419,18 @@
    "hitAt": "2026-12-08T09:28+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12080932",
+   "kind": "holding",
+   "ticker": "067920.KQ",
+   "name": "이글루",
+   "msg": "이글루 — 영웅문 감시가 변경(9,610원): 현재 10,790원(+27.5%) · 자동감시주문 손절가 9,240원 → 9,610원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-08T09:32+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-08T09:28+09:00"
+ "checkedAt": "2026-12-08T09:32+09:00"
 }
