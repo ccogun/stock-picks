@@ -101,6 +101,11 @@ def main():
         seen.add(e["code"])
         e["ticker"] = e["code"] + (".KS" if e["mk"] == "KOSPI" else ".KQ")
     px = download(sorted({e["ticker"] for e in ev}) + ["^KS11", "^KQ11"])
+    # 비교 기준 ②: 같은 시장 종목 동일가중 평균(코스피 지수는 2025~26년 대형 반도체주 쏠림이 커서 개별 종목과 비교하기 왜곡)
+    ew = {}
+    for mk, sfx in (("KOSPI", ".KS"), ("KOSDAQ", ".KQ")):
+        rets = pd.DataFrame({t: d["Close"].pct_change(fill_method=None) for t, d in px.items() if t.endswith(sfx)})
+        ew[mk] = (1 + rets.clip(-0.3, 0.3).mean(axis=1).fillna(0)).cumprod()
     out_rows = []
     for e in ev:
         df = px.get(e["ticker"])
@@ -122,21 +127,25 @@ def main():
         for h in HOR:
             j = i0 + h - 1
             if j >= len(df) or ix0 is None:
-                r[f"r{h}"] = r[f"x{h}"] = None
+                r[f"r{h}"] = r[f"x{h}"] = r[f"e{h}"] = None
                 continue
             dj = df.index[j]
             ixj = ix["Close"][ix.index <= dj]
             rr = float(df["Close"].iloc[j]) / b - 1 - COST
             r[f"r{h}"] = round(rr * 100, 2)
             r[f"x{h}"] = round((rr - (float(ixj.iloc[-1]) / ix0 - 1)) * 100, 2) if len(ixj) else None
+            w = ew[e["mk"]]
+            w0, wj = w[w.index < after[0]], w[w.index <= dj]
+            r[f"e{h}"] = round((rr - (float(wj.iloc[-1]) / float(w0.iloc[-1]) - 1)) * 100, 2) if len(w0) and len(wj) else None
         out_rows.append(r)
     print(f"[vu] 계산 {len(out_rows)}건")
 
     def block(rs):
         return {"gap": summ([x["gap"] for x in rs]), **{f"d{h}": summ([x[f"x{h}"] for x in rs]) for h in HOR},
+                **{f"ew{h}": summ([x[f"e{h}"] for x in rs]) for h in HOR},
                 **{f"abs{h}": summ([x[f"r{h}"] for x in rs]) for h in HOR}}
     res = {"updated": datetime.now(KST).isoformat(timespec="minutes"), "events": len(ev), "used": len(out_rows),
-           "note": "공시 다음 거래일 시가 매수 → N거래일 뒤 종가, 비용 0.23% 차감. d{N}=지수 대비 초과수익(%p), abs{N}=절대 수익(%), gap=공시 직후 시가 갭(못 먹는 구간).",
+           "note": "공시 다음 거래일 시가 매수 → N거래일 뒤 종가, 비용 0.23% 차감. d{N}=지수 대비, ew{N}=같은 시장 공시기업 동일가중 평균 대비 초과수익(%p), abs{N}=절대 수익(%), gap=공시 직후 시가 갭(못 먹는 구간).",
            "all": block(out_rows)}
     groups = defaultdict(list)
     for x in out_rows:
@@ -148,7 +157,8 @@ def main():
             groups["첫 공시·" + x["mk"]].append(x)
     res["groups"] = {k: block(v) for k, v in sorted(groups.items())}
     for k, v in [("전체", res["all"])] + list(res["groups"].items()):
-        print(f"[vu] {k}: 갭 {v['gap']} | " + " | ".join(f"{h}일 {v[f'd{h}']}" for h in HOR))
+        print(f"[vu] {k}: 갭 {(v['gap'] or {}).get('avg')} | " + " | ".join(
+            f"{h}일 지수{(v[f'd{h}'] or {}).get('avg')} 동일가중{(v[f'ew{h}'] or {}).get('avg')}±{(v[f'ew{h}'] or {}).get('moe')} 중앙{(v[f'ew{h}'] or {}).get('med')} 승{(v[f'ew{h}'] or {}).get('win')}" for h in HOR))
     save_json(DATA / "valueup_bt.json", res)
 
 
