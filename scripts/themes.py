@@ -24,6 +24,7 @@ from common import DATA, MARKETS, fmt_price, load_json, now_kst, save_json
 THEMES_FILE = DATA / "themes.json"
 NOTES_FILE = DATA / "theme_notes.json"
 WATCH_FILE = DATA / "theme_watch.json"
+FOCUS_FILE = DATA / "theme_focus.json"   # 사용자 집중 테마(소프트웨어·보안·로봇)
 KRX_FILE = DATA / "krx_list.json"
 UA = {"User-Agent": "Mozilla/5.0 (stock-picks bot)", "Referer": "https://finance.naver.com/"}
 BASE = "https://finance.naver.com"
@@ -191,9 +192,22 @@ def build(now) -> tuple[list[dict], dict]:
             t["watch"] = {"why": w.get("why", ""), "until": w.get("until"), "kind": w.get("kind")}
             if w.get("kind"):
                 t["kind"] = w["kind"]
+    groups = load_json(FOCUS_FILE, {}).get("groups", [])
+    for t in allt:
+        g = next((g["group"] for g in groups if any(m in t["name"] for m in g.get("match", []))), None)
+        if g:
+            t["focus"] = g
     hot = [t for t in allt if t["chg"] >= 2.0 and (t["up"] + t["down"] == 0 or t["up"] >= max(2 * t["down"], 3))]
     hot = sorted(hot, key=lambda t: -t["score"])[:6]
-    sel = hot + [t for t in allt if t.get("watch") and t not in hot][:6]
+    # 집중 테마는 +2% 못 미쳐도 오르는 쪽(평균 +0.8%↑, 상승 종목 우세)이면 함께 살펴봄(그룹별 상위 2개)
+    foc = []
+    for g in groups:
+        cand = sorted([t for t in allt if t.get("focus") == g["group"] and t not in hot and t["chg"] >= 0.8
+                       and t["up"] >= max(t["down"], 2)], key=lambda t: -t["score"])[:2]
+        foc += cand
+    for t in hot + foc:
+        t["focusHot"] = bool(t.get("focus"))
+    sel = hot + foc + [t for t in allt if t.get("watch") and t not in hot and t not in foc][:6]
     with ThreadPoolExecutor(6) as ex:
         for t, d in zip(sel, ex.map(lambda t: fetch_theme_detail(t["no"]), sel)):
             t.update(d)
@@ -291,7 +305,7 @@ def run(picks: list[dict], now, idx_data: dict, mkt_info: dict, regular: bool, f
                 cands.append({"t": t, "s": s, "c": c, "chg": chg, "rsi": r, "vr": vr, "flow": tag, "stop": stop, "corr": corr,
                               "target": c + 2 * (c - stop), "df": df,
                               "score": t["score"] * 2 + min(vr, 4) * 3 + (5 if tag == "동반 순매수" else 0)
-                              + (6 if t.get("watch") else 0) + (corr or 0) * 6})
+                              + (6 if t.get("watch") else 0) + (8 if t.get("focus") else 0) + (corr or 0) * 6})
         cands.sort(key=lambda x: -x["score"])
         notes = load_json(NOTES_FILE, {})
         active = {p["ticker"] for p in picks if p["status"] == "active"}
@@ -316,7 +330,8 @@ def run(picks: list[dict], now, idx_data: dict, mkt_info: dict, regular: bool, f
                  "recIndex": float(idx["Close"].iloc[-1]) if idx is not None else None,
                  "reasons": [
                      f"테마: {t['name']}({t['kind']}) 오늘 {t['chg']:+.1f}% · 3일 {t['chg3']:+.1f}% · 상승 {t['up']}/하락 {t['down']}"
-                     + (f" · 대장주 {ld}" if ld else "") + (" · 예정 이슈 테마" if t.get("watch") else ""),
+                     + (f" · 대장주 {ld}" if ld else "") + (" · 예정 이슈 테마" if t.get("watch") else "")
+                     + (f" · 🎯 집중 테마({t['focus']})" if t.get("focus") else ""),
                      f"재료: {why}"[:220],
                      f"종목: 오늘 {x['chg']:+.1f}% — 대장주보다 덜 오른 후발주 · 거래량 평소의 {x['vr']:.1f}배(장중 보정)"
                      + (f" · 대장주들과 동조성 {x['corr']:.2f}(60일)" if x.get("corr") is not None else ""),
@@ -325,7 +340,7 @@ def run(picks: list[dict], now, idx_data: dict, mkt_info: dict, regular: bool, f
                      f"목표 {fmt_price(x['target'], cur)} ({(x['target'] / x['c'] - 1) * 100:+.1f}%), 최대 5거래일 보유",
                  ],
                  "source": label,
-                 "features": {"signal": "theme", "theme": t["name"], "category": t["kind"],
+                 "features": {"signal": "theme", "theme": t["name"], "category": t["kind"], "focus": t.get("focus"),
                               "watch": bool(t.get("watch")), "lasting": t["chg3"] > 0, "flow": x["flow"],
                               "rsi": round(x["rsi"], 1), "regime": (mkt_info.get(m) or {}).get("regime")},
                  "status": "active", "verdict": "판단 중", "stop": round(x["stop"], 2),

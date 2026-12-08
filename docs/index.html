@@ -612,6 +612,15 @@ async function drawThemes(box){
   det.append(el("div","note","강한 테마마다 조건에 가장 잘 맞는 1종목입니다. 정식 추천이 아니라 성적을 쌓는 용도이며, 학습 탭에서 정식 추천과 성적을 비교합니다."));
   if(!cands.length) det.append(el("div","empty","아직 후보가 없습니다."));
   cands.forEach(p=>det.append(card(p))); box.append(det);
+  // 🎯 집중 테마(소프트웨어·보안·로봇) 한눈에
+  if(j&&j.themes){ const ft=j.themes.filter(t=>t.focus); const fc=el("div","card"); fc.style.borderColor="rgba(239,68,68,.45)";
+    fc.append(el("b",null,"🎯 집중 테마 — 소프트웨어 · 보안 · 로봇"));
+    ["소프트웨어","보안","로봇"].forEach(g=>{ const ts=ft.filter(t=>t.focus===g); const ln=el("div","meta"); ln.style.marginTop="4px";
+      const picks=state.picks.filter(p=>(p.method==="theme"||p.method==="theme_cand")&&p.status==="active"&&(p.features||{}).focus===g);
+      ln.textContent=g+": "+(ts.length?ts.map(t=>t.name+" "+pct(t.chg)).join(" · "):"오늘 눈에 띄는 움직임 없음")+(picks.length?" → 추천·후보 "+picks.map(p=>p.name).join(", "):"");
+      fc.append(ln); });
+    fc.append(el("div","meta","집중 테마는 덜 오른 날도 살펴보고(평균 +0.8%↑) 후보 고를 때 가산점, 후보가 나오면 묶음이 아니라 한 건씩 바로 알려요. 테마 방식은 10년 재현에서 지수보다 낫지 않았으니 짧게 대응."));
+    box.append(fc); }
   box.append(el("h2",null,"지금 강한 테마"));
   if(!j||!j.themes||!j.themes.length){ box.append(el("div","empty","아직 데이터가 없습니다. 한국 장중 매시간 갱신됩니다.")); return; }
   box.append(el("div","note",(j.updated||"").replace("T"," ").slice(0,16)+" 기준 · 등락률은 테마 소속 종목 평균"));
@@ -620,6 +629,7 @@ async function drawThemes(box){
     const top=el("div","row"); const left=el("div");
     left.append(el("span","name",t.name)); const kb=el("span","mkb",t.kind); kb.style.background="rgba(127,127,127,.15)"; left.append(kb);
     if(t.watch){ const w=el("span","mkb","예정 이슈"); w.style.background="rgba(245,158,11,.18)"; w.style.color="#d97706"; left.append(w); }
+    if(t.focus){ const f=el("span","mkb","🎯 "+t.focus); f.style.background="rgba(239,68,68,.15)"; f.style.color="#ef4444"; left.append(f); }
     // 테마명 바로 아래: 추천 종목(정식 추천 → 후보 순), 누르면 상세
     const recs=state.picks.filter(p=>(p.method==="theme"||p.method==="theme_cand")&&p.status==="active"&&(p.features||{}).theme===t.name)
                           .sort((a,b)=>(a.method==="theme"?0:1)-(b.method==="theme"?0:1));

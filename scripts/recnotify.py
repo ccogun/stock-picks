@@ -60,6 +60,20 @@ def main(init=False) -> None:
             if g is None:
                 continue
             done_rec.add(p["id"])
+            fg = (p.get("features") or {}).get("focus")
+            if p["method"] == "theme_cand" and fg and g["r"] != "fail" and recent(p["recAt"], 3):
+                # 집중 테마(소프트웨어·보안·로봇) 후보는 묶음 대신 한 건씩 바로
+                cur, rp = p.get("currency"), p.get("recPrice")
+                pc = lambda v: f" ({(v / rp - 1) * 100:+.1f}%)" if v and rp else ""   # noqa: E731
+                lines = [f"추천가 {px(rp, cur)} · 테마 {p.get('theme') or ''}",
+                         f"손절 {px(p.get('stop'), cur)}{pc(p.get('stop'))} · 목표 {px(p.get('target'), cur)}{pc(p.get('target'))} · 최대 5거래일",
+                         (p.get("reasons") or ["", ""])[1][:90]]
+                if g["r"] == "warn" and g.get("why"):
+                    lines.append("주의: " + g["why"][0])
+                lines.append("학습용 후보(정식 추천 아님) — 테마주는 변동이 커서 손절을 짧게")
+                if send(f"[집중 테마/{fg}] {p['name']}", "\n".join(lines), ["dart"], 4, ticker=p["ticker"], name=p["name"]):
+                    sent += 1
+                continue
             if is_kr_breakout(p) and g["r"] != "fail" and recent(p["recAt"], 3):
                 # 한국 차트 돌파: 비중을 싣는 신호라 묶음이 아니라 바로 한 건씩(효과는 추천 시점에 사야 남음)
                 cur, rp = p.get("currency"), p.get("recPrice")
