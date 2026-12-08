@@ -1,21 +1,21 @@
 {
  "listSample": [
   {
+   "no": 579,
+   "name": "2차전지(나트륨이온)",
+   "totalCount": 8,
+   "changeRate": "7.39",
+   "riseCount": 8,
+   "fallCount": 0,
+   "steadyCount": 0
+  },
+  {
    "no": 529,
    "name": "AI 챗봇(챗GPT 등)",
    "totalCount": 31,
-   "changeRate": "5.44",
-   "riseCount": 22,
-   "fallCount": 7,
-   "steadyCount": 2
-  },
-  {
-   "no": 62,
-   "name": "철강 주요종목",
-   "totalCount": 11,
-   "changeRate": "5.24",
-   "riseCount": 10,
-   "fallCount": 1,
+   "changeRate": "6.89",
+   "riseCount": 25,
+   "fallCount": 6,
    "steadyCount": 0
   }
  ],
@@ -40,18 +40,18 @@
     "reutersCode": "373220",
     "stockName": "LG에너지솔루션",
     "sosok": "0",
-    "closePrice": "325,500",
-    "compareToPreviousClosePrice": "23,500",
+    "closePrice": "326,000",
+    "compareToPreviousClosePrice": "24,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "7.78",
-    "accumulatedTradingVolume": "247,666",
-    "accumulatedTradingValue": "78,594",
-    "localTradedAt": "2026-12-08T13:32:20+09:00",
-    "marketValue": "761,670",
+    "fluctuationsRatio": "7.95",
+    "accumulatedTradingVolume": "281,893",
+    "accumulatedTradingValue": "89,752",
+    "localTradedAt": "2026-12-08T14:22:20+09:00",
+    "marketValue": "762,840",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/373220",
     "newPcUrl": "https://stock.naver.com/domestic/stock/373220",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/373220_interest.png",
-    "closePriceRaw": "325500",
-    "accumulatedTradingVolumeRaw": "247666",
-    "accumulatedTradingValueRaw": "78594000000",
-    "marketValueRaw": "76167000000000",
-    "compareToPreviousClosePriceRaw": "23500"
+    "closePriceRaw": "326000",
+    "accumulatedTradingVolumeRaw": "281893",
+    "compareToPreviousClosePriceRaw": "24000",
+    "accumulatedTradingValueRaw": "89752000000",
+    "marketValueRaw": "76284000000000"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "006400",
     "stockName": "삼성SDI",
     "sosok": "0",
-    "closePrice": "470,000",
-    "compareToPreviousClosePrice": "28,500",
+    "closePrice": "474,500",
+    "compareToPreviousClosePrice": "33,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "6.46",
-    "accumulatedTradingVolume": "324,319",
-    "accumulatedTradingValue": "147,802",
-    "localTradedAt": "2026-12-08T13:32:21+09:00",
-    "marketValue": "378,752",
+    "fluctuationsRatio": "7.47",
+    "accumulatedTradingVolume": "368,012",
+    "accumulatedTradingValue": "168,401",
+    "localTradedAt": "2026-12-08T14:22:22+09:00",
+    "marketValue": "382,378",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/006400",
     "newPcUrl": "https://stock.naver.com/domestic/stock/006400",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/006400_interest.png",
-    "closePriceRaw": "470000",
-    "accumulatedTradingVolumeRaw": "324319",
-    "accumulatedTradingValueRaw": "147802000000",
-    "marketValueRaw": "37875199100000",
-    "compareToPreviousClosePriceRaw": "28500"
+    "closePriceRaw": "474500",
+    "accumulatedTradingVolumeRaw": "368012",
+    "compareToPreviousClosePriceRaw": "33000",
+    "accumulatedTradingValueRaw": "168401000000",
+    "marketValueRaw": "38237833985000"
    }
   ]
  }
