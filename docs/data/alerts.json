@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.4,
-   "lastAt": "2026-12-07T18:58:14-05:00"
+   "last": 131.57,
+   "lastAt": "2026-12-07T19:06:04-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.4,
-   "lastAt": "2026-12-07T18:58:14-05:00"
+   "last": 131.57,
+   "lastAt": "2026-12-07T19:06:04-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.4,
-   "lastAt": "2026-12-07T18:58:14-05:00"
+   "last": 131.57,
+   "lastAt": "2026-12-07T19:06:04-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 32.99,
-   "lastAt": "2026-12-07T18:58:16-05:00"
+   "last": 33.15,
+   "lastAt": "2026-12-07T19:06:17-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 426.29,
-   "lastAt": "2026-12-07T18:58:05-05:00"
+   "last": 425.93,
+   "lastAt": "2026-12-07T19:05:40-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 426.29,
-   "lastAt": "2026-12-07T18:58:05-05:00"
+   "last": 425.93,
+   "lastAt": "2026-12-07T19:05:40-05:00"
   },
   {
    "id": "hold-2026-11-27-KOSPI-combined-003490.KS-12040901",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-08T05:29+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-07-KOSDAQ-strategy-035900.KQ-12080906",
+   "kind": "holding",
+   "ticker": "035900.KQ",
+   "name": "JYP Ent.",
+   "msg": "JYP Ent. — 경계 · 추가 매수 금지: 현재 46,100원(-2.4%) · 손절선 45,957원까지 0.3% 남음",
+   "active": false,
+   "hitAt": "2026-12-08T09:06+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-08T08:58+09:00"
+ "checkedAt": "2026-12-08T09:06+09:00"
 }
