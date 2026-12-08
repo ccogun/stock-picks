@@ -1,17 +1,5 @@
 [
  {
-  "at": "2026-11-27T18:45+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": [
-   "SP500:Williams Companies"
-  ]
- },
- {
   "at": "2026-11-27T20:01+09:00",
   "scanned": [
    "SP500",
@@ -1981,6 +1969,15 @@
  },
  {
   "at": "2026-12-09T04:28+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-09T05:22+09:00",
   "scanned": [
    "SP500",
    "NASDAQ",
