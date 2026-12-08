@@ -1,21 +1,5 @@
 [
  {
-  "at": "2026-11-26T08:08+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": [
-   "KOSPI:HMM(strategy)",
-   "KOSPI:강원랜드(strategy)",
-   "KOSPI:유한양행(strategy)",
-   "KOSDAQ:서부T&D(strategy)",
-   "KOSDAQ:셀트리온제약(strategy)"
-  ]
- },
- {
   "at": "2026-11-26T08:14+09:00",
   "scanned": [
    "KOSPI",
@@ -2003,5 +1987,19 @@
    "ETF_US"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-08T09:20+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "SP500",
+   "NASDAQ",
+   "ETF_KR",
+   "ETF_US"
+  ],
+  "added": [
+   "KOSPI:LG유플러스(strategy)"
+  ]
  }
 ]

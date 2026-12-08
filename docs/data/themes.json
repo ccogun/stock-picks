@@ -1,18 +1,80 @@
 {
- "updated": "2026-12-08T08:22+09:00",
+ "updated": "2026-12-08T09:20+09:00",
  "mode": "실전",
  "max": 2,
  "themes": [
   {
+   "no": "62",
+   "name": "철강 주요종목",
+   "chg": 2.22,
+   "chg3": 3.27,
+   "up": 10,
+   "flat": 0,
+   "down": 1,
+   "kind": "산업·기술",
+   "score": 3.86,
+   "desc": "철강산업은 건설, 자동차, 조선, 가전, 기계를 비롯한 전 산업에 기초소재를 공급하는 대표적인 소재 산업임. 따라서 철강업종은 경기에 민감한 소재주이며, 지정학적 요인으로 인해 세계 최대 철강 생산 및 소비국인 중국의 경기 및 철강가격에도 민감한 특성을 지님. 아울러 원재료와 환율은 수익성에 영향을 미치며, 세계 철강가격은 철강업종 주가의 방향성을 결정하는",
+   "hot": true,
+   "top": [
+    {
+     "name": "현대제철",
+     "ticker": "004020.KS",
+     "market": "KOSPI",
+     "chg": 6.54
+    },
+    {
+     "name": "세아제강",
+     "ticker": "306200.KS",
+     "market": "KOSPI",
+     "chg": 3.78
+    },
+    {
+     "name": "POSCO홀딩스",
+     "ticker": "005490.KS",
+     "market": "KOSPI",
+     "chg": 3.72
+    },
+    {
+     "name": "동국제강",
+     "ticker": "460860.KS",
+     "market": "KOSPI",
+     "chg": 3.59
+    },
+    {
+     "name": "포스코스틸리온",
+     "ticker": "058430.KS",
+     "market": "KOSPI",
+     "chg": 1.65
+    },
+    {
+     "name": "세아베스틸지주",
+     "ticker": "001430.KS",
+     "market": "KOSPI",
+     "chg": 1.32
+    }
+   ],
+   "count": 11,
+   "leaders": [
+    {
+     "name": "현대제철",
+     "chg": 6.54
+    },
+    {
+     "name": "세아제강",
+     "chg": 3.78
+    }
+   ]
+  },
+  {
    "no": "108",
    "name": "백신/진단시약/방역(신종플루, AI 등)",
-   "chg": 0.0,
-   "chg3": 0.67,
-   "up": 0,
-   "flat": 0,
-   "down": 0,
+   "chg": -0.95,
+   "chg3": -2.71,
+   "up": 10,
+   "flat": 1,
+   "down": 30,
    "kind": "질병·보건",
-   "score": 0.34,
+   "score": -2.3,
    "watch": {
     "why": "질병청 2026-27절기 독감 유행주의보(9/11) 발령 중, 11/6 발생 재증가 발표 — 겨울 정점 대비",
     "until": "2027-01-31",
@@ -22,51 +84,51 @@
    "hot": false,
    "top": [
     {
-     "name": "수젠텍",
-     "ticker": "253840.KQ",
+     "name": "큐라티스",
+     "ticker": "348080.KQ",
      "market": "KOSDAQ",
-     "chg": 8.45
+     "chg": 1.9
     },
     {
-     "name": "신풍제약",
-     "ticker": "019170.KS",
-     "market": "KOSPI",
-     "chg": 7.74
-    },
-    {
-     "name": "바디텍메드",
-     "ticker": "206640.KQ",
+     "name": "코미팜",
+     "ticker": "041960.KQ",
      "market": "KOSDAQ",
-     "chg": 7.62
+     "chg": 0.87
     },
     {
-     "name": "씨젠",
-     "ticker": "096530.KQ",
+     "name": "옵티팜",
+     "ticker": "153710.KQ",
      "market": "KOSDAQ",
-     "chg": 7.11
+     "chg": 0.84
     },
     {
-     "name": "SK케미칼",
-     "ticker": "285130.KS",
+     "name": "에이프로젠바이오로직스",
+     "ticker": "003060.KS",
      "market": "KOSPI",
-     "chg": 6.87
+     "chg": 0.67
     },
     {
-     "name": "녹십자홀딩스",
-     "ticker": "005250.KS",
-     "market": "KOSPI",
-     "chg": 3.68
+     "name": "엑세스바이오",
+     "ticker": "950130.KQ",
+     "market": "KOSDAQ",
+     "chg": 0.63
+    },
+    {
+     "name": "인트론바이오",
+     "ticker": "048530.KQ",
+     "market": "KOSDAQ",
+     "chg": 0.59
     }
    ],
    "count": 41,
    "leaders": [
     {
-     "name": "수젠텍",
-     "chg": 8.45
+     "name": "큐라티스",
+     "chg": 1.9
     },
     {
-     "name": "신풍제약",
-     "chg": 7.74
+     "name": "코미팜",
+     "chg": 0.87
     }
    ]
   }
