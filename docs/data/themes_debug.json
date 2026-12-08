@@ -4,7 +4,7 @@
    "no": 529,
    "name": "AI 챗봇(챗GPT 등)",
    "totalCount": 31,
-   "changeRate": "7.84",
+   "changeRate": "7.73",
    "riseCount": 28,
    "fallCount": 3,
    "steadyCount": 0
@@ -13,7 +13,7 @@
    "no": 579,
    "name": "2차전지(나트륨이온)",
    "totalCount": 8,
-   "changeRate": "7.31",
+   "changeRate": "7.22",
    "riseCount": 8,
    "fallCount": 0,
    "steadyCount": 0
@@ -40,17 +40,17 @@
     "reutersCode": "373220",
     "stockName": "LG에너지솔루션",
     "sosok": "0",
-    "closePrice": "324,500",
-    "compareToPreviousClosePrice": "22,500",
+    "closePrice": "325,000",
+    "compareToPreviousClosePrice": "23,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
     "fluctuationsRatio": "7.62",
-    "accumulatedTradingVolume": "404,515",
-    "accumulatedTradingValue": "129,706",
-    "localTradedAt": "2026-12-08T16:25:21+09:00",
+    "accumulatedTradingVolume": "404,538",
+    "accumulatedTradingValue": "129,714",
+    "localTradedAt": "2026-12-08T16:25:14+09:00",
     "marketValue": "760,500",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/373220",
     "newPcUrl": "https://stock.naver.com/domestic/stock/373220",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/373220_interest.png",
-    "accumulatedTradingVolumeRaw": "404515",
-    "accumulatedTradingValueRaw": "129706000000",
+    "accumulatedTradingValueRaw": "129714000000",
     "marketValueRaw": "76050000000000",
-    "compareToPreviousClosePriceRaw": "23000",
-    "closePriceRaw": "325000"
+    "closePriceRaw": "325000",
+    "accumulatedTradingVolumeRaw": "404538",
+    "compareToPreviousClosePriceRaw": "23000"
    },
    {
     "stockType": "domestic",
@@ -102,9 +102,9 @@
      "name": "RISING"
     },
     "fluctuationsRatio": "7.02",
-    "accumulatedTradingVolume": "475,726",
-    "accumulatedTradingValue": "219,441",
-    "localTradedAt": "2026-12-08T16:25:23+09:00",
+    "accumulatedTradingVolume": "475,961",
+    "accumulatedTradingValue": "219,552",
+    "localTradedAt": "2026-12-08T16:31:16+09:00",
     "marketValue": "380,767",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/006400",
     "newPcUrl": "https://stock.naver.com/domestic/stock/006400",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/006400_interest.png",
-    "accumulatedTradingVolumeRaw": "475726",
-    "accumulatedTradingValueRaw": "219441000000",
+    "accumulatedTradingValueRaw": "219552000000",
     "marketValueRaw": "38076662925000",
-    "compareToPreviousClosePriceRaw": "31000",
-    "closePriceRaw": "472500"
+    "closePriceRaw": "472500",
+    "accumulatedTradingVolumeRaw": "475961",
+    "compareToPreviousClosePriceRaw": "31000"
    }
   ]
  }
