@@ -4,16 +4,16 @@
    "no": 529,
    "name": "AI 챗봇(챗GPT 등)",
    "totalCount": 31,
-   "changeRate": "7.63",
-   "riseCount": 27,
+   "changeRate": "8.03",
+   "riseCount": 28,
    "fallCount": 3,
-   "steadyCount": 1
+   "steadyCount": 0
   },
   {
    "no": 579,
    "name": "2차전지(나트륨이온)",
    "totalCount": 8,
-   "changeRate": "7.48",
+   "changeRate": "7.34",
    "riseCount": 8,
    "fallCount": 0,
    "steadyCount": 0
@@ -48,9 +48,9 @@
      "name": "RISING"
     },
     "fluctuationsRatio": "7.28",
-    "accumulatedTradingVolume": "405,724",
-    "accumulatedTradingValue": "130,099",
-    "localTradedAt": "2026-12-08T18:21:21+09:00",
+    "accumulatedTradingVolume": "406,993",
+    "accumulatedTradingValue": "130,510",
+    "localTradedAt": "2026-12-08T19:23:20+09:00",
     "marketValue": "758,160",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/373220",
     "newPcUrl": "https://stock.naver.com/domestic/stock/373220",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/373220_interest.png",
+    "accumulatedTradingVolumeRaw": "406993",
     "compareToPreviousClosePriceRaw": "22000",
     "closePriceRaw": "324000",
-    "accumulatedTradingValueRaw": "130099000000",
-    "marketValueRaw": "75816000000000",
-    "accumulatedTradingVolumeRaw": "405724"
+    "accumulatedTradingValueRaw": "130510000000",
+    "marketValueRaw": "75816000000000"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "006400",
     "stockName": "삼성SDI",
     "sosok": "0",
-    "closePrice": "473,500",
-    "compareToPreviousClosePrice": "32,000",
+    "closePrice": "472,500",
+    "compareToPreviousClosePrice": "31,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "7.25",
-    "accumulatedTradingVolume": "481,736",
-    "accumulatedTradingValue": "222,280",
-    "localTradedAt": "2026-12-08T18:21:22+09:00",
-    "marketValue": "381,572",
+    "fluctuationsRatio": "7.02",
+    "accumulatedTradingVolume": "486,243",
+    "accumulatedTradingValue": "224,409",
+    "localTradedAt": "2026-12-08T19:23:21+09:00",
+    "marketValue": "380,767",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/006400",
     "newPcUrl": "https://stock.naver.com/domestic/stock/006400",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/006400_interest.png",
-    "compareToPreviousClosePriceRaw": "32000",
-    "closePriceRaw": "473500",
-    "accumulatedTradingValueRaw": "222280000000",
-    "marketValueRaw": "38157248455000",
-    "accumulatedTradingVolumeRaw": "481736"
+    "accumulatedTradingVolumeRaw": "486243",
+    "compareToPreviousClosePriceRaw": "31000",
+    "closePriceRaw": "472500",
+    "accumulatedTradingValueRaw": "224409000000",
+    "marketValueRaw": "38076662925000"
    }
   ]
  }

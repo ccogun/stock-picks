@@ -1,15 +1,5 @@
 [
  {
-  "at": "2026-11-26T15:03+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ"
-  ],
-  "added": [
-   "KOSDAQ:동국제약(종합)"
-  ]
- },
- {
   "at": "2026-11-26T15:07+09:00",
   "scanned": [
    "KOSPI",
@@ -1992,5 +1982,17 @@
   "added": [
    "SP500:Live Nation Entertainment"
   ]
+ },
+ {
+  "at": "2026-12-08T19:22+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "SP500",
+   "NASDAQ",
+   "ETF_KR",
+   "ETF_US"
+  ],
+  "added": []
  }
 ]
