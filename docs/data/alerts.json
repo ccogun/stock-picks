@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.85,
-   "lastAt": "2026-12-07T19:10:10-05:00"
+   "last": 131.63,
+   "lastAt": "2026-12-07T19:14:02-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.85,
-   "lastAt": "2026-12-07T19:10:10-05:00"
+   "last": 131.63,
+   "lastAt": "2026-12-07T19:14:02-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.85,
-   "lastAt": "2026-12-07T19:10:10-05:00"
+   "last": 131.63,
+   "lastAt": "2026-12-07T19:14:02-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 33.39,
-   "lastAt": "2026-12-07T19:10:16-05:00"
+   "last": 33.3,
+   "lastAt": "2026-12-07T19:14:16-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 427.0,
-   "lastAt": "2026-12-07T19:10:04-05:00"
+   "last": 427.75,
+   "lastAt": "2026-12-07T19:13:16-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 427.0,
-   "lastAt": "2026-12-07T19:10:04-05:00"
-  },
-  {
-   "id": "hold-2026-11-30-KOSDAQ-theme-050890.KQ-12040901",
-   "kind": "holding",
-   "ticker": "050890.KQ",
-   "name": "쏠리드",
-   "msg": "쏠리드 — 보유 · 손절선을 매수가로 올리기: 현재 10,780원(+9.3%) · 손절선 9,865원(매수가) — 최고 종가 10,780원(+9.3%)",
-   "active": false,
-   "hitAt": "2026-12-04T09:01+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 427.75,
+   "lastAt": "2026-12-07T19:13:16-05:00"
   },
   {
    "id": "hold-2026-11-30-KOSDAQ-theme-368770.KQ-12040901",
@@ -430,7 +419,18 @@
    "hitAt": "2026-12-08T09:10+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-07-KOSDAQ-theme-184230.KQ-12080914",
+   "kind": "holding",
+   "ticker": "184230.KQ",
+   "name": "SGA솔루션즈",
+   "msg": "SGA솔루션즈 — 본전 정리: 현재 3,030원(-5.9%) · 매도 전량 · 3,030원 부근(지정가) | 매수가로 올린 손절선 3,140원 이탈 — 최고가 3,500원(+8.7%)에서 되돌림",
+   "active": false,
+   "hitAt": "2026-12-08T09:14+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-08T09:10+09:00"
+ "checkedAt": "2026-12-08T09:14+09:00"
 }
