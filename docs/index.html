@@ -1005,10 +1005,12 @@ function openDetail(p){
     d.append(document.createTextNode(" "+p.ticker+" · "+methodLabel(p))); sh.append(d);
     const pf=(state.prof||{})[p.ticker]; const sec=pf&&[pf.sector,pf.industry].filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i).join(" · ");
     if(sec){ const s2=el("div","meta",String(sec).replace(/^코스닥 |^코스피 /,"")); s2.style.marginTop="2px"; sh.append(s2); } }
-  { const w=state.rsim&&state.rsim.weights&&state.rsim.weights[p.method];
+  { const pw=state.rsim&&state.rsim.pickW&&state.rsim.pickW[p.id];
+    const w=pw!=null?pw:(state.rsim&&state.rsim.weights&&state.rsim.weights[p.method]);
     if(w!=null&&w>0){ const d=el("div","meta"); d.style.marginTop="2px";
       d.append(document.createTextNode("권장 비중 "), el("b",w>1?"up":w<1?"down":"",w.toFixed(1)+"배"),
-        document.createTextNode(" — 이 방식의 지금까지 성적 기준(1,000만원이면 "+Math.round(w*1000).toLocaleString("ko-KR")+"만원)")); sh.append(d); } }
+        document.createTextNode(pw!=null?" — 한국 차트 '20일 고점 돌파' 신호 가중(10년 재현 백테스트에서 가장 나음 · 추천 시점 매수 기준) · 1,000만원이면 "+Math.round(w*1000).toLocaleString("ko-KR")+"만원"
+          :" — 이 방식의 지금까지 성적 기준(1,000만원이면 "+Math.round(w*1000).toLocaleString("ko-KR")+"만원)")); sh.append(d); } }
   const info=el("div","card");
   kv(info,"추천 일시",p.recAt.replace("T"," ").slice(0,16)+(p.recDate!==p.recAt.slice(0,10)?" (기준일 "+p.recDate+")":""));
   kv(info,"추천 가격",p.entry==="pending"?"진입 대기":price(p.recPrice,p.currency));

@@ -12,6 +12,7 @@ from datetime import datetime, timedelta
 import requests
 
 from quality import GOOD_W, WEAK_W
+from common import BREAKOUT_W, is_kr_breakout
 from common import DATA, load_json, now_kst, save_json
 from notify import TOPIC, link, name_button, post
 
@@ -59,6 +60,20 @@ def main(init=False) -> None:
             if g is None:
                 continue
             done_rec.add(p["id"])
+            if is_kr_breakout(p) and g["r"] != "fail" and recent(p["recAt"], 3):
+                # 한국 차트 돌파: 비중을 싣는 신호라 묶음이 아니라 바로 한 건씩(효과는 추천 시점에 사야 남음)
+                cur, rp = p.get("currency"), p.get("recPrice")
+                wt = (load_json(DATA / "rule_sim.json", {}).get("pickW") or {}).get(p["id"]) or BREAKOUT_W
+                pc = lambda v: f" ({(v / rp - 1) * 100:+.1f}%)" if v and rp else ""   # noqa: E731
+                lines = [f"추천가 {px(rp, cur)} · 권장 비중 {wt:.1f}배",
+                         f"손절 {px(p.get('stop'), cur)}{pc(p.get('stop'))} · 1차 목표 {px(p.get('target'), cur)}{pc(p.get('target'))}"]
+                if g["r"] == "warn" and g.get("why"):
+                    lines.append("주의: " + g["why"][0])
+                lines.append("20일 고점 돌파 — 10년 재현에서 한국 방식 중 가장 나음(확정 아님). 추천 시점에 사야 효과, 다음 날 사면 거의 없음")
+                if send(f"[돌파/매수] {p['name']}", "\n".join(lines), ["chart_with_upwards_trend"], 4,
+                        ticker=p["ticker"], name=p["name"]):
+                    sent += 1
+                continue
             if g["r"] != "fail" and recent(p["recAt"], 6):
                 cur = p.get("currency")
                 learn_p.append(p)

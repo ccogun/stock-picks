@@ -113,3 +113,13 @@ def fmt_price(v: float, currency: str) -> str:
     if currency == "KRW":
         return f"{v:,.0f}원"
     return f"${v:,.2f}"
+
+
+# 한국 차트 '20일 고점 돌파' 신호 가중(사용자 결정 12/8): 10년 재현 백테스트(docs/data/replay.json)에서
+# 한국 방식 중 지수 대비 가장 나았음(건당 +0.41%p, 1,784건 — 오차범위 안이라 확정은 아님, 다음날 시가 매수면 효과 거의 없음)
+BREAKOUT_W = 1.3
+
+
+def is_kr_breakout(p: dict) -> bool:
+    return p.get("method") == "chart" and p.get("market") in ("KOSPI", "KOSDAQ") \
+        and (p.get("features") or {}).get("signal") == "breakout"

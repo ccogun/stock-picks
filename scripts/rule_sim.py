@@ -156,8 +156,11 @@ def main():
     out["v2"] = {"all": cmp(rows), "good": cmp([x for x in rows if x["q"]]), "weak": cmp([x for x in rows if x["q"] is False]),
                  "note": "같은 추천을 옛 손절 규칙 vs 새 규칙(손절 -7% 고정·1차 +14%·본전 상향 없음)으로 계산. 좋은 신호 = RSI≤65 + (돌파·급락회귀·거래량 2배)"}
     # 종목별 권장 비중 = 방식 비중 × 신호 품질(좋음 1.2 / 보통 0.8)
-    out["pickW"] = {x["id"]: float(min(1.5, max(0.5, round(w.get(x["m"], 1.0) * (GOOD_W if x["q"] else WEAK_W), 1))))
-                    for x in rows if x["open"] and x["q"] is not None and w.get(x["m"], 1.0) > 0}
+    # 종목별 권장 비중: 방식 비중 × (한국 차트 돌파 신호면 1.3배 — 사용자 결정 12/8, 재현 백테스트 근거)
+    from common import BREAKOUT_W, is_kr_breakout
+    byid = {p["id"]: p for p in picks}
+    out["pickW"] = {x["id"]: float(min(1.5, max(0.5, round(max(w.get(x["m"], 1.0), 1.0) * BREAKOUT_W, 1))))
+                    for x in rows if x["open"] and is_kr_breakout(byid.get(x["id"], {}))}
     out["pickQ"] = {x["id"]: x["q"] for x in rows if x["q"] is not None}
     save_json(DATA / "rule_sim.json", out)
     a = out["all"]
