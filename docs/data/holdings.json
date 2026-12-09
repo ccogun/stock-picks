@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:08",
+ "updated": "2026-12-09T11:18",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -161,6 +161,15 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 3258.96,
+   "at": "2026-12-09"
+  },
+  {
+   "id": "2026-12-09-KOSDAQ-theme_cand-083450.KQ",
+   "ticker": "083450.KQ",
+   "name": "GST",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 48000,
    "at": "2026-12-09"
   }
  ],
@@ -547,6 +556,14 @@
    "u": 1796780228560,
    "ticker": "125490.KQ",
    "name": "한라캐스트",
+   "by": "체결 수집기"
+  },
+  "2026-12-09-KOSDAQ-theme_cand-083450.KQ": {
+   "price": 48000,
+   "at": "2026-12-09",
+   "u": 1796782727740,
+   "ticker": "083450.KQ",
+   "name": "GST",
    "by": "체결 수집기"
   }
  },
