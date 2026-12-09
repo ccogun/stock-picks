@@ -6915,13 +6915,13 @@
   "per": null,
   "fper": null,
   "pbr": null,
-  "dy": 0.0038,
+  "dy": 0.0029484029484029483,
   "roe": 0.066750005,
   "de": 1.21854,
   "payout": 0.1458,
   "om": 0.03208,
   "sector": "Consumer Cyclical",
-  "at": "2026-12-02T13:21+09:00"
+  "at": "2026-12-09T13:21+09:00"
  },
  "445680.KQ": {
   "per": null,
@@ -11097,7 +11097,7 @@
   "payout": 0.0,
   "om": 0.02024,
   "sector": "Consumer Defensive",
-  "at": "2026-11-26T09:52+09:00"
+  "at": "2026-12-09T13:21+09:00"
  },
  "036580.KS": {
   "per": null,
@@ -20902,5 +20902,53 @@
   "om": 0.009380001,
   "sector": "Basic Materials",
   "at": "2026-12-09T12:23+09:00"
+ },
+ "276730.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": -1.03047,
+  "de": 1.27418,
+  "payout": 0.0,
+  "om": -0.61811,
+  "sector": "Consumer Defensive",
+  "at": "2026-12-09T13:21+09:00"
+ },
+ "017810.KS": {
+  "per": null,
+  "fper": 5.45765,
+  "pbr": null,
+  "dy": 0.013000000000000001,
+  "roe": 0.00097000005,
+  "de": 2.54414,
+  "payout": 0.1371,
+  "om": 0.02043,
+  "sector": "Consumer Defensive",
+  "at": "2026-12-09T13:21+09:00"
+ },
+ "003680.KS": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": null,
+  "de": 2.00649,
+  "payout": 0.0,
+  "om": -0.02238,
+  "sector": "Consumer Defensive",
+  "at": "2026-12-09T13:21+09:00"
+ },
+ "003960.KS": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.011399999999999999,
+  "roe": -0.28886998,
+  "de": 1.00049,
+  "payout": 0.049099997,
+  "om": 0.0187,
+  "sector": "Consumer Defensive",
+  "at": "2026-12-09T13:21+09:00"
  }
 }
