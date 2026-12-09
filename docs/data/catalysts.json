@@ -1,14 +1,34 @@
 {
  "items": [
   {
-   "ticker": "WMB",
-   "name": "Williams Companies",
-   "date": "2026-12-02",
-   "type": "계약",
-   "summary": "하이퍼스케일러와 20년 계약 텍사스 2.5GW 발전 'Project Argo' 발표, 전력사업 총 투자 약 170억$·2028년 4분기 첫 가동(Business Wire 12/2)",
+   "ticker": "003490.KS",
+   "name": "대한항공",
+   "date": "2026-12-17",
+   "type": "기타",
+   "summary": "아시아나 합병 '통합 대한항공' 12/17 출범 예정(통합비용 최대 1조, 합병계약 5/14)",
+   "strength": "중",
+   "upcoming": true,
+   "source": "CEO스코어데일리"
+  },
+  {
+   "ticker": "181710.KS",
+   "name": "NHN",
+   "date": "2026-12-09",
+   "type": "기타",
+   "summary": "간편결제 페이코 해킹으로 약 606만명 정보 유출, 장중 10% 안팎 급락(더페어 12/9) — 보안 테마 재료",
    "strength": "중",
    "upcoming": false,
-   "source": "Business Wire"
+   "source": "더페어"
+  },
+  {
+   "ticker": "282330.KS",
+   "name": "BGF리테일",
+   "date": "2026-12-08",
+   "type": "자사주",
+   "summary": "자사주 8,891주(약 0.05%) 소각분 변경상장 12/11 예정(톱스타뉴스 12/8) — 규모 작음",
+   "strength": "약",
+   "upcoming": false,
+   "source": "톱스타뉴스"
   },
   {
    "ticker": "LLY",
@@ -21,26 +41,6 @@
    "source": "Reuters/Startup Fortune"
   },
   {
-   "ticker": "FTNT",
-   "name": "Fortinet",
-   "date": "2026-12-04",
-   "type": "기타",
-   "summary": "Scotiabank 투자의견 '섹터 상회'로 상향·목표가 71% 상향에 장중 +6~8%(MarketBeat 12/4) — 애널리스트 의견, 숫자 재료 아님",
-   "strength": "약",
-   "upcoming": false,
-   "source": "MarketBeat/GuruFocus"
-  },
-  {
-   "ticker": "035900.KQ",
-   "name": "JYP Ent.",
-   "date": "2026-12-02",
-   "type": "기타",
-   "summary": "美 Miri Capital, 11/4~23 장내매수 103.9만주로 지분 4.95%→7.87%(일반투자, MTN 12/2) — 2대주주 부상",
-   "strength": "중",
-   "upcoming": false,
-   "source": "머니투데이방송(MTN)"
-  },
-  {
    "ticker": "010130.KS",
    "name": "고려아연",
    "date": "2026-12-07",
@@ -49,6 +49,16 @@
    "strength": "약",
    "upcoming": false,
    "source": "브릿지경제"
+  },
+  {
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "date": "2026-12-04",
+   "type": "기타",
+   "summary": "Scotiabank 투자의견 '섹터 상회'로 상향·목표가 71% 상향에 장중 +6~8%(MarketBeat 12/4) — 애널리스트 의견, 숫자 재료 아님",
+   "strength": "약",
+   "upcoming": false,
+   "source": "MarketBeat/GuruFocus"
   },
   {
    "ticker": "097950.KS",
@@ -61,16 +71,6 @@
    "source": "MTN"
   },
   {
-   "ticker": "DGX",
-   "name": "Quest Diagnostics",
-   "date": "2026-12-01",
-   "type": "내부자",
-   "summary": "CEO J.E. Davis 1만주(약 265만$) 매도 Form 4(12/3 제출) — 매수 아님, 오늘 차트 후보지만 투자자 근거 없음",
-   "strength": "약",
-   "upcoming": false,
-   "source": "Form 4/finviz"
-  },
-  {
    "ticker": "054920.KQ",
    "name": "한컴위드",
    "date": "2026-12-04",
@@ -81,14 +81,14 @@
    "source": "와이드경제"
   },
   {
-   "ticker": "003490.KS",
-   "name": "대한항공",
-   "date": "2026-12-02",
+   "ticker": "192250.KQ",
+   "name": "케이사인",
+   "date": "2026-12-03",
    "type": "자사주",
-   "summary": "아시아나 승계 영구CB 4,750억(잠재 1,384만주) 전량 소각·순이익 30% 내 배당정책·LCC 3사 합병 승인(12/2 장후 공시, 글로벌이코노믹 12/3)",
-   "strength": "중",
+   "summary": "12/3 상한가(11,420원), 11월 자사주 소각·최대주주 지분 36.43%로 확대가 배경, 당일 개별 공시 미확인(시사매거진 12/3)",
+   "strength": "약",
    "upcoming": false,
-   "source": "공시/글로벌이코노믹"
+   "source": "시사매거진"
   },
   {
    "ticker": "042510.KQ",
@@ -99,26 +99,6 @@
    "strength": "약",
    "upcoming": false,
    "source": "잡포스트"
-  },
-  {
-   "ticker": "BIIB",
-   "name": "Biogen",
-   "date": "2026-12-01",
-   "type": "임상",
-   "summary": "루푸스 신약 litifilimab 3상 혼재 — 피부 루푸스(CLE) 1차 지표 성공, 전신 루푸스(SLE) 실패, 주가 약 +13~15%(12/1 전후, Investing.com·Benzinga)",
-   "strength": "중",
-   "upcoming": false,
-   "source": "Investing.com/Benzinga/thepharmaletter"
-  },
-  {
-   "ticker": "PANW",
-   "name": "Palo Alto Networks",
-   "date": "2026-12-02",
-   "type": "내부자",
-   "summary": "이사 James Goetz 약 3,823만$ 매도 Form 4(12/2 제출) — 매수 아님, 업종 강세 속 차익 실현 주의",
-   "strength": "약",
-   "upcoming": false,
-   "source": "Form 4/Callisto"
   },
   {
    "ticker": "CRWD",
@@ -141,16 +121,6 @@
    "source": "Investing.com/Yahoo Finance"
   },
   {
-   "ticker": "OKTA",
-   "name": "Okta",
-   "date": "2026-12-01",
-   "type": "실적",
-   "summary": "3Q FY27 매출 +12%·순이익 1.21억$(전년 0.43억$)로 예상 상회, 4Q 가이던스·마진 전망 약해 발표 후 하락(12/1 발표)",
-   "strength": "중",
-   "upcoming": false,
-   "source": "Okta 보도자료/Yahoo Finance"
-  },
-  {
    "ticker": "052400.KQ",
    "name": "코나아이",
    "date": "2026-12-03",
@@ -159,6 +129,46 @@
    "strength": "약",
    "upcoming": false,
    "source": "아주경제"
+  },
+  {
+   "ticker": "WMB",
+   "name": "Williams Companies",
+   "date": "2026-12-02",
+   "type": "계약",
+   "summary": "하이퍼스케일러와 20년 계약 텍사스 2.5GW 발전 'Project Argo' 발표, 전력사업 총 투자 약 170억$·2028년 4분기 첫 가동(Business Wire 12/2)",
+   "strength": "중",
+   "upcoming": false,
+   "source": "Business Wire"
+  },
+  {
+   "ticker": "035900.KQ",
+   "name": "JYP Ent.",
+   "date": "2026-12-02",
+   "type": "기타",
+   "summary": "美 Miri Capital, 11/4~23 장내매수 103.9만주로 지분 4.95%→7.87%(일반투자, MTN 12/2) — 2대주주 부상",
+   "strength": "중",
+   "upcoming": false,
+   "source": "머니투데이방송(MTN)"
+  },
+  {
+   "ticker": "003490.KS",
+   "name": "대한항공",
+   "date": "2026-12-02",
+   "type": "자사주",
+   "summary": "아시아나 승계 영구CB 4,750억(잠재 1,384만주) 전량 소각·순이익 30% 내 배당정책·LCC 3사 합병 승인(12/2 장후 공시, 글로벌이코노믹 12/3)",
+   "strength": "중",
+   "upcoming": false,
+   "source": "공시/글로벌이코노믹"
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
+   "date": "2026-12-02",
+   "type": "내부자",
+   "summary": "이사 James Goetz 약 3,823만$ 매도 Form 4(12/2 제출) — 매수 아님, 업종 강세 속 차익 실현 주의",
+   "strength": "약",
+   "upcoming": false,
+   "source": "Form 4/Callisto"
   },
   {
    "ticker": "000500.KS",
@@ -171,16 +181,6 @@
    "source": "글로벌이코노믹"
   },
   {
-   "ticker": "003490.KS",
-   "name": "대한항공",
-   "date": "2026-12-17",
-   "type": "기타",
-   "summary": "아시아나 합병 '통합 대한항공' 12/17 출범 예정(통합비용 최대 1조, 합병계약 5/14)",
-   "strength": "중",
-   "upcoming": true,
-   "source": "CEO스코어데일리"
-  },
-  {
    "ticker": "094360.KQ",
    "name": "칩스앤미디어",
    "date": "2026-12-02",
@@ -189,6 +189,36 @@
    "strength": "중",
    "upcoming": false,
    "source": "공시/비건뉴스"
+  },
+  {
+   "ticker": "DGX",
+   "name": "Quest Diagnostics",
+   "date": "2026-12-01",
+   "type": "내부자",
+   "summary": "CEO J.E. Davis 1만주(약 265만$) 매도 Form 4(12/3 제출) — 매수 아님, 오늘 차트 후보지만 투자자 근거 없음",
+   "strength": "약",
+   "upcoming": false,
+   "source": "Form 4/finviz"
+  },
+  {
+   "ticker": "BIIB",
+   "name": "Biogen",
+   "date": "2026-12-01",
+   "type": "임상",
+   "summary": "루푸스 신약 litifilimab 3상 혼재 — 피부 루푸스(CLE) 1차 지표 성공, 전신 루푸스(SLE) 실패, 주가 약 +13~15%(12/1 전후, Investing.com·Benzinga)",
+   "strength": "중",
+   "upcoming": false,
+   "source": "Investing.com/Benzinga/thepharmaletter"
+  },
+  {
+   "ticker": "OKTA",
+   "name": "Okta",
+   "date": "2026-12-01",
+   "type": "실적",
+   "summary": "3Q FY27 매출 +12%·순이익 1.21억$(전년 0.43억$)로 예상 상회, 4Q 가이던스·마진 전망 약해 발표 후 하락(12/1 발표)",
+   "strength": "중",
+   "upcoming": false,
+   "source": "Okta 보도자료/Yahoo Finance"
   },
   {
    "ticker": "LLY",
@@ -231,5 +261,5 @@
    "source": "메디파나 11/29"
   }
  ],
- "updated": "2026-12-09T06:50+09:00"
+ "updated": "2026-12-09T10:55+09:00"
 }
