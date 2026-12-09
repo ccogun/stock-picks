@@ -1,13 +1,5 @@
 [
  {
-  "at": "2026-12-02T01:20+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-02T02:20+09:00",
   "scanned": [
    "SP500",
@@ -2016,5 +2008,14 @@
    "SP500:Henry Schein",
    "NASDAQ:Airbnb, Inc."
   ]
+ },
+ {
+  "at": "2026-12-10T01:22+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": []
  }
 ]
