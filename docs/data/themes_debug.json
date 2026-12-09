@@ -4,7 +4,7 @@
    "no": 497,
    "name": "토스(toss)",
    "totalCount": 6,
-   "changeRate": "6.82",
+   "changeRate": "6.61",
    "riseCount": 4,
    "fallCount": 2,
    "steadyCount": 0
@@ -13,7 +13,7 @@
    "no": 560,
    "name": "냉각시스템(액침냉각 등)",
    "totalCount": 13,
-   "changeRate": "4.64",
+   "changeRate": "4.36",
    "riseCount": 9,
    "fallCount": 4,
    "steadyCount": 0
@@ -50,7 +50,7 @@
     "fluctuationsRatio": "23.01",
     "accumulatedTradingVolume": "1,248,363",
     "accumulatedTradingValue": "12,149",
-    "localTradedAt": "2026-12-09T10:45:04+09:00",
+    "localTradedAt": "2026-12-09T10:45:19+09:00",
     "marketValue": "1,265",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -82,8 +82,8 @@
     "newPcUrl": "https://stock.naver.com/domestic/stock/053080",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/053080_interest.png",
     "closePriceRaw": "9730",
-    "accumulatedTradingVolumeRaw": "1248363",
     "compareToPreviousClosePriceRaw": "1820",
+    "accumulatedTradingVolumeRaw": "1248363",
     "accumulatedTradingValueRaw": "12149000000",
     "marketValueRaw": "126488122110"
    },
@@ -104,7 +104,7 @@
     "fluctuationsRatio": "5.62",
     "accumulatedTradingVolume": "854,520",
     "accumulatedTradingValue": "1,966",
-    "localTradedAt": "2026-12-09T10:45:08+09:00",
+    "localTradedAt": "2026-12-09T10:45:21+09:00",
     "marketValue": "621",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -136,8 +136,8 @@
     "newPcUrl": "https://stock.naver.com/domestic/stock/067170",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/067170_interest.png",
     "closePriceRaw": "2255",
-    "accumulatedTradingVolumeRaw": "854520",
     "compareToPreviousClosePriceRaw": "120",
+    "accumulatedTradingVolumeRaw": "854520",
     "accumulatedTradingValueRaw": "1966000000",
     "marketValueRaw": "62057024975"
    }
