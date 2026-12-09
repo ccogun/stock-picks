@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 128.69,
-   "lastAt": "2026-12-09T00:34:24-05:00"
+   "last": 128.55,
+   "lastAt": "2026-12-09T00:37:13-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 128.69,
-   "lastAt": "2026-12-09T00:34:24-05:00"
+   "last": 128.55,
+   "lastAt": "2026-12-09T00:37:13-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 128.69,
-   "lastAt": "2026-12-09T00:34:24-05:00"
+   "last": 128.55,
+   "lastAt": "2026-12-09T00:37:13-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 30.86,
-   "lastAt": "2026-12-09T00:34:26-05:00"
+   "last": 30.78,
+   "lastAt": "2026-12-09T00:38:26-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 411.41,
-   "lastAt": "2026-12-09T00:31:14-05:00"
+   "last": 411.86,
+   "lastAt": "2026-12-09T00:37:18-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 411.41,
-   "lastAt": "2026-12-09T00:31:14-05:00"
-  },
-  {
-   "id": "hold-2026-12-02-KOSDAQ-theme-078600.KQ-12041245",
-   "kind": "holding",
-   "ticker": "078600.KQ",
-   "name": "대주전자재료",
-   "msg": "대주전자재료 — 본전 정리: 현재 105,500원(-0.1%) · 매도 전량 · 105,500원 부근(지정가) | 매수가로 올린 손절선 105,553원 이탈 — 최고 종가 112,500원(+6.6%)에서 되돌림",
-   "active": false,
-   "hitAt": "2026-12-04T12:45+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 411.86,
+   "lastAt": "2026-12-09T00:37:18-05:00"
   },
   {
    "id": "hold-2026-12-04-KOSDAQ-theme-054920.KQ-12041327",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-09T14:34+09:00"
+ "checkedAt": "2026-12-09T14:38+09:00"
 }
