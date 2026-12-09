@@ -4,19 +4,19 @@
    "no": 497,
    "name": "토스(toss)",
    "totalCount": 6,
-   "changeRate": "4.84",
-   "riseCount": 4,
+   "changeRate": "4.68",
+   "riseCount": 5,
    "fallCount": 1,
-   "steadyCount": 1
+   "steadyCount": 0
   },
   {
    "no": 63,
    "name": "제지",
    "totalCount": 14,
-   "changeRate": "3.30",
+   "changeRate": "3.34",
    "riseCount": 10,
-   "fallCount": 4,
-   "steadyCount": 0
+   "fallCount": 3,
+   "steadyCount": 1
   }
  ],
  "detailSample": {
@@ -40,18 +40,18 @@
     "reutersCode": "041460",
     "stockName": "한국전자인증",
     "sosok": "1",
-    "closePrice": "5,260",
-    "compareToPreviousClosePrice": "825",
+    "closePrice": "5,200",
+    "compareToPreviousClosePrice": "765",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "18.60",
-    "accumulatedTradingVolume": "24,034,039",
-    "accumulatedTradingValue": "129,412",
-    "localTradedAt": "2026-12-09T16:31:21+09:00",
-    "marketValue": "969",
+    "fluctuationsRatio": "17.25",
+    "accumulatedTradingVolume": "24,436,764",
+    "accumulatedTradingValue": "131,520",
+    "localTradedAt": "2026-12-09T17:21:19+09:00",
+    "marketValue": "958",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/041460",
     "newPcUrl": "https://stock.naver.com/domestic/stock/041460",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/041460_interest.png",
-    "compareToPreviousClosePriceRaw": "825",
-    "accumulatedTradingValueRaw": "129412000000",
-    "accumulatedTradingVolumeRaw": "24034039",
-    "closePriceRaw": "5260",
-    "marketValueRaw": "96942373340"
+    "compareToPreviousClosePriceRaw": "765",
+    "closePriceRaw": "5200",
+    "accumulatedTradingValueRaw": "131520000000",
+    "marketValueRaw": "95836566800",
+    "accumulatedTradingVolumeRaw": "24436764"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "084680",
     "stockName": "이월드",
     "sosok": "0",
-    "closePrice": "2,290",
-    "compareToPreviousClosePrice": "155",
+    "closePrice": "2,280",
+    "compareToPreviousClosePrice": "145",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "7.26",
-    "accumulatedTradingVolume": "218,845",
-    "accumulatedTradingValue": "510",
-    "localTradedAt": "2026-12-09T16:31:22+09:00",
-    "marketValue": "649",
+    "fluctuationsRatio": "6.79",
+    "accumulatedTradingVolume": "219,077",
+    "accumulatedTradingValue": "511",
+    "localTradedAt": "2026-12-09T17:21:19+09:00",
+    "marketValue": "647",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/084680",
     "newPcUrl": "https://stock.naver.com/domestic/stock/084680",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/084680_interest.png",
-    "compareToPreviousClosePriceRaw": "155",
-    "accumulatedTradingValueRaw": "510000000",
-    "accumulatedTradingVolumeRaw": "218845",
-    "closePriceRaw": "2290",
-    "marketValueRaw": "64947235020"
+    "compareToPreviousClosePriceRaw": "145",
+    "closePriceRaw": "2280",
+    "accumulatedTradingValueRaw": "511000000",
+    "marketValueRaw": "64663622640",
+    "accumulatedTradingVolumeRaw": "219077"
    }
   ]
  }
