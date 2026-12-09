@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:54",
+ "updated": "2026-12-09T20:23",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -38,15 +38,6 @@
    "at": "2026-12-04"
   },
   {
-   "id": "2026-12-02-NASDAQ-strategy-AEP",
-   "ticker": "AEP",
-   "name": "American Electric Power Company, Inc.",
-   "market": "NASDAQ",
-   "currency": "USD",
-   "price": 130.095,
-   "at": "2026-12-04"
-  },
-  {
    "id": "2026-12-07-KOSDAQ-theme_cand-067920.KQ",
    "ticker": "067920.KQ",
    "name": "이글루",
@@ -54,6 +45,15 @@
    "currency": "KRW",
    "price": 9735.8,
    "at": "2026-12-07"
+  },
+  {
+   "id": "2026-12-07-KOSDAQ-theme-184230.KQ",
+   "ticker": "184230.KQ",
+   "name": "SGA솔루션즈",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 3258.96,
+   "at": "2026-12-09"
   },
   {
    "id": "2026-12-07-KOSDAQ-theme_cand-046970.KQ",
@@ -152,15 +152,6 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 12311.05,
-   "at": "2026-12-09"
-  },
-  {
-   "id": "2026-12-07-KOSDAQ-theme-184230.KQ",
-   "ticker": "184230.KQ",
-   "name": "SGA솔루션즈",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 3258.96,
    "at": "2026-12-09"
   },
   {
@@ -444,7 +435,11 @@
   "2026-12-02-NASDAQ-strategy-AEP": {
    "price": 130.095,
    "at": "2026-12-04",
-   "u": 1796396730592,
+   "u": 1796847799672,
+   "sold": {
+    "price": 125.2,
+    "at": "2026-12-09"
+   },
    "ticker": "AEP",
    "name": "American Electric Power Company, Inc."
   },
@@ -469,9 +464,9 @@
      }
     }
    ],
+   "by": "체결 수집기",
    "ticker": "184230.KQ",
-   "name": "SGA솔루션즈",
-   "by": "체결 수집기"
+   "name": "SGA솔루션즈"
   },
   "2026-12-07-KOSDAQ-theme_cand-046970.KQ": {
    "price": 6498,
@@ -514,57 +509,57 @@
    "price": 20053.52,
    "at": "2026-12-09",
    "u": 1796795476793,
+   "by": "체결 수집기",
    "ticker": "319400.KQ",
-   "name": "현대무벡스",
-   "by": "체결 수집기"
+   "name": "현대무벡스"
   },
   "2026-12-09-KOSDAQ-theme-192250.KQ": {
    "price": 12920,
    "at": "2026-12-09",
    "u": 1796779535097,
+   "by": "체결 수집기",
    "ticker": "192250.KQ",
-   "name": "케이사인",
-   "by": "체결 수집기"
+   "name": "케이사인"
   },
   "2026-12-09-KOSPI-strategy-204320.KS": {
    "price": 39800,
    "at": "2026-12-09",
    "u": 1796782115546,
+   "by": "체결 수집기",
    "ticker": "204320.KS",
-   "name": "HL만도",
-   "by": "체결 수집기"
+   "name": "HL만도"
   },
   "2026-12-09-KOSDAQ-theme_cand-048770.KQ": {
    "price": 4246.81,
    "at": "2026-12-09",
    "u": 1796779999911,
+   "by": "체결 수집기",
    "ticker": "048770.KQ",
-   "name": "TPC로보틱스",
-   "by": "체결 수집기"
+   "name": "TPC로보틱스"
   },
   "2026-12-09-KOSDAQ-theme-059120.KQ": {
    "price": 8038.48,
    "at": "2026-12-09",
    "u": 1796795658400,
+   "by": "체결 수집기",
    "ticker": "059120.KQ",
-   "name": "아진엑스텍",
-   "by": "체결 수집기"
+   "name": "아진엑스텍"
   },
   "2026-12-09-KOSDAQ-theme_cand-125490.KQ": {
    "price": 12311.05,
    "at": "2026-12-09",
    "u": 1796783936844,
+   "by": "체결 수집기",
    "ticker": "125490.KQ",
-   "name": "한라캐스트",
-   "by": "체결 수집기"
+   "name": "한라캐스트"
   },
   "2026-12-09-KOSDAQ-theme_cand-083450.KQ": {
    "price": 47530,
    "at": "2026-12-09",
    "u": 1796792327562,
+   "by": "체결 수집기",
    "ticker": "083450.KQ",
-   "name": "GST",
-   "by": "체결 수집기"
+   "name": "GST"
   }
  },
  "deleted": {
