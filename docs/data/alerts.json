@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 128.7,
-   "lastAt": "2026-12-09T04:41:48-05:00"
+   "last": 128.74,
+   "lastAt": "2026-12-09T04:45:41-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 128.7,
-   "lastAt": "2026-12-09T04:41:48-05:00"
+   "last": 128.74,
+   "lastAt": "2026-12-09T04:45:41-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 128.7,
-   "lastAt": "2026-12-09T04:41:48-05:00"
+   "last": 128.74,
+   "lastAt": "2026-12-09T04:45:41-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 30.97,
-   "lastAt": "2026-12-09T04:41:48-05:00"
+   "last": 30.88,
+   "lastAt": "2026-12-09T04:45:49-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 411.75,
-   "lastAt": "2026-12-09T04:40:44-05:00"
+   "last": 411.8,
+   "lastAt": "2026-12-09T04:44:36-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 411.75,
-   "lastAt": "2026-12-09T04:40:44-05:00"
+   "last": 411.8,
+   "lastAt": "2026-12-09T04:44:36-05:00"
   },
   {
    "id": "hold-2026-12-04-KOSDAQ-theme-054920.KQ-12041327",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-09T14:34+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-07-KOSDAQ-theme-184230.KQ-12091845",
+   "kind": "holding",
+   "ticker": "184230.KQ",
+   "name": "SGA솔루션즈",
+   "msg": "SGA솔루션즈 — 경계 · 추가 매수 금지: 현재 3,130원(-4.0%) · 손절선 3,031원까지 3.3% 남음",
+   "active": false,
+   "hitAt": "2026-12-09T18:45+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-09T18:41+09:00"
+ "checkedAt": "2026-12-09T18:45+09:00"
 }
