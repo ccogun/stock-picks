@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 134.67,
-   "lastAt": "2026-12-09T10:48:32-05:00"
+   "last": 134.62,
+   "lastAt": "2026-12-09T10:52:32-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 134.67,
-   "lastAt": "2026-12-09T10:48:32-05:00"
+   "last": 134.62,
+   "lastAt": "2026-12-09T10:52:32-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 134.67,
-   "lastAt": "2026-12-09T10:48:32-05:00"
+   "last": 134.62,
+   "lastAt": "2026-12-09T10:52:32-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 35.4,
-   "lastAt": "2026-12-09T10:48:31-05:00"
+   "last": 35.37,
+   "lastAt": "2026-12-09T10:52:32-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 435.79,
-   "lastAt": "2026-12-09T10:48:27-05:00"
+   "last": 436.3,
+   "lastAt": "2026-12-09T10:52:31-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 435.79,
-   "lastAt": "2026-12-09T10:48:27-05:00"
-  },
-  {
-   "id": "hold-2026-12-04-KOSDAQ-theme-054920.KQ-12070908",
-   "kind": "holding",
-   "ticker": "054920.KQ",
-   "name": "한컴위드",
-   "msg": "한컴위드 — 1차 익절 근접: 현재 6,130원(+14.3%) · 지정가 매도 준비 · 절반 6,220원 | 1차 목표 6,224원(+16.1%)까지 1.5% — 닿으면 절반 익절 준비",
-   "active": false,
-   "hitAt": "2026-12-07T09:08+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 436.3,
+   "lastAt": "2026-12-09T10:52:31-05:00"
   },
   {
    "id": "hold-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12071018",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-10T00:48+09:00"
+ "checkedAt": "2026-12-10T00:52+09:00"
 }
