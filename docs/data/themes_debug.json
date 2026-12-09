@@ -4,7 +4,7 @@
    "no": 497,
    "name": "토스(toss)",
    "totalCount": 6,
-   "changeRate": "4.51",
+   "changeRate": "4.84",
    "riseCount": 4,
    "fallCount": 1,
    "steadyCount": 1
@@ -13,9 +13,9 @@
    "no": 63,
    "name": "제지",
    "totalCount": 14,
-   "changeRate": "3.13",
-   "riseCount": 9,
-   "fallCount": 5,
+   "changeRate": "3.30",
+   "riseCount": 10,
+   "fallCount": 4,
    "steadyCount": 0
   }
  ],
@@ -40,18 +40,18 @@
     "reutersCode": "041460",
     "stockName": "한국전자인증",
     "sosok": "1",
-    "closePrice": "5,290",
-    "compareToPreviousClosePrice": "855",
+    "closePrice": "5,260",
+    "compareToPreviousClosePrice": "825",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "19.28",
-    "accumulatedTradingVolume": "23,973,372",
-    "accumulatedTradingValue": "129,092",
-    "localTradedAt": "2026-12-09T16:23:22+09:00",
-    "marketValue": "975",
+    "fluctuationsRatio": "18.60",
+    "accumulatedTradingVolume": "24,034,039",
+    "accumulatedTradingValue": "129,412",
+    "localTradedAt": "2026-12-09T16:31:21+09:00",
+    "marketValue": "969",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -73,19 +73,19 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스닥",
      "nameEng": "KOSDAQ",
-     "name": "KOSDAQ",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSDAQ"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/041460",
     "newPcUrl": "https://stock.naver.com/domestic/stock/041460",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/041460_interest.png",
-    "compareToPreviousClosePriceRaw": "855",
-    "closePriceRaw": "5290",
-    "accumulatedTradingValueRaw": "129092000000",
-    "marketValueRaw": "97495276610",
-    "accumulatedTradingVolumeRaw": "23973372"
+    "compareToPreviousClosePriceRaw": "825",
+    "accumulatedTradingValueRaw": "129412000000",
+    "accumulatedTradingVolumeRaw": "24034039",
+    "closePriceRaw": "5260",
+    "marketValueRaw": "96942373340"
    },
    {
     "stockType": "domestic",
@@ -104,7 +104,7 @@
     "fluctuationsRatio": "7.26",
     "accumulatedTradingVolume": "218,845",
     "accumulatedTradingValue": "510",
-    "localTradedAt": "2026-12-09T16:23:22+09:00",
+    "localTradedAt": "2026-12-09T16:31:22+09:00",
     "marketValue": "649",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -127,19 +127,19 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
-     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSPI"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/084680",
     "newPcUrl": "https://stock.naver.com/domestic/stock/084680",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/084680_interest.png",
     "compareToPreviousClosePriceRaw": "155",
-    "closePriceRaw": "2290",
     "accumulatedTradingValueRaw": "510000000",
-    "marketValueRaw": "64947235020",
-    "accumulatedTradingVolumeRaw": "218845"
+    "accumulatedTradingVolumeRaw": "218845",
+    "closePriceRaw": "2290",
+    "marketValueRaw": "64947235020"
    }
   ]
  }
