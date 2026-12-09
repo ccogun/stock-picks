@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:21+09:00",
+ "updated": "2026-12-09T15:39+09:00",
  "items": {
   "2026-11-20-KOSPI-investor-015760.KS": {
    "r": "pass",
@@ -1487,18 +1487,18 @@
  "stats": {
   "pass": {
    "n": 81,
-   "avgExcess": -0.97,
+   "avgExcess": -0.96,
    "win": 49.4
   },
   "warn": {
    "n": 33,
-   "avgExcess": 4.73,
+   "avgExcess": 4.76,
    "win": 63.6
   },
   "fail": {
    "n": 50,
-   "avgExcess": -0.39,
-   "win": 48.0
+   "avgExcess": -0.35,
+   "win": 50.0
   }
  }
 }
