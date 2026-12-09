@@ -1,13 +1,5 @@
 [
  {
-  "at": "2026-12-02T03:13+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-02T03:20+09:00",
   "scanned": [
    "SP500",
@@ -2020,5 +2012,14 @@
   "added": [
    "NASDAQ:Synopsys, Inc.(strategy)"
   ]
+ },
+ {
+  "at": "2026-12-10T03:22+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": []
  }
 ]
