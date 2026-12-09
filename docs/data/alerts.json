@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 128.22,
-   "lastAt": "2026-12-09T05:43:33-05:00"
+   "last": 128.52,
+   "lastAt": "2026-12-09T05:47:18-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 128.22,
-   "lastAt": "2026-12-09T05:43:33-05:00"
+   "last": 128.52,
+   "lastAt": "2026-12-09T05:47:18-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 128.22,
-   "lastAt": "2026-12-09T05:43:33-05:00"
+   "last": 128.52,
+   "lastAt": "2026-12-09T05:47:18-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 30.59,
-   "lastAt": "2026-12-09T05:43:48-05:00"
+   "last": 30.82,
+   "lastAt": "2026-12-09T05:47:49-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 409.67,
-   "lastAt": "2026-12-09T05:41:29-05:00"
+   "last": 411.0,
+   "lastAt": "2026-12-09T05:47:24-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 409.67,
-   "lastAt": "2026-12-09T05:41:29-05:00"
-  },
-  {
-   "id": "hold-2026-12-04-KOSDAQ-theme-054920.KQ-12041333",
-   "kind": "holding",
-   "ticker": "054920.KQ",
-   "name": "한컴위드",
-   "msg": "한컴위드 — 보유 · 손절선을 매수가로 올리기: 현재 5,400원(+0.7%) · 손절선 5,363원(매수가) — 최고 종가 5,850원(+9.1%)",
-   "active": false,
-   "hitAt": "2026-12-04T13:33+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 411.0,
+   "lastAt": "2026-12-09T05:47:24-05:00"
   },
   {
    "id": "hold-2026-12-04-KOSDAQ-theme-054920.KQ-12041447",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-09T19:43+09:00"
+ "checkedAt": "2026-12-09T19:47+09:00"
 }
