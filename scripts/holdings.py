@@ -202,6 +202,10 @@ def main() -> None:
         cur = nv["p"]
         key = f"{h['id']}|{h['price']}"
         mem = dict(state.get(key, {}).get("mem") or {})
+        if mem.get("at") and h.get("at") and mem["at"] != h["at"]:
+            mem = {}   # 같은 추천·같은 가격으로 다시 산 경우: 이전 매매의 기억(도달·매도 신호)은 버리고 새로 시작
+        if h.get("at"):
+            mem["at"] = h["at"]
         if not mem.get("v"):   # 처음이면 이미 보낸 알림에서 진행 단계를 되살림
             mem["v"] = 2
             for al in alerts.get("alerts", []):

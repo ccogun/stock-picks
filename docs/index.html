@@ -1086,11 +1086,13 @@ function openDetail(p){
   { sh.append(el("h2",null,"추천 정보")); const cd=card(p); sh.append(cd);
     const dt=cd.querySelector("details"); if(dt) dt.open=true;
     const others=state.picks.filter(x=>x.ticker===p.ticker&&x.id!==p.id).sort((a,b)=>b.recAt.localeCompare(a.recAt));
-    if(others.length){ const oc=el("div","card");
+    if(others.length){ const oc=el("div","card"); const H=getHold();
       others.forEach(x=>{ const r=el("div","meta"); r.style.cursor="pointer"; r.style.padding="4px 0";
-        r.textContent="› "+x.recDate.slice(5)+" "+(METHOD[x.method]||x.method)+" · "+(x.verdict||"판단 중")+(x.status==="closed"?" (종료)":"")+(counting(x)?" · "+pct(x.ret):"");
+        const hx=H[x.id]; const tr=hx&&hx.price?(" · 내 매매 "+price(hx.price,x.currency)+(hx.sold?" → "+price(hx.sold.price,x.currency)+" ("+pct((hx.sold.price/hx.price-1)*100)+")":" 보유")):"";
+        r.textContent="› "+x.recDate.slice(2).replace(/-/g,".")+" "+(METHOD[x.method]||x.method)+" · 추천가 "+(x.recPrice?price(x.recPrice,x.currency):"–")+" · "+(x.verdict||"판단 중")+(x.status==="closed"?" (종료)":"")+(counting(x)?" "+pct(x.ret):"")+tr;
         r.addEventListener("click",()=>openDetail(x)); oc.append(r); });
-      sh.append(el("h2",null,"같은 종목의 다른 추천"), oc); } }
+      oc.append(el("div","note",p.recAt>others[0].recAt?"위 안내·손절가·목표가는 이번 추천("+p.recDate.slice(5)+") 기준이에요. 누르면 그때 추천 화면이 열려요.":"누르면 그 추천 화면이 열려요."));
+      sh.append(el("h2",null,"이전 추천 이력"), oc); } }
 
   // 내 매수 기록
   const mine=el("div","card"); sh.append(el("h2",null,"내 매수"));
@@ -1142,9 +1144,15 @@ function openDetail(p){
     else d.addEventListener("click",()=>{ sum.style.display="none"; editor.style.display=""; msg.textContent=""; inp.focus(); });
     sum.append(d);
     (hd.sells||[]).forEach(x=>{ const rr=(x.price/hd.price-1)*100; sum.append(el("div","meta","일부 매도 "+x.at.slice(5)+" · "+price(x.price,p.currency)+" ("+(rr>0?"+":"")+rr.toFixed(1)+"%)")); });
+    (hd.prev||[]).forEach(x=>{ const rr=x.sold?(x.sold.price/x.price-1)*100:null;
+      sum.append(el("div","meta","이전 매매 "+(x.at||"").slice(2).replace(/-/g,".")+" "+price(x.price,p.currency)+(x.sold?" → "+(x.sold.at||"").slice(5)+" "+price(x.sold.price,p.currency)+" ("+(rr>0?"+":"")+rr.toFixed(1)+"%)":""))); });
     // 매도 버튼·입력
     const bar=el("div"); Object.assign(bar.style,{display:"flex",gap:"8px",marginTop:"10px"});
     const mkB=(t,bg,fn)=>{ const b=el("button",null,t); Object.assign(b.style,{flex:"1",padding:"9px",borderRadius:"10px",border:"1px solid "+(bg||"var(--line)"),background:bg||"transparent",color:bg?"#fff":"var(--text)",fontSize:"15px",fontWeight:"700"}); b.addEventListener("click",fn); return b; };
+    if(hd.sold){ bar.append(mkB("다시 매수","#e11d48",()=>{ const v=prompt("새로 산 가격(평균 매수가)을 입력하세요", cp?String(cp):""); const np=v&&parseFloat(v.replace(/,/g,""));
+        if(!np) return; const old=getHold()[p.id]; const {prev,u,...was}=old;
+        setHold(p.id,{price:np, at:new Date().toISOString().slice(0,10), prev:[...(prev||[]),was]});
+        if(ghToken()) syncHoldings(); kwToast("다시 매수 기록 · 새 매수가 기준으로 대응해요"); drawAdv(); drawSum(); if(state.tab==="ALL") drawList(); })); }
     if(hd.sold){ bar.append(mkB("매도 취소",null,()=>{ if(!confirm("매도 기록을 지우고 다시 보유 중으로 돌릴까요?")) return; const v={...getHold()[p.id]}; delete v.sold; setHold(p.id,v); if(ghToken()) syncHoldings(); drawAdv(); drawSum(); if(state.tab==="ALL") drawList(); })); }
     else { const form=el("div"); form.style.display="none"; form.style.marginTop="10px";
       const pi=el("input"); pi.type="text"; pi.inputMode="decimal"; pi.value=cp?fmtNum(String(cp)):""; pi.placeholder="매도가";
@@ -1176,7 +1184,12 @@ function openDetail(p){
   // 그 위에: 이 종목으로 보낸 폰 알림(같은 내용·모양). 알림을 눌러 들어왔으면 그 알림이 맨 위·강조
   { const nbox=el("div"); sh.insertBefore(nbox, advH);
     const drawN=()=>{ nbox.replaceChildren(); const fa=state.focusAlert;
-      const all=(state.nlog||[]).filter(x=>x.t===p.ticker).sort((a,b)=>(b.at||"").localeCompare(a.at||""));
+      const every=(state.nlog||[]).filter(x=>x.t===p.ticker).sort((a,b)=>(b.at||"").localeCompare(a.at||""));
+      if(!every.length) return;
+      const hd0=getHold()[p.id]; const cut=[p.recAt.slice(0,16), hd0&&hd0.at?hd0.at:""].sort().pop();   // 이번 추천·이번 매수 시점
+      const all=every.filter(x=>(x.at||"")>=cut||x.id===fa), old=every.filter(x=>!all.includes(x));
+      if(old.length){ const d=document.createElement("details"); const sm=document.createElement("summary"); sm.className="meta"; sm.textContent="이전 추천·매매 때 알림 "+old.length+"건(지금 안내와 무관)";
+        d.append(sm); old.forEach(x=>d.append(alertCard(x,false))); setTimeout(()=>nbox.append(d),0); }
       if(!all.length) return;
       const fx=fa?all.find(x=>x.id===fa):null; const rest=all.filter(x=>x!==fx);
       const hh=el("h2",null,"알림"); hh.style.marginTop="2px"; nbox.append(hh);
@@ -1299,7 +1312,9 @@ function drawHistory(box){
   // 단기 스윙은 숨김 모의 기록(성적 부진) — 내가 산 적 있는 것만 보임
   [...state.picks].filter(p=>(p.method!=="swing"||hold[p.id])&&!hidden.has(p.id)&&REGION[histRegion].mk.includes(p.market)&&(histMine||!histRec||review(p).ok)).sort((a,b)=>a.recAt.localeCompare(b.recAt)).forEach(p=>{ (groups[p.ticker]=groups[p.ticker]||[]).push(p); });
   Object.values(groups).filter(g=>!histMine||g.some(x=>hold[x.id]&&!hold[x.id].sold)).sort((a,b)=>b[0].recAt.localeCompare(a[0].recAt)).forEach(g=>{
-    const p=g[0], mine=g.find(x=>hold[x.id]);
+    // 대표 행 = 지금 보유 중인 추천 > 가장 최근 추천(재추천되면 새 추천 기준으로 안내). 이전 추천은 분석창 '이전 추천 이력'에 간략히
+    const latest=g[g.length-1], held=[...g].reverse().find(x=>hold[x.id]&&!hold[x.id].sold);
+    const p=held||latest, mine=held||[...g].reverse().find(x=>hold[x.id]);
     const r=el("tr"); r.style.cursor="pointer";
     const rv=review(p);
     // 종목명은 한 줄: 긴 이름은 회사 형태 꼬리를 떼고, 그래도 넘치면 … (시장 표시는 항상 보이게)
@@ -1308,7 +1323,7 @@ function drawHistory(box){
     if(mine) nm.style.fontWeight="700"; nm.append(line);
     if(!rv.main && !g.some(x=>MAINM.has(x.method))) r.style.opacity=".5";
 
-    const label=(MLS[p.method]||p.method)+(new Set(g.map(x=>x.method)).size>1||g.length>1?" 외":"");
+    const label=(MLS[p.method]||p.method)+(g.length>1?" · 재추천 "+(g.length-1)+"회":"");
     // 종목명 아래 한 줄: 섹터 / 방식(테마면 테마명)
     { const th=themeOf(p); const pf=(state.prof||{})[p.ticker];
       const sec=pf&&(p.currency==="KRW"?(pf.industry||pf.sector):(pf.sector||pf.industry));
