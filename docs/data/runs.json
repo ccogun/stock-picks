@@ -1,15 +1,5 @@
 [
  {
-  "at": "2026-11-30T09:19+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ"
-  ],
-  "added": [
-   "KOSPI:BNK금융지주(strategy)"
-  ]
- },
- {
   "at": "2026-11-30T12:40+09:00",
   "scanned": [
    "KOSPI",
@@ -2004,5 +1994,14 @@
   "added": [
    "KOSDAQ:GST(테마 후보)"
   ]
+ },
+ {
+  "at": "2026-12-09T11:28+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": []
  }
 ]
