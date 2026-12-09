@@ -4,7 +4,7 @@
    "no": 497,
    "name": "토스(toss)",
    "totalCount": 6,
-   "changeRate": "4.14",
+   "changeRate": "3.96",
    "riseCount": 5,
    "fallCount": 1,
    "steadyCount": 0
@@ -13,7 +13,7 @@
    "no": 63,
    "name": "제지",
    "totalCount": 14,
-   "changeRate": "3.12",
+   "changeRate": "3.21",
    "riseCount": 9,
    "fallCount": 4,
    "steadyCount": 1
@@ -40,18 +40,18 @@
     "reutersCode": "012330",
     "stockName": "현대모비스",
     "sosok": "0",
-    "closePrice": "378,000",
-    "compareToPreviousClosePrice": "33,000",
+    "closePrice": "377,000",
+    "compareToPreviousClosePrice": "32,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "9.57",
-    "accumulatedTradingVolume": "717,933",
-    "accumulatedTradingValue": "269,033",
-    "localTradedAt": "2026-12-09T18:23:23+09:00",
-    "marketValue": "339,522",
+    "fluctuationsRatio": "9.28",
+    "accumulatedTradingVolume": "719,827",
+    "accumulatedTradingValue": "269,748",
+    "localTradedAt": "2026-12-09T19:21:23+09:00",
+    "marketValue": "338,624",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/012330",
     "newPcUrl": "https://stock.naver.com/domestic/stock/012330",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/012330_interest.png",
-    "accumulatedTradingVolumeRaw": "717933",
-    "accumulatedTradingValueRaw": "269033000000",
-    "marketValueRaw": "33952181130000",
-    "closePriceRaw": "378000",
-    "compareToPreviousClosePriceRaw": "33000"
+    "closePriceRaw": "377000",
+    "accumulatedTradingVolumeRaw": "719827",
+    "accumulatedTradingValueRaw": "269748000000",
+    "marketValueRaw": "33862360545000",
+    "compareToPreviousClosePriceRaw": "32000"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "003620",
     "stockName": "KG모빌리티",
     "sosok": "0",
-    "closePrice": "2,105",
-    "compareToPreviousClosePrice": "75",
+    "closePrice": "2,115",
+    "compareToPreviousClosePrice": "85",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "3.69",
-    "accumulatedTradingVolume": "733,173",
-    "accumulatedTradingValue": "1,534",
-    "localTradedAt": "2026-12-09T18:23:21+09:00",
-    "marketValue": "4,260",
+    "fluctuationsRatio": "4.19",
+    "accumulatedTradingVolume": "738,462",
+    "accumulatedTradingValue": "1,545",
+    "localTradedAt": "2026-12-09T19:21:23+09:00",
+    "marketValue": "4,280",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/003620",
     "newPcUrl": "https://stock.naver.com/domestic/stock/003620",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/003620_interest.png",
-    "accumulatedTradingVolumeRaw": "733173",
-    "accumulatedTradingValueRaw": "1534000000",
-    "marketValueRaw": "425999189760",
-    "closePriceRaw": "2105",
-    "compareToPreviousClosePriceRaw": "75"
+    "closePriceRaw": "2115",
+    "accumulatedTradingVolumeRaw": "738462",
+    "accumulatedTradingValueRaw": "1545000000",
+    "marketValueRaw": "428022938880",
+    "compareToPreviousClosePriceRaw": "85"
    }
   ]
  }
