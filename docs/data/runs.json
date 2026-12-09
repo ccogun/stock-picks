@@ -1,25 +1,5 @@
 [
  {
-  "at": "2026-12-02T00:20+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": [
-   "SP500:Moderna",
-   "SP500:Royal Caribbean Group",
-   "SP500:Lilly (Eli)",
-   "SP500:Hasbro(strategy)",
-   "SP500:Waters Corporation(strategy)",
-   "SP500:W. R. Berkley Corporation(strategy)",
-   "SP500:Block, Inc.(swing)",
-   "SP500:Norwegian Cruise Line Holdings(swing)",
-   "NASDAQ:Keurig Dr Pepper Inc.(strategy)",
-   "NASDAQ:Autodesk, Inc.(strategy)",
-   "NASDAQ:Monolithic Power Systems, Inc.(strategy)"
-  ]
- },
- {
   "at": "2026-12-02T01:20+09:00",
   "scanned": [
    "SP500",
@@ -2023,6 +2003,18 @@
    "SP500:Chipotle Mexican Grill(swing)",
    "NASDAQ:Vertex Pharmaceuticals Incorporated(strategy)",
    "NASDAQ:Roper Technologies, Inc.(strategy)"
+  ]
+ },
+ {
+  "at": "2026-12-10T00:45+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": [
+   "SP500:Henry Schein",
+   "NASDAQ:Airbnb, Inc."
   ]
  }
 ]

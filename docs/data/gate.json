@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:20+09:00",
+ "updated": "2026-12-10T00:47+09:00",
  "items": {
   "2026-11-20-KOSPI-investor-015760.KS": {
    "r": "pass",
@@ -1517,22 +1517,32 @@
    "r": "pass",
    "why": [],
    "at": "2026-12-10T00:20+09:00"
+  },
+  "2026-12-09-SP500-combined-HSIC": {
+   "r": "pass",
+   "why": [],
+   "at": "2026-12-10T00:47+09:00"
+  },
+  "2026-12-09-NASDAQ-chart-ABNB": {
+   "r": "pass",
+   "why": [],
+   "at": "2026-12-10T00:47+09:00"
   }
  },
  "stats": {
   "pass": {
    "n": 90,
-   "avgExcess": -1.09,
-   "win": 43.3
+   "avgExcess": -1.28,
+   "win": 41.1
   },
   "warn": {
    "n": 33,
-   "avgExcess": 4.76,
+   "avgExcess": 4.66,
    "win": 60.6
   },
   "fail": {
    "n": 51,
-   "avgExcess": -0.14,
+   "avgExcess": -0.24,
    "win": 52.9
   }
  }
