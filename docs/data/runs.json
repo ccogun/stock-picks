@@ -1,19 +1,5 @@
 [
  {
-  "at": "2026-11-30T12:40+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ"
-  ],
-  "added": [
-   "KOSDAQ:HK이노엔(strategy)",
-   "KOSDAQ:LIG아큐버(swing)",
-   "KOSDAQ:LIG아큐버(종합)",
-   "KOSDAQ:쏠리드(테마)",
-   "KOSDAQ:파이버프로(테마)"
-  ]
- },
- {
   "at": "2026-11-30T12:43+09:00",
   "scanned": [
    "KOSPI",
@@ -2003,5 +1989,16 @@
    "ETF_KR"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-09T12:22+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": [
+   "KOSPI:KT&G(strategy)"
+  ]
  }
 ]
