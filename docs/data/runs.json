@@ -1,13 +1,5 @@
 [
  {
-  "at": "2026-12-01T23:28+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-02T00:20+09:00",
   "scanned": [
    "SP500",
@@ -2015,5 +2007,22 @@
    "ETF_US"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-10T00:20+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": [
+   "SP500:Masco",
+   "SP500:Southwest Airlines(strategy)",
+   "SP500:American Express(strategy)",
+   "SP500:Everest Group(strategy)",
+   "SP500:Chipotle Mexican Grill(swing)",
+   "NASDAQ:Vertex Pharmaceuticals Incorporated(strategy)",
+   "NASDAQ:Roper Technologies, Inc.(strategy)"
+  ]
  }
 ]
