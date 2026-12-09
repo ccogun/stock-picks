@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:34",
+ "updated": "2026-12-09T10:24",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -99,6 +99,15 @@
    "currency": "USD",
    "price": 243.81,
    "at": "2026-12-08"
+  },
+  {
+   "id": "2026-12-09-KOSDAQ-theme_cand-319400.KQ",
+   "ticker": "319400.KQ",
+   "name": "현대무벡스",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 20375,
+   "at": "2026-12-09"
   }
  ],
  "history": {
@@ -431,6 +440,14 @@
    "u": 1796755111766,
    "ticker": "WM",
    "name": "Waste Management"
+  },
+  "2026-12-09-KOSDAQ-theme_cand-319400.KQ": {
+   "price": 20375,
+   "at": "2026-12-09",
+   "u": 1796779464047,
+   "ticker": "319400.KQ",
+   "name": "현대무벡스",
+   "by": "체결 수집기"
   }
  },
  "deleted": {
