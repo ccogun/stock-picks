@@ -197,8 +197,24 @@ def build(now) -> tuple[list[dict], dict]:
         g = next((g["group"] for g in groups if any(m in t["name"] for m in g.get("match", []))), None)
         if g:
             t["focus"] = g
-    hot = [t for t in allt if t["chg"] >= 2.0 and (t["up"] + t["down"] == 0 or t["up"] >= max(2 * t["down"], 3))]
-    hot = sorted(hot, key=lambda t: -t["score"])[:6]
+    pre = [t for t in allt if t["chg"] >= 2.0 and (t["up"] + t["down"] == 0 or t["up"] >= max(2 * t["down"], 3))]
+    pre = sorted(pre, key=lambda t: -t["score"])[:12]
+    with ThreadPoolExecutor(6) as ex:
+        for t, d in zip(pre, ex.map(lambda t: fetch_theme_detail(t["no"]), pre)):
+            t.update(d)
+    # 한 종목 급등이 평균을 끌어올린 테마는 제외(사용자 요청 12/9):
+    # +1% 이상 오른 종목 2개 이상, 그리고 1등 종목을 빼도 나머지 평균 +1% 이상일 때만 강한 테마
+    def broad(t):
+        ch = sorted((s["chg"] for s in t.get("stocks", [])), reverse=True)
+        if not ch:  # 종목 목록을 못 받았으면 기존 기준(평균·상승 종목 수)만 적용
+            return True
+        if len(ch) < 2:
+            return False
+        return sum(c >= 1.0 for c in ch) >= 2 and sum(ch[1:]) / len(ch[1:]) >= 1.0
+    hot = [t for t in pre if broad(t)][:6]
+    thin = [t["name"] for t in pre if t not in hot and t.get("stocks")]
+    if thin:
+        print("[themes] 한 종목 쏠림으로 강한 테마 제외:", ", ".join(thin))
     # 집중 테마는 +2% 못 미쳐도 오르는 쪽(평균 +0.8%↑, 상승 종목 우세)이면 함께 살펴봄(그룹별 상위 2개)
     foc = []
     for g in groups:
@@ -208,13 +224,15 @@ def build(now) -> tuple[list[dict], dict]:
     for t in hot + foc:
         t["focusHot"] = bool(t.get("focus"))
     sel = hot + foc + [t for t in allt if t.get("watch") and t not in hot and t not in foc][:6]
+    rest = [t for t in sel if "stocks" not in t]
     with ThreadPoolExecutor(6) as ex:
-        for t, d in zip(sel, ex.map(lambda t: fetch_theme_detail(t["no"]), sel)):
+        for t, d in zip(rest, ex.map(lambda t: fetch_theme_detail(t["no"]), rest)):
             t.update(d)
-            t["hot"] = t in hot
-            n = notes.get(t["name"]) or {}
-            if n.get("why"):
-                t["why"], t["whyDate"] = n["why"], n.get("date")
+    for t in sel:
+        t["hot"] = t in hot
+        n = notes.get(t["name"]) or {}
+        if n.get("why"):
+            t["why"], t["whyDate"] = n["why"], n.get("date")
     return sel, krx_markets()
 
 

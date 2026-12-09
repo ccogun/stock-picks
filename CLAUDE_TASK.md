@@ -126,7 +126,7 @@ n=$(gh run list -w market-loop -L 5 --json status -q '[.[]|select(.status=="in_p
 - 실적만으로는 추천하지 않는다(투자자 근거 + 차트 근거가 여전히 필수). 출처(DART 공시 날짜)를 적는다.
 
 ## 4-2. 이슈 테마 (한국, 한국 거래시간에만)
-테마 추천은 Actions(`scripts/themes.py`)가 자동으로 한다. Claude는 **테마 재료 확인과 예정 이슈 관리**만 한다.
+테마 추천은 Actions(`scripts/themes.py`)가 자동으로 한다. 강한 테마(`hot`)는 평균 +2% 이상이면서 +1% 이상 오른 종목이 2개 이상이고, 1등 종목을 빼도 나머지 평균이 +1% 이상인 테마만 잡는다(한 종목 쏠림 제외, 사용자 지정 12/9). Claude는 **테마 재료 확인과 예정 이슈 관리**만 한다.
 테마 종류는 제한 없음: 정치·선거, 전쟁·지정학, 계절·날씨, 질병·보건, 문화·소비, 정책·제도, 산업·기술.
 1. `docs/data/themes.json`의 `themes` 중 `hot: true`인데 `why`가 없거나 `whyDate`가 오늘이 아닌 테마는
    웹 검색으로 오늘 오른 이유(뉴스·공시·정책·사건)를 확인해 `docs/data/theme_notes.json`에 적는다.
