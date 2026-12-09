@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 128.81,
-   "lastAt": "2026-12-08T23:56:00-05:00"
+   "last": 128.8,
+   "lastAt": "2026-12-09T00:00:14-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 128.81,
-   "lastAt": "2026-12-08T23:56:00-05:00"
+   "last": 128.8,
+   "lastAt": "2026-12-09T00:00:14-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 128.81,
-   "lastAt": "2026-12-08T23:56:00-05:00"
+   "last": 128.8,
+   "lastAt": "2026-12-09T00:00:14-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 31.03,
-   "lastAt": "2026-12-08T23:56:19-05:00"
+   "last": 31.0,
+   "lastAt": "2026-12-09T00:00:27-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 412.3,
-   "lastAt": "2026-12-08T23:55:51-05:00"
+   "last": 412.0,
+   "lastAt": "2026-12-08T23:57:39-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 412.3,
-   "lastAt": "2026-12-08T23:55:51-05:00"
-  },
-  {
-   "id": "hold-2026-11-30-KOSDAQ-theme-368770.KQ-12041159",
-   "kind": "holding",
-   "ticker": "368770.KQ",
-   "name": "파이버프로",
-   "msg": "파이버프로 — 남은 물량 정리: 현재 12,330원(+8.5%) · 매도 남은 물량 전부 · 12,330원 부근(지정가) | 최고 종가 14,030원에서 2ATR 넘게 하락(추적 손절선 12,366원)",
-   "active": false,
-   "hitAt": "2026-12-04T11:59+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 412.0,
+   "lastAt": "2026-12-08T23:57:39-05:00"
   },
   {
    "id": "hold-2026-12-03-KOSDAQ-theme_cand-201490.KQ-12041159",
@@ -107,17 +96,6 @@
    "ticker": "201490.KQ",
    "name": "미투온",
    "msg": "미투온 — 경계 · 추가 매수 금지: 현재 2,580원(-4.1%) · 손절선 2,520원까지 2.4% 남음",
-   "active": false,
-   "hitAt": "2026-12-04T11:59+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-11-30-KOSDAQ-theme-368770.KQ-12041159",
-   "kind": "holding",
-   "ticker": "368770.KQ",
-   "name": "파이버프로",
-   "msg": "파이버프로 — 남은 물량 정리: 현재 12,330원(+8.5%) · 매도 남은 물량 전부 · 12,330원 부근(지정가) | 최고 종가 14,030원에서 2ATR 넘게 하락(추적 손절선 12,366원)",
    "active": false,
    "hitAt": "2026-12-04T11:59+09:00",
    "notified": true,
@@ -432,5 +410,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-09T13:56+09:00"
+ "checkedAt": "2026-12-09T14:00+09:00"
 }
