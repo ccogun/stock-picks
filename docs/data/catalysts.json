@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "ticker": "HSIC",
+   "name": "Henry Schein",
+   "date": "2026-12-03",
+   "type": "내부자",
+   "summary": "이사 William K. Daniel 1만주(83.31$, 약 83만$) 장내 매수 Form 4(12/4 제출, 계획 매수 아님) — 5월 69$·작년 8월 67$에 이은 반복 매수",
+   "strength": "중",
+   "upcoming": false,
+   "source": "SEC Form 4"
+  },
+  {
    "ticker": "005930.KS",
    "name": "삼성전자",
    "date": "2026-12-09",
@@ -301,5 +311,5 @@
    "source": "메디파나 11/29"
   }
  ],
- "updated": "2026-12-09T20:55"
+ "updated": "2026-12-10T00:55+09:00"
 }
