@@ -1156,13 +1156,9 @@ function openDetail(p){
     if(hd.sold){ bar.append(mkB("매도 취소",null,()=>{ if(!confirm("매도 기록을 지우고 다시 보유 중으로 돌릴까요?")) return; const v={...getHold()[p.id]}; delete v.sold; setHold(p.id,v); if(ghToken()) syncHoldings(); drawAdv(); drawSum(); if(state.tab==="ALL") drawList(); })); }
     else { const form=el("div"); form.style.display="none"; form.style.marginTop="10px";
       const pi=el("input"); pi.type="text"; pi.inputMode="decimal"; pi.value=cp?fmtNum(String(cp)):""; pi.placeholder="매도가";
-      Object.assign(pi.style,{width:"100%",boxSizing:"border-box",padding:"8px",borderRadius:"8px",border:"1px solid var(--line)",background:"var(--bg)",color:"var(--text)",fontSize:"16px"});
+      Object.assign(pi.style,{flex:"1",minWidth:"0",boxSizing:"border-box",padding:"8px",borderRadius:"8px",border:"1px solid var(--line)",background:"var(--bg)",color:"var(--text)",fontSize:"16px",textAlign:"right"});
       pi.addEventListener("input",()=>{ pi.value=fmtNum(pi.value); });
-      let part="전량"; const seg=el("div"); Object.assign(seg.style,{display:"flex",gap:"6px",margin:"8px 0"});
-      const segs=["전량","일부"].map(k=>{ const b=el("button",null,k==="전량"?"전량 매도":"일부 매도"); Object.assign(b.style,{flex:"1",padding:"7px",borderRadius:"8px",border:"1px solid var(--line)",fontSize:"14px"});
-        b.addEventListener("click",()=>{ part=k; paint(); }); return b; });
-      const paint=()=>segs.forEach((b,i)=>{ const on=(i===0)===(part==="전량"); b.style.background=on?"var(--accent)":"transparent"; b.style.color=on?"#fff":"var(--sub)"; });
-      paint(); seg.append(...segs);
+      const part="전량";
       const ok=mkB("저장","#2563eb",()=>{ const v=parseFloat(pi.value.replace(/,/g,"")); if(!v){ pi.focus(); return; }
         const cur={...getHold()[p.id]}; const rec={price:v, at:new Date().toISOString().slice(0,10)};
         if(part==="전량"){ cur.sold=rec;
@@ -1174,7 +1170,9 @@ function openDetail(p){
         kwToast(part==="전량"?"전량 매도 기록 · 이 종목 알림은 멈춰요":"일부 매도 기록 · 남은 물량은 계속 알려드려요");
         drawAdv(); drawSum(); if(state.tab==="ALL") drawList(); });
       const kw=mkB("영웅문에서 매도 주문 ↗",null,()=>openKiwoom(p));
-      form.append(pi,seg,ok); const kwRow=el("div"); kwRow.style.marginTop="8px"; kwRow.append(kw); form.append(kwRow);
+      ok.style.flex="0 0 auto"; ok.style.padding="9px 18px";
+      const row1=el("div"); Object.assign(row1.style,{display:"flex",gap:"8px",alignItems:"center"}); row1.append(pi,ok);
+      form.append(row1); const kwRow=el("div"); kwRow.style.marginTop="8px"; kwRow.append(kw); form.append(kwRow);
       bar.append(mkB("매도","#2563eb",()=>{ form.style.display=form.style.display==="none"?"":"none"; }));
       sum.append(bar, form); return; }
     sum.append(bar); };
