@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:25",
+ "updated": "2026-12-09T10:29",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -116,6 +116,24 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 12920,
+   "at": "2026-12-09"
+  },
+  {
+   "id": "2026-12-09-KOSPI-strategy-204320.KS",
+   "ticker": "204320.KS",
+   "name": "HL만도",
+   "market": "KOSPI",
+   "currency": "KRW",
+   "price": 40050,
+   "at": "2026-12-09"
+  },
+  {
+   "id": "2026-12-09-KOSDAQ-theme_cand-048770.KQ",
+   "ticker": "048770.KQ",
+   "name": "TPC로보틱스",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 4260,
    "at": "2026-12-09"
   }
  ],
@@ -464,6 +482,22 @@
    "u": 1796779535097,
    "ticker": "192250.KQ",
    "name": "케이사인",
+   "by": "체결 수집기"
+  },
+  "2026-12-09-KOSPI-strategy-204320.KS": {
+   "price": 40050,
+   "at": "2026-12-09",
+   "u": 1796779769135,
+   "ticker": "204320.KS",
+   "name": "HL만도",
+   "by": "체결 수집기"
+  },
+  "2026-12-09-KOSDAQ-theme_cand-048770.KQ": {
+   "price": 4260,
+   "at": "2026-12-09",
+   "u": 1796779769135,
+   "ticker": "048770.KQ",
+   "name": "TPC로보틱스",
    "by": "체결 수집기"
   }
  },
