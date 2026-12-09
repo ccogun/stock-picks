@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 132.55,
-   "lastAt": "2026-12-09T09:34:27-05:00"
+   "last": 133.53,
+   "lastAt": "2026-12-09T09:38:27-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 132.55,
-   "lastAt": "2026-12-09T09:34:27-05:00"
+   "last": 133.53,
+   "lastAt": "2026-12-09T09:38:27-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 132.55,
-   "lastAt": "2026-12-09T09:34:27-05:00"
+   "last": 133.53,
+   "lastAt": "2026-12-09T09:38:27-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 33.82,
-   "lastAt": "2026-12-09T09:34:25-05:00"
+   "last": 34.53,
+   "lastAt": "2026-12-09T09:38:26-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 425.6,
-   "lastAt": "2026-12-09T09:34:26-05:00"
+   "last": 425.51,
+   "lastAt": "2026-12-09T09:38:25-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 425.6,
-   "lastAt": "2026-12-09T09:34:26-05:00"
-  },
-  {
-   "id": "hold-2026-12-03-KOSDAQ-theme_cand-201490.KQ-12041451",
-   "kind": "holding",
-   "ticker": "201490.KQ",
-   "name": "미투온",
-   "msg": "미투온 — 전량 손절: 현재 2,520원(-6.4%) · 매도 전량 · 2,520원 부근(지정가) | 손절선 2,520원(-6.3%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-04T14:51+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 425.51,
+   "lastAt": "2026-12-09T09:38:25-05:00"
   },
   {
    "id": "hold-2026-12-04-KOSDAQ-theme-054920.KQ-12070908",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-09T23:34+09:00"
+ "checkedAt": "2026-12-09T23:38+09:00"
 }
