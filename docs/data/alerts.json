@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.37,
-   "lastAt": "2026-12-09T09:25:36-05:00"
+   "last": 130.57,
+   "lastAt": "2026-12-09T09:30:26-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.37,
-   "lastAt": "2026-12-09T09:25:36-05:00"
+   "last": 130.57,
+   "lastAt": "2026-12-09T09:30:26-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.37,
-   "lastAt": "2026-12-09T09:25:36-05:00"
+   "last": 130.57,
+   "lastAt": "2026-12-09T09:30:26-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 32.17,
-   "lastAt": "2026-12-09T09:25:43-05:00"
+   "last": 32.46,
+   "lastAt": "2026-12-09T09:30:25-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 416.95,
-   "lastAt": "2026-12-09T09:25:38-05:00"
+   "last": 417.05,
+   "lastAt": "2026-12-09T09:30:25-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 416.95,
-   "lastAt": "2026-12-09T09:25:38-05:00"
+   "last": 417.05,
+   "lastAt": "2026-12-09T09:30:25-05:00"
   },
   {
    "id": "hold-2026-12-04-KOSDAQ-theme-054920.KQ-12041447",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-09T19:43+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-02-NASDAQ-strategy-AEP-12092330",
+   "kind": "holding",
+   "ticker": "AEP",
+   "name": "American Electric Power Company, Inc.",
+   "msg": "American Electric Power Company, Inc. — 절반 부분 손절: 현재 $125.69(-3.4%) · 매도 절반 · $125.69 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 $125.30",
+   "active": false,
+   "hitAt": "2026-12-09T23:30+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-09T23:25+09:00"
+ "checkedAt": "2026-12-09T23:30+09:00"
 }
