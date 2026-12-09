@@ -54,6 +54,16 @@
    "ticker": "LLY",
    "name": "Lilly (Eli)",
    "date": "2026-12-07",
+   "type": "자사주",
+   "summary": "이노베이션 데이에 300억$ 자사주 매입 승인·분기 배당 15% 인상(1.99$), 시총 대비 약 2%로 주가 반응 미미(8-K 12/7)",
+   "strength": "중",
+   "upcoming": false,
+   "source": "SEC 8-K"
+  },
+  {
+   "ticker": "LLY",
+   "name": "Lilly (Eli)",
+   "date": "2026-12-07",
    "type": "임상",
    "summary": "TRIUMPH-5 직접비교 3상: 레타트루타이드 체중 -22.8% vs 젭바운드 -17.3%, 27년 1분기 허가 신청 예정(Reuters 12/7), 장초반 +2.4%",
    "strength": "강",
@@ -69,6 +79,16 @@
    "strength": "약",
    "upcoming": false,
    "source": "브릿지경제"
+  },
+  {
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "date": "2026-12-04",
+   "type": "기타",
+   "summary": "UBS 기술 콘퍼런스(12/2) 발언·NSA 양자내성암호 권고 업종 강세로 12/3 +11%·12/4 +8.3%, 개별 공시·실적 변화 없음(Trefis 12/7)",
+   "strength": "약",
+   "upcoming": false,
+   "source": "Trefis/InvestorsHub"
   },
   {
    "ticker": "FTNT",
@@ -281,5 +301,5 @@
    "source": "메디파나 11/29"
   }
  ],
- "updated": "2026-12-09T14:50"
+ "updated": "2026-12-09T20:55"
 }
