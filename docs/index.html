@@ -193,6 +193,13 @@ function applyQuotes(q){
     p.maxRet=Math.max(p.maxRet??p.ret,p.ret); p.minRet=Math.min(p.minRet??p.ret,p.ret);
     const ix=q[IDX[p.market]]; if(ix&&p.recIndex){ p.benchRet=+((ix.p/p.recIndex-1)*100).toFixed(2); p.excess=+(p.ret-p.benchRet).toFixed(2); } }
 }
+// 지수 카드를 누르면: 그 지역 시장(지수·ETF)의 국면 설명·고점 대비·20일 등락
+function openMarket(k){ const rg=REGION.KR.mk.includes(k)?"KR":"US"; const {sh}=makeSheet(REGION[rg].label+" 시장 상황");
+  for(const x of REGION[rg].mk){ const m=state.market[x]; if(!m) continue; const c=el("div","card");
+    const t=el("div"); t.append(el("b",null,MK[x]+" "), el("span","tag t-"+m.regime,m.regime)); c.append(t);
+    if(m.close!=null) c.append(el("div","meta",Number(m.close).toLocaleString()+" "+pct(m.chg1d)+" · 고점 대비 "+pct(m.fromPeak)+" · 20일 "+pct(m.chg20d)));
+    if(m.note) c.append(el("div",null,m.note)); sh.append(c); }
+  sh.append(el("div","note","시장 국면은 추천 점검(게이트)에 쓰여요. 지수 카드를 누르면 언제든 이 화면을 볼 수 있어요.")); }
 function drawMarkets(){
   const box=$("#markets"); box.replaceChildren();
   for(const k of Object.keys(MK).filter(k=>!k.startsWith("ETF_"))){   // ETF 묶음은 코스피·S&P와 같은 지수라 카드 중복 → 숨김
@@ -203,6 +210,7 @@ function drawMarkets(){
     top.append(nm); if(m) top.append(el("b",cls(m.chg1d),pct(m.chg1d)));
     d.append(top);
     d.append(m?el("div","v "+cls(m.chg1d),Number(m.close).toLocaleString()):el("div","meta","데이터 대기"));
+    d.style.cursor="pointer"; d.addEventListener("click",()=>openMarket(k));
     box.append(d);
   }
 }
@@ -1302,9 +1310,6 @@ function drawHistory(box){
     box.append(el("div","note",histRec?"종합·테마·투자자 추천 중 자동 점검을 통과한 것만 보여요. ✅ Claude 승인 · ⏳ 검토 대기 · 학습용 후보는 빠져요."
       :"흐린 줄은 학습용 후보(매수 추천 아님) · ⛔ 점검 제외/보류 · ⚠ 주의")); }
   box.append(scoreCard(state.picks.filter(p=>REGION[histRegion].mk.includes(p.market))));
-  for(const k of REGION[histRegion].mk){ const m=state.market[k]; if(!m) continue;
-    const n=el("div","note"); n.append(mkb(k)); n.firstChild.style.marginLeft="0";
-    n.append(document.createTextNode(" "+m.regime+" — "+m.note)); box.append(n); }
   const alBox=el("div"); box.append(alBox);
   fetch("data/alerts.json?t="+Date.now()).then(r=>r.ok?r.json():null).then(j=>{
     const al=((j&&j.alerts)||[]).filter(a=>a.kind!=="holding"&&(histRegion==="US")===!/\.(KS|KQ)$/.test(a.ticker));
