@@ -4,7 +4,7 @@
    "no": 56,
    "name": "NI(네트워크통합)",
    "totalCount": 7,
-   "changeRate": "4.71",
+   "changeRate": "6.30",
    "riseCount": 6,
    "fallCount": 1,
    "steadyCount": 0
@@ -13,9 +13,9 @@
    "no": 272,
    "name": "전자결제(전자화폐)",
    "totalCount": 13,
-   "changeRate": "4.62",
-   "riseCount": 11,
-   "fallCount": 2,
+   "changeRate": "5.17",
+   "riseCount": 13,
+   "fallCount": 0,
    "steadyCount": 0
   }
  ],
@@ -40,18 +40,18 @@
     "reutersCode": "124500",
     "stockName": "아이티센글로벌",
     "sosok": "1",
-    "closePrice": "24,450",
-    "compareToPreviousClosePrice": "2,500",
+    "closePrice": "24,850",
+    "compareToPreviousClosePrice": "2,900",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "11.39",
-    "accumulatedTradingVolume": "582,598",
-    "accumulatedTradingValue": "13,989",
-    "localTradedAt": "2026-12-10T12:22:20+09:00",
-    "marketValue": "5,674",
+    "fluctuationsRatio": "13.21",
+    "accumulatedTradingVolume": "642,440",
+    "accumulatedTradingValue": "15,461",
+    "localTradedAt": "2026-12-10T13:20:20+09:00",
+    "marketValue": "5,766",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/124500",
     "newPcUrl": "https://stock.naver.com/domestic/stock/124500",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/124500_interest.png",
-    "accumulatedTradingVolumeRaw": "582598",
-    "accumulatedTradingValueRaw": "13989000000",
-    "marketValueRaw": "567350685150",
-    "compareToPreviousClosePriceRaw": "2500",
-    "closePriceRaw": "24450"
+    "closePriceRaw": "24850",
+    "accumulatedTradingValueRaw": "15461000000",
+    "marketValueRaw": "576632495950",
+    "compareToPreviousClosePriceRaw": "2900",
+    "accumulatedTradingVolumeRaw": "642440"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "037950",
     "stockName": "엘컴텍",
     "sosok": "1",
-    "closePrice": "3,135",
-    "compareToPreviousClosePrice": "80",
+    "closePrice": "3,150",
+    "compareToPreviousClosePrice": "95",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "2.62",
-    "accumulatedTradingVolume": "23,707",
-    "accumulatedTradingValue": "74",
-    "localTradedAt": "2026-12-10T12:22:20+09:00",
-    "marketValue": "529",
+    "fluctuationsRatio": "3.11",
+    "accumulatedTradingVolume": "27,651",
+    "accumulatedTradingValue": "86",
+    "localTradedAt": "2026-12-10T13:20:20+09:00",
+    "marketValue": "532",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/037950",
     "newPcUrl": "https://stock.naver.com/domestic/stock/037950",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/037950_interest.png",
-    "accumulatedTradingVolumeRaw": "23707",
-    "accumulatedTradingValueRaw": "74000000",
-    "marketValueRaw": "52948591905",
-    "compareToPreviousClosePriceRaw": "80",
-    "closePriceRaw": "3135"
+    "closePriceRaw": "3150",
+    "accumulatedTradingValueRaw": "86000000",
+    "marketValueRaw": "53201934450",
+    "compareToPreviousClosePriceRaw": "95",
+    "accumulatedTradingVolumeRaw": "27651"
    }
   ]
  }
