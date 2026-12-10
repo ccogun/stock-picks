@@ -1410,17 +1410,25 @@ function drawSold(box, hold){
   c.append(el("div","note","'보유 시'는 지금 현재가로 계속 들고 있었을 때의 손익률, 그 아래 작은 글씨는 판 뒤 주가 변화예요. 판 뒤 내렸으면 잘 판 것, 올랐으면 일찍 판 것으로 셌어요. 현재가 한 시점만 본 결과라 앞으로 바뀔 수 있어요."));
   c.append(el("div","note","종목별 투자 금액을 저장하지 않아서, 평균은 종목마다 같은 금액을 샀다고 가정한 값이에요. 한국·미국 모두 표시해요."));
   box.append(c);
-  const t=el("table"); const h=el("tr"); ["종목","매도가","현재가","실현","보유 시"].forEach((x,i)=>h.append(el("th",i?"r":"",x))); t.append(h);
-  rows.forEach(({p,v,r,cp,h:hr,after})=>{ const tr=el("tr"); tr.style.cursor="pointer";
+  // 한 종목 = 두 줄: ①종목명 … 실현 → 보유 시  ②매수·매도·현재가·날짜 … 판정
+  const list=el("div","card"); list.style.padding="4px 12px";
+  rows.forEach(({p,v,r,cp,h:hr,after},i)=>{ const it=el("div"); it.style.cursor="pointer";
+    Object.assign(it.style,{padding:"10px 0",borderTop:i?"1px solid var(--line)":"none"});
     const days=Math.round((new Date(v.sold.at)-new Date(v.at||p.recDate))/86400000);
-    const nm=el("td",null,shortName(p.name)); nm.append(mkb(p.market));
-    nm.append(el("div","meta","매수 "+price(v.price,p.currency)+" · "+v.sold.at.slice(5)+(days>=0?" ("+days+"일)":"")));
-    const hc=el("td","r");
-    if(cp!=null){ hc.append(el("div",cls(hr),pct(hr))); const a=el("div","meta",(after>0?"▲ 일찍 팖 ":"▼ 잘 팖 ")+pct(after)); a.style.color=after>0?"var(--up)":"var(--down)"; hc.append(a); }
-    else hc.append(el("span","meta","–"));
-    tr.append(nm, el("td","r",price(v.sold.price,p.currency)), el("td","r",cp!=null?price(cp,p.currency):"–"), el("td","r "+cls(r),pct(r)), hc);
-    tr.addEventListener("click",()=>openDetail(p)); t.append(tr); });
-  box.append(t);
+    const r1=el("div"); Object.assign(r1.style,{display:"flex",alignItems:"center",gap:"6px"});
+    const nm=el("b",null,shortName(p.name)); Object.assign(nm.style,{overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap",minWidth:"0",flex:"1"});
+    const mb=mkb(p.market); mb.style.flex="none";
+    const rt=el("span"); rt.style.whiteSpace="nowrap"; rt.style.flex="none";
+    rt.append(el("span","meta","실현 "), el("b",cls(r),pct(r)));
+    if(cp!=null) rt.append(el("span","meta"," → 보유 시 "), el("b",cls(hr),pct(hr)));
+    r1.append(nm, mb, rt);
+    const r2=el("div"); Object.assign(r2.style,{display:"flex",justifyContent:"space-between",gap:"8px",marginTop:"3px",fontSize:"13px"});
+    const info=el("span","meta","매수 "+price(v.price,p.currency)+" · 매도 "+price(v.sold.price,p.currency)+(cp!=null?" · 현재 "+price(cp,p.currency):"")+" · "+v.sold.at.slice(5)+(days>=0?"("+days+"일)":""));
+    Object.assign(info.style,{overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap",minWidth:"0"});
+    r2.append(info);
+    if(cp!=null){ const j=el("span",null,(after>0?"▲ 일찍 팖 ":"▼ 잘 팖 ")+pct(after)); Object.assign(j.style,{whiteSpace:"nowrap",flex:"none",fontWeight:"700",color:after>0?"var(--up)":"var(--down)"}); r2.append(j); }
+    it.append(r1, r2); it.addEventListener("click",()=>openDetail(p)); list.append(it); });
+  box.append(list);
 }
 // 알림의 "분석" 버튼: 주소 ?s=종목코드(또는 #s=) → 그 종목 분석창을 바로 연다(산 종목 > 최근 추천 순)
 function openFromHash(){ const q=new URLSearchParams(location.search).get("s"); { const a=new URLSearchParams(location.search).get("a"); if(a) state.focusAlert=a; } const m=location.hash.match(/^#s=([^&]+)/);
