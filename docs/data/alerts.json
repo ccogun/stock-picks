@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 133.7,
-   "lastAt": "2026-12-10T02:51:01-05:00"
+   "last": 133.65,
+   "lastAt": "2026-12-10T02:55:10-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 133.7,
-   "lastAt": "2026-12-10T02:51:01-05:00"
+   "last": 133.65,
+   "lastAt": "2026-12-10T02:55:10-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 133.7,
-   "lastAt": "2026-12-10T02:51:01-05:00"
+   "last": 133.65,
+   "lastAt": "2026-12-10T02:55:10-05:00"
   },
   {
    "id": "soxl-11",
@@ -58,7 +58,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 34.52,
-   "lastAt": "2026-12-10T02:51:09-05:00"
+   "lastAt": "2026-12-10T02:55:07-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 429.27,
-   "lastAt": "2026-12-10T02:51:03-05:00"
+   "last": 429.12,
+   "lastAt": "2026-12-10T02:53:54-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 429.27,
-   "lastAt": "2026-12-10T02:51:03-05:00"
-  },
-  {
-   "id": "hold-kw-2026-12-04-KOSPI-strategy-097950.KS-12071344",
-   "kind": "holding",
-   "ticker": "097950.KS",
-   "name": "CJ제일제당",
-   "msg": "CJ제일제당 — 영웅문 감시가 변경(185,000원): 현재 191,700원(+2.8%) · 자동감시주문 손절가 180,800원 → 185,000원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-07T13:44+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 429.12,
+   "lastAt": "2026-12-10T02:53:54-05:00"
   },
   {
    "id": "hold-2026-12-07-KOSDAQ-theme-184230.KQ-12071416",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-10T16:51+09:00"
+ "checkedAt": "2026-12-10T16:55+09:00"
 }
