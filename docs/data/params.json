@@ -10,7 +10,7 @@
    "quality": 0,
    "reversal": 0,
    "macd": -5,
-   "bollinger": 0,
+   "bollinger": 5,
    "swing": -5,
    "trendline": 0,
    "zone": 0
@@ -76,6 +76,13 @@
    "old": 0,
    "new": -5,
    "reason": "macd 신호 최근 13건 적중 30.8%, 평균 -2.24%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-11T01:21+09:00",
+   "param": "weight.bollinger",
+   "old": 0,
+   "new": 5,
+   "reason": "bollinger 신호 최근 9건 적중 66.7%, 평균 2.64%p → 기준 완화"
   }
  ],
  "lastChange": {
@@ -86,6 +93,7 @@
   "breakout_vol": "2026-12-08T04:20+09:00",
   "weight.breakout": "2026-12-08T04:20+09:00",
   "rs_min": "2026-12-09T01:20+09:00",
-  "weight.macd": "2026-12-10T09:22+09:00"
+  "weight.macd": "2026-12-10T09:22+09:00",
+  "weight.bollinger": "2026-12-11T01:21+09:00"
  }
 }

@@ -1,14 +1,5 @@
 [
  {
-  "at": "2026-12-02T13:38+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "ETF_KR"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-02T14:20+09:00",
   "scanned": [
    "KOSPI",
@@ -2052,5 +2043,14 @@
    "NASDAQ:Rocket Lab Corporation(strategy)",
    "NASDAQ:Datadog, Inc.(strategy)"
   ]
+ },
+ {
+  "at": "2026-12-11T01:20+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": []
  }
 ]
