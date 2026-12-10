@@ -1420,13 +1420,17 @@ function drawSold(box, hold){
     const mb=mkb(p.market); mb.style.flex="none";
     const rt=el("span"); rt.style.whiteSpace="nowrap"; rt.style.flex="none";
     rt.append(el("span","meta","실현 "), el("b",cls(r),pct(r)));
-    if(cp!=null) rt.append(el("span","meta"," → 보유 시 "), el("b",cls(hr),pct(hr)));
+    if(cp!=null) rt.append(el("span","meta"," → 보유 "), el("b",cls(hr),pct(hr)));
     r1.append(nm, mb, rt);
     const r2=el("div"); Object.assign(r2.style,{display:"flex",justifyContent:"space-between",gap:"8px",marginTop:"3px",fontSize:"13px"});
-    const info=el("span","meta","매수 "+price(v.price,p.currency)+" · 매도 "+price(v.sold.price,p.currency)+(cp!=null?" · 현재 "+price(cp,p.currency):"")+" · "+v.sold.at.slice(5)+(days>=0?"("+days+"일)":""));
+    const nb=x=>p.currency==="KRW"?Math.round(x).toLocaleString():"$"+(+x).toFixed(2);
+    const info=el("span","meta","매수 "+nb(v.price)+" → 매도 "+nb(v.sold.price)+"");
+    info.title=v.sold.at+(days>=0?" ("+days+"일 보유)":"");
     Object.assign(info.style,{overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap",minWidth:"0"});
     r2.append(info);
-    if(cp!=null){ const j=el("span",null,(after>0?"▲ 일찍 팖 ":"▼ 잘 팖 ")+pct(after)); Object.assign(j.style,{whiteSpace:"nowrap",flex:"none",fontWeight:"700",color:after>0?"var(--up)":"var(--down)"}); r2.append(j); }
+    if(cp!=null){ const j=el("span"); Object.assign(j.style,{whiteSpace:"nowrap",flex:"none"});
+      const jj=el("b",null,(after>0?"▲ 일찍 팖 ":"▼ 잘 팖 ")+pct(after)); jj.style.color=after>0?"var(--up)":"var(--down)";
+      j.append(el("span","meta","현재 "+nb(cp)+" "), jj); r2.append(j); }
     it.append(r1, r2); it.addEventListener("click",()=>openDetail(p)); list.append(it); });
   box.append(list);
 }
