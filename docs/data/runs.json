@@ -1,18 +1,5 @@
 [
  {
-  "at": "2026-12-02T10:20+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ"
-  ],
-  "added": [
-   "KOSPI:LG생활건강(strategy)",
-   "KOSPI:일진전기(테마)",
-   "KOSDAQ:비나텍(테마)",
-   "KOSPI:HD현대일렉트릭(테마 후보)"
-  ]
- },
- {
   "at": "2026-12-02T10:36+09:00",
   "scanned": [
    "KOSPI",
@@ -2044,6 +2031,18 @@
    "KOSPI",
    "KOSDAQ",
    "ETF_KR"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-10T18:20+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "SP500",
+   "NASDAQ",
+   "ETF_KR",
+   "ETF_US"
   ],
   "added": []
  }
