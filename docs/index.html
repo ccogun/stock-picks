@@ -214,6 +214,69 @@ function drawMarkets(){
     box.append(d);
   }
 }
+// 성적표 숫자를 누르면: 해당 종목 목록 + 분석 글
+function openScore(k){
+  const P=state.picks, avgOf=a=>a.length?a.reduce((x,p)=>x+p.excess,0)/a.length:null;
+  const act=P.filter(p=>p.status==="active"), actEx=act.filter(p=>p.excess!=null&&counting(p));
+  const closed=P.filter(p=>p.status==="closed"), isGood=p=>(p.verdict||"").startsWith("잘한");
+  const withEx=P.filter(p=>p.excess!=null&&counting(p));
+  const {sh}=makeSheet(k);
+  const para=t=>{ const d=el("div",null,t); d.style.margin="4px 0"; return d; };
+  const ana=el("div","card"); ana.append(el("b",null,"분석")); sh.append(ana);
+  // 방식별 묶음 표: 방식 · 개수 · 평균 지수 대비 · (적중)
+  const byM=(arr,withHit)=>{ const g={}; arr.forEach(p=>{ (g[p.method]=g[p.method]||[]).push(p); });
+    const rows=Object.entries(g).map(([m,a])=>({m,n:a.length,ex:avgOf(a.filter(p=>p.excess!=null)),hit:a.filter(isGood).length})).sort((x,y)=>(y.ex??-99)-(x.ex??-99));
+    const t=el("table"); t.style.fontSize="13px"; const h=el("tr"); ["방식","개수","평균 지수 대비"].concat(withHit?["잘한"]:[]).forEach((x,i)=>h.append(el("th",i?"r":"",x))); t.append(h);
+    rows.forEach(r=>{ const tr=el("tr"); tr.append(el("td",null,MLS[r.m]||r.m), el("td","r",String(r.n)), el("td","r "+cls(r.ex),r.ex!=null?pct(r.ex):"–")); if(withHit) tr.append(el("td","r",r.hit+"/"+r.n)); t.append(tr); });
+    return {t,rows}; };
+  let list=[], val=p=>p.excess, valLabel="지수 대비";
+  if(k==="전체 추천"){
+    const kr=P.filter(p=>p.currency==="KRW").length, cand=P.filter(p=>p.method==="theme_cand").length;
+    ana.append(para("지금까지 "+P.length+"개 추천 — 한국 "+kr+" · 미국 "+(P.length-kr)+". 진행 중 "+act.length+", 종료 "+closed.length+"."));
+    ana.append(para("이 중 테마 후보(학습용) "+cand+"개는 정식 추천이 아니라 데이터를 모으려고 넣은 종목이에요."));
+    const {t}=byM(withEx,false); ana.append(t);
+    list=[...P].sort((a,b)=>(b.recDate||"").localeCompare(a.recDate||""));
+  } else if(k==="진행 중"){
+    const up=actEx.filter(p=>p.excess>0).length, av=avgOf(actEx);
+    ana.append(para("진행 중 "+act.length+"개 중 집계된 "+actEx.length+"개 — 지수 상회 "+up+" ("+(actEx.length?Math.round(up/actEx.length*100):0)+"%), 평균 지수 대비 "+pct(av)+"."));
+    const near=act.filter(p=>p.livePrice&&p.stop&&p.livePrice<=+p.stop*1.03).length;
+    if(near) ana.append(para("손절선 3% 안쪽까지 내려온 종목 "+near+"개 — 곧 '아쉬운'으로 끝날 수 있어요."));
+    const {t,rows}=byM(actEx,false); ana.append(t);
+    if(rows.length) ana.append(para("지금 가장 잘 가는 방식은 '"+(MLS[rows[0].m]||rows[0].m)+"', 가장 약한 방식은 '"+(MLS[rows.at(-1).m]||rows.at(-1).m)+"'이에요."));
+    list=[...act].sort((a,b)=>(b.excess??-99)-(a.excess??-99));
+  } else if(k==="지수 상회"){
+    const w=actEx.filter(p=>p.excess>0), share=w.length/(actEx.length||1);
+    ana.append(para("진행 중 "+actEx.length+"개 중 "+w.length+"개("+Math.round(share*100)+"%)가 지수보다 앞서 있어요. 평균 +"+(avgOf(w)??0).toFixed(2)+"%p."));
+    ana.append(para(share>=0.55?"절반 넘게 지수를 이기고 있어요 — 추천이 시장보다 낫다는 신호예요.":share<=0.45?"절반이 안 돼요 — 지금은 지수를 사는 것보다 못한 상태예요.":"절반 정도라 아직은 지수와 비슷한 수준이에요."));
+    const big=w.filter(p=>p.excess>=3).length; ana.append(para("이 중 '잘한 추천' 기준(+3%p 이상)을 넘은 종목은 "+big+"개예요."));
+    const {t}=byM(w,false); ana.append(t);
+    list=[...w].sort((a,b)=>b.excess-a.excess);
+  } else if(k==="적중률"){
+    const g=closed.filter(isGood).length, stops=closed.filter(p=>p.closeReason==="손절선 이탈").length;
+    ana.append(para("종료 "+closed.length+"개 중 잘한 추천 "+g+"개("+(closed.length?Math.round(g/closed.length*100):0)+"%). 손절로 끝난 게 "+stops+"개예요."));
+    ana.append(para("손절선을 깨면 바로 종료되고, 잘 가는 종목은 평가 기간이 끝날 때까지 '진행 중'이라 종료 기록에는 실패가 먼저 쌓여요. 적중률이 낮게 나오는 큰 이유예요. 진행 중 지수 상회 비율과 같이 보세요."));
+    const {t}=byM(closed,true); ana.append(t);
+    list=[...closed].sort((a,b)=>(isGood(b)-isGood(a))||((b.excess??-99)-(a.excess??-99)));
+  } else {
+    const av=avgOf(withEx), pos=withEx.filter(p=>p.excess>0).length;
+    const srt=[...withEx].sort((a,b)=>a.excess-b.excess), med=srt.length?srt[Math.floor(srt.length/2)].excess:null;
+    ana.append(para("집계된 "+withEx.length+"개 평균 "+pct(av)+", 중간값 "+pct(med)+". 지수를 이긴 종목 "+pos+"개."));
+    ana.append(para(av!=null&&med!=null&&av<med?"평균이 중간값보다 낮아요 — 크게 빠진 몇 종목이 평균을 끌어내리고 있어요.":"평균이 중간값보다 높아요 — 크게 오른 몇 종목이 평균을 끌어올리고 있어요."));
+    const {t}=byM(withEx,false); ana.append(t);
+    list=[...withEx].sort((a,b)=>b.excess-a.excess);
+  }
+  ana.append(el("div","note","참고용 집계예요. 투자 판단은 본인 몫이에요."));
+  // 목록: 종목 · 방식 · 지수 대비 · 추천일
+  const c=el("div","card"); c.style.padding="4px 12px"; c.append(el("div","meta",list.length+"개 · 누르면 분석창")); sh.append(c);
+  list.forEach((p,i)=>{ const it=el("div"); Object.assign(it.style,{display:"flex",alignItems:"center",gap:"6px",padding:"8px 0",borderTop:"1px solid var(--line)",cursor:"pointer"});
+    const nm=el("span",null,shortName(p.name)); Object.assign(nm.style,{flex:"1",minWidth:"0",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap",fontWeight:"600"});
+    const mb=mkb(p.market); mb.style.flex="none";
+    const md=el("span","meta",MLS[p.method]||p.method); md.style.flex="none";
+    const v=val(p); const vv=el("span",(v!=null?cls(v):"meta"),v!=null?pct(v):"–"); Object.assign(vv.style,{flex:"none",width:"72px",textAlign:"right",fontWeight:"700"});
+    const dt=el("span","meta",(p.recDate||"").slice(5)); dt.style.flex="none";
+    it.append(nm,mb,md,vv,dt); if(p.status==="closed"){ const vd=isGood(p)?"✓":"✗"; nm.prepend(vd+" "); }
+    it.addEventListener("click",()=>openDetail(p)); c.append(it); });
+}
 function drawScore(){
   const closed = state.picks.filter(p=>p.status==="closed");
   const good = closed.filter(p=>(p.verdict||"").startsWith("잘한")).length;
@@ -228,7 +291,8 @@ function drawScore(){
   const box=$("#score"); box.replaceChildren();
   for(const [k,v] of items){const d=el("div"); const sb=el("div","sub",k.replace(/\(.*\)$/,"")); const kp=k.match(/\(.*\)$/);
     if(kp){ const ss=el("span",null,kp[0]); ss.style.fontSize="9.5px"; sb.append(ss); } d.append(sb); const [a,b]=v.split("|"); const n=el("div","n"+(k==="평균 지수 대비"?" "+cls(avgEx):""),a);
-    if(b){ const sm=el("span",null," "+b); Object.assign(sm.style,{fontSize:"11px",fontWeight:"400",color:"var(--sub)"}); n.append(sm); } d.append(n); box.append(d);}
+    if(b){ const sm=el("span",null," "+b); Object.assign(sm.style,{fontSize:"11px",fontWeight:"400",color:"var(--sub)"}); n.append(sm); } d.append(n);
+    d.style.cursor="pointer"; d.addEventListener("click",()=>openScore(k)); box.append(d);}
 }
 // 성적 카드: 진행 중 성적 + 종료 이유 + 손절 뒤 추적(손절 종료 종목의 지금 가격)
 function scoreCard(ps){ const c=document.createElement("details"); c.className="card"; c.style.padding="8px 12px"; c.open=!!window._scOpen;
