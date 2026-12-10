@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:20+09:00",
+ "updated": "2026-12-11T02:14+09:00",
  "markets": {
   "KOSPI": {
    "phase": "after",
@@ -125,7 +125,7 @@
     {
      "ticker": "VRSK",
      "name": "Verisk Analytics",
-     "price": 211.55,
+     "price": 211.175,
      "signals": [
       "pullback",
       "macd"
@@ -134,10 +134,10 @@
       "20일선 눌림 반등",
       "MACD 상승 전환 — MACD선이 시그널선을 아래에서 위로 돌파(골든크로스)"
      ],
-     "rs_pct": 92.0,
+     "rs_pct": 92.4,
      "flow": null,
-     "stop": 197.69,
-     "target": 239.26,
+     "stop": 197.32,
+     "target": 238.89,
      "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 2,
      "support": 0,
@@ -146,7 +146,7 @@
     {
      "ticker": "APP",
      "name": "AppLovin",
-     "price": 439.82,
+     "price": 438.29,
      "signals": [
       "macd"
      ],
@@ -155,62 +155,43 @@
      ],
      "rs_pct": 98.8,
      "flow": null,
-     "stop": 388.31,
-     "target": 542.83,
+     "stop": 386.78,
+     "target": 541.3,
      "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
      "score": 19.9
     },
     {
-     "ticker": "RCL",
-     "name": "Royal Caribbean Group",
-     "price": 332.01,
-     "signals": [
-      "trendline"
-     ],
-     "why": [
-      "빗각 지지선 반등 — 09/23·12/07 저점을 이은 상승 빗각 지지선(327)에서 양봉 반등"
-     ],
-     "rs_pct": 97.0,
-     "flow": null,
-     "stop": 318.57,
-     "target": 358.88,
-     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 19.7
-    },
-    {
      "ticker": "AWK",
      "name": "American Water Works",
-     "price": 156.63,
+     "price": 156.74,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 10/08·12/01 저점을 이은 상승 빗각 지지선(155)에서 양봉 반등"
      ],
-     "rs_pct": 83.2,
+     "rs_pct": 84.8,
      "flow": null,
-     "stop": 150.82,
-     "target": 168.24,
+     "stop": 150.87,
+     "target": 168.47,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 18.3
+     "score": 18.5
     },
     {
      "ticker": "ABBV",
      "name": "AbbVie",
-     "price": 290.405,
+     "price": 290.41,
      "signals": [
       "trendline"
      ],
      "why": [
       "빗각 지지선 반등 — 09/09·12/01 저점을 이은 상승 빗각 지지선(288)에서 양봉 반등"
      ],
-     "rs_pct": 81.6,
+     "rs_pct": 81.8,
      "flow": null,
      "stop": 280.59,
      "target": 305.52,
@@ -220,66 +201,47 @@
      "score": 18.2
     },
     {
-     "ticker": "MCD",
-     "name": "McDonald's",
-     "price": 281.55,
+     "ticker": "UDR",
+     "name": "UDR, Inc.",
+     "price": 36.48,
      "signals": [
       "trendline"
      ],
      "why": [
-      "빗각 지지선 반등 — 10/05·12/01 저점을 이은 상승 빗각 지지선(278)에서 양봉 반등"
+      "빗각 지지선 반등 — 10/05·12/01 저점을 이은 상승 빗각 지지선(36)에서 양봉 반등"
      ],
-     "rs_pct": 78.4,
+     "rs_pct": 57.8,
      "flow": null,
-     "stop": 271.15,
-     "target": 302.35,
-     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 17.8
-    },
-    {
-     "ticker": "ALL",
-     "name": "Allstate",
-     "price": 264.56,
-     "signals": [
-      "trendline"
-     ],
-     "why": [
-      "빗각 지지선 반등 — 10/05·12/03 저점을 이은 상승 빗각 지지선(263)에서 양봉 반등"
-     ],
-     "rs_pct": 58.2,
-     "flow": null,
-     "stop": 256.62,
-     "target": 277.34,
+     "stop": 35.22,
+     "target": 38.99,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
      "score": 15.8
     },
     {
-     "ticker": "ETR",
-     "name": "Entergy",
-     "price": 106.93,
+     "ticker": "JKHY",
+     "name": "Jack Henry & Associates",
+     "price": 162.31,
      "signals": [
-      "trendline"
+      "bollinger"
      ],
      "why": [
-      "빗각 지지선 반등 — 09/28·11/20 저점을 이은 상승 빗각 지지선(106)에서 양봉 반등"
+      "볼린저 하단 반등 — 볼린저밴드 하단을 찍고 다시 밴드 안으로 반등"
      ],
-     "rs_pct": 50.2,
+     "rs_pct": 49.0,
      "flow": null,
-     "stop": 103.68,
-     "target": 111.15,
-     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "stop": 152.85,
+     "target": 181.24,
+     "chartNote": "변동성 하단(볼린저밴드 하단)까지 밀렸다가 되돌아온 자리입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
-     "score": 15.0
+     "score": 14.9
     },
     {
      "ticker": "VTR",
      "name": "Ventas",
-     "price": 88.87,
+     "price": 88.75,
      "signals": [
       "trendline"
      ],
@@ -288,7 +250,7 @@
      ],
      "rs_pct": 43.8,
      "flow": null,
-     "stop": 86.2,
+     "stop": 86.09,
      "target": 93.92,
      "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
@@ -296,39 +258,58 @@
      "score": 14.4
     },
     {
-     "ticker": "TSLA",
-     "name": "Tesla, Inc.",
-     "price": 352.515,
-     "signals": [
-      "zone"
-     ],
-     "why": [
-      "지지 가격대 반등 — 스윙 저점 3번 모인 가격대(328~348)에 어제 닿고 오늘 반등 확인"
-     ],
-     "rs_pct": 38.4,
-     "flow": null,
-     "stop": 318.17,
-     "target": 421.21,
-     "chartNote": "여러 번 바닥이 됐던 가격대에 닿은 다음 날 반등을 확인하고 산 자리(▲)입니다. 가격대 아래로 3% 넘게 내려가면 지지가 깨진 것으로 보고 종료합니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 0,
-     "support": 1,
-     "score": 13.8
-    },
-    {
      "ticker": "FISV",
      "name": "Fiserv",
-     "price": 49.48,
+     "price": 49.46,
      "signals": [
       "book_granville4"
      ],
      "why": [
       "『차트의 기술』 그랜빌 ④: 20일선 아래로 크게 벌어진 급락(회귀 매수)"
      ],
-     "rs_pct": 36.4,
+     "rs_pct": 36.6,
      "flow": null,
-     "stop": 48.0,
-     "target": 52.45,
+     "stop": 47.98,
+     "target": 52.43,
      "chartNote": "『차트의 기술』에 나온 매수 기법 중 6년 검증에서 평소보다 성과가 좋았던 신호가 나온 자리(▲)입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 0,
+     "support": 1,
+     "score": 13.7
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla, Inc.",
+     "price": 350.425,
+     "signals": [
+      "zone"
+     ],
+     "why": [
+      "지지 가격대 반등 — 스윙 저점 3번 모인 가격대(328~348)에 어제 닿고 오늘 반등 확인"
+     ],
+     "rs_pct": 36.8,
+     "flow": null,
+     "stop": 318.17,
+     "target": 414.94,
+     "chartNote": "여러 번 바닥이 됐던 가격대에 닿은 다음 날 반등을 확인하고 산 자리(▲)입니다. 가격대 아래로 3% 넘게 내려가면 지지가 깨진 것으로 보고 종료합니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 0,
+     "support": 1,
+     "score": 13.7
+    },
+    {
+     "ticker": "CI",
+     "name": "Cigna",
+     "price": 267.55,
+     "signals": [
+      "trendline"
+     ],
+     "why": [
+      "빗각 지지선 반등 — 10/01·12/03 저점을 이은 상승 빗각 지지선(266)에서 양봉 반등"
+     ],
+     "rs_pct": 35.8,
+     "flow": null,
+     "stop": 259.13,
+     "target": 284.38,
+     "chartNote": "두 저점을 이은 빗각 지지선에 닿은 뒤 양봉으로 반등한 자리입니다. 선이 깨지면 근거가 사라지므로 손절을 짧게 잡았고, 목표는 고점을 이은 저항선입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
      "score": 13.6
@@ -336,26 +317,45 @@
     {
      "ticker": "HRL",
      "name": "Hormel Foods",
-     "price": 18.995,
+     "price": 18.95,
      "signals": [
       "book_granville4"
      ],
      "why": [
       "『차트의 기술』 그랜빌 ④: 20일선 아래로 크게 벌어진 급락(회귀 매수)"
      ],
-     "rs_pct": 30.2,
+     "rs_pct": 29.6,
      "flow": null,
-     "stop": 18.43,
-     "target": 20.13,
+     "stop": 18.38,
+     "target": 20.09,
      "chartNote": "『차트의 기술』에 나온 매수 기법 중 6년 검증에서 평소보다 성과가 좋았던 신호가 나온 자리(▲)입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
      "score": 13.0
     },
     {
+     "ticker": "CIEN",
+     "name": "Ciena",
+     "price": 234.235,
+     "signals": [
+      "book_granville4"
+     ],
+     "why": [
+      "『차트의 기술』 그랜빌 ④: 20일선 아래로 크게 벌어진 급락(회귀 매수)"
+     ],
+     "rs_pct": 4.8,
+     "flow": null,
+     "stop": 227.21,
+     "target": 248.29,
+     "chartNote": "『차트의 기술』에 나온 매수 기법 중 6년 검증에서 평소보다 성과가 좋았던 신호가 나온 자리(▲)입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 0,
+     "support": 1,
+     "score": 10.5
+    },
+    {
      "ticker": "NVDA",
      "name": "Nvidia",
-     "price": 127.62,
+     "price": 127.07,
      "signals": [
       "book_granville4"
      ],
@@ -364,8 +364,8 @@
      ],
      "rs_pct": 1.0,
      "flow": null,
-     "stop": 123.79,
-     "target": 135.28,
+     "stop": 123.26,
+     "target": 134.69,
      "chartNote": "『차트의 기술』에 나온 매수 기법 중 6년 검증에서 평소보다 성과가 좋았던 신호가 나온 자리(▲)입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
@@ -379,7 +379,7 @@
     {
      "ticker": "APP",
      "name": "AppLovin Corporation",
-     "price": 439.83,
+     "price": 438.59,
      "signals": [
       "macd"
      ],
@@ -388,8 +388,8 @@
      ],
      "rs_pct": 96.0,
      "flow": null,
-     "stop": 388.32,
-     "target": 542.84,
+     "stop": 387.08,
+     "target": 541.6,
      "chartNote": "단기 추세 지표(MACD)가 상승으로 돌아선 시점입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
@@ -398,7 +398,7 @@
     {
      "ticker": "TSLA",
      "name": "Tesla, Inc.",
-     "price": 352.175,
+     "price": 349.99,
      "signals": [
       "zone"
      ],
@@ -408,7 +408,7 @@
      "rs_pct": 45.5,
      "flow": null,
      "stop": 318.17,
-     "target": 420.19,
+     "target": 413.64,
      "chartNote": "여러 번 바닥이 됐던 가격대에 닿은 다음 날 반등을 확인하고 산 자리(▲)입니다. 가격대 아래로 3% 넘게 내려가면 지지가 깨진 것으로 보고 종료합니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
@@ -417,7 +417,7 @@
     {
      "ticker": "NVDA",
      "name": "NVIDIA Corporation",
-     "price": 127.685,
+     "price": 126.93,
      "signals": [
       "book_granville4"
      ],
@@ -426,8 +426,8 @@
      ],
      "rs_pct": 5.9,
      "flow": null,
-     "stop": 123.85,
-     "target": 135.35,
+     "stop": 123.12,
+     "target": 134.55,
      "chartNote": "『차트의 기술』에 나온 매수 기법 중 6년 검증에서 평소보다 성과가 좋았던 신호가 나온 자리(▲)입니다. 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 0,
      "support": 1,
