@@ -73,19 +73,19 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스닥",
      "nameEng": "KOSDAQ",
-     "name": "KOSDAQ",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSDAQ"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/206640",
     "newPcUrl": "https://stock.naver.com/domestic/stock/206640",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/206640_interest_preopen.png",
+    "accumulatedTradingVolumeRaw": "0",
     "accumulatedTradingValueRaw": "0",
     "marketValueRaw": "240243477570",
     "compareToPreviousClosePriceRaw": "0",
-    "closePriceRaw": "11170",
-    "accumulatedTradingVolumeRaw": "0"
+    "closePriceRaw": "11170"
    },
    {
     "stockType": "domestic",
@@ -127,19 +127,19 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스닥",
      "nameEng": "KOSDAQ",
-     "name": "KOSDAQ",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSDAQ"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/064550",
     "newPcUrl": "https://stock.naver.com/domestic/stock/064550",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/064550_interest_preopen.png",
+    "accumulatedTradingVolumeRaw": "0",
     "accumulatedTradingValueRaw": "0",
     "marketValueRaw": "186092198110",
     "compareToPreviousClosePriceRaw": "0",
-    "closePriceRaw": "7210",
-    "accumulatedTradingVolumeRaw": "0"
+    "closePriceRaw": "7210"
    }
   ]
  }
