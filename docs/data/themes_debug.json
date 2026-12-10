@@ -1,24 +1,4 @@
 {
- "listSample": [
-  {
-   "no": 56,
-   "name": "NI(네트워크통합)",
-   "totalCount": 7,
-   "changeRate": "6.30",
-   "riseCount": 6,
-   "fallCount": 1,
-   "steadyCount": 0
-  },
-  {
-   "no": 272,
-   "name": "전자결제(전자화폐)",
-   "totalCount": 13,
-   "changeRate": "5.17",
-   "riseCount": 13,
-   "fallCount": 0,
-   "steadyCount": 0
-  }
- ],
  "detailSample": {
   "keys": [
    "stockListSortType",
@@ -36,22 +16,22 @@
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "124500",
-    "reutersCode": "124500",
-    "stockName": "아이티센글로벌",
+    "itemCode": "355390",
+    "reutersCode": "355390",
+    "stockName": "크라우드웍스",
     "sosok": "1",
-    "closePrice": "24,850",
-    "compareToPreviousClosePrice": "2,900",
+    "closePrice": "760",
+    "compareToPreviousClosePrice": "175",
     "compareToPreviousPrice": {
-     "code": "2",
-     "text": "상승",
-     "name": "RISING"
+     "code": "1",
+     "text": "상한",
+     "name": "UPPER_LIMIT"
     },
-    "fluctuationsRatio": "13.21",
-    "accumulatedTradingVolume": "642,440",
-    "accumulatedTradingValue": "15,461",
-    "localTradedAt": "2026-12-10T13:20:20+09:00",
-    "marketValue": "5,766",
+    "fluctuationsRatio": "29.91",
+    "accumulatedTradingVolume": "8,956,528",
+    "accumulatedTradingValue": "6,584",
+    "localTradedAt": "2026-12-10T14:17:21+09:00",
+    "marketValue": "127",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -62,7 +42,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-10T08:02:29.083+09:00",
+    "tradableStatusUpdatedAt": "2026-12-10T08:02:58.071+09:00",
     "stockExchangeType": {
      "code": "KQ",
      "zoneId": "Asia/Seoul",
@@ -78,34 +58,34 @@
      "nationName": "대한민국",
      "name": "KOSDAQ"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/124500",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/124500",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/124500_interest.png",
-    "closePriceRaw": "24850",
-    "accumulatedTradingValueRaw": "15461000000",
-    "marketValueRaw": "576632495950",
-    "compareToPreviousClosePriceRaw": "2900",
-    "accumulatedTradingVolumeRaw": "642440"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/355390",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/355390",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/355390_interest.png",
+    "closePriceRaw": "760",
+    "accumulatedTradingValueRaw": "6584000000",
+    "marketValueRaw": "12689737480",
+    "accumulatedTradingVolumeRaw": "8956528",
+    "compareToPreviousClosePriceRaw": "175"
    },
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "037950",
-    "reutersCode": "037950",
-    "stockName": "엘컴텍",
+    "itemCode": "330730",
+    "reutersCode": "330730",
+    "stockName": "스톤브릿지벤처스",
     "sosok": "1",
-    "closePrice": "3,150",
-    "compareToPreviousClosePrice": "95",
+    "closePrice": "5,480",
+    "compareToPreviousClosePrice": "985",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "3.11",
-    "accumulatedTradingVolume": "27,651",
-    "accumulatedTradingValue": "86",
-    "localTradedAt": "2026-12-10T13:20:20+09:00",
-    "marketValue": "532",
+    "fluctuationsRatio": "21.91",
+    "accumulatedTradingVolume": "2,516,668",
+    "accumulatedTradingValue": "13,419",
+    "localTradedAt": "2026-12-10T14:17:18+09:00",
+    "marketValue": "1,006",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -116,7 +96,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-10T08:02:08.551+09:00",
+    "tradableStatusUpdatedAt": "2026-12-10T08:02:55.448+09:00",
     "stockExchangeType": {
      "code": "KQ",
      "zoneId": "Asia/Seoul",
@@ -132,14 +112,14 @@
      "nationName": "대한민국",
      "name": "KOSDAQ"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/037950",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/037950",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/037950_interest.png",
-    "closePriceRaw": "3150",
-    "accumulatedTradingValueRaw": "86000000",
-    "marketValueRaw": "53201934450",
-    "compareToPreviousClosePriceRaw": "95",
-    "accumulatedTradingVolumeRaw": "27651"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/330730",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/330730",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/330730_interest.png",
+    "closePriceRaw": "5480",
+    "accumulatedTradingValueRaw": "13419000000",
+    "marketValueRaw": "100633788400",
+    "accumulatedTradingVolumeRaw": "2516668",
+    "compareToPreviousClosePriceRaw": "985"
    }
   ]
  }
