@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.6,
-   "lastAt": "2026-12-09T18:58:22-05:00"
+   "last": 137.65,
+   "lastAt": "2026-12-09T19:06:16-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.6,
-   "lastAt": "2026-12-09T18:58:22-05:00"
+   "last": 137.65,
+   "lastAt": "2026-12-09T19:06:16-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.6,
-   "lastAt": "2026-12-09T18:58:22-05:00"
+   "last": 137.65,
+   "lastAt": "2026-12-09T19:06:16-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.74,
-   "lastAt": "2026-12-09T18:58:21-05:00"
+   "last": 37.79,
+   "lastAt": "2026-12-09T19:06:26-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 444.78,
-   "lastAt": "2026-12-09T18:58:05-05:00"
+   "last": 444.99,
+   "lastAt": "2026-12-09T19:06:20-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 444.78,
-   "lastAt": "2026-12-09T18:58:05-05:00"
+   "last": 444.99,
+   "lastAt": "2026-12-09T19:06:20-05:00"
   },
   {
    "id": "hold-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12071018",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-10T00:48+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme_cand-125490.KQ-12100906",
+   "kind": "holding",
+   "ticker": "125490.KQ",
+   "name": "한라캐스트",
+   "msg": "한라캐스트 — 1차 익절 근접: 현재 13,880원(+12.7%) · 지정가 매도 준비 · 절반 14,030원 | 1차 목표 14,035원(+14.0%)까지 1.1% — 닿으면 절반 익절 준비",
+   "active": false,
+   "hitAt": "2026-12-10T09:06+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-10T08:58+09:00"
+ "checkedAt": "2026-12-10T09:06+09:00"
 }
