@@ -36,7 +36,7 @@ def kr_profile(code: str) -> dict | None:
     m = re.search(r"WICS\s*:\s*([^<\n]+?)\s*(?:<|\n)", h)
     if m:
         out["industry"] = m.group(1).strip()
-    lis = re.findall(r'<li class="dot_cmp">(.*?)</li>', h, re.S)
+    lis = re.findall(r'<li class="dot_cmp"[^>]*>(.*?)</li>', h, re.S)   # data-cd 속성이 붙음
     if lis:
         out["summary"] = " ".join(_clean(x) for x in lis[:3])[:400]
     elif not load_json(DATA / "profiles_debug.json", {}).get("full"):
@@ -62,8 +62,9 @@ def main() -> None:
     want = []
     for t in dict.fromkeys(p["ticker"] for p in sorted(picks, key=lambda p: p["recAt"], reverse=True)):
         c = cache.get(t)
-        if not c:
-            want.insert(0, t)                 # 아직 없는 종목 먼저
+        empty = c and not (c.get("summary") or c.get("summaryEn") or c.get("ko"))
+        if not c or (empty and now - datetime.fromisoformat(c["at"]) > timedelta(hours=6)):
+            want.insert(0, t)                 # 아직 없거나 소개가 빈 종목 먼저(6시간마다 재시도)
         elif now - datetime.fromisoformat(c["at"]) > timedelta(days=30):
             want.append(t)
     done = 0
@@ -76,6 +77,9 @@ def main() -> None:
             continue
         if prof:
             old = cache.get(t, {})
+            for k in ("sector", "industry", "summary", "summaryEn"):
+                if not prof.get(k) and old.get(k):
+                    prof[k] = old[k]            # 이번에 못 받은 칸은 이전 값 유지
             if old.get("ko") and not prof.get("summary"):
                 prof["ko"] = old["ko"]          # 예약 작업이 채운 한국어 소개 유지
             cache[t] = {**prof, "at": now.isoformat(timespec="minutes")}
