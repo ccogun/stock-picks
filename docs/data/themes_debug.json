@@ -1,8 +1,8 @@
 {
  "listSample": [
   {
-   "no": 45,
-   "name": "캐릭터상품",
+   "no": 8,
+   "name": "화폐/금융자동화기기(디지털화폐 등)",
    "totalCount": 0,
    "changeRate": "0.00",
    "riseCount": 0,
@@ -10,8 +10,8 @@
    "steadyCount": 0
   },
   {
-   "no": 566,
-   "name": "딥페이크(deepfake)",
+   "no": 9,
+   "name": "OLED(유기 발광 다이오드)",
    "totalCount": 0,
    "changeRate": "0.00",
    "riseCount": 0,
@@ -36,11 +36,11 @@
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "261780",
-    "reutersCode": "261780",
-    "stockName": "아리바이오랩",
+    "itemCode": "206640",
+    "reutersCode": "206640",
+    "stockName": "바디텍메드",
     "sosok": "1",
-    "closePrice": "3,935",
+    "closePrice": "11,170",
     "compareToPreviousClosePrice": "0",
     "compareToPreviousPrice": {
      "code": "3",
@@ -50,8 +50,8 @@
     "fluctuationsRatio": "0.00",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "localTradedAt": "2026-12-10T20:20:21+09:00",
-    "marketValue": "1,139",
+    "localTradedAt": "2026-12-11T00:00:00+09:00",
+    "marketValue": "2,402",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "PREOPEN",
@@ -62,7 +62,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-10T08:02:45.836+09:00",
+    "tradableStatusUpdatedAt": "2026-12-11T08:02:38.938+09:00",
     "stockExchangeType": {
      "code": "KQ",
      "zoneId": "Asia/Seoul",
@@ -73,28 +73,28 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스닥",
      "nameEng": "KOSDAQ",
+     "name": "KOSDAQ",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국",
-     "name": "KOSDAQ"
+     "nationName": "대한민국"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/261780",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/261780",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/261780_interest_preopen.png",
+    "endUrl": "https://m.stock.naver.com/domestic/stock/206640",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/206640",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/206640_interest_preopen.png",
+    "compareToPreviousClosePriceRaw": "0",
+    "closePriceRaw": "11170",
     "accumulatedTradingVolumeRaw": "0",
     "accumulatedTradingValueRaw": "0",
-    "marketValueRaw": "113941765560",
-    "compareToPreviousClosePriceRaw": "0",
-    "closePriceRaw": "3935"
+    "marketValueRaw": "240243477570"
    },
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "036480",
-    "reutersCode": "036480",
-    "stockName": "대성미생물",
+    "itemCode": "064550",
+    "reutersCode": "064550",
+    "stockName": "바이오니아",
     "sosok": "1",
-    "closePrice": "5,300",
+    "closePrice": "7,210",
     "compareToPreviousClosePrice": "0",
     "compareToPreviousPrice": {
      "code": "3",
@@ -104,8 +104,8 @@
     "fluctuationsRatio": "0.00",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "localTradedAt": "2026-12-10T20:20:18+09:00",
-    "marketValue": "201",
+    "localTradedAt": "2026-12-11T00:00:00+09:00",
+    "marketValue": "1,861",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "PREOPEN",
@@ -116,7 +116,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-10T08:02:07.841+09:00",
+    "tradableStatusUpdatedAt": "2026-12-11T08:02:16.808+09:00",
     "stockExchangeType": {
      "code": "KQ",
      "zoneId": "Asia/Seoul",
@@ -127,19 +127,19 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스닥",
      "nameEng": "KOSDAQ",
+     "name": "KOSDAQ",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국",
-     "name": "KOSDAQ"
+     "nationName": "대한민국"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/036480",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/036480",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/036480_interest_preopen.png",
+    "endUrl": "https://m.stock.naver.com/domestic/stock/064550",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/064550",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/064550_interest_preopen.png",
+    "compareToPreviousClosePriceRaw": "0",
+    "closePriceRaw": "7210",
     "accumulatedTradingVolumeRaw": "0",
     "accumulatedTradingValueRaw": "0",
-    "marketValueRaw": "20140000000",
-    "compareToPreviousClosePriceRaw": "0",
-    "closePriceRaw": "5300"
+    "marketValueRaw": "186092198110"
    }
   ]
  }
