@@ -1397,18 +1397,28 @@ function drawSold(box, hold){
   const rows=Object.entries(hold).filter(([id,v])=>v&&v.sold).map(([id,v])=>{ const p=state.picks.find(x=>x.id===id); return p?{p,v,r:(v.sold.price/v.price-1)*100}:null; })
     .filter(Boolean).sort((a,b)=>b.v.sold.at.localeCompare(a.v.sold.at));
   if(!rows.length){ box.append(el("div","empty","아직 매도 완료로 기록한 종목이 없어요. 종목 분석창의 '내 매수 → 매도'로 기록하세요.")); return; }
+  rows.forEach(x=>{ const cp=x.p.livePrice; if(cp){ x.cp=cp; x.h=(cp/x.v.price-1)*100; x.after=(cp/x.v.sold.price-1)*100; } });
   const win=rows.filter(x=>x.r>0).length, avg=rows.reduce((a,x)=>a+x.r,0)/rows.length;
+  const cmp=rows.filter(x=>x.cp!=null), good=cmp.filter(x=>x.after<=0).length;
+  const avgH=cmp.length?cmp.reduce((a,x)=>a+x.h,0)/cmp.length:null, avgR=cmp.length?cmp.reduce((a,x)=>a+x.r,0)/cmp.length:null;
   const c=el("div","card"); c.append(el("b",null,"💰 매도 완료 "+rows.length+"건"));
   c.append(el("div",null,"수익 "+win+"건 · 손실 "+(rows.length-win)+"건 · 평균 실현 수익률 "));
   c.lastChild.append(el("b",cls(avg),pct(avg)));
+  if(cmp.length){ c.append(el("div",null,"지금까지 계속 들고 있었다면 평균 "));
+    c.lastChild.append(el("b",cls(avgH),pct(avgH)), document.createTextNode(" (실현 "+pct(avgR)+" 대비 "+(avgH-avgR>0?"+":"")+(avgH-avgR).toFixed(1)+"%p)"));
+    const d=el("div",null,"매도 판단: 잘 판 "+good+"건 · 일찍 판 "+(cmp.length-good)+"건"); d.style.fontWeight="700"; c.append(d); }
+  c.append(el("div","note","'보유 시'는 지금 현재가로 계속 들고 있었을 때의 손익률, 그 아래 작은 글씨는 판 뒤 주가 변화예요. 판 뒤 내렸으면 잘 판 것, 올랐으면 일찍 판 것으로 셌어요. 현재가 한 시점만 본 결과라 앞으로 바뀔 수 있어요."));
   c.append(el("div","note","종목별 투자 금액을 저장하지 않아서, 평균은 종목마다 같은 금액을 샀다고 가정한 값이에요. 한국·미국 모두 표시해요."));
   box.append(c);
-  const t=el("table"); const h=el("tr"); ["종목","매수가","매도가","실현","매도일"].forEach((x,i)=>h.append(el("th",i>=1&&i<=3?"r":"",x))); t.append(h);
-  rows.forEach(({p,v,r})=>{ const tr=el("tr"); tr.style.cursor="pointer";
+  const t=el("table"); const h=el("tr"); ["종목","매도가","현재가","실현","보유 시"].forEach((x,i)=>h.append(el("th",i?"r":"",x))); t.append(h);
+  rows.forEach(({p,v,r,cp,h:hr,after})=>{ const tr=el("tr"); tr.style.cursor="pointer";
     const days=Math.round((new Date(v.sold.at)-new Date(v.at||p.recDate))/86400000);
-    const nm=el("td",null,p.name); nm.append(mkb(p.market));
-    tr.append(nm, el("td","r",price(v.price,p.currency)), el("td","r",price(v.sold.price,p.currency)), el("td","r "+cls(r),pct(r)),
-      el("td",null,v.sold.at.slice(5)+(days>=0?" ("+days+"일)":"")));
+    const nm=el("td",null,shortName(p.name)); nm.append(mkb(p.market));
+    nm.append(el("div","meta","매수 "+price(v.price,p.currency)+" · "+v.sold.at.slice(5)+(days>=0?" ("+days+"일)":"")));
+    const hc=el("td","r");
+    if(cp!=null){ hc.append(el("div",cls(hr),pct(hr))); const a=el("div","meta",(after>0?"▲ 일찍 팖 ":"▼ 잘 팖 ")+pct(after)); a.style.color=after>0?"var(--up)":"var(--down)"; hc.append(a); }
+    else hc.append(el("span","meta","–"));
+    tr.append(nm, el("td","r",price(v.sold.price,p.currency)), el("td","r",cp!=null?price(cp,p.currency):"–"), el("td","r "+cls(r),pct(r)), hc);
     tr.addEventListener("click",()=>openDetail(p)); t.append(tr); });
   box.append(t);
 }

@@ -14,7 +14,13 @@ OUT = DATA / "quotes.json"
 
 def main() -> None:
     picks = load_json(DATA / "picks.json", {}).get("picks", [])
-    held = {h["ticker"] for h in load_json(DATA / "holdings.json", {}).get("items", [])}
+    hj = load_json(DATA / "holdings.json", {})
+    held = {h["ticker"] for h in hj.get("items", [])}
+    # 매도 완료 종목도 현재가를 받아 '계속 들고 있었다면'과 비교(최근 90일 매도분)
+    from datetime import timedelta
+    cut = (now_kst() - timedelta(days=90)).strftime("%Y-%m-%d")
+    held |= {v["ticker"] for v in (hj.get("history") or {}).values()
+             if isinstance(v, dict) and v.get("ticker") and (v.get("sold") or {}).get("at", "") >= cut}
     tickers = {p["ticker"] for p in picks if p.get("status") == "active"} | held
     tickers |= {cfg["index"] for cfg in MARKETS.values()}
     kr = sorted(t for t in tickers if t.endswith((".KS", ".KQ")) or t in ("^KS11", "^KQ11"))
