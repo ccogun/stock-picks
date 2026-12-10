@@ -26,9 +26,10 @@
   .mk b{font-size:13px}.mk .v{font-size:17px;font-weight:700;margin-top:2px}
   .tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:99px;border:1px solid var(--line);color:var(--sub)}
   .t-상승{color:var(--up);border-color:var(--up)}.t-하락{color:var(--down);border-color:var(--down)}.t-조정{color:var(--wait)}
-  .score{display:flex;gap:8px;margin:4px 0 14px;flex-wrap:wrap}
-  .score>div{flex:1;min-width:120px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
-  .score .n{font-size:20px;font-weight:700}
+  .score{display:grid;grid-template-columns:1fr 1fr 1fr 1.4fr 1.3fr;margin:4px 0 14px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .score>div{padding:7px 2px;text-align:center;min-width:0}.score>div+div{border-left:1px solid var(--line)}
+  .score .sub{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .score .n{font-size:14px;font-weight:700;white-space:nowrap;margin-top:2px}
   .tabs{display:flex;gap:6px;overflow-x:auto;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:5}
   .tabs button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:99px;padding:6px 14px;font-size:14px}
   .tabs button.on{background:var(--accent);border-color:var(--accent);color:#fff}
@@ -211,12 +212,15 @@ function drawScore(){
   const withEx = state.picks.filter(p=>p.excess!=null && counting(p));
   const avgEx = withEx.length? withEx.reduce((a,p)=>a+p.excess,0)/withEx.length : null;
   const act=state.picks.filter(p=>p.status==="active"), actEx=act.filter(p=>p.excess!=null&&counting(p));
-  const items = [["전체 추천", state.picks.length+"개"],
-    ["진행 중(지수 상회)", act.length+"개"+(actEx.length?" ("+actEx.filter(p=>p.excess>0).length+")":"")],
-    ["적중률(종료분)", closed.length? Math.round(good/closed.length*100)+"% ("+good+"/"+closed.length+")" : "–"],
+  const items = [["전체 추천", String(state.picks.length)],
+    ["진행 중", String(act.length)],
+    ["지수 상회", actEx.length?String(actEx.filter(p=>p.excess>0).length):"–"],
+    ["적중률", closed.length? Math.round(good/closed.length*100)+"%|("+good+"/"+closed.length+")" : "–"],
     ["평균 지수 대비", pct(avgEx)]];
   const box=$("#score"); box.replaceChildren();
-  for(const [k,v] of items){const d=el("div"); d.append(el("div","sub",k)); d.append(el("div","n",v)); box.append(d);}
+  for(const [k,v] of items){const d=el("div"); const sb=el("div","sub",k.replace(/\(.*\)$/,"")); const kp=k.match(/\(.*\)$/);
+    if(kp){ const ss=el("span",null,kp[0]); ss.style.fontSize="9.5px"; sb.append(ss); } d.append(sb); const [a,b]=v.split("|"); const n=el("div","n"+(k==="평균 지수 대비"?" "+cls(avgEx):""),a);
+    if(b){ const sm=el("span",null," "+b); Object.assign(sm.style,{fontSize:"11px",fontWeight:"400",color:"var(--sub)"}); n.append(sm); } d.append(n); box.append(d);}
 }
 // 성적 카드: 진행 중 성적 + 종료 이유 + 손절 뒤 추적(손절 종료 종목의 지금 가격)
 function scoreCard(ps){ const c=document.createElement("details"); c.className="card"; c.style.padding="8px 12px"; c.open=!!window._scOpen;
