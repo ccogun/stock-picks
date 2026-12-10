@@ -1196,6 +1196,10 @@ function openDetail(p){
       const more=rest.slice(fx?1:2);
       if(more.length){ const d=document.createElement("details"); const sm=document.createElement("summary"); sm.className="meta"; sm.textContent="이전 알림 "+more.length+"건";
         d.append(sm); more.forEach(x=>d.append(alertCard(x,false))); nbox.append(d); }
+      // 알림 카드를 누르면 아래 분석 내용(추천 검토)으로 이동
+      nbox.querySelectorAll(".card").forEach(c=>{ c.style.cursor="pointer"; c.addEventListener("click",()=>{
+        const t=[...sh.querySelectorAll("h2")].find(h=>h.textContent==="추천 검토")||advH;
+        t.scrollIntoView({behavior:"smooth",block:"start"}); }); });
       state.focusAlert=null; };
     if(state.nlog) drawN(); else liveHoldState().then(drawN).catch(()=>{}); }
   const drawAdv=async()=>{ adv.replaceChildren(); const hd=getHold()[p.id]; const base=hd&&hd.price?+hd.price:null;
