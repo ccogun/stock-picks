@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.65,
-   "lastAt": "2026-12-09T19:06:16-05:00"
+   "last": 137.77,
+   "lastAt": "2026-12-09T19:10:17-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.65,
-   "lastAt": "2026-12-09T19:06:16-05:00"
+   "last": 137.77,
+   "lastAt": "2026-12-09T19:10:17-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.65,
-   "lastAt": "2026-12-09T19:06:16-05:00"
+   "last": 137.77,
+   "lastAt": "2026-12-09T19:10:17-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.79,
-   "lastAt": "2026-12-09T19:06:26-05:00"
+   "last": 37.77,
+   "lastAt": "2026-12-09T19:10:22-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 444.99,
-   "lastAt": "2026-12-09T19:06:20-05:00"
+   "last": 444.76,
+   "lastAt": "2026-12-09T19:09:59-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 444.99,
-   "lastAt": "2026-12-09T19:06:20-05:00"
-  },
-  {
-   "id": "hold-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12071018",
-   "kind": "holding",
-   "ticker": "067920.KQ",
-   "name": "이글루",
-   "msg": "이글루 — 보유 · 손절선을 매수가로 올리기: 현재 8,860원(+4.7%) · 손절선 8,260원(매수가 바로 아래) — 최고가 9,300원(+9.9%)",
-   "active": false,
-   "hitAt": "2026-12-07T10:18+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 444.76,
+   "lastAt": "2026-12-09T19:09:59-05:00"
   },
   {
    "id": "hold-2026-12-07-KOSDAQ-theme-184230.KQ-12071018",
@@ -430,7 +419,29 @@
    "hitAt": "2026-12-10T09:06+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-09-KOSDAQ-theme_cand-125490.KQ-12100910",
+   "kind": "holding",
+   "ticker": "125490.KQ",
+   "name": "한라캐스트",
+   "msg": "한라캐스트 — 영웅문 감시가 변경(12,010원): 현재 14,140원(+14.9%) · 자동감시주문 손절가 11,440원 → 12,010원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-10T09:10+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme_cand-125490.KQ-12100910",
+   "kind": "holding",
+   "ticker": "125490.KQ",
+   "name": "한라캐스트",
+   "msg": "한라캐스트 — 절반 익절: 현재 14,140원(+14.9%) · 매도 절반 · 14,140원 부근(지정가) | 1차 목표 14,035원(+14.0%) 도달 — 나머지는 손절선을 매수가로 | 나머지 2차 목표 15,413원",
+   "active": false,
+   "hitAt": "2026-12-10T09:10+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-10T09:06+09:00"
+ "checkedAt": "2026-12-10T09:10+09:00"
 }
