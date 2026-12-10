@@ -22,7 +22,7 @@
   .sub{color:var(--sub);font-size:12.5px}
   .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:14px 0}
   @media(min-width:640px){.grid{grid-template-columns:repeat(4,1fr)}}
-  .mk{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+  .mk{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px}
   .mk b{font-size:13px}.mk .v{font-size:17px;font-weight:700;margin-top:2px}
   .tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:99px;border:1px solid var(--line);color:var(--sub)}
   .t-상승{color:var(--up);border-color:var(--up)}.t-하락{color:var(--down);border-color:var(--down)}.t-조정{color:var(--wait)}
@@ -196,12 +196,12 @@ function drawMarkets(){
   const box=$("#markets"); box.replaceChildren();
   for(const k of Object.keys(MK).filter(k=>!k.startsWith("ETF_"))){   // ETF 묶음은 코스피·S&P와 같은 지수라 카드 중복 → 숨김
     const m=state.market[k]; const d=el("div","mk");
-    d.append(el("b",null,MK[k]+" "));
-    if(m){ d.append(el("span","tag t-"+m.regime,m.regime));
-      if(m.phase && m.phase!=="regular") d.append(el("span","tag",(m.phase==="pre"?" 프리장":m.phase==="after"?" 시간외":" 휴장")));
-      d.append(el("div","v "+cls(m.chg1d), Number(m.close).toLocaleString()+"  "+pct(m.chg1d)));
-      d.append(el("div","meta","고점 대비 "+pct(m.fromPeak)+" · 20일 "+pct(m.chg20d)));
-    } else d.append(el("div","meta","데이터 대기"));
+    // 지수 이름 · 등락폭(오른쪽) / 지수 값 — 고점 대비·20일·국면 표시는 뺌(시장 국면은 전체 기록 탭에 있음)
+    const top=el("div"); Object.assign(top.style,{display:"flex",justifyContent:"space-between",alignItems:"baseline",gap:"6px"});
+    const nm=el("b",null,MK[k]); if(m&&m.phase&&m.phase!=="regular") nm.append(el("span","meta",m.phase==="pre"?" 프리":m.phase==="after"?" 시간외":" 휴장"));
+    top.append(nm); if(m) top.append(el("b",cls(m.chg1d),pct(m.chg1d)));
+    d.append(top);
+    d.append(m?el("div","v "+cls(m.chg1d),Number(m.close).toLocaleString()):el("div","meta","데이터 대기"));
     box.append(d);
   }
 }
