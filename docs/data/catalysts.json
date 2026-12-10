@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "date": "2026-12-10",
+   "type": "기타",
+   "summary": "10-Q 제출 지연·내부통제 중대 결함 언급, Nscale의 데이터센터 사업 중단 겹쳐 12/10 장중 -4%(FinanceFeeds 12/10) — 악재",
+   "strength": "중",
+   "upcoming": false,
+   "source": "FinanceFeeds"
+  },
+  {
    "ticker": "195940.KQ",
    "name": "HK이노엔",
    "date": "2026-12-07",
@@ -341,5 +351,5 @@
    "source": "메디파나 11/29"
   }
  ],
- "updated": "2026-12-10T16:50+09:00"
+ "updated": "2026-12-11T02:55+09:00"
 }
