@@ -1,60 +1,60 @@
 {
- "updated": "2026-12-10T23:22+09:00",
+ "updated": "2026-12-11T00:21+09:00",
  "amt": 10000000,
  "all": {
-  "n": 253,
-  "pnl": 22004844,
-  "pnlNet": 17927844,
-  "avg": 0.87,
-  "win": 43,
-  "open": 160,
-  "bench": 2.42
+  "n": 259,
+  "pnl": 7435063,
+  "pnlNet": 3298063,
+  "avg": 0.29,
+  "win": 37,
+  "open": 162,
+  "bench": 1.88
  },
  "byMethod": {
   "chart": {
-   "n": 40,
-   "pnl": 521145,
-   "pnlNet": 95145,
-   "avg": 0.13,
-   "win": 45,
-   "open": 30,
-   "bench": 0.66
+   "n": 41,
+   "pnl": -2662459,
+   "pnlNet": -3098459,
+   "avg": -0.65,
+   "win": 32,
+   "open": 31,
+   "bench": -0.28
   },
   "combined": {
    "n": 14,
-   "pnl": 2617229,
-   "pnlNet": 2321229,
-   "avg": 1.87,
+   "pnl": 2375817,
+   "pnlNet": 2079817,
+   "avg": 1.7,
    "win": 50,
    "open": 8,
-   "bench": 6.23
+   "bench": 6.06
   },
   "investor": {
    "n": 14,
-   "pnl": 1220437,
-   "pnlNet": 1015437,
-   "avg": 0.87,
-   "win": 64,
+   "pnl": 70599,
+   "pnlNet": -134401,
+   "avg": 0.05,
+   "win": 57,
    "open": 10,
-   "bench": 4.71
+   "bench": 4.04
   },
   "strategy": {
-   "n": 118,
-   "pnl": 5168884,
-   "pnlNet": 3468884,
-   "avg": 0.44,
-   "win": 41,
-   "open": 80,
-   "bench": 2.33
+   "n": 123,
+   "pnl": -4370163,
+   "pnlNet": -6120163,
+   "avg": -0.36,
+   "win": 33,
+   "open": 81,
+   "bench": 1.64
   },
   "swing": {
    "n": 13,
-   "pnl": -4328296,
-   "pnlNet": -4536296,
-   "avg": -3.33,
-   "win": 23,
+   "pnl": -4784175,
+   "pnlNet": -4992175,
+   "avg": -3.68,
+   "win": 15,
    "open": 6,
-   "bench": 2.78
+   "bench": 2.51
   },
   "theme": {
    "n": 21,
@@ -86,19 +86,19 @@
    "bench": 4.65
   },
   "US": {
-   "n": 134,
-   "pnl": 1563792,
-   "pnlNet": 223792,
-   "avg": 0.12,
-   "win": 44,
-   "open": 104,
-   "bench": 0.44
+   "n": 140,
+   "pnl": -13005989,
+   "pnlNet": -14405989,
+   "avg": -0.93,
+   "win": 31,
+   "open": 106,
+   "bench": -0.48
   }
  },
  "exits": {
-  "보유 중": 146,
-  "손절": 57,
-  "본전 정리": 20,
+  "보유 중": 148,
+  "손절": 60,
+  "본전 정리": 21,
   "추적 손절": 16,
   "1차 익절 후 보유": 13,
   "2차 익절 후 보유": 1
@@ -147,24 +147,24 @@
    "r": -10.1
   },
   {
+   "name": "Adobe Inc.",
+   "m": "strategy",
+   "r": -9.9
+  },
+  {
    "name": "Constellation Energy Corporation",
    "m": "strategy",
    "r": -9.0
-  },
-  {
-   "name": "알테오젠",
-   "m": "investor",
-   "r": -8.0
   }
  ],
  "weights": {
-  "chart": 0.9,
+  "chart": 0.8,
   "combined": 1.1,
   "investor": 1.0,
-  "strategy": 0.9,
+  "strategy": 0.8,
   "swing": 0.0,
   "theme": 1.2,
-  "theme_cand": 1.4
+  "theme_cand": 1.5
  },
  "weightNote": "1,000만원 기준 배수. 표본이 적을수록 1배 쪽으로 당겨 계산(최소 0.5배·최대 1.5배).",
  "curve": {
@@ -249,9 +249,9 @@
    ],
    [
     "2026-12-10",
-    24966207,
-    62899478,
-    229
+    10025323,
+    47955483,
+    239
    ]
   ],
   "KR": [
@@ -421,33 +421,33 @@
    ],
    [
     "2026-12-10",
-    2389767,
-    4404317,
-    123
+    -12551118,
+    -10539678,
+    133
    ]
   ]
  },
  "v2": {
   "all": {
-   "n": 253,
-   "old": 0.87,
-   "new": 1.16,
-   "oldWin": 43,
-   "newWin": 49
+   "n": 259,
+   "old": 0.29,
+   "new": 0.53,
+   "oldWin": 37,
+   "newWin": 42
   },
   "good": {
-   "n": 45,
-   "old": -1.1,
-   "new": -0.77,
-   "oldWin": 29,
-   "newWin": 33
+   "n": 46,
+   "old": -1.44,
+   "new": -1.11,
+   "oldWin": 20,
+   "newWin": 24
   },
   "weak": {
-   "n": 208,
-   "old": 1.29,
-   "new": 1.58,
-   "oldWin": 47,
-   "newWin": 52
+   "n": 213,
+   "old": 0.66,
+   "new": 0.89,
+   "oldWin": 40,
+   "newWin": 46
   },
   "note": "같은 추천을 옛 손절 규칙 vs 새 규칙(손절 -7% 고정·1차 +14%·본전 상향 없음)으로 계산. 좋은 신호 = RSI≤65 + (돌파·급락회귀·거래량 2배)"
  },
@@ -705,6 +705,12 @@
   "2026-12-10-KOSDAQ-theme_cand-058610.KQ": false,
   "2026-12-10-KOSDAQ-theme_cand-434480.KQ": false,
   "2026-12-10-KOSDAQ-strategy-327260.KQ": false,
-  "2026-12-10-KOSDAQ-combined-327260.KQ": false
+  "2026-12-10-KOSDAQ-combined-327260.KQ": false,
+  "2026-12-10-SP500-chart-GWW": false,
+  "2026-12-10-SP500-strategy-CASY": false,
+  "2026-12-10-SP500-strategy-FISV": true,
+  "2026-12-10-SP500-strategy-TSLA": false,
+  "2026-12-10-NASDAQ-strategy-RKLB": false,
+  "2026-12-10-NASDAQ-strategy-DDOG": false
  }
 }

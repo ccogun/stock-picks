@@ -1,14 +1,5 @@
 [
  {
-  "at": "2026-12-02T13:24+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "ETF_KR"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-02T13:38+09:00",
   "scanned": [
    "KOSPI",
@@ -2045,6 +2036,21 @@
   ],
   "added": [
    "SP500:W. W. Grainger"
+  ]
+ },
+ {
+  "at": "2026-12-11T00:20+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": [
+   "SP500:Casey's(strategy)",
+   "SP500:Fiserv(strategy)",
+   "SP500:Tesla, Inc.(strategy)",
+   "NASDAQ:Rocket Lab Corporation(strategy)",
+   "NASDAQ:Datadog, Inc.(strategy)"
   ]
  }
 ]
