@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 133.8,
-   "lastAt": "2026-12-09T22:48:33-05:00"
+   "last": 134.09,
+   "lastAt": "2026-12-09T23:05:54-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 133.8,
-   "lastAt": "2026-12-09T22:48:33-05:00"
+   "last": 134.09,
+   "lastAt": "2026-12-09T23:05:54-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 133.8,
-   "lastAt": "2026-12-09T22:48:33-05:00"
+   "last": 134.09,
+   "lastAt": "2026-12-09T23:05:54-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 34.57,
-   "lastAt": "2026-12-09T22:50:16-05:00"
+   "last": 34.8,
+   "lastAt": "2026-12-09T23:06:11-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 428.07,
-   "lastAt": "2026-12-09T22:48:40-05:00"
+   "last": 428.85,
+   "lastAt": "2026-12-09T23:06:16-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 428.07,
-   "lastAt": "2026-12-09T22:48:40-05:00"
+   "last": 428.85,
+   "lastAt": "2026-12-09T23:06:16-05:00"
   },
   {
    "id": "hold-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12071108",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-10T09:25+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-09-KOSDAQ-theme_cand-125490.KQ-12101306",
+   "kind": "holding",
+   "ticker": "125490.KQ",
+   "name": "한라캐스트",
+   "msg": "한라캐스트 — 영웅문 감시가 변경(12,320원): 현재 14,800원(+20.2%) · 자동감시주문 손절가 12,010원 → 12,320원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-10T13:06+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-10T12:50+09:00"
+ "checkedAt": "2026-12-10T13:06+09:00"
 }
