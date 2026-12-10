@@ -9,7 +9,7 @@
    "dividend": 0,
    "quality": 0,
    "reversal": 0,
-   "macd": 0,
+   "macd": -5,
    "bollinger": 0,
    "swing": -5,
    "trendline": 0,
@@ -69,6 +69,13 @@
    "old": 70,
    "new": 75,
    "reason": "조정장 차트 추천 적중 37.5% → 상대강도 기준 상향"
+  },
+  {
+   "at": "2026-12-10T09:22+09:00",
+   "param": "weight.macd",
+   "old": 0,
+   "new": -5,
+   "reason": "macd 신호 최근 13건 적중 30.8%, 평균 -2.24%p → 기준 강화"
   }
  ],
  "lastChange": {
@@ -78,6 +85,7 @@
   "theme_max": "2026-12-07T09:31+09:00",
   "breakout_vol": "2026-12-08T04:20+09:00",
   "weight.breakout": "2026-12-08T04:20+09:00",
-  "rs_min": "2026-12-09T01:20+09:00"
+  "rs_min": "2026-12-09T01:20+09:00",
+  "weight.macd": "2026-12-10T09:22+09:00"
  }
 }

@@ -1,13 +1,5 @@
 [
  {
-  "at": "2026-12-02T04:32+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-02T04:56+09:00",
   "scanned": [
    "SP500",
@@ -2029,5 +2021,19 @@
    "ETF_US"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-10T09:20+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "SP500",
+   "NASDAQ",
+   "ETF_KR",
+   "ETF_US"
+  ],
+  "added": [
+   "KOSDAQ:LIG아큐버(strategy)"
+  ]
  }
 ]
