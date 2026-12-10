@@ -1406,8 +1406,8 @@ function drawSold(box, hold){
   c.lastChild.append(el("b",cls(avg),pct(avg)));
   if(cmp.length){ c.append(el("div",null,"지금까지 계속 들고 있었다면 평균 "));
     c.lastChild.append(el("b",cls(avgH),pct(avgH)), document.createTextNode(" (실현 "+pct(avgR)+" 대비 "+(avgH-avgR>0?"+":"")+(avgH-avgR).toFixed(1)+"%p)"));
-    const d=el("div",null,"매도 판단: 잘 판 "+good+"건 · 일찍 판 "+(cmp.length-good)+"건"); d.style.fontWeight="700"; c.append(d); }
-  c.append(el("div","note","'보유 시'는 지금 현재가로 계속 들고 있었을 때의 손익률, 그 아래 작은 글씨는 판 뒤 주가 변화예요. 판 뒤 내렸으면 잘 판 것, 올랐으면 일찍 판 것으로 셌어요. 현재가 한 시점만 본 결과라 앞으로 바뀔 수 있어요."));
+    const d=el("div",null,"매도 판단: GOOD "+good+"건 · BAD "+(cmp.length-good)+"건"); d.style.fontWeight="700"; c.append(d); }
+  c.append(el("div","note","'보유 시'는 지금 현재가로 계속 들고 있었을 때의 손익률, 그 아래 작은 글씨는 판 뒤 주가 변화예요. 판 뒤 내렸으면 GOOD(잘 판 것), 올랐으면 BAD(일찍 판 것)로 셌어요. 현재가 한 시점만 본 결과라 앞으로 바뀔 수 있어요."));
   c.append(el("div","note","종목별 투자 금액을 저장하지 않아서, 평균은 종목마다 같은 금액을 샀다고 가정한 값이에요. 한국·미국 모두 표시해요."));
   box.append(c);
   // 한 종목 = 두 줄: ①종목명 … 실현 → 보유 시  ②매수·매도·현재가·날짜 … 판정
@@ -1429,7 +1429,7 @@ function drawSold(box, hold){
     Object.assign(info.style,{overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap",minWidth:"0"});
     r2.append(info);
     if(cp!=null){ const j=el("span"); Object.assign(j.style,{whiteSpace:"nowrap",flex:"none"});
-      const jj=el("b",null,(after>0?"▲ 일찍 팖 ":"▼ 잘 팖 ")+pct(after)); jj.style.color=after>0?"var(--up)":"var(--down)";
+      const jj=el("b",null,(after>0?"▲ BAD ":"▼ GOOD ")+pct(after)); jj.style.color=after>0?"var(--up)":"var(--down)";
       j.append(el("span","meta","현재 "+nb(cp)+" "), jj); r2.append(j); }
     it.append(r1, r2); it.addEventListener("click",()=>openDetail(p)); list.append(it); });
   box.append(list);
