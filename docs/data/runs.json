@@ -1,16 +1,5 @@
 [
  {
-  "at": "2026-12-02T10:36+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ"
-  ],
-  "added": [
-   "KOSPI:KT(strategy)",
-   "KOSDAQ:대주전자재료(테마)"
-  ]
- },
- {
   "at": "2026-12-02T10:39+09:00",
   "scanned": [
    "KOSPI",
@@ -2036,6 +2025,18 @@
  },
  {
   "at": "2026-12-10T18:20+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "SP500",
+   "NASDAQ",
+   "ETF_KR",
+   "ETF_US"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-10T19:20+09:00",
   "scanned": [
    "KOSPI",
    "KOSDAQ",
