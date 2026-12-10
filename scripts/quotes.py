@@ -22,6 +22,10 @@ def main() -> None:
     held |= {v["ticker"] for v in (hj.get("history") or {}).values()
              if isinstance(v, dict) and v.get("ticker") and (v.get("sold") or {}).get("at", "") >= cut}
     tickers = {p["ticker"] for p in picks if p.get("status") == "active"} | held
+    # 종료된 추천도 최근 30일분은 시세를 받아 '손절·종료 뒤 어떻게 됐나' 추적
+    cut30 = (now_kst() - timedelta(days=30)).strftime("%Y-%m-%d")
+    tickers |= {p["ticker"] for p in picks if p.get("status") == "closed"
+                and (p.get("closedAt") or p.get("lastDate") or "") >= cut30}
     tickers |= {cfg["index"] for cfg in MARKETS.values()}
     kr = sorted(t for t in tickers if t.endswith((".KS", ".KQ")) or t in ("^KS11", "^KQ11"))
     us = sorted(t for t in tickers if t not in kr)
