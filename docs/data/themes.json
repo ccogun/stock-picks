@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-10T14:51+09:00",
+ "updated": "2026-12-10T16:24+09:00",
  "mode": "실전",
  "max": 2,
  "themes": [
   {
    "no": "566",
    "name": "딥페이크(deepfake)",
-   "chg": 5.33,
-   "chg3": 3.68,
-   "up": 10,
-   "flat": 1,
-   "down": 3,
+   "chg": 5.77,
+   "chg3": 3.94,
+   "up": 13,
+   "flat": 0,
+   "down": 1,
    "kind": "산업·기술",
-   "score": 7.17,
+   "score": 7.74,
    "desc": "딥페이크(deepfake)는 딥러닝(deep learning)과 페이크(fake)의 합성어로 인공지능(AI)을 기반으로 한 인간 이미지 합성 기술. 얼굴 인식 알고리즘과 변분 오토인코더(VAE), 생성적 적대 신경망(GAN) 등의 인경신경망 기술과 같은 기계 학습과 인공지능 기술을 활용해 기존의 사진이나 영상을 원본이 되는 사진이나 영상에 겹쳐서 만들어 냄",
    "focusHot": false,
    "hot": true,
@@ -29,31 +29,31 @@
      "name": "스톤브릿지벤처스",
      "ticker": "330730.KQ",
      "market": "KOSDAQ",
-     "chg": 21.25
+     "chg": 19.46
     },
     {
      "name": "이스트소프트",
      "ticker": "047560.KQ",
      "market": "KOSDAQ",
-     "chg": 14.26
+     "chg": 11.2
+    },
+    {
+     "name": "디지캡",
+     "ticker": "197140.KQ",
+     "market": "KOSDAQ",
+     "chg": 8.51
+    },
+    {
+     "name": "샌즈랩",
+     "ticker": "411080.KQ",
+     "market": "KOSDAQ",
+     "chg": 5.11
     },
     {
      "name": "아이씨티케이",
      "ticker": "456010.KQ",
      "market": "KOSDAQ",
-     "chg": 4.7
-    },
-    {
-     "name": "시선AI",
-     "ticker": "340810.KQ",
-     "market": "KOSDAQ",
-     "chg": 4.08
-    },
-    {
-     "name": "알체라",
-     "ticker": "347860.KQ",
-     "market": "KOSDAQ",
-     "chg": 4.06
+     "chg": 4.86
     }
    ],
    "count": 14,
@@ -64,20 +64,20 @@
     },
     {
      "name": "스톤브릿지벤처스",
-     "chg": 21.25
+     "chg": 19.46
     }
    ]
   },
   {
    "no": "45",
    "name": "캐릭터상품",
-   "chg": 4.84,
-   "chg3": 5.5,
-   "up": 7,
+   "chg": 5.61,
+   "chg3": 6.31,
+   "up": 8,
    "flat": 0,
-   "down": 2,
+   "down": 1,
    "kind": "문화·소비",
-   "score": 7.59,
+   "score": 8.77,
    "desc": "애니메이션캐릭터 또는 게임 캐릭터 제작 및 완구제작업체. 그리고 드라마콘텐츠를 이용한 각종 상품기획업체.",
    "focusHot": false,
    "hot": true,
@@ -94,31 +94,31 @@
      "name": "더핑크퐁컴퍼니",
      "ticker": "403850.KQ",
      "market": "KOSDAQ",
-     "chg": 14.03
+     "chg": 17.85
     },
     {
      "name": "대원미디어",
      "ticker": "048910.KQ",
      "market": "KOSDAQ",
-     "chg": 4.9
-    },
-    {
-     "name": "SAMG엔터",
-     "ticker": "419530.KQ",
-     "market": "KOSDAQ",
-     "chg": 2.23
-    },
-    {
-     "name": "에피소드컴퍼니",
-     "ticker": "317530.KQ",
-     "market": "KOSDAQ",
-     "chg": 1.73
+     "chg": 4.77
     },
     {
      "name": "오로라",
      "ticker": "039830.KQ",
      "market": "KOSDAQ",
-     "chg": 1.72
+     "chg": 2.33
+    },
+    {
+     "name": "SAMG엔터",
+     "ticker": "419530.KQ",
+     "market": "KOSDAQ",
+     "chg": 2.04
+    },
+    {
+     "name": "리튬포어스",
+     "ticker": "073570.KQ",
+     "market": "KOSDAQ",
+     "chg": 1.37
     }
    ],
    "count": 9,
@@ -129,20 +129,85 @@
     },
     {
      "name": "더핑크퐁컴퍼니",
-     "chg": 14.03
+     "chg": 17.85
+    }
+   ]
+  },
+  {
+   "no": "56",
+   "name": "NI(네트워크통합)",
+   "chg": 4.77,
+   "chg3": 8.83,
+   "up": 6,
+   "flat": 0,
+   "down": 1,
+   "kind": "산업·기술",
+   "score": 9.18,
+   "desc": "NI란 Network Integration의 약자로 흩어져있는 네트워크를 하나의 단위로 통합해서 고객의 환경에 맞는 최적화된 네트워크 서비스를 제공하는 것을 말함. 관련업체는 네트워크 통합을 위한 시스템 구축업체들임.",
+   "focusHot": false,
+   "hot": true,
+   "why": "아이티센 계열 동반 강세(아이티센엔텍 이틀째 급등), 에스넷 개별 재료 근거 불확실(12/10)",
+   "whyDate": "2026-12-10",
+   "top": [
+    {
+     "name": "에스넷",
+     "ticker": "038680.KQ",
+     "market": "KOSDAQ",
+     "chg": 11.48
+    },
+    {
+     "name": "아이티센씨티에스",
+     "ticker": "031820.KS",
+     "market": "KOSPI",
+     "chg": 10.75
+    },
+    {
+     "name": "오파스넷",
+     "ticker": "173130.KQ",
+     "market": "KOSDAQ",
+     "chg": 8.71
+    },
+    {
+     "name": "인성정보",
+     "ticker": "033230.KQ",
+     "market": "KOSDAQ",
+     "chg": 4.3
+    },
+    {
+     "name": "링네트",
+     "ticker": "042500.KQ",
+     "market": "KOSDAQ",
+     "chg": 3.84
+    },
+    {
+     "name": "오픈베이스",
+     "ticker": "049480.KQ",
+     "market": "KOSDAQ",
+     "chg": 1.91
+    }
+   ],
+   "count": 7,
+   "leaders": [
+    {
+     "name": "에스넷",
+     "chg": 11.48
+    },
+    {
+     "name": "아이티센씨티에스",
+     "chg": 10.75
     }
    ]
   },
   {
    "no": "556",
    "name": "뉴로모픽 반도체",
-   "chg": 4.75,
-   "chg3": 5.95,
-   "up": 6,
+   "chg": 4.48,
+   "chg3": 5.73,
+   "up": 7,
    "flat": 0,
-   "down": 1,
+   "down": 0,
    "kind": "산업·기술",
-   "score": 7.72,
+   "score": 7.35,
    "desc": "인간의 사고 과정과 유사한 방식으로 정보를 처리할 수 있도록 인간의 뇌신경 구조를 모방하여 만든 반도체 칩. 하나의 반도체에서 연산과 저장은 물론 자율적 학습을 동시에 수행할 수 있으며, 이를 통해 모든 사물이 연결되고 지능화되는 인공지능(AI) 시대에 인지·학습·추론·예측·판단 능력을 갖춘 인공지능의 본격적인 활용을 위하여 필수적인 반도체로 각광받고 있음",
    "focusHot": false,
    "hot": true,
@@ -150,16 +215,16 @@
    "whyDate": "2026-12-10",
    "top": [
     {
-     "name": "오픈엣지테크놀로지",
-     "ticker": "394280.KQ",
-     "market": "KOSDAQ",
-     "chg": 13.53
-    },
-    {
      "name": "에이직랜드",
      "ticker": "445090.KQ",
      "market": "KOSDAQ",
-     "chg": 12.8
+     "chg": 12.67
+    },
+    {
+     "name": "오픈엣지테크놀로지",
+     "ticker": "394280.KQ",
+     "market": "KOSDAQ",
+     "chg": 12.65
     },
     {
      "name": "삼성전자",
@@ -171,43 +236,43 @@
      "name": "네패스",
      "ticker": "033640.KQ",
      "market": "KOSDAQ",
-     "chg": 2.06
+     "chg": 2.01
     },
     {
      "name": "네패스아크",
      "ticker": "330860.KQ",
      "market": "KOSDAQ",
-     "chg": 1.63
+     "chg": 1.75
     },
     {
-     "name": "자람테크놀로지",
-     "ticker": "389020.KQ",
+     "name": "앤씨앤",
+     "ticker": "092600.KQ",
      "market": "KOSDAQ",
-     "chg": 1.61
+     "chg": 0.69
     }
    ],
    "count": 7,
    "leaders": [
     {
-     "name": "오픈엣지테크놀로지",
-     "chg": 13.53
+     "name": "에이직랜드",
+     "chg": 12.67
     },
     {
-     "name": "에이직랜드",
-     "chg": 12.8
+     "name": "오픈엣지테크놀로지",
+     "chg": 12.65
     }
    ]
   },
   {
    "no": "587",
    "name": "피지컬 AI/휴머노이드 로봇",
-   "chg": 4.65,
-   "chg3": 9.06,
-   "up": 44,
+   "chg": 4.41,
+   "chg3": 8.89,
+   "up": 43,
    "flat": 0,
-   "down": 5,
+   "down": 6,
    "kind": "산업·기술",
-   "score": 9.18,
+   "score": 8.86,
    "focus": "로봇",
    "desc": "피지컬 AI는 인공지능(AI)이 실제 물리적 환경에서 인지·판단·행동까지 수행하는 차세대 AI 기술로, 휴머노이드 로봇 상용화의 핵심 기반으로 평가. 휴머노이드 로봇은 인간과 유사한 신체 구조를 바탕으로 보행·조작·작업 수행이 가능한 고도화된 지능형 로봇으로, AI 모델과 센서·액추에이터·구동계 등이 결합된 고부가가치 산업. 글로벌 빅테크 기업들의 대규모 ",
    "focusHot": true,
@@ -225,25 +290,25 @@
      "name": "삼현",
      "ticker": "437730.KQ",
      "market": "KOSDAQ",
-     "chg": 24.96
-    },
-    {
-     "name": "한국피아이엠",
-     "ticker": "448900.KQ",
-     "market": "KOSDAQ",
-     "chg": 20.98
+     "chg": 23.47
     },
     {
      "name": "한라캐스트",
      "ticker": "125490.KQ",
      "market": "KOSDAQ",
-     "chg": 18.69
+     "chg": 20.0
+    },
+    {
+     "name": "한국피아이엠",
+     "ticker": "448900.KQ",
+     "market": "KOSDAQ",
+     "chg": 18.44
     },
     {
      "name": "씨메스로보틱스",
      "ticker": "475400.KQ",
      "market": "KOSDAQ",
-     "chg": 13.13
+     "chg": 11.87
     },
     {
      "name": "에스비비테크",
@@ -260,94 +325,20 @@
     },
     {
      "name": "삼현",
-     "chg": 24.96
-    }
-   ],
-   "picked": [
-    "마키나락스"
-   ]
-  },
-  {
-   "no": "272",
-   "name": "전자결제(전자화폐)",
-   "chg": 4.6,
-   "chg3": 7.27,
-   "up": 12,
-   "flat": 0,
-   "down": 1,
-   "kind": "산업·기술",
-   "score": 8.23,
-   "desc": "핸드폰결제 등 유/무선 또는 온라인을 통한 결제서비스 사업을 영위하는 업체들. 국내 인터넷쇼핑, 모바일뱅킹 등의 전자상거래 활성화와 모바일게임, 이러닝, 디지털음원 등 디지털콘텐츠 시장의 성장세를 바탕으로 성장하고 있음.",
-   "focusHot": false,
-   "hot": true,
-   "why": "근거 불확실 — 지수 3% 반등일 동반 상승, 개별 뉴스 미확인(12/10)",
-   "whyDate": "2026-12-10",
-   "top": [
-    {
-     "name": "손오공",
-     "ticker": "066910.KQ",
-     "market": "KOSDAQ",
-     "chg": 17.09
-    },
-    {
-     "name": "더핑크퐁컴퍼니",
-     "ticker": "403850.KQ",
-     "market": "KOSDAQ",
-     "chg": 10.3
-    },
-    {
-     "name": "대원미디어",
-     "ticker": "048910.KQ",
-     "market": "KOSDAQ",
-     "chg": 4.9
-    },
-    {
-     "name": "NHN",
-     "ticker": "181710.KS",
-     "market": "KOSPI",
-     "chg": 7.74
-    },
-    {
-     "name": "쿠콘",
-     "ticker": "294570.KQ",
-     "market": "KOSDAQ",
-     "chg": 2.17
-    },
-    {
-     "name": "에피소드컴퍼니",
-     "ticker": "317530.KQ",
-     "market": "KOSDAQ",
-     "chg": 1.73
-    },
-    {
-     "name": "오로라",
-     "ticker": "039830.KQ",
-     "market": "KOSDAQ",
-     "chg": 1.72
-    }
-   ],
-   "count": 9,
-   "leaders": [
-    {
-     "name": "한국정보통신",
-     "chg": 17.09
-    },
-    {
-     "name": "NHN KCP",
-     "chg": 10.3
+     "chg": 23.47
     }
    ]
   },
   {
    "no": "593",
    "name": "귀금속(금/은)",
-   "chg": 4.39,
-   "chg3": 3.59,
+   "chg": 4.37,
+   "chg3": 4.05,
    "up": 4,
    "flat": 0,
-   "down": 1,
+   "down": 0,
    "kind": "산업·기술",
-   "score": 6.18,
+   "score": 6.39,
    "desc": "비철금속 중에서 금, 은 등 주요 귀금속을 제조하거나 판매, 유통하는 기업군. 금(Gold)은 대표적인 안전자산으로 인식되고 있으며 금가격은 인플레이션과 달러가치 변동에 따라 큰 영향을 받는 경향이 있음. 은(Silver)은 전통적으로는는 화폐, 장신구, 식기 등에 사용되었으며, 오늘날에는 전기·전자, 화학, 의료 산업 등의 산업용 재료로도 다양하게 활용되",
    "focusHot": false,
    "hot": true,
@@ -358,49 +349,49 @@
      "name": "아이티센글로벌",
      "ticker": "124500.KQ",
      "market": "KOSDAQ",
-     "chg": 11.85
+     "chg": 11.62
     },
     {
      "name": "엘컴텍",
      "ticker": "037950.KQ",
      "market": "KOSDAQ",
-     "chg": 2.13
+     "chg": 3.93
     },
     {
      "name": "영풍",
      "ticker": "000670.KS",
      "market": "KOSPI",
-     "chg": 1.01
+     "chg": 1.51
     },
     {
      "name": "고려아연",
      "ticker": "010130.KS",
      "market": "KOSPI",
-     "chg": 1.01
+     "chg": 0.71
     }
    ],
    "count": 4,
    "leaders": [
     {
      "name": "아이티센글로벌",
-     "chg": 11.85
+     "chg": 11.62
     },
     {
      "name": "엘컴텍",
-     "chg": 2.13
+     "chg": 3.93
     }
    ]
   },
   {
    "no": "99",
    "name": "지능형로봇/인공지능(AI)",
-   "chg": 2.71,
-   "chg3": 6.61,
-   "up": 48,
-   "flat": 1,
-   "down": 23,
+   "chg": 2.81,
+   "chg3": 6.66,
+   "up": 52,
+   "flat": 4,
+   "down": 16,
    "kind": "산업·기술",
-   "score": 6.02,
+   "score": 6.14,
    "focus": "소프트웨어",
    "focusHot": true,
    "desc": "지능형로봇이란 산업용로봇을 제외한 그 이외의 다양한 용도로 활용하기 위해 사용되는 지능화된 제품의 로봇을 총칭. 지능형로봇 산업은 고부가가치 창출이 가능하고, 산업전반의 파급효과가 큰 차세대 핵심산업으로 소득수준의 향상, 고령화 사회의 도래 등으로 향후 수요가 크게 확산될 것으로 전망. 특히, 오픈AI 챗GPT, 구글 제미나이, 앤트로픽 클로드의 등장 속 ",
@@ -422,25 +413,25 @@
      "name": "한라캐스트",
      "ticker": "125490.KQ",
      "market": "KOSDAQ",
-     "chg": 18.69
+     "chg": 20.0
     },
     {
      "name": "씨메스로보틱스",
      "ticker": "475400.KQ",
      "market": "KOSDAQ",
-     "chg": 13.13
+     "chg": 11.87
     },
     {
      "name": "에스투더블유",
      "ticker": "488280.KQ",
      "market": "KOSDAQ",
-     "chg": 10.24
+     "chg": 9.67
     },
     {
      "name": "고영",
      "ticker": "098460.KQ",
      "market": "KOSDAQ",
-     "chg": 7.28
+     "chg": 6.42
     }
    ],
    "count": 68,
@@ -453,21 +444,18 @@
      "name": "이스트에이드",
      "chg": 29.8
     }
-   ],
-   "cand": {
-    "name": "고영"
-   }
+   ]
   },
   {
    "no": "480",
    "name": "메타버스(Metaverse)",
-   "chg": 2.19,
-   "chg3": 6.06,
-   "up": 29,
-   "flat": 3,
+   "chg": 2.21,
+   "chg3": 5.93,
+   "up": 31,
+   "flat": 1,
    "down": 14,
    "kind": "산업·기술",
-   "score": 5.22,
+   "score": 5.17,
    "focus": "소프트웨어",
    "focusHot": true,
    "desc": "메타버스(Metaverse)는 가상공간과 현실세계를 각각 의미하는 메타(Meta)와 유니버스(Universe)의 합성어로 아바타 등을 활용해 소통할 수 있는 가상 세계를 의미. 가상현실(VR)보다 진보된 개념으로 웹과 인터넷 등의 가상세계가 현실세계에 흡수된 형태. 3차원의 가상세계를 구축하고 활용하는 서비스로 정치, 경제, 사회, 문화 등 전방위적으로 현",
@@ -483,31 +471,31 @@
      "name": "버넥트",
      "ticker": "438700.KQ",
      "market": "KOSDAQ",
-     "chg": 18.09
+     "chg": 12.85
     },
     {
      "name": "에스넷",
      "ticker": "038680.KQ",
      "market": "KOSDAQ",
-     "chg": 10.18
+     "chg": 11.48
     },
     {
      "name": "LG이노텍",
      "ticker": "011070.KS",
      "market": "KOSPI",
-     "chg": 8.6
+     "chg": 8.28
     },
     {
      "name": "다보링크",
      "ticker": "340360.KQ",
      "market": "KOSDAQ",
-     "chg": 6.82
+     "chg": 5.97
     },
     {
-     "name": "펄어비스",
-     "ticker": "263750.KQ",
+     "name": "케이쓰리아이",
+     "ticker": "431190.KQ",
      "market": "KOSDAQ",
-     "chg": 4.78
+     "chg": 5.09
     }
    ],
    "count": 46,
@@ -518,23 +506,20 @@
     },
     {
      "name": "버넥트",
-     "chg": 18.09
+     "chg": 12.85
     }
-   ],
-   "picked": [
-    "LG이노텍"
    ]
   },
   {
    "no": "55",
    "name": "보안주(정보)",
-   "chg": 1.22,
-   "chg3": 1.42,
-   "up": 27,
-   "flat": 2,
-   "down": 23,
+   "chg": 1.88,
+   "chg3": 2.15,
+   "up": 31,
+   "flat": 1,
+   "down": 20,
    "kind": "산업·기술",
-   "score": 1.93,
+   "score": 2.96,
    "focus": "보안",
    "focusHot": true,
    "desc": "컴퓨터 또는 네트워크상 정보의 훼손, 변조, 유출 등을 방지하기 위한 보안제품 및 서비스를 제공하는 업체들. 안티바이러스, 안티스팸 등의 S/W업체와 방화벽(firewall), 침입탐지시스템(IDS), 가상사설망(VPN) 등의 H/W업체로 분류할 수 있음. 주로 IT경기와 밀접한 관련을 갖고 있지만, 디도스(DDoS) 공격 등과 같은 보안 사고에 의해서도 ",
@@ -543,67 +528,64 @@
    "whyDate": "2026-12-09",
    "top": [
     {
+     "name": "에스넷",
+     "ticker": "038680.KQ",
+     "market": "KOSDAQ",
+     "chg": 11.48
+    },
+    {
+     "name": "소프트캠프",
+     "ticker": "258790.KQ",
+     "market": "KOSDAQ",
+     "chg": 11.22
+    },
+    {
      "name": "이스트소프트",
      "ticker": "047560.KQ",
      "market": "KOSDAQ",
-     "chg": 14.26
+     "chg": 11.2
     },
     {
      "name": "드림시큐리티",
      "ticker": "203650.KQ",
      "market": "KOSDAQ",
-     "chg": 11.3
+     "chg": 11.14
     },
     {
      "name": "안랩",
      "ticker": "053800.KQ",
      "market": "KOSDAQ",
-     "chg": 10.97
-    },
-    {
-     "name": "에스투더블유",
-     "ticker": "488280.KQ",
-     "market": "KOSDAQ",
-     "chg": 10.24
-    },
-    {
-     "name": "에스넷",
-     "ticker": "038680.KQ",
-     "market": "KOSDAQ",
-     "chg": 10.18
+     "chg": 10.45
     },
     {
      "name": "지니언스",
      "ticker": "263860.KQ",
      "market": "KOSDAQ",
-     "chg": 9.24
+     "chg": 10.3
     }
    ],
    "count": 51,
    "leaders": [
     {
-     "name": "이스트소프트",
-     "chg": 14.26
+     "name": "에스넷",
+     "chg": 11.48
     },
     {
-     "name": "드림시큐리티",
-     "chg": 11.3
+     "name": "소프트캠프",
+     "chg": 11.22
     }
-   ],
-   "cand": {
-    "name": "모니터랩"
-   }
+   ]
   },
   {
    "no": "505",
    "name": "로봇(산업용/협동로봇 등)",
-   "chg": 2.74,
-   "chg3": 7.11,
-   "up": 64,
-   "flat": 1,
-   "down": 17,
+   "chg": 2.71,
+   "chg3": 7.14,
+   "up": 66,
+   "flat": 0,
+   "down": 16,
    "kind": "산업·기술",
-   "score": 6.29,
+   "score": 6.28,
    "focus": "로봇",
    "focusHot": true,
    "desc": "지능형 로봇을 제외한 산업용 로봇, 제조용 로봇, 협동 로봇 등의 로봇(ROBOT) 관련 종목군. 산업용 로봇, 제조용 로봇, 협동 로봇 등을 제조하는 업체들과 로봇에 주로 사용되는 핵심부품인 감속기(하모닉 드라이브)와 모터, 제어기기, 센서 등의 사업을 영위하는 업체들이 부각. 삼성, LG 등 주요 대기업들이 미래 사업으로 로봇 사업을 채택하는 등 로봇 ",
@@ -615,64 +597,61 @@
      "name": "삼현",
      "ticker": "437730.KQ",
      "market": "KOSDAQ",
-     "chg": 24.96
-    },
-    {
-     "name": "한국피아이엠",
-     "ticker": "448900.KQ",
-     "market": "KOSDAQ",
-     "chg": 20.98
+     "chg": 23.47
     },
     {
      "name": "한라캐스트",
      "ticker": "125490.KQ",
      "market": "KOSDAQ",
-     "chg": 18.69
+     "chg": 20.0
+    },
+    {
+     "name": "한국피아이엠",
+     "ticker": "448900.KQ",
+     "market": "KOSDAQ",
+     "chg": 18.44
     },
     {
      "name": "해성에어로보틱스",
      "ticker": "059270.KQ",
      "market": "KOSDAQ",
-     "chg": 12.15
+     "chg": 13.01
+    },
+    {
+     "name": "브이원텍",
+     "ticker": "251630.KQ",
+     "market": "KOSDAQ",
+     "chg": 10.45
     },
     {
      "name": "액트로",
      "ticker": "290740.KQ",
      "market": "KOSDAQ",
-     "chg": 12.05
-    },
-    {
-     "name": "에스비비테크",
-     "ticker": "389500.KQ",
-     "market": "KOSDAQ",
-     "chg": 9.91
+     "chg": 10.24
     }
    ],
    "count": 81,
    "leaders": [
     {
      "name": "삼현",
-     "chg": 24.96
+     "chg": 23.47
     },
     {
-     "name": "한국피아이엠",
-     "chg": 20.98
+     "name": "한라캐스트",
+     "chg": 20.0
     }
-   ],
-   "cand": {
-    "name": "에스피지"
-   }
+   ]
   },
   {
    "no": "392",
    "name": "스마트팩토리(스마트공장)",
-   "chg": 1.66,
-   "chg3": 4.95,
-   "up": 28,
-   "flat": 3,
-   "down": 7,
+   "chg": 1.72,
+   "chg3": 5.09,
+   "up": 29,
+   "flat": 1,
+   "down": 8,
    "kind": "산업·기술",
-   "score": 4.13,
+   "score": 4.26,
    "focus": "로봇",
    "focusHot": true,
    "desc": "스마트팩토리란 설계, 개발, 제조, 유통, 물류 등 생산 전체 과정에 정보통신기술(ICT)을 적용하여 생산성, 품질, 고객 만족도 등을 향상시킬 수 있는 지능형 공장을 뜻함. 사물인터넷, 빅데이터, 클라우드 컴퓨팅, 사이버물리시스템(CPS) 등을 통해 공장 내의 장비, 부품들이 연결 및 상호 소통하는 생산체계로 최소비용과 최소시간으로 고객맞춤형 제품 뿐만 ",
@@ -682,13 +661,13 @@
      "name": "고영",
      "ticker": "098460.KQ",
      "market": "KOSDAQ",
-     "chg": 7.28
+     "chg": 6.42
     },
     {
      "name": "삼성에스디에스",
      "ticker": "018260.KS",
      "market": "KOSPI",
-     "chg": 5.61
+     "chg": 5.79
     },
     {
      "name": "에스피시스템스",
@@ -706,37 +685,37 @@
      "name": "라온로보틱스",
      "ticker": "232680.KQ",
      "market": "KOSDAQ",
-     "chg": 4.33
+     "chg": 4.92
     },
     {
-     "name": "포스코DX",
-     "ticker": "022100.KS",
-     "market": "KOSPI",
-     "chg": 4.32
+     "name": "엠아이큐브솔루션",
+     "ticker": "373170.KQ",
+     "market": "KOSDAQ",
+     "chg": 4.89
     }
    ],
    "count": 38,
    "leaders": [
     {
      "name": "고영",
-     "chg": 7.28
+     "chg": 6.42
     },
     {
      "name": "삼성에스디에스",
-     "chg": 5.61
+     "chg": 5.79
     }
    ]
   },
   {
    "no": "108",
    "name": "백신/진단시약/방역(신종플루, AI 등)",
-   "chg": -0.12,
-   "chg3": 1.15,
-   "up": 17,
-   "flat": 3,
+   "chg": 0.05,
+   "chg3": 1.34,
+   "up": 15,
+   "flat": 5,
    "down": 21,
    "kind": "질병·보건",
-   "score": 0.45,
+   "score": 0.72,
    "watch": {
     "why": "질병청 2026-27절기 독감 유행주의보(9/11) 발령 중, 11/6 발생 재증가 발표 — 겨울 정점 대비",
     "until": "2027-01-31",
@@ -749,112 +728,51 @@
      "name": "아리바이오랩",
      "ticker": "261780.KQ",
      "market": "KOSDAQ",
-     "chg": 8.71
+     "chg": 9.27
+    },
+    {
+     "name": "큐라티스",
+     "ticker": "348080.KQ",
+     "market": "KOSDAQ",
+     "chg": 4.19
     },
     {
      "name": "한미약품",
      "ticker": "128940.KS",
      "market": "KOSPI",
-     "chg": 4.6
+     "chg": 3.83
     },
     {
      "name": "종근당",
      "ticker": "185750.KS",
      "market": "KOSPI",
-     "chg": 2.99
+     "chg": 2.2
     },
     {
-     "name": "바디텍메드",
-     "ticker": "206640.KQ",
+     "name": "진바이오텍",
+     "ticker": "086060.KQ",
      "market": "KOSDAQ",
-     "chg": 1.71
+     "chg": 1.62
     },
     {
      "name": "SK바이오사이언스",
      "ticker": "302440.KS",
      "market": "KOSPI",
-     "chg": 1.66
-    },
-    {
-     "name": "랩지노믹스",
-     "ticker": "084650.KQ",
-     "market": "KOSDAQ",
-     "chg": 1.65
+     "chg": 1.28
     }
    ],
    "count": 41,
    "leaders": [
     {
      "name": "아리바이오랩",
-     "chg": 8.71
+     "chg": 9.27
     },
     {
-     "name": "한미약품",
-     "chg": 4.6
+     "name": "큐라티스",
+     "chg": 4.19
     }
    ]
   }
  ],
- "candidates": [
-  {
-   "name": "포스코DX",
-   "theme": "피지컬 AI/휴머노이드 로봇",
-   "chg": 4.3,
-   "score": 45.5
-  },
-  {
-   "name": "아진엑스텍",
-   "theme": "피지컬 AI/휴머노이드 로봇",
-   "chg": 2.6,
-   "score": 45.3
-  },
-  {
-   "name": "마키나락스",
-   "theme": "피지컬 AI/휴머노이드 로봇",
-   "chg": 2.4,
-   "score": 40.8
-  },
-  {
-   "name": "아진엑스텍",
-   "theme": "로봇(산업용/협동로봇 등)",
-   "chg": 2.6,
-   "score": 39.9
-  },
-  {
-   "name": "이랜시스",
-   "theme": "로봇(산업용/협동로봇 등)",
-   "chg": 1.1,
-   "score": 37.3
-  },
-  {
-   "name": "아진엑스텍",
-   "theme": "메타버스(Metaverse)",
-   "chg": 2.6,
-   "score": 35.9
-  },
-  {
-   "name": "HL만도",
-   "theme": "로봇(산업용/협동로봇 등)",
-   "chg": 3.0,
-   "score": 35.7
-  },
-  {
-   "name": "마키나락스",
-   "theme": "지능형로봇/인공지능(AI)",
-   "chg": 2.4,
-   "score": 34.2
-  },
-  {
-   "name": "액트로",
-   "theme": "로봇(산업용/협동로봇 등)",
-   "chg": 12.0,
-   "score": 34.1
-  },
-  {
-   "name": "에스피지",
-   "theme": "로봇(산업용/협동로봇 등)",
-   "chg": 7.2,
-   "score": 33.5
-  }
- ]
+ "candidates": []
 }

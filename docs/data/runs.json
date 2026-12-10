@@ -1,18 +1,5 @@
 [
  {
-  "at": "2026-12-02T09:20+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "SP500",
-   "NASDAQ"
-  ],
-  "added": [
-   "KOSPI:LG씨엔에스(strategy)",
-   "KOSPI:LG씨엔에스(종합)"
-  ]
- },
- {
   "at": "2026-12-02T09:30+09:00",
   "scanned": [
    "KOSPI",
@@ -2049,5 +2036,16 @@
    "ETF_KR"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-10T16:24+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": [
+   "KOSDAQ:LIG아큐버(종합)"
+  ]
  }
 ]

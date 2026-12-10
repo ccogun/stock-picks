@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-10T14:53+09:00",
+ "updated": "2026-12-10T16:26+09:00",
  "amt": 10000000,
  "all": {
   "n": 253,
-  "pnl": 22191186,
-  "pnlNet": 18114186,
-  "avg": 0.88,
-  "win": 44,
+  "pnl": 21433466,
+  "pnlNet": 17356466,
+  "avg": 0.85,
+  "win": 43,
   "open": 160,
-  "bench": 1.98
+  "bench": 2.43
  },
  "byMethod": {
   "chart": {
@@ -18,34 +18,34 @@
    "avg": 0.13,
    "win": 45,
    "open": 30,
-   "bench": 0.58
+   "bench": 0.66
   },
   "combined": {
    "n": 14,
-   "pnl": 2659293,
-   "pnlNet": 2363293,
-   "avg": 1.9,
+   "pnl": 2672946,
+   "pnlNet": 2376946,
+   "avg": 1.91,
    "win": 50,
    "open": 8,
-   "bench": 5.07
+   "bench": 6.26
   },
   "investor": {
    "n": 14,
-   "pnl": 1161587,
-   "pnlNet": 956587,
-   "avg": 0.83,
+   "pnl": 1200778,
+   "pnlNet": 995778,
+   "avg": 0.86,
    "win": 64,
    "open": 10,
-   "bench": 4.21
+   "bench": 4.73
   },
   "strategy": {
    "n": 118,
-   "pnl": 5356996,
-   "pnlNet": 3656996,
-   "avg": 0.45,
+   "pnl": 5052131,
+   "pnlNet": 3352131,
+   "avg": 0.43,
    "win": 41,
    "open": 80,
-   "bench": 1.85
+   "bench": 2.34
   },
   "swing": {
    "n": 13,
@@ -58,32 +58,32 @@
   },
   "theme": {
    "n": 21,
-   "pnl": 5313499,
-   "pnlNet": 4830499,
-   "avg": 2.53,
-   "win": 48,
+   "pnl": 5010369,
+   "pnlNet": 4527369,
+   "avg": 2.39,
+   "win": 43,
    "open": 11,
-   "bench": 2.44
+   "bench": 2.9
   },
   "theme_cand": {
    "n": 33,
-   "pnl": 11506960,
-   "pnlNet": 10747960,
-   "avg": 3.49,
+   "pnl": 11304393,
+   "pnlNet": 10545393,
+   "avg": 3.43,
    "win": 48,
    "open": 15,
-   "bench": 1.26
+   "bench": 1.83
   }
  },
  "byRegion": {
   "KR": {
    "n": 119,
-   "pnl": 20627394,
-   "pnlNet": 17890394,
-   "avg": 1.73,
-   "win": 44,
+   "pnl": 19869674,
+   "pnlNet": 17132674,
+   "avg": 1.67,
+   "win": 43,
    "open": 56,
-   "bench": 3.7
+   "bench": 4.66
   },
   "US": {
    "n": 134,
@@ -125,9 +125,9 @@
    "r": 24.8
   },
   {
-   "name": "리브스메드",
-   "m": "strategy",
-   "r": 19.9
+   "name": "드림시큐리티",
+   "m": "theme",
+   "r": 19.5
   }
  ],
  "worst": [
@@ -249,8 +249,8 @@
    ],
    [
     "2026-12-10",
-    24744660,
-    46962671,
+    24348674,
+    62924237,
     229
    ]
   ],
@@ -335,8 +335,8 @@
    ],
    [
     "2026-12-10",
-    22354893,
-    42558354,
+    21958907,
+    58519920,
     106
    ]
   ],
@@ -430,22 +430,22 @@
  "v2": {
   "all": {
    "n": 253,
-   "old": 0.88,
-   "new": 1.17,
-   "oldWin": 44,
+   "old": 0.85,
+   "new": 1.15,
+   "oldWin": 43,
    "newWin": 49
   },
   "good": {
-   "n": 44,
-   "old": -1.06,
-   "new": -0.75,
-   "oldWin": 30,
-   "newWin": 34
+   "n": 45,
+   "old": -1.19,
+   "new": -0.82,
+   "oldWin": 29,
+   "newWin": 33
   },
   "weak": {
-   "n": 209,
+   "n": 208,
    "old": 1.29,
-   "new": 1.57,
+   "new": 1.58,
    "oldWin": 47,
    "newWin": 52
   },
@@ -697,7 +697,7 @@
   "2026-12-09-NASDAQ-chart-ABNB": true,
   "2026-12-09-NASDAQ-strategy-SNPS": true,
   "2026-12-10-KOSDAQ-strategy-073490.KQ": false,
-  "2026-12-10-KOSPI-strategy-005940.KS": false,
+  "2026-12-10-KOSPI-strategy-005940.KS": true,
   "2026-12-10-KOSDAQ-theme-477850.KQ": false,
   "2026-12-10-KOSPI-theme-011070.KS": false,
   "2026-12-10-KOSDAQ-theme_cand-234340.KQ": false,
