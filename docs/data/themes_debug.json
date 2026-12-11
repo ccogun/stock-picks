@@ -4,18 +4,18 @@
    "no": 521,
    "name": "애플페이",
    "totalCount": 8,
-   "changeRate": "1.45",
-   "riseCount": 5,
-   "fallCount": 3,
+   "changeRate": "1.19",
+   "riseCount": 4,
+   "fallCount": 4,
    "steadyCount": 0
   },
   {
-   "no": 60,
-   "name": "육계",
+   "no": 166,
+   "name": "항공/저가 항공사(LCC)",
    "totalCount": 9,
-   "changeRate": "0.91",
-   "riseCount": 3,
-   "fallCount": 6,
+   "changeRate": "0.98",
+   "riseCount": 4,
+   "fallCount": 5,
    "steadyCount": 0
   }
  ],
@@ -50,7 +50,7 @@
     "fluctuationsRatio": "4.03",
     "accumulatedTradingVolume": "461",
     "accumulatedTradingValue": "1",
-    "localTradedAt": "2026-12-11T17:23:19+09:00",
+    "localTradedAt": "2026-12-11T18:21:28+09:00",
     "marketValue": "341",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/014570",
     "newPcUrl": "https://stock.naver.com/domestic/stock/014570",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/014570_interest.png",
-    "marketValueRaw": "34100000000",
-    "compareToPreviousClosePriceRaw": "120",
     "closePriceRaw": "3100",
+    "compareToPreviousClosePriceRaw": "120",
     "accumulatedTradingVolumeRaw": "461",
-    "accumulatedTradingValueRaw": "1000000"
+    "accumulatedTradingValueRaw": "1000000",
+    "marketValueRaw": "34100000000"
    },
    {
     "stockType": "domestic",
@@ -104,7 +104,7 @@
     "fluctuationsRatio": "2.41",
     "accumulatedTradingVolume": "32,376",
     "accumulatedTradingValue": "157",
-    "localTradedAt": "2026-12-11T17:23:16+09:00",
+    "localTradedAt": "2026-12-11T18:21:24+09:00",
     "marketValue": "313",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/033250",
     "newPcUrl": "https://stock.naver.com/domestic/stock/033250",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/033250_interest.png",
-    "marketValueRaw": "31328000000",
-    "compareToPreviousClosePriceRaw": "115",
     "closePriceRaw": "4895",
+    "compareToPreviousClosePriceRaw": "115",
     "accumulatedTradingVolumeRaw": "32376",
-    "accumulatedTradingValueRaw": "157000000"
+    "accumulatedTradingValueRaw": "157000000",
+    "marketValueRaw": "31328000000"
    }
   ]
  }
