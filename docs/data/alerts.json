@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.95,
-   "lastAt": "2026-12-10T18:53:07-05:00"
+   "last": 127.86,
+   "lastAt": "2026-12-10T19:01:21-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.95,
-   "lastAt": "2026-12-10T18:53:07-05:00"
+   "last": 127.86,
+   "lastAt": "2026-12-10T19:01:21-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.95,
-   "lastAt": "2026-12-10T18:53:07-05:00"
+   "last": 127.86,
+   "lastAt": "2026-12-10T19:01:21-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 30.01,
-   "lastAt": "2026-12-10T18:53:18-05:00"
+   "last": 29.89,
+   "lastAt": "2026-12-10T19:01:23-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 405.34,
-   "lastAt": "2026-12-10T18:52:47-05:00"
+   "last": 404.84,
+   "lastAt": "2026-12-10T19:01:19-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 405.34,
-   "lastAt": "2026-12-10T18:52:47-05:00"
+   "last": 404.84,
+   "lastAt": "2026-12-10T19:01:19-05:00"
   },
   {
    "id": "hold-2026-12-07-KOSDAQ-theme-184230.KQ-12071416",
@@ -419,7 +419,51 @@
    "hitAt": "2026-12-10T16:51+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-07-KOSDAQ-strategy-035900.KQ-12110901",
+   "kind": "holding",
+   "ticker": "035900.KQ",
+   "name": "JYP Ent.",
+   "msg": "JYP Ent. — 절반 부분 손절: 현재 46,250원(-2.1%) · 매도 절반 · 46,250원 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 45,957원",
+   "active": false,
+   "hitAt": "2026-12-11T09:01+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme_cand-319400.KQ-12110901",
+   "kind": "holding",
+   "ticker": "319400.KQ",
+   "name": "현대무벡스",
+   "msg": "현대무벡스 — 경계 · 추가 매수 금지: 현재 19,230원(-4.1%) · 손절선 18,650원까지 3.1% 남음",
+   "active": false,
+   "hitAt": "2026-12-11T09:01+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme_cand-083450.KQ-12110901",
+   "kind": "holding",
+   "ticker": "083450.KQ",
+   "name": "GST",
+   "msg": "GST — 경계 · 추가 매수 금지: 현재 45,450원(-4.1%) · 손절선 44,065원까지 3.1% 남음",
+   "active": false,
+   "hitAt": "2026-12-11T09:01+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-10-KOSDAQ-theme_cand-098460.KQ-12110901",
+   "kind": "holding",
+   "ticker": "098460.KQ",
+   "name": "고영",
+   "msg": "고영 — 경계 · 추가 매수 금지: 현재 23,500원(-4.3%) · 손절선 22,832원까지 2.9% 남음",
+   "active": false,
+   "hitAt": "2026-12-11T09:01+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-11T08:53+09:00"
+ "checkedAt": "2026-12-11T09:01+09:00"
 }
