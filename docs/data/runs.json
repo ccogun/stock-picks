@@ -1,14 +1,5 @@
 [
  {
-  "at": "2026-12-03T07:28+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-03T08:20+09:00",
   "scanned": [
    "KOSPI",
@@ -2062,5 +2053,16 @@
    "ETF_KR"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-11T17:22+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": [
+   "KOSPI:BGF리테일(종합)"
+  ]
  }
 ]
