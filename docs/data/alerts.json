@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.5,
-   "lastAt": "2026-12-10T19:30:41-05:00"
+   "last": 127.38,
+   "lastAt": "2026-12-10T19:36:59-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.5,
-   "lastAt": "2026-12-10T19:30:41-05:00"
+   "last": 127.38,
+   "lastAt": "2026-12-10T19:36:59-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.5,
-   "lastAt": "2026-12-10T19:30:41-05:00"
+   "last": 127.38,
+   "lastAt": "2026-12-10T19:36:59-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 29.68,
-   "lastAt": "2026-12-10T19:31:34-05:00"
+   "last": 29.75,
+   "lastAt": "2026-12-10T19:37:15-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 403.69,
-   "lastAt": "2026-12-10T19:31:31-05:00"
+   "last": 403.67,
+   "lastAt": "2026-12-10T19:37:13-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 403.69,
-   "lastAt": "2026-12-10T19:31:31-05:00"
+   "last": 403.67,
+   "lastAt": "2026-12-10T19:37:13-05:00"
   },
   {
    "id": "hold-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12080928",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-11T09:27+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12110937",
+   "kind": "holding",
+   "ticker": "067920.KQ",
+   "name": "이글루",
+   "msg": "이글루 — 절반 익절 · 보유 기한(5거래일) 지남: 현재 12,830원(+29.9%) · 1차 목표 11,454원(+16.0%) 도달 — 나머지는 손절선을 매수가로",
+   "active": false,
+   "hitAt": "2026-12-11T09:37+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-11T09:31+09:00"
+ "checkedAt": "2026-12-11T09:37+09:00"
 }
