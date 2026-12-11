@@ -3,6 +3,16 @@
   {
    "ticker": "IDXX",
    "name": "Idexx Laboratories",
+   "date": "2026-12-03",
+   "type": "자사주",
+   "summary": "이사회 자사주 매입 한도 500만주 추가 승인(기존 잔여 약 223만주, 금액 미공개, Business Wire 12/3) — 회사 매입이라 투자자 근거 아님",
+   "strength": "약",
+   "upcoming": false,
+   "source": "Business Wire"
+  },
+  {
+   "ticker": "IDXX",
+   "name": "Idexx Laboratories",
    "date": "2026-11-04",
    "type": "내부자",
    "summary": "CEO 마젤스키 등 임원 11/4 대거 매도(최근 90일 3.9만주·약 2,740만$), 장내 매수 0건 — 오늘 프리마켓 갭 후보지만 투자자 근거 없음(insiderset 12/11 확인)",
@@ -381,5 +391,5 @@
    "source": "메디파나 11/29"
   }
  ],
- "updated": "2026-12-11T13:55+09:00"
+ "updated": "2026-12-11T23:50+09:00"
 }
