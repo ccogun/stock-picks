@@ -582,7 +582,7 @@
   "industry": "Insurance - Diversified",
   "summaryEn": "Berkshire Hathaway Inc., together with its subsidiaries, engages in the insurance, freight rail transportation, and utility businesses. The company provides property, casualty, life, accident, and health insurance and reinsurance; operates railroad systems in North America; generates, transmits, stores, and distributes electricity from natural gas, coal, wind, solar, hydroelectric, nuclear, and ge",
   "ko": "버크셔 해서웨이. 워런 버핏이 이끈 지주회사로 보험(가이코)·철도·에너지 사업과 대규모 주식 투자를 합니다.",
-  "at": "2026-12-11T23:23+09:00"
+  "at": "2026-12-12T00:21+09:00"
  },
  "AAPL": {
   "summary": "애플은 스마트폰, 개인용 컴퓨터, 태블릿, 웨어러블 및 액세서리를 설계, 제조 및 판매하고 다양한 관련 서비스를 판매한다. 제품 카테고리는 iPhone, Mac, iPad, Wearables, Home 및 액세서리를 포함한다. 소프트웨어 플랫폼은 iOS, iPadOS, macOS, watchOS 및 tvOS를 포함한다.",
@@ -1468,7 +1468,7 @@
   "industry": "Beverages - Wineries & Distilleries",
   "summaryEn": "Brown-Forman Corporation, together with its subsidiaries, manufactures, distills, bottles, imports, exports, markets, and sells a variety of alcohol beverages. The company provides spirits, wines, whiskey spirits, whiskey-based flavored liqueurs, ready-to-drink cocktails, ready-to-pour products, vodkas, tequilas, gin, brandy, rum, bourbons, and liqueurs.",
   "ko": "잭다니엘 위스키로 유명한 미국 주류 회사로, 우드포드 리저브·핀리커 진 등 증류주를 만들어 세계 각국에 판매한다.",
-  "at": "2026-12-11T23:23+09:00"
+  "at": "2026-12-12T00:21+09:00"
  },
  "035900.KQ": {
   "sector": "코스닥 오락·문화",
@@ -1913,5 +1913,41 @@
   "industry": "항공화물운송과물류",
   "summary": "동사는 2001년 현대자동차 그룹의 물류 통합에 따른 효율성 추구를 위해 설립되었으며, 2005년 유가증권시장에 상장됨. 현대자동차(주)와 기아(주)를 주요 매출처로 하여 종합물류업, 유통판매업, 해운업을 영위하고 있음. 종합물류업은 국내외 완성차물류, 부품물류, 벌크물류 등을 수행하며, 유통판매업은 CKD부품 공급, 중고차 경매 및 수출, 비철금속 트레이딩사업으로 구성됨.",
   "at": "2026-12-11T14:25+09:00"
+ },
+ "CPRT": {
+  "summary": "이 회사는 온라인 경매 및 차량 리마케팅 서비스를 제공하는 업체다. 이 회사는 딜러, 폐차 업체, 리빌딩 업체, 수출업체 및 일반 대중에게 차량을 처리하고 판매하는 서비스를 제공한다. 보험사, 은행, 금융사, 자선단체, 차량 운영사, 딜러, 차량 렌트 회사, 개인을 대신하여 차량을 판매한다.",
+  "nameKo": "코파트",
+  "src": "naver",
+  "sector": "산업재",
+  "industry": "Specialty Business Services",
+  "summaryEn": "Copart, Inc. provides online auctions and vehicle remarketing services in the United States, the United Kingdom, Germany, Brazil, Canada, the United Arab Emirates, Spain, Finland, Oman, the Republic of Ireland, and Bahrain.",
+  "at": "2026-12-12T00:21+09:00"
+ },
+ "NBIS": {
+  "summary": "이 회사는 네덜란드 기반의 기술 업계에서 활동하는 인프라 회사다. 이 회사는 인공지능의 포트폴리오 개발-관련한 기술 자산을 운영한다. 이 회사는 인공지능-중심 플레이어부터 세계적 인프라 시설, 데이터 및 자문 등의 산업에서 인공지능 개발 필수 요소의 발명에 관여한다.",
+  "nameKo": "네비우스 그룹",
+  "src": "naver",
+  "sector": "커뮤니케이션",
+  "industry": "Internet Content & Information",
+  "summaryEn": "Nebius Group N.V., a technology company, engages in building full-stack infrastructure to service the global AI industry in the United States, the United Kingdom, and internationally. It offers Nebius builds full-stack infrastructure for AI, including large-scale GPU clusters, cloud platforms, and tools and services for developers.",
+  "at": "2026-12-12T00:21+09:00"
+ },
+ "DASH": {
+  "summary": "이 회사는 판매자, 소비자, 대시러(Dasher)를 연결하는 로컬 커머스 플랫폼을 운영한다. 주요 제품으로는 미국을 포함한 25개국 이상에서 운영되는 DoorDash 마켓플레이스와 Wolt 마켓플레이스(마켓플레이스), 플랫폼 서비스 등이 있다. 마켓플레이스는 판매자가 온라인 입지를 구축하고, 소비자와 거래하고, 주문을 처리할 수 있는 일련의 서비스를 제공한다.",
+  "nameKo": "도어대시",
+  "src": "naver",
+  "sector": "경기소비재",
+  "industry": "Internet Retail",
+  "summaryEn": "DoorDash, Inc., together with its subsidiaries, operates a commerce platform that connects merchants, consumers, and dashers in the United States and internationally. The company operates DoorDash Marketplace, Wolt Marketplace, and Deliveroo Marketplace, which provide various services, such as customer acquisition, demand generation, order fulfillment, merchandising, payment processing, and custom",
+  "at": "2026-12-12T00:21+09:00"
+ },
+ "PFG": {
+  "summary": "이 회사는 글로벌 금융 회사다. 이 회사는 다양한 금융 서비스 계열사를 통해 기업, 개인 및 기관 고객에게 은퇴, 자산 관리 및 보험을 포함한 다양한 금융 상품과 서비스를 제공한다. 사업 부문으로는 은퇴 및 소득 솔루션, 주요 자산 관리, 복리후생 및 보호가 있다.",
+  "nameKo": "프린시펄 파이낸셜 그룹",
+  "src": "naver",
+  "sector": "금융",
+  "industry": "Asset Management",
+  "summaryEn": "Principal Financial Group, Inc. provides retirement, asset management, and insurance products and services to businesses, individuals, and institutional clients worldwide.",
+  "at": "2026-12-12T00:21+09:00"
  }
 }
