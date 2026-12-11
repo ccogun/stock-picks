@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:22+09:00",
+ "updated": "2026-12-11T22:20+09:00",
  "markets": {
   "KOSPI": {
    "phase": "after",
@@ -208,11 +208,51 @@
   },
   "SP500": {
    "phase": "pre",
-   "items": []
+   "items": [
+    {
+     "ticker": "IDXX",
+     "name": "Idexx Laboratories",
+     "price": 747.02,
+     "signals": [
+      "ext"
+     ],
+     "why": [
+      "시간외 갭 돌파"
+     ],
+     "rs_pct": 99.2,
+     "flow": null,
+     "stop": 708.74,
+     "target": 823.58,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.9
+    }
+   ]
   },
   "NASDAQ": {
    "phase": "pre",
-   "items": []
+   "items": [
+    {
+     "ticker": "IDXX",
+     "name": "IDEXX Laboratories, Inc.",
+     "price": 747.02,
+     "signals": [
+      "ext"
+     ],
+     "why": [
+      "시간외 갭 돌파"
+     ],
+     "rs_pct": 98.0,
+     "flow": null,
+     "stop": 708.74,
+     "target": 823.58,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.8
+    }
+   ]
   }
  }
 }
