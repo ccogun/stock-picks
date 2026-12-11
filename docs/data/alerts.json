@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 126.56,
-   "lastAt": "2026-12-11T01:20:08-05:00"
+   "last": 126.75,
+   "lastAt": "2026-12-11T01:28:36-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 126.56,
-   "lastAt": "2026-12-11T01:20:08-05:00"
+   "last": 126.75,
+   "lastAt": "2026-12-11T01:28:36-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 126.56,
-   "lastAt": "2026-12-11T01:20:08-05:00"
+   "last": 126.75,
+   "lastAt": "2026-12-11T01:28:36-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 29.01,
-   "lastAt": "2026-12-11T01:20:37-05:00"
+   "last": 29.1,
+   "lastAt": "2026-12-11T01:30:31-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 399.59,
-   "lastAt": "2026-12-11T01:20:29-05:00"
+   "last": 400.09,
+   "lastAt": "2026-12-11T01:30:10-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 399.59,
-   "lastAt": "2026-12-11T01:20:29-05:00"
+   "last": 400.09,
+   "lastAt": "2026-12-11T01:30:10-05:00"
   },
   {
    "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12091408",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-11T13:54+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-10-KOSPI-strategy-005940.KS-12111530",
+   "kind": "holding",
+   "ticker": "005940.KS",
+   "name": "NH투자증권",
+   "msg": "NH투자증권 — 경계 · 추가 매수 금지: 현재 24,150원(-4.4%) · 손절선 23,493원까지 2.8% 남음",
+   "active": false,
+   "hitAt": "2026-12-11T15:30+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-11T15:20+09:00"
+ "checkedAt": "2026-12-11T15:30+09:00"
 }
