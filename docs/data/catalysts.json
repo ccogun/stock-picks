@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "ticker": "WY",
+   "name": "Weyerhaeuser",
+   "date": "2026-12-10",
+   "type": "내부자",
+   "summary": "이사 Sara Grootwassink Lewis 1만주(20.21$, 약 20만$) 장내 매수 — 25년 12월에도 같은 이사 매수(연례성), 단독·소액(quantisnow 12/10)",
+   "strength": "약",
+   "upcoming": false,
+   "source": "Form 4/quantisnow"
+  },
+  {
+   "ticker": "CPRT",
+   "name": "Copart",
+   "date": "2026-12-09",
+   "type": "내부자",
+   "summary": "이사 David Joel Berger 1,400주(28.29$, 약 4만$) 장내 매수 — 시총 대비 극소액(quantisnow 12/9)",
+   "strength": "약",
+   "upcoming": false,
+   "source": "Form 4/quantisnow"
+  },
+  {
    "ticker": "IDXX",
    "name": "Idexx Laboratories",
    "date": "2026-12-03",
@@ -371,5 +391,5 @@
    "source": "톱스타뉴스 11/25"
   }
  ],
- "updated": "2026-12-12T00:50+09:00"
+ "updated": "2026-12-12T03:55+09:00"
 }
