@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:23+09:00",
+ "updated": "2026-12-11T12:21+09:00",
  "metric": "10거래일 시점 지수 대비 초과수익(%p), 손절 종료는 종료 시점 값",
  "overall": {
   "combined": {
@@ -19,10 +19,10 @@
    "worst": -19.02
   },
   "theme_cand": {
-   "n": 20,
-   "open": 13,
-   "hit": 40.0,
-   "avg": 3.55,
+   "n": 21,
+   "open": 12,
+   "hit": 38.1,
+   "avg": 2.85,
    "best": 67.37,
    "worst": -16.51
   },
@@ -78,12 +78,12 @@
     "worst": -10.22
    },
    "theme_cand": {
-    "n": 3,
-    "open": 2,
-    "hit": 33.3,
-    "avg": -6.54,
+    "n": 4,
+    "open": 1,
+    "hit": 25.0,
+    "avg": -7.67,
     "best": 1.56,
-    "worst": -10.8
+    "worst": -11.03
    },
    "investor": {
     "n": 3,
@@ -437,10 +437,10 @@
  },
  "byRegime": {
   "하락": {
-   "n": 72,
-   "open": 51,
-   "hit": 20.8,
-   "avg": -4.79,
+   "n": 73,
+   "open": 50,
+   "hit": 20.5,
+   "avg": -4.87,
    "best": 67.37,
    "worst": -26.98
   },
@@ -473,10 +473,10 @@
    "worst": -16.51
   },
   "이어진 테마(3일 +)": {
-   "n": 34,
-   "open": 17,
-   "hit": 35.3,
-   "avg": 1.36,
+   "n": 35,
+   "open": 16,
+   "hit": 34.3,
+   "avg": 1.01,
    "best": 67.37,
    "worst": -19.02
   }
@@ -499,12 +499,12 @@
    "worst": -13.01
   },
   "정책·제도": {
-   "n": 4,
-   "open": 4,
-   "hit": 50.0,
-   "avg": 16.62,
+   "n": 5,
+   "open": 3,
+   "hit": 40.0,
+   "avg": 11.09,
    "best": 67.37,
-   "worst": -7.46
+   "worst": -11.03
   },
   "문화·소비": {
    "n": 1,
@@ -575,15 +575,15 @@
    "worst": -24.11
   },
   "동반 순매수": {
-   "n": 32,
-   "open": 20,
-   "hit": 21.9,
-   "avg": -3.08,
+   "n": 33,
+   "open": 19,
+   "hit": 21.2,
+   "avg": -3.32,
    "best": 67.37,
    "worst": -26.98
   }
  },
- "stopOuts": 66,
+ "stopOuts": 67,
  "params": {
   "rs_min": 75,
   "rs_min_bear": 85,
@@ -604,7 +604,7 @@
    "reversal": 0,
    "macd": -5,
    "bollinger": 5,
-   "swing": -5,
+   "swing": -10,
    "trendline": 0,
    "zone": 0
   },
@@ -616,7 +616,7 @@
   "div_min_us": 0.03,
   "quality_roe_min": 0.15,
   "reversal_rsi": 30,
-  "swing_vol": 2.25,
+  "swing_vol": 2.5,
   "flow_bonus": 5,
   "pullback_in_bear": false,
   "investor_stop": 0.08,
@@ -624,13 +624,6 @@
   "theme_max": 2
  },
  "recentChanges": [
-  {
-   "at": "2026-12-04T12:21+09:00",
-   "param": "swing_vol",
-   "old": 2.0,
-   "new": 2.25,
-   "reason": "swing 신호 최근 8건 적중 0.0%, 평균 -11.22%p → 기준 강화"
-  },
   {
    "at": "2026-12-04T12:21+09:00",
    "param": "weight.swing",
@@ -686,6 +679,20 @@
    "old": 0,
    "new": 5,
    "reason": "bollinger 신호 최근 9건 적중 66.7%, 평균 2.64%p → 기준 완화"
+  },
+  {
+   "at": "2026-12-11T12:21+09:00",
+   "param": "swing_vol",
+   "old": 2.25,
+   "new": 2.5,
+   "reason": "swing 신호 최근 11건 적중 18.2%, 평균 -7.55%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-11T12:21+09:00",
+   "param": "weight.swing",
+   "old": -5,
+   "new": -10,
+   "reason": "swing 신호 최근 11건 적중 18.2%, 평균 -7.55%p → 기준 강화"
   }
  ]
 }
