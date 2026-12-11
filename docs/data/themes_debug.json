@@ -4,19 +4,19 @@
    "no": 521,
    "name": "애플페이",
    "totalCount": 8,
-   "changeRate": "1.97",
-   "riseCount": 6,
-   "fallCount": 2,
+   "changeRate": "1.25",
+   "riseCount": 5,
+   "fallCount": 3,
    "steadyCount": 0
   },
   {
-   "no": 55,
-   "name": "보안주(정보)",
-   "totalCount": 53,
-   "changeRate": "1.32",
-   "riseCount": 6,
-   "fallCount": 45,
-   "steadyCount": 2
+   "no": 232,
+   "name": "미디어(방송/신문)",
+   "totalCount": 12,
+   "changeRate": "0.76",
+   "riseCount": 4,
+   "fallCount": 7,
+   "steadyCount": 1
   }
  ],
  "detailSample": {
@@ -40,18 +40,18 @@
     "reutersCode": "018620",
     "stockName": "우진비앤지",
     "sosok": "1",
-    "closePrice": "2,480",
-    "compareToPreviousClosePrice": "70",
+    "closePrice": "2,495",
+    "compareToPreviousClosePrice": "85",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "2.90",
-    "accumulatedTradingVolume": "2,593",
-    "accumulatedTradingValue": "6",
-    "localTradedAt": "2026-12-11T10:13:00+09:00",
-    "marketValue": "226",
+    "fluctuationsRatio": "3.53",
+    "accumulatedTradingVolume": "2,795",
+    "accumulatedTradingValue": "7",
+    "localTradedAt": "2026-12-11T11:23:22+09:00",
+    "marketValue": "228",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/018620",
     "newPcUrl": "https://stock.naver.com/domestic/stock/018620",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/018620_interest.png",
-    "closePriceRaw": "2480",
-    "compareToPreviousClosePriceRaw": "70",
-    "accumulatedTradingVolumeRaw": "2593",
-    "accumulatedTradingValueRaw": "6000000",
-    "marketValueRaw": "22649795360"
+    "accumulatedTradingVolumeRaw": "2795",
+    "accumulatedTradingValueRaw": "7000000",
+    "marketValueRaw": "22786790090",
+    "compareToPreviousClosePriceRaw": "85",
+    "closePriceRaw": "2495"
    },
    {
     "stockType": "domestic",
@@ -102,9 +102,9 @@
      "name": "RISING"
     },
     "fluctuationsRatio": "2.41",
-    "accumulatedTradingVolume": "19,295",
-    "accumulatedTradingValue": "94",
-    "localTradedAt": "2026-12-11T10:21:14+09:00",
+    "accumulatedTradingVolume": "22,696",
+    "accumulatedTradingValue": "110",
+    "localTradedAt": "2026-12-11T11:23:21+09:00",
     "marketValue": "313",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/033250",
     "newPcUrl": "https://stock.naver.com/domestic/stock/033250",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/033250_interest.png",
-    "closePriceRaw": "4895",
+    "accumulatedTradingVolumeRaw": "22696",
+    "accumulatedTradingValueRaw": "110000000",
+    "marketValueRaw": "31328000000",
     "compareToPreviousClosePriceRaw": "115",
-    "accumulatedTradingVolumeRaw": "19295",
-    "accumulatedTradingValueRaw": "94000000",
-    "marketValueRaw": "31328000000"
+    "closePriceRaw": "4895"
    }
   ]
  }
