@@ -1,26 +1,5 @@
 [
  {
-  "at": "2026-12-03T00:20+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": [
-   "SP500:Okta, Inc.",
-   "SP500:MSCI",
-   "SP500:S&P Global",
-   "SP500:Charles River Laboratories(strategy)",
-   "SP500:Best Buy(strategy)",
-   "SP500:Walmart(strategy)",
-   "NASDAQ:CSX Corporation(strategy)",
-   "NASDAQ:GE HealthCare Technologies Inc.(strategy)",
-   "NASDAQ:American Electric Power Company, Inc.(strategy)",
-   "ETF_US:필수소비재 섹터 ETF",
-   "ETF_US:바이오 ETF"
-  ]
- },
- {
   "at": "2026-12-03T01:04+09:00",
   "scanned": [
    "SP500",
@@ -2066,5 +2045,14 @@
    "KOSDAQ:PS일렉트로닉스(strategy)",
    "KOSDAQ:TPC로보틱스(종합)"
   ]
+ },
+ {
+  "at": "2026-12-11T10:20+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": []
  }
 ]

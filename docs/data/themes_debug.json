@@ -4,19 +4,19 @@
    "no": 521,
    "name": "애플페이",
    "totalCount": 8,
-   "changeRate": "1.90",
-   "riseCount": 5,
-   "fallCount": 3,
+   "changeRate": "1.97",
+   "riseCount": 6,
+   "fallCount": 2,
    "steadyCount": 0
   },
   {
    "no": 55,
    "name": "보안주(정보)",
    "totalCount": 53,
-   "changeRate": "1.64",
-   "riseCount": 9,
-   "fallCount": 41,
-   "steadyCount": 3
+   "changeRate": "1.32",
+   "riseCount": 6,
+   "fallCount": 45,
+   "steadyCount": 2
   }
  ],
  "detailSample": {
@@ -36,22 +36,22 @@
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "036480",
-    "reutersCode": "036480",
-    "stockName": "대성미생물",
+    "itemCode": "018620",
+    "reutersCode": "018620",
+    "stockName": "우진비앤지",
     "sosok": "1",
-    "closePrice": "5,220",
-    "compareToPreviousClosePrice": "160",
+    "closePrice": "2,480",
+    "compareToPreviousClosePrice": "70",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "3.16",
-    "accumulatedTradingVolume": "89",
-    "accumulatedTradingValue": "-",
-    "localTradedAt": "2026-12-11T09:21:19+09:00",
-    "marketValue": "198",
+    "fluctuationsRatio": "2.90",
+    "accumulatedTradingVolume": "2,593",
+    "accumulatedTradingValue": "6",
+    "localTradedAt": "2026-12-11T10:13:00+09:00",
+    "marketValue": "226",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -62,7 +62,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-11T08:02:08.904+09:00",
+    "tradableStatusUpdatedAt": "2026-12-11T08:02:00.049+09:00",
     "stockExchangeType": {
      "code": "KQ",
      "zoneId": "Asia/Seoul",
@@ -78,14 +78,14 @@
      "nationName": "대한민국",
      "name": "KOSDAQ"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/036480",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/036480",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/036480_interest.png",
-    "compareToPreviousClosePriceRaw": "160",
-    "closePriceRaw": "5220",
-    "marketValueRaw": "19836000000",
-    "accumulatedTradingVolumeRaw": "89",
-    "accumulatedTradingValueRaw": "0"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/018620",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/018620",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/018620_interest.png",
+    "closePriceRaw": "2480",
+    "compareToPreviousClosePriceRaw": "70",
+    "accumulatedTradingVolumeRaw": "2593",
+    "accumulatedTradingValueRaw": "6000000",
+    "marketValueRaw": "22649795360"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "033250",
     "stockName": "체시스",
     "sosok": "0",
-    "closePrice": "4,835",
-    "compareToPreviousClosePrice": "55",
+    "closePrice": "4,895",
+    "compareToPreviousClosePrice": "115",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "1.15",
-    "accumulatedTradingVolume": "17,747",
-    "accumulatedTradingValue": "86",
-    "localTradedAt": "2026-12-11T09:21:20+09:00",
-    "marketValue": "309",
+    "fluctuationsRatio": "2.41",
+    "accumulatedTradingVolume": "19,295",
+    "accumulatedTradingValue": "94",
+    "localTradedAt": "2026-12-11T10:21:14+09:00",
+    "marketValue": "313",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/033250",
     "newPcUrl": "https://stock.naver.com/domestic/stock/033250",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/033250_interest.png",
-    "compareToPreviousClosePriceRaw": "55",
-    "closePriceRaw": "4835",
-    "marketValueRaw": "30944000000",
-    "accumulatedTradingVolumeRaw": "17747",
-    "accumulatedTradingValueRaw": "86000000"
+    "closePriceRaw": "4895",
+    "compareToPreviousClosePriceRaw": "115",
+    "accumulatedTradingVolumeRaw": "19295",
+    "accumulatedTradingValueRaw": "94000000",
+    "marketValueRaw": "31328000000"
    }
   ]
  }
