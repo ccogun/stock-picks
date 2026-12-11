@@ -13,7 +13,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 128.74,
-   "lastAt": "2026-12-10T16:00:00-05:00"
+   "lastAt": "2026-12-10T20:53:29-05:00"
   },
   {
    "id": "soxx-103",
@@ -28,7 +28,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 128.74,
-   "lastAt": "2026-12-10T16:00:00-05:00"
+   "lastAt": "2026-12-10T20:53:29-05:00"
   },
   {
    "id": "soxx-87",
@@ -43,7 +43,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 128.74,
-   "lastAt": "2026-12-10T16:00:00-05:00"
+   "lastAt": "2026-12-10T20:53:29-05:00"
   },
   {
    "id": "soxl-11",
@@ -58,7 +58,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 30.56,
-   "lastAt": "2026-12-10T16:00:00-05:00"
+   "lastAt": "2026-12-10T20:53:29-05:00"
   },
   {
    "id": "amd-359",
@@ -73,7 +73,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 407.45,
-   "lastAt": "2026-12-10T16:00:00-05:00"
+   "lastAt": "2026-12-10T20:53:28-05:00"
   },
   {
    "id": "amd-265",
@@ -88,7 +88,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 407.45,
-   "lastAt": "2026-12-10T16:00:00-05:00"
+   "lastAt": "2026-12-10T20:53:28-05:00"
   },
   {
    "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12090929",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-11T09:55+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme-192250.KQ-12111053",
+   "kind": "holding",
+   "ticker": "192250.KQ",
+   "name": "케이사인",
+   "msg": "케이사인 — 남은 물량 정리: 현재 12,420원(-3.9%) · 매도 남은 물량 전부 · 12,420원 부근(지정가) | 최고 종가 14,730원에서 2ATR 넘게 하락(추적 손절선 12,575원)",
+   "active": false,
+   "hitAt": "2026-12-11T10:53+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-11T10:39+09:00"
+ "checkedAt": "2026-12-11T10:53+09:00"
 }
