@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:20+09:00",
+ "updated": "2026-12-12T04:22+09:00",
  "metric": "10거래일 시점 지수 대비 초과수익(%p), 손절 종료는 종료 시점 값",
  "overall": {
   "combined": {
@@ -595,7 +595,7 @@
    "worst": -26.98
   }
  },
- "stopOuts": 73,
+ "stopOuts": 74,
  "params": {
   "rs_min": 75,
   "rs_min_bear": 85,
