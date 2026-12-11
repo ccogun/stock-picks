@@ -1,14 +1,5 @@
 [
  {
-  "at": "2026-12-02T23:20+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-03T00:20+09:00",
   "scanned": [
    "SP500",
@@ -2055,5 +2046,25 @@
    "ETF_US"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-11T09:20+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "SP500",
+   "NASDAQ",
+   "ETF_KR",
+   "ETF_US"
+  ],
+  "added": [
+   "KOSPI:CJ(strategy)",
+   "KOSPI:SKC(strategy)",
+   "KOSPI:LIG디펜스앤에어로스페이스(strategy)",
+   "KOSPI:LIG디펜스앤에어로스페이스(종합)",
+   "KOSDAQ:RFHIC(strategy)",
+   "KOSDAQ:PS일렉트로닉스(strategy)",
+   "KOSDAQ:TPC로보틱스(종합)"
+  ]
  }
 ]

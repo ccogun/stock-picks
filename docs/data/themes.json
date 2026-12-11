@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-11T08:41+09:00",
+ "updated": "2026-12-11T09:20+09:00",
  "mode": "실전",
  "max": 2,
  "themes": [
   {
    "no": "108",
    "name": "백신/진단시약/방역(신종플루, AI 등)",
-   "chg": 0.0,
-   "chg3": 1.43,
-   "up": 0,
+   "chg": -1.56,
+   "chg3": -1.71,
+   "up": 5,
    "flat": 0,
-   "down": 0,
+   "down": 36,
    "kind": "질병·보건",
-   "score": 0.71,
+   "score": -2.42,
    "watch": {
     "why": "질병청 2026-27절기 독감 유행주의보(9/11) 발령 중, 11/6 발생 재증가 발표 — 겨울 정점 대비",
     "until": "2027-01-31",
@@ -22,51 +22,51 @@
    "hot": false,
    "top": [
     {
-     "name": "아리바이오랩",
-     "ticker": "261780.KQ",
-     "market": "KOSDAQ",
-     "chg": 10.53
-    },
-    {
-     "name": "대성미생물",
-     "ticker": "036480.KQ",
-     "market": "KOSDAQ",
-     "chg": 4.74
-    },
-    {
-     "name": "랩지노믹스",
-     "ticker": "084650.KQ",
-     "market": "KOSDAQ",
-     "chg": 4.34
-    },
-    {
-     "name": "한미약품",
-     "ticker": "128940.KS",
+     "name": "체시스",
+     "ticker": "033250.KS",
      "market": "KOSPI",
-     "chg": 3.94
+     "chg": 1.15
     },
     {
-     "name": "큐라티스",
-     "ticker": "348080.KQ",
+     "name": "우진비앤지",
+     "ticker": "018620.KQ",
      "market": "KOSDAQ",
-     "chg": 3.29
+     "chg": 1.04
     },
     {
-     "name": "오상헬스케어",
-     "ticker": "036220.KQ",
+     "name": "파루",
+     "ticker": "043200.KQ",
      "market": "KOSDAQ",
-     "chg": 1.7
+     "chg": 0.0
+    },
+    {
+     "name": "옵티팜",
+     "ticker": "153710.KQ",
+     "market": "KOSDAQ",
+     "chg": -0.24
+    },
+    {
+     "name": "중앙백신",
+     "ticker": "072020.KQ",
+     "market": "KOSDAQ",
+     "chg": -0.44
+    },
+    {
+     "name": "광동제약",
+     "ticker": "009290.KS",
+     "market": "KOSPI",
+     "chg": -0.75
     }
    ],
    "count": 41,
    "leaders": [
     {
-     "name": "아리바이오랩",
-     "chg": 10.53
+     "name": "체시스",
+     "chg": 1.15
     },
     {
-     "name": "대성미생물",
-     "chg": 4.74
+     "name": "우진비앤지",
+     "chg": 1.04
     }
    ]
   }
