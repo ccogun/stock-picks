@@ -1,18 +1,5 @@
 [
  {
-  "at": "2026-12-03T11:20+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "ETF_KR"
-  ],
-  "added": [
-   "KOSPI:JB금융지주(strategy)",
-   "KOSDAQ:우리기술(테마 후보)",
-   "KOSPI:LIG디펜스앤에어로스페이스(테마 후보)"
-  ]
- },
- {
   "at": "2026-12-03T12:20+09:00",
   "scanned": [
    "KOSPI",
@@ -2045,6 +2032,17 @@
    "NASDAQ:Nebius Group N.V.(strategy)",
    "NASDAQ:Copart, Inc.(strategy)",
    "NASDAQ:Fastenal Company(strategy)"
+  ]
+ },
+ {
+  "at": "2026-12-12T01:10+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": [
+   "SP500:Ralph Lauren Corporation"
   ]
  }
 ]
