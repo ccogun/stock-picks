@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.38,
-   "lastAt": "2026-12-10T19:36:59-05:00"
+   "last": 127.88,
+   "lastAt": "2026-12-10T19:41:08-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.38,
-   "lastAt": "2026-12-10T19:36:59-05:00"
+   "last": 127.88,
+   "lastAt": "2026-12-10T19:41:08-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.38,
-   "lastAt": "2026-12-10T19:36:59-05:00"
+   "last": 127.88,
+   "lastAt": "2026-12-10T19:41:08-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 29.75,
-   "lastAt": "2026-12-10T19:37:15-05:00"
+   "last": 30.06,
+   "lastAt": "2026-12-10T19:41:22-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 403.67,
-   "lastAt": "2026-12-10T19:37:13-05:00"
+   "last": 405.22,
+   "lastAt": "2026-12-10T19:41:16-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 403.67,
-   "lastAt": "2026-12-10T19:37:13-05:00"
-  },
-  {
-   "id": "hold-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12080928",
-   "kind": "holding",
-   "ticker": "067920.KQ",
-   "name": "이글루",
-   "msg": "이글루 — 1/4 추가 익절, 나머지는 추적: 현재 10,940원(+29.3%) · 매도 1/4 · 10,940원 부근(지정가) | 2차 목표 10,735원(+26.9%) 도달, 추적 손절선 9,241원",
-   "active": false,
-   "hitAt": "2026-12-08T09:28+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 405.22,
+   "lastAt": "2026-12-10T19:41:16-05:00"
   },
   {
    "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12080932",
@@ -430,7 +419,18 @@
    "hitAt": "2026-12-11T09:37+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-07-KOSDAQ-theme-184230.KQ-12110941",
+   "kind": "holding",
+   "ticker": "184230.KQ",
+   "name": "SGA솔루션즈",
+   "msg": "SGA솔루션즈 — 전량 손절: 현재 3,000원(-7.9%) · 매도 전량 · 3,000원 부근(지정가) | 손절선 3,031원(-7.0%) 이탈",
+   "active": false,
+   "hitAt": "2026-12-11T09:41+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-11T09:37+09:00"
+ "checkedAt": "2026-12-11T09:41+09:00"
 }
