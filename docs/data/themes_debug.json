@@ -4,16 +4,16 @@
    "no": 166,
    "name": "항공/저가 항공사(LCC)",
    "totalCount": 9,
-   "changeRate": "1.17",
-   "riseCount": 4,
+   "changeRate": "1.11",
+   "riseCount": 5,
    "fallCount": 4,
-   "steadyCount": 1
+   "steadyCount": 0
   },
   {
    "no": 521,
    "name": "애플페이",
    "totalCount": 8,
-   "changeRate": "0.98",
+   "changeRate": "1.09",
    "riseCount": 4,
    "fallCount": 4,
    "steadyCount": 0
@@ -50,7 +50,7 @@
     "fluctuationsRatio": "4.03",
     "accumulatedTradingVolume": "461",
     "accumulatedTradingValue": "1",
-    "localTradedAt": "2026-12-11T19:23:26+09:00",
+    "localTradedAt": "2026-12-11T19:30:25+09:00",
     "marketValue": "341",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/014570",
     "newPcUrl": "https://stock.naver.com/domestic/stock/014570",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/014570_interest.png",
+    "accumulatedTradingVolumeRaw": "461",
     "compareToPreviousClosePriceRaw": "120",
     "closePriceRaw": "3100",
     "accumulatedTradingValueRaw": "1000000",
-    "marketValueRaw": "34100000000",
-    "accumulatedTradingVolumeRaw": "461"
+    "marketValueRaw": "34100000000"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "036480",
     "stockName": "대성미생물",
     "sosok": "1",
-    "closePrice": "5,200",
-    "compareToPreviousClosePrice": "140",
+    "closePrice": "5,190",
+    "compareToPreviousClosePrice": "130",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "2.77",
-    "accumulatedTradingVolume": "1,957",
+    "fluctuationsRatio": "2.57",
+    "accumulatedTradingVolume": "1,998",
     "accumulatedTradingValue": "10",
-    "localTradedAt": "2026-12-11T19:23:19+09:00",
-    "marketValue": "198",
+    "localTradedAt": "2026-12-11T19:30:21+09:00",
+    "marketValue": "197",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/036480",
     "newPcUrl": "https://stock.naver.com/domestic/stock/036480",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/036480_interest.png",
-    "compareToPreviousClosePriceRaw": "140",
-    "closePriceRaw": "5200",
+    "accumulatedTradingVolumeRaw": "1998",
+    "compareToPreviousClosePriceRaw": "130",
+    "closePriceRaw": "5190",
     "accumulatedTradingValueRaw": "10000000",
-    "marketValueRaw": "19760000000",
-    "accumulatedTradingVolumeRaw": "1957"
+    "marketValueRaw": "19722000000"
    }
   ]
  }
