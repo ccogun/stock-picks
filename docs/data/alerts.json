@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.88,
-   "lastAt": "2026-12-10T19:41:08-05:00"
+   "last": 128.0,
+   "lastAt": "2026-12-10T19:43:24-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.88,
-   "lastAt": "2026-12-10T19:41:08-05:00"
+   "last": 128.0,
+   "lastAt": "2026-12-10T19:43:24-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.88,
-   "lastAt": "2026-12-10T19:41:08-05:00"
+   "last": 128.0,
+   "lastAt": "2026-12-10T19:43:24-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 30.06,
-   "lastAt": "2026-12-10T19:41:22-05:00"
+   "last": 29.93,
+   "lastAt": "2026-12-10T19:45:29-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 405.22,
-   "lastAt": "2026-12-10T19:41:16-05:00"
+   "last": 405.84,
+   "lastAt": "2026-12-10T19:45:13-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 405.22,
-   "lastAt": "2026-12-10T19:41:16-05:00"
-  },
-  {
-   "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12080932",
-   "kind": "holding",
-   "ticker": "067920.KQ",
-   "name": "이글루",
-   "msg": "이글루 — 영웅문 감시가 변경(9,610원): 현재 10,790원(+27.5%) · 자동감시주문 손절가 9,240원 → 9,610원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-08T09:32+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 405.84,
+   "lastAt": "2026-12-10T19:45:13-05:00"
   },
   {
    "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12081430",
@@ -430,7 +419,18 @@
    "hitAt": "2026-12-11T09:41+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-09-KOSDAQ-theme_cand-125490.KQ-12110945",
+   "kind": "holding",
+   "ticker": "125490.KQ",
+   "name": "한라캐스트",
+   "msg": "한라캐스트 — 영웅문 감시가 변경(13,080원): 현재 15,410원(+25.2%) · 자동감시주문 손절가 12,510원 → 13,080원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-11T09:45+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-11T09:41+09:00"
+ "checkedAt": "2026-12-11T09:45+09:00"
 }
