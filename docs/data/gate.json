@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:21+09:00",
+ "updated": "2026-12-11T13:21+09:00",
  "items": {
   "2026-11-20-KOSPI-investor-015760.KS": {
    "r": "pass",
@@ -1662,22 +1662,29 @@
    "r": "pass",
    "why": [],
    "at": "2026-12-11T09:22+09:00"
+  },
+  "2026-12-11-KOSDAQ-strategy-036540.KQ": {
+   "r": "warn",
+   "why": [
+    "적자 기업(ROE -3%)"
+   ],
+   "at": "2026-12-11T13:21+09:00"
   }
  },
  "stats": {
   "pass": {
    "n": 106,
-   "avgExcess": -1.41,
+   "avgExcess": -1.39,
    "win": 38.7
   },
   "warn": {
    "n": 35,
-   "avgExcess": 5.86,
+   "avgExcess": 5.9,
    "win": 60.0
   },
   "fail": {
    "n": 51,
-   "avgExcess": -0.78,
+   "avgExcess": -0.6,
    "win": 47.1
   }
  }
