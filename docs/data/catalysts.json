@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "ticker": "IDXX",
+   "name": "Idexx Laboratories",
+   "date": "2026-11-04",
+   "type": "내부자",
+   "summary": "CEO 마젤스키 등 임원 11/4 대거 매도(최근 90일 3.9만주·약 2,740만$), 장내 매수 0건 — 오늘 프리마켓 갭 후보지만 투자자 근거 없음(insiderset 12/11 확인)",
+   "strength": "약",
+   "upcoming": false,
+   "source": "Form 4/insiderset"
+  },
+  {
    "ticker": "003490.KS",
    "name": "대한항공",
    "date": "2026-12-17",
