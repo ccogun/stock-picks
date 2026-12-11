@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "ticker": "003490.KS",
+   "name": "대한항공",
+   "date": "2026-12-17",
+   "type": "기타",
+   "summary": "아시아나 합병 '통합 대한항공' 12/17 출범 예정(통합비용 최대 1조, 합병계약 5/14)",
+   "strength": "중",
+   "upcoming": true,
+   "source": "CEO스코어데일리"
+  },
+  {
    "ticker": "NVDA",
    "name": "Nvidia",
    "date": "2026-12-10",
@@ -9,26 +19,6 @@
    "strength": "중",
    "upcoming": false,
    "source": "FinanceFeeds"
-  },
-  {
-   "ticker": "195940.KQ",
-   "name": "HK이노엔",
-   "date": "2026-12-07",
-   "type": "기타",
-   "summary": "이사회서 R&D 출신 송근석 사장 신임 대표 선임, 곽달원 대표 사임(데일리팜 12/7) — 경영진 교체, 숫자 재료 아님",
-   "strength": "약",
-   "upcoming": false,
-   "source": "데일리팜"
-  },
-  {
-   "ticker": "124500.KQ",
-   "name": "아이티센글로벌",
-   "date": "2026-12-09",
-   "type": "기타",
-   "summary": "자회사 한국금거래소와 금 기반 RWA 전문법인 '아이티센디에이' 설립 발표, 12/10 장중 +12%(와이드경제 12/10) — 숫자 재료 아님",
-   "strength": "약",
-   "upcoming": false,
-   "source": "와이드경제"
   },
   {
    "ticker": "047560.KQ",
@@ -41,14 +31,14 @@
    "source": "와이드경제"
   },
   {
-   "ticker": "HSIC",
-   "name": "Henry Schein",
-   "date": "2026-12-03",
-   "type": "내부자",
-   "summary": "이사 William K. Daniel 1만주(83.31$, 약 83만$) 장내 매수 Form 4(12/4 제출, 계획 매수 아님) — 5월 69$·작년 8월 67$에 이은 반복 매수",
-   "strength": "중",
+   "ticker": "124500.KQ",
+   "name": "아이티센글로벌",
+   "date": "2026-12-09",
+   "type": "기타",
+   "summary": "자회사 한국금거래소와 금 기반 RWA 전문법인 '아이티센디에이' 설립 발표, 12/10 장중 +12%(와이드경제 12/10) — 숫자 재료 아님",
+   "strength": "약",
    "upcoming": false,
-   "source": "SEC Form 4"
+   "source": "와이드경제"
   },
   {
    "ticker": "005930.KS",
@@ -71,16 +61,6 @@
    "source": "머니투데이"
   },
   {
-   "ticker": "003490.KS",
-   "name": "대한항공",
-   "date": "2026-12-17",
-   "type": "기타",
-   "summary": "아시아나 합병 '통합 대한항공' 12/17 출범 예정(통합비용 최대 1조, 합병계약 5/14)",
-   "strength": "중",
-   "upcoming": true,
-   "source": "CEO스코어데일리"
-  },
-  {
    "ticker": "181710.KS",
    "name": "NHN",
    "date": "2026-12-09",
@@ -99,6 +79,16 @@
    "strength": "약",
    "upcoming": false,
    "source": "톱스타뉴스"
+  },
+  {
+   "ticker": "195940.KQ",
+   "name": "HK이노엔",
+   "date": "2026-12-07",
+   "type": "기타",
+   "summary": "이사회서 R&D 출신 송근석 사장 신임 대표 선임, 곽달원 대표 사임(데일리팜 12/7) — 경영진 교체, 숫자 재료 아님",
+   "strength": "약",
+   "upcoming": false,
+   "source": "데일리팜"
   },
   {
    "ticker": "LLY",
@@ -169,6 +159,26 @@
    "strength": "약",
    "upcoming": false,
    "source": "와이드경제"
+  },
+  {
+   "ticker": "098460.KQ",
+   "name": "고영",
+   "date": "2026-12-03",
+   "type": "계약",
+   "summary": "스페이스X 스타링크 공급망 추가 수주, 26년 4분기~27년 순차 공급(금액 비공개, 와이드경제 12/3) — 3분기 매출 1,065억·영업익 193억",
+   "strength": "약",
+   "upcoming": false,
+   "source": "와이드경제"
+  },
+  {
+   "ticker": "HSIC",
+   "name": "Henry Schein",
+   "date": "2026-12-03",
+   "type": "내부자",
+   "summary": "이사 William K. Daniel 1만주(83.31$, 약 83만$) 장내 매수 Form 4(12/4 제출, 계획 매수 아님) — 5월 69$·작년 8월 67$에 이은 반복 매수",
+   "strength": "중",
+   "upcoming": false,
+   "source": "SEC Form 4"
   },
   {
    "ticker": "192250.KQ",
@@ -351,5 +361,5 @@
    "source": "메디파나 11/29"
   }
  ],
- "updated": "2026-12-11T02:55+09:00"
+ "updated": "2026-12-11T13:55+09:00"
 }
