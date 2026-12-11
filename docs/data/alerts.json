@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.22,
-   "lastAt": "2026-12-11T09:25:34-05:00"
+   "last": 129.92,
+   "lastAt": "2026-12-11T09:30:31-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.22,
-   "lastAt": "2026-12-11T09:25:34-05:00"
+   "last": 129.92,
+   "lastAt": "2026-12-11T09:30:31-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.22,
-   "lastAt": "2026-12-11T09:25:34-05:00"
+   "last": 129.92,
+   "lastAt": "2026-12-11T09:30:31-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 31.6,
-   "lastAt": "2026-12-11T09:25:35-05:00"
+   "last": 31.62,
+   "lastAt": "2026-12-11T09:30:31-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 411.0,
-   "lastAt": "2026-12-11T09:25:09-05:00"
+   "last": 407.37,
+   "lastAt": "2026-12-11T09:30:28-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 411.0,
-   "lastAt": "2026-12-11T09:25:09-05:00"
+   "last": 407.37,
+   "lastAt": "2026-12-11T09:30:28-05:00"
   },
   {
    "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12091430",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-11T15:30+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-01-SP500-strategy-WAT-12112330",
+   "kind": "holding",
+   "ticker": "WAT",
+   "name": "Waters Corporation",
+   "msg": "Waters Corporation — 절반 부분 손절: 현재 $454.56(-3.6%) · 매도 절반 · $454.56 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 $441.46",
+   "active": false,
+   "hitAt": "2026-12-11T23:30+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-11T23:25+09:00"
+ "checkedAt": "2026-12-11T23:30+09:00"
 }
