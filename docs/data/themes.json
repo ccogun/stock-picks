@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-11T18:20+09:00",
+ "updated": "2026-12-11T19:22+09:00",
  "mode": "실전",
  "max": 2,
  "themes": [
   {
    "no": "587",
    "name": "피지컬 AI/휴머노이드 로봇",
-   "chg": -0.63,
-   "chg3": 5.71,
-   "up": 13,
+   "chg": 0.42,
+   "chg3": 6.81,
+   "up": 18,
    "flat": 0,
-   "down": 35,
+   "down": 30,
    "kind": "산업·기술",
-   "score": 2.23,
+   "score": 3.82,
    "watch": {
     "why": "CES 2027(1월 초, 라스베이거스) 휴머노이드 대거 공개 기대 — 12/11 급락장에도 로봇주 강세(뉴스핌 12/11)",
     "until": "2027-01-10",
@@ -34,31 +34,31 @@
      "name": "케이엔알시스템",
      "ticker": "199430.KQ",
      "market": "KOSDAQ",
-     "chg": 21.11
+     "chg": 23.66
     },
     {
      "name": "한국피아이엠",
      "ticker": "448900.KQ",
      "market": "KOSDAQ",
-     "chg": 19.91
+     "chg": 21.49
     },
     {
      "name": "로보티즈",
      "ticker": "108490.KQ",
      "market": "KOSDAQ",
-     "chg": 1.93
-    },
-    {
-     "name": "엔젤로보틱스",
-     "ticker": "455900.KQ",
-     "market": "KOSDAQ",
-     "chg": 1.62
+     "chg": 3.33
     },
     {
      "name": "뉴로메카",
      "ticker": "348340.KQ",
      "market": "KOSDAQ",
-     "chg": 1.51
+     "chg": 3.17
+    },
+    {
+     "name": "엔젤로보틱스",
+     "ticker": "455900.KQ",
+     "market": "KOSDAQ",
+     "chg": 2.55
     }
    ],
    "count": 46,
@@ -69,20 +69,20 @@
     },
     {
      "name": "케이엔알시스템",
-     "chg": 21.11
+     "chg": 23.66
     }
    ]
   },
   {
    "no": "505",
    "name": "로봇(산업용/협동로봇 등)",
-   "chg": -0.69,
-   "chg3": 3.99,
-   "up": 22,
-   "flat": 2,
-   "down": 58,
+   "chg": 0.18,
+   "chg3": 4.96,
+   "up": 28,
+   "flat": 0,
+   "down": 54,
    "kind": "산업·기술",
-   "score": 1.31,
+   "score": 2.66,
    "watch": {
     "why": "CES 2027(1월 초, 라스베이거스) 휴머노이드 대거 공개 기대 — 12/11 급락장에도 로봇주 강세(뉴스핌 12/11)",
     "until": "2027-01-10",
@@ -98,61 +98,61 @@
      "name": "브릴스",
      "ticker": "468670.KQ",
      "market": "KOSDAQ",
-     "chg": 30.05
+     "chg": 29.67
     },
     {
      "name": "케이엔알시스템",
      "ticker": "199430.KQ",
      "market": "KOSDAQ",
-     "chg": 21.11
+     "chg": 23.66
     },
     {
      "name": "한국피아이엠",
      "ticker": "448900.KQ",
      "market": "KOSDAQ",
-     "chg": 19.91
+     "chg": 21.49
     },
     {
      "name": "하이젠알앤엠",
      "ticker": "160190.KQ",
      "market": "KOSDAQ",
-     "chg": 18.04
-    },
-    {
-     "name": "벡트로보틱스",
-     "ticker": "457600.KQ",
-     "market": "KOSDAQ",
-     "chg": 6.79
+     "chg": 18.82
     },
     {
      "name": "에스엘",
      "ticker": "005850.KS",
      "market": "KOSPI",
-     "chg": 5.66
+     "chg": 8.0
+    },
+    {
+     "name": "벡트로보틱스",
+     "ticker": "457600.KQ",
+     "market": "KOSDAQ",
+     "chg": 7.16
     }
    ],
    "count": 81,
    "leaders": [
     {
      "name": "브릴스",
-     "chg": 30.05
+     "chg": 29.67
     },
     {
      "name": "케이엔알시스템",
-     "chg": 21.11
+     "chg": 23.66
     }
    ]
   },
   {
    "no": "99",
    "name": "지능형로봇/인공지능(AI)",
-   "chg": -0.95,
-   "chg3": 3.03,
+   "chg": -0.45,
+   "chg3": 3.51,
    "up": 20,
-   "flat": 2,
-   "down": 49,
+   "flat": 3,
+   "down": 48,
    "kind": "산업·기술",
-   "score": 0.56,
+   "score": 1.3,
    "watch": {
     "why": "CES 2027(1월 초, 라스베이거스) 휴머노이드 대거 공개 기대 — 12/11 급락장에도 로봇주 강세(뉴스핌 12/11)",
     "until": "2027-01-10",
@@ -175,22 +175,22 @@
      "chg": 30.0
     },
     {
-     "name": "솔트룩스",
-     "ticker": "304100.KQ",
-     "market": "KOSDAQ",
-     "chg": 9.11
-    },
-    {
      "name": "노타",
      "ticker": "486990.KQ",
      "market": "KOSDAQ",
-     "chg": 8.97
+     "chg": 10.28
+    },
+    {
+     "name": "솔트룩스",
+     "ticker": "304100.KQ",
+     "market": "KOSDAQ",
+     "chg": 9.17
     },
     {
      "name": "바이브컴퍼니",
      "ticker": "301300.KQ",
      "market": "KOSDAQ",
-     "chg": 3.85
+     "chg": 4.91
     },
     {
      "name": "심플랫폼",
@@ -214,13 +214,13 @@
   {
    "no": "108",
    "name": "백신/진단시약/방역(신종플루, AI 등)",
-   "chg": -1.7,
-   "chg3": -1.67,
+   "chg": -1.56,
+   "chg3": -1.53,
    "up": 6,
    "flat": 1,
    "down": 34,
    "kind": "질병·보건",
-   "score": -2.54,
+   "score": -2.33,
    "watch": {
     "why": "질병청 2026-27절기 독감 유행주의보(9/11) 발령 중, 11/6 발생 재증가 발표 — 겨울 정점 대비",
     "until": "2027-01-31",
@@ -242,16 +242,16 @@
      "chg": 2.41
     },
     {
-     "name": "중앙백신",
-     "ticker": "072020.KQ",
-     "market": "KOSDAQ",
-     "chg": 0.33
-    },
-    {
      "name": "진바이오텍",
      "ticker": "086060.KQ",
      "market": "KOSDAQ",
      "chg": 0.31
+    },
+    {
+     "name": "중앙백신",
+     "ticker": "072020.KQ",
+     "market": "KOSDAQ",
+     "chg": 0.0
     },
     {
      "name": "일성아이에스",
