@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 126.75,
-   "lastAt": "2026-12-11T01:28:36-05:00"
+   "last": 127.07,
+   "lastAt": "2026-12-11T01:33:59-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 126.75,
-   "lastAt": "2026-12-11T01:28:36-05:00"
+   "last": 127.07,
+   "lastAt": "2026-12-11T01:33:59-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 126.75,
-   "lastAt": "2026-12-11T01:28:36-05:00"
+   "last": 127.07,
+   "lastAt": "2026-12-11T01:33:59-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 29.1,
-   "lastAt": "2026-12-11T01:30:31-05:00"
+   "last": 29.39,
+   "lastAt": "2026-12-11T01:34:31-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 400.09,
-   "lastAt": "2026-12-11T01:30:10-05:00"
+   "last": 400.15,
+   "lastAt": "2026-12-11T01:34:24-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 400.09,
-   "lastAt": "2026-12-11T01:30:10-05:00"
-  },
-  {
-   "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12091408",
-   "kind": "holding",
-   "ticker": "067920.KQ",
-   "name": "이글루",
-   "msg": "이글루 — 영웅문 감시가 변경(11,540원): 현재 13,640원(+40.1%) · 자동감시주문 손절가 11,300원 → 11,540원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-09T14:08+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 400.15,
+   "lastAt": "2026-12-11T01:34:24-05:00"
   },
   {
    "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12091430",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-11T15:30+09:00"
+ "checkedAt": "2026-12-11T15:34+09:00"
 }
