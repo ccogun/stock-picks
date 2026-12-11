@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.86,
-   "lastAt": "2026-12-10T19:01:21-05:00"
+   "last": 127.56,
+   "lastAt": "2026-12-10T19:04:54-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.86,
-   "lastAt": "2026-12-10T19:01:21-05:00"
+   "last": 127.56,
+   "lastAt": "2026-12-10T19:04:54-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.86,
-   "lastAt": "2026-12-10T19:01:21-05:00"
+   "last": 127.56,
+   "lastAt": "2026-12-10T19:04:54-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 29.89,
-   "lastAt": "2026-12-10T19:01:23-05:00"
+   "last": 29.78,
+   "lastAt": "2026-12-10T19:05:28-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 404.84,
-   "lastAt": "2026-12-10T19:01:19-05:00"
+   "last": 403.8,
+   "lastAt": "2026-12-10T19:05:20-05:00"
   },
   {
    "id": "amd-265",
@@ -87,52 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 404.84,
-   "lastAt": "2026-12-10T19:01:19-05:00"
-  },
-  {
-   "id": "hold-2026-12-07-KOSDAQ-theme-184230.KQ-12071416",
-   "kind": "holding",
-   "ticker": "184230.KQ",
-   "name": "SGA솔루션즈",
-   "msg": "SGA솔루션즈 — 1/3 부분 익절: 현재 3,450원(+7.1%) · 매도 1/3 · 3,450원 부근(지정가) | 단기 과열(RSI 77, 20일선 위 2.5ATR 이상) | 나머지: 1차 목표 3,671원, 손절선은 매수가 3,220원로",
-   "active": false,
-   "hitAt": "2026-12-07T14:16+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-02-KOSPI-theme-103590.KS-12071420",
-   "kind": "holding",
-   "ticker": "103590.KS",
-   "name": "일진전기",
-   "msg": "일진전기 — 본전 정리: 현재 62,800원(-2.4%) · 매도 전량 · 62,800원 부근(지정가) | 매수가로 올린 손절선 63,100원 이탈 — 최고가 70,600원(+9.7%)에서 되돌림",
-   "active": false,
-   "hitAt": "2026-12-07T14:20+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-02-NASDAQ-strategy-AEP-12080529",
-   "kind": "holding",
-   "ticker": "AEP",
-   "name": "American Electric Power Company, Inc.",
-   "msg": "American Electric Power Company, Inc. — 경계 · 추가 매수 금지: 현재 $127.54(-2.0%) · 손절선 $125.30까지 1.8% 남음",
-   "active": false,
-   "hitAt": "2026-12-08T05:29+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-07-KOSDAQ-strategy-035900.KQ-12080906",
-   "kind": "holding",
-   "ticker": "035900.KQ",
-   "name": "JYP Ent.",
-   "msg": "JYP Ent. — 경계 · 추가 매수 금지: 현재 46,100원(-2.4%) · 손절선 45,957원까지 0.3% 남음",
-   "active": false,
-   "hitAt": "2026-12-08T09:06+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 403.8,
+   "lastAt": "2026-12-10T19:05:20-05:00"
   },
   {
    "id": "hold-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12080910",
@@ -463,7 +419,51 @@
    "hitAt": "2026-12-11T09:01+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-07-KOSDAQ-theme-184230.KQ-12110905",
+   "kind": "holding",
+   "ticker": "184230.KQ",
+   "name": "SGA솔루션즈",
+   "msg": "SGA솔루션즈 — 경계 · 추가 매수 금지: 현재 3,085원(-5.3%) · 손절선 3,031원까지 1.8% 남음",
+   "active": false,
+   "hitAt": "2026-12-11T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-07-KOSDAQ-theme_cand-046970.KQ-12110905",
+   "kind": "holding",
+   "ticker": "046970.KQ",
+   "name": "우리로",
+   "msg": "우리로 — 본전 정리: 현재 6,190원(-4.7%) · 매도 전량 · 6,190원 부근(지정가) | 매수가로 올린 손절선 6,330원 이탈 — 최고가 6,990원(+7.6%)에서 되돌림",
+   "active": false,
+   "hitAt": "2026-12-11T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-07-KOSDAQ-strategy-035900.KQ-12110905",
+   "kind": "holding",
+   "ticker": "035900.KQ",
+   "name": "JYP Ent.",
+   "msg": "JYP Ent. — 경계 · 추가 매수 금지: 현재 46,600원(-1.4%) · 손절선 45,957원까지 1.4% 남음",
+   "active": false,
+   "hitAt": "2026-12-11T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-10-KOSDAQ-theme-477850.KQ-12110905",
+   "kind": "holding",
+   "ticker": "477850.KQ",
+   "name": "마키나락스",
+   "msg": "마키나락스 — 전량 손절: 현재 14,200원(-8.6%) · 매도 전량 · 14,200원 부근(지정가) | 손절선 14,443원(-7.0%) 이탈",
+   "active": false,
+   "hitAt": "2026-12-11T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-11T09:01+09:00"
+ "checkedAt": "2026-12-11T09:05+09:00"
 }
