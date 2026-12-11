@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.06,
-   "lastAt": "2026-12-10T23:50:03-05:00"
+   "last": 126.86,
+   "lastAt": "2026-12-10T23:52:47-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.06,
-   "lastAt": "2026-12-10T23:50:03-05:00"
+   "last": 126.86,
+   "lastAt": "2026-12-10T23:52:47-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.06,
-   "lastAt": "2026-12-10T23:50:03-05:00"
+   "last": 126.86,
+   "lastAt": "2026-12-10T23:52:47-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 29.37,
-   "lastAt": "2026-12-10T23:50:27-05:00"
+   "last": 29.29,
+   "lastAt": "2026-12-10T23:54:29-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 401.34,
-   "lastAt": "2026-12-10T23:49:33-05:00"
+   "last": 400.94,
+   "lastAt": "2026-12-10T23:53:52-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 401.34,
-   "lastAt": "2026-12-10T23:49:33-05:00"
-  },
-  {
-   "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12091352",
-   "kind": "holding",
-   "ticker": "067920.KQ",
-   "name": "이글루",
-   "msg": "이글루 — 영웅문 감시가 변경(11,300원): 현재 12,940원(+32.9%) · 자동감시주문 손절가 10,780원 → 11,300원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-09T13:52+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 400.94,
+   "lastAt": "2026-12-10T23:53:52-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme-192250.KQ-12091356",
@@ -430,7 +419,18 @@
    "hitAt": "2026-12-11T13:50+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-10-KOSDAQ-theme_cand-434480.KQ-12111354",
+   "kind": "holding",
+   "ticker": "434480.KQ",
+   "name": "모니터랩",
+   "msg": "모니터랩 — 전량 손절: 현재 3,370원(-7.2%) · 매도 전량 · 3,370원 부근(지정가) | 손절선 3,377원(-7.0%) 이탈",
+   "active": false,
+   "hitAt": "2026-12-11T13:54+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-11T13:50+09:00"
+ "checkedAt": "2026-12-11T13:54+09:00"
 }
