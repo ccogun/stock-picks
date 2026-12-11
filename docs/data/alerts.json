@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 129.92,
-   "lastAt": "2026-12-11T09:30:31-05:00"
+   "last": 130.62,
+   "lastAt": "2026-12-11T09:34:30-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 129.92,
-   "lastAt": "2026-12-11T09:30:31-05:00"
+   "last": 130.62,
+   "lastAt": "2026-12-11T09:34:30-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 129.92,
-   "lastAt": "2026-12-11T09:30:31-05:00"
+   "last": 130.62,
+   "lastAt": "2026-12-11T09:34:30-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 31.62,
-   "lastAt": "2026-12-11T09:30:31-05:00"
+   "last": 31.88,
+   "lastAt": "2026-12-11T09:34:29-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 407.37,
-   "lastAt": "2026-12-11T09:30:28-05:00"
+   "last": 408.09,
+   "lastAt": "2026-12-11T09:34:29-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 407.37,
-   "lastAt": "2026-12-11T09:30:28-05:00"
-  },
-  {
-   "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12091430",
-   "kind": "holding",
-   "ticker": "067920.KQ",
-   "name": "이글루",
-   "msg": "이글루 — 영웅문 감시가 변경(11,810원): 현재 13,980원(+43.6%) · 자동감시주문 손절가 11,540원 → 11,810원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-09T14:30+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 408.09,
+   "lastAt": "2026-12-11T09:34:29-05:00"
   },
   {
    "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12091434",
@@ -430,7 +419,18 @@
    "hitAt": "2026-12-11T23:30+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-01-SP500-strategy-WAT-12112334",
+   "kind": "holding",
+   "ticker": "WAT",
+   "name": "Waters Corporation",
+   "msg": "Waters Corporation — 경계 · 추가 매수 금지: 현재 $455.78(-3.4%) · 손절선 $441.46까지 3.2% 남음",
+   "active": false,
+   "hitAt": "2026-12-11T23:34+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-11T23:30+09:00"
+ "checkedAt": "2026-12-11T23:34+09:00"
 }
