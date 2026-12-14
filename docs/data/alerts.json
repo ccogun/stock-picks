@@ -419,7 +419,40 @@
    "hitAt": "2026-12-14T09:00+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12140908",
+   "kind": "holding",
+   "ticker": "067920.KQ",
+   "name": "이글루",
+   "msg": "이글루 — 영웅문 감시가 변경(11,480원): 현재 13,990원(+28.9%) · 자동감시주문 손절가 10,910원 → 11,480원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-14T09:08+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12140908",
+   "kind": "holding",
+   "ticker": "067920.KQ",
+   "name": "이글루",
+   "msg": "이글루 — 1/4 추가 익절, 나머지는 추적 · 보유 기한(5거래일) 지남: 현재 13,990원(+28.9%) · 2차 목표 13,984원(+28.8%) 도달, 추적 손절선 11,487원",
+   "active": false,
+   "hitAt": "2026-12-14T09:08+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-08-KOSPI-theme-001430.KS-12140908",
+   "kind": "holding",
+   "ticker": "001430.KS",
+   "name": "세아베스틸지주",
+   "msg": "세아베스틸지주 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 36,850원(-0.4%) · 손절 34,399원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-14T09:08+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-14T09:04+09:00"
+ "checkedAt": "2026-12-14T09:08+09:00"
 }
