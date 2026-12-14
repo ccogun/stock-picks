@@ -419,7 +419,18 @@
    "hitAt": "2026-12-14T09:08+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme_cand-083450.KQ-12141010",
+   "kind": "holding",
+   "ticker": "083450.KQ",
+   "name": "GST",
+   "msg": "GST — 경계 · 추가 매수 금지: 현재 45,650원(-3.7%) · 손절선 44,065원까지 3.6% 남음",
+   "active": false,
+   "hitAt": "2026-12-14T10:10+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-14T10:06+09:00"
+ "checkedAt": "2026-12-14T10:10+09:00"
 }
