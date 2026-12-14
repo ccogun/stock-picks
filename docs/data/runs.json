@@ -1,14 +1,5 @@
 [
  {
-  "at": "2026-12-04T13:20+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "ETF_KR"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-04T13:36+09:00",
   "scanned": [
    "KOSPI",
@@ -2043,5 +2034,14 @@
    "NASDAQ:Linde plc(strategy)",
    "NASDAQ:Starbucks Corporation(strategy)"
   ]
+ },
+ {
+  "at": "2026-12-15T01:20+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": []
  }
 ]
