@@ -91,39 +91,6 @@
    "lastAt": "2026-12-11T16:00:00-05:00"
   },
   {
-   "id": "hold-2026-12-09-KOSDAQ-theme_cand-319400.KQ-12091943",
-   "kind": "holding",
-   "ticker": "319400.KQ",
-   "name": "현대무벡스",
-   "msg": "현대무벡스 — 경계 · 추가 매수 금지: 현재 19,330원(-3.6%) · 손절선 18,650원까지 3.6% 남음",
-   "active": false,
-   "hitAt": "2026-12-09T19:43+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-02-NASDAQ-strategy-AEP-12092330",
-   "kind": "holding",
-   "ticker": "AEP",
-   "name": "American Electric Power Company, Inc.",
-   "msg": "American Electric Power Company, Inc. — 절반 부분 손절: 현재 $125.69(-3.4%) · 매도 절반 · $125.69 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 $125.30",
-   "active": false,
-   "hitAt": "2026-12-09T23:30+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-02-NASDAQ-strategy-AEP-12092334",
-   "kind": "holding",
-   "ticker": "AEP",
-   "name": "American Electric Power Company, Inc.",
-   "msg": "American Electric Power Company, Inc. — 경계 · 추가 매수 금지: 현재 $125.56(-3.5%) · 손절선 $125.30까지 0.2% 남음",
-   "active": false,
-   "hitAt": "2026-12-09T23:34+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
    "id": "hold-2026-12-02-NASDAQ-strategy-AEP-12100048",
    "kind": "holding",
    "ticker": "AEP",
@@ -454,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-14T09:00+09:00"
+ "checkedAt": "2026-12-14T09:04+09:00"
 }
