@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "ticker": "326030.KS",
+   "name": "SK바이오팜",
+   "date": "2026-12-31",
+   "type": "임상",
+   "summary": "도입 뇌전증 신약 오파칼림 RISE-3 톱라인 연말 발표 예정(8/26 바이오헤이븐서 선급금 4억$ 도입, 위키트리 8/31)",
+   "strength": "중",
+   "upcoming": true,
+   "source": "위키트리"
+  },
+  {
    "ticker": "RKT",
    "name": "Rocket Companies",
    "date": "2026-12-04",
@@ -441,5 +451,5 @@
    "source": "DART/파이낸스투데이 12/1"
   }
  ],
- "updated": "2026-12-15T00:55+09:00"
+ "updated": "2026-12-15T08:50+09:00"
 }
