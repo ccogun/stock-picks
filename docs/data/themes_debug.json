@@ -4,16 +4,16 @@
    "no": 55,
    "name": "보안주(정보)",
    "totalCount": 53,
-   "changeRate": "9.13",
-   "riseCount": 47,
-   "fallCount": 5,
-   "steadyCount": 1
+   "changeRate": "9.02",
+   "riseCount": 48,
+   "fallCount": 3,
+   "steadyCount": 2
   },
   {
    "no": 166,
    "name": "항공/저가 항공사(LCC)",
    "totalCount": 9,
-   "changeRate": "7.52",
+   "changeRate": "7.41",
    "riseCount": 7,
    "fallCount": 1,
    "steadyCount": 1
@@ -48,9 +48,9 @@
      "name": "RISING"
     },
     "fluctuationsRatio": "14.92",
-    "accumulatedTradingVolume": "385,065",
-    "accumulatedTradingValue": "10,356",
-    "localTradedAt": "2026-12-14T17:23:21+09:00",
+    "accumulatedTradingVolume": "391,943",
+    "accumulatedTradingValue": "10,544",
+    "localTradedAt": "2026-12-14T18:21:22+09:00",
     "marketValue": "2,760",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/294570",
     "newPcUrl": "https://stock.naver.com/domestic/stock/294570",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/294570_interest.png",
-    "compareToPreviousClosePriceRaw": "3550",
     "closePriceRaw": "27350",
-    "accumulatedTradingValueRaw": "10356000000",
-    "marketValueRaw": "276008870200",
-    "accumulatedTradingVolumeRaw": "385065"
+    "compareToPreviousClosePriceRaw": "3550",
+    "accumulatedTradingVolumeRaw": "391943",
+    "accumulatedTradingValueRaw": "10544000000",
+    "marketValueRaw": "276008870200"
    },
    {
     "stockType": "domestic",
@@ -102,9 +102,9 @@
      "name": "RISING"
     },
     "fluctuationsRatio": "9.14",
-    "accumulatedTradingVolume": "810,265",
-    "accumulatedTradingValue": "22,800",
-    "localTradedAt": "2026-12-14T17:23:22+09:00",
+    "accumulatedTradingVolume": "820,546",
+    "accumulatedTradingValue": "23,088",
+    "localTradedAt": "2026-12-14T18:21:06+09:00",
     "marketValue": "5,981",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/052400",
     "newPcUrl": "https://stock.naver.com/domestic/stock/052400",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/052400_interest.png",
-    "compareToPreviousClosePriceRaw": "2350",
     "closePriceRaw": "28050",
-    "accumulatedTradingValueRaw": "22800000000",
-    "marketValueRaw": "598097695800",
-    "accumulatedTradingVolumeRaw": "810265"
+    "compareToPreviousClosePriceRaw": "2350",
+    "accumulatedTradingVolumeRaw": "820546",
+    "accumulatedTradingValueRaw": "23088000000",
+    "marketValueRaw": "598097695800"
    }
   ]
  }
