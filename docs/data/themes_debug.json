@@ -1,21 +1,21 @@
 {
  "listSample": [
   {
-   "no": 166,
-   "name": "항공/저가 항공사(LCC)",
-   "totalCount": 9,
-   "changeRate": "7.67",
-   "riseCount": 8,
-   "fallCount": 0,
-   "steadyCount": 1
-  },
-  {
    "no": 55,
    "name": "보안주(정보)",
    "totalCount": 53,
-   "changeRate": "5.69",
-   "riseCount": 47,
-   "fallCount": 5,
+   "changeRate": "7.86",
+   "riseCount": 48,
+   "fallCount": 3,
+   "steadyCount": 2
+  },
+  {
+   "no": 166,
+   "name": "항공/저가 항공사(LCC)",
+   "totalCount": 9,
+   "changeRate": "7.85",
+   "riseCount": 7,
+   "fallCount": 1,
    "steadyCount": 1
   }
  ],
@@ -40,18 +40,18 @@
     "reutersCode": "294570",
     "stockName": "쿠콘",
     "sosok": "1",
-    "closePrice": "27,050",
-    "compareToPreviousClosePrice": "3,250",
+    "closePrice": "26,850",
+    "compareToPreviousClosePrice": "3,050",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "13.66",
-    "accumulatedTradingVolume": "270,620",
-    "accumulatedTradingValue": "7,251",
-    "localTradedAt": "2026-12-14T10:20:19+09:00",
-    "marketValue": "2,730",
+    "fluctuationsRatio": "12.82",
+    "accumulatedTradingVolume": "296,409",
+    "accumulatedTradingValue": "7,947",
+    "localTradedAt": "2026-12-14T11:22:20+09:00",
+    "marketValue": "2,710",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/294570",
     "newPcUrl": "https://stock.naver.com/domestic/stock/294570",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/294570_interest.png",
-    "closePriceRaw": "27050",
-    "compareToPreviousClosePriceRaw": "3250",
-    "accumulatedTradingVolumeRaw": "270620",
-    "accumulatedTradingValueRaw": "7251000000",
-    "marketValueRaw": "272981350600"
+    "accumulatedTradingVolumeRaw": "296409",
+    "accumulatedTradingValueRaw": "7947000000",
+    "marketValueRaw": "270963004200",
+    "closePriceRaw": "26850",
+    "compareToPreviousClosePriceRaw": "3050"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "052400",
     "stockName": "코나아이",
     "sosok": "1",
-    "closePrice": "27,600",
-    "compareToPreviousClosePrice": "1,900",
+    "closePrice": "27,800",
+    "compareToPreviousClosePrice": "2,100",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "7.39",
-    "accumulatedTradingVolume": "292,629",
-    "accumulatedTradingValue": "8,162",
-    "localTradedAt": "2026-12-14T10:20:20+09:00",
-    "marketValue": "5,885",
+    "fluctuationsRatio": "8.17",
+    "accumulatedTradingVolume": "361,552",
+    "accumulatedTradingValue": "10,077",
+    "localTradedAt": "2026-12-14T11:22:21+09:00",
+    "marketValue": "5,928",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/052400",
     "newPcUrl": "https://stock.naver.com/domestic/stock/052400",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/052400_interest.png",
-    "closePriceRaw": "27600",
-    "compareToPreviousClosePriceRaw": "1900",
-    "accumulatedTradingVolumeRaw": "292629",
-    "accumulatedTradingValueRaw": "8162000000",
-    "marketValueRaw": "588502545600"
+    "accumulatedTradingVolumeRaw": "361552",
+    "accumulatedTradingValueRaw": "10077000000",
+    "marketValueRaw": "592767056800",
+    "closePriceRaw": "27800",
+    "compareToPreviousClosePriceRaw": "2100"
    }
   ]
  }
