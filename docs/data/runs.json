@@ -1,14 +1,5 @@
 [
  {
-  "at": "2026-12-03T20:14+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-03T21:20+09:00",
   "scanned": [
    "SP500",
@@ -2032,6 +2023,17 @@
    "KOSPI:HD현대에너지솔루션(strategy)",
    "KOSDAQ:가온칩스(strategy)",
    "KOSDAQ:PS일렉트로닉스(종합)"
+  ]
+ },
+ {
+  "at": "2026-12-14T09:26+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": [
+   "KOSDAQ:ISC(strategy)"
   ]
  }
 ]
