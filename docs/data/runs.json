@@ -1,14 +1,5 @@
 [
  {
-  "at": "2026-12-03T21:20+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-03T22:20+09:00",
   "scanned": [
    "SP500",
@@ -2034,6 +2025,24 @@
   ],
   "added": [
    "KOSDAQ:ISC(strategy)"
+  ]
+ },
+ {
+  "at": "2026-12-14T10:20+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": [
+   "KOSDAQ:GST(strategy)",
+   "KOSPI:진에어(테마)",
+   "KOSDAQ:라온시큐어(테마)",
+   "KOSDAQ:한컴위드(테마 후보)",
+   "KOSPI:삼성에스디에스(테마 후보)",
+   "KOSDAQ:케이사인(테마 후보)",
+   "KOSDAQ:유진로봇(테마 후보)",
+   "KOSDAQ:이랜시스(테마 후보)"
   ]
  }
 ]
