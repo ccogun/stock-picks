@@ -419,7 +419,40 @@
    "hitAt": "2026-12-14T08:48+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12140900",
+   "kind": "holding",
+   "ticker": "067920.KQ",
+   "name": "이글루",
+   "msg": "이글루 — 영웅문 감시가 변경(10,910원): 현재 13,370원(+23.1%) · 자동감시주문 손절가 10,720원 → 10,910원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-14T09:00+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-08-KOSPI-theme-001430.KS-12140900",
+   "kind": "holding",
+   "ticker": "001430.KS",
+   "name": "세아베스틸지주",
+   "msg": "세아베스틸지주 — 보유 · 보유 기한(5거래일) 지남: 현재 37,550원(+1.5%) · 1차 익절 42,167원, 손절 34,399원",
+   "active": false,
+   "hitAt": "2026-12-14T09:00+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-09-KOSDAQ-theme_cand-125490.KQ-12140900",
+   "kind": "holding",
+   "ticker": "125490.KQ",
+   "name": "한라캐스트",
+   "msg": "한라캐스트 — 영웅문 감시가 변경(13,410원): 현재 15,230원(+23.7%) · 자동감시주문 손절가 13,080원 → 13,410원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-14T09:00+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-14T08:52+09:00"
+ "checkedAt": "2026-12-14T09:00+09:00"
 }
