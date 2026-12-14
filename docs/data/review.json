@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:23+09:00",
+ "updated": "2026-12-15T04:21+09:00",
  "metric": "10거래일 시점 지수 대비 초과수익(%p), 손절 종료는 종료 시점 값",
  "overall": {
   "combined": {
@@ -37,8 +37,8 @@
   "chart": {
    "n": 25,
    "open": 20,
-   "hit": 28.0,
-   "avg": -1.71,
+   "hit": 24.0,
+   "avg": -1.72,
    "best": 16.28,
    "worst": -22.84
   },
@@ -314,10 +314,10 @@
    "chart": {
     "n": 1,
     "open": 2,
-    "hit": 100.0,
-    "avg": 0.03,
-    "best": 0.03,
-    "worst": 0.03
+    "hit": 0.0,
+    "avg": -0.12,
+    "best": -0.12,
+    "worst": -0.12
    },
    "strategy": {
     "n": 0,
@@ -341,8 +341,8 @@
   "pullback": {
    "n": 10,
    "open": 13,
-   "hit": 40.0,
-   "avg": 1.14,
+   "hit": 30.0,
+   "avg": 1.12,
    "best": 16.28,
    "worst": -9.46
   },
@@ -463,7 +463,7 @@
   "조정": {
    "n": 101,
    "open": 59,
-   "hit": 36.6,
+   "hit": 35.6,
    "avg": -0.99,
    "best": 21.09,
    "worst": -15.37
@@ -603,7 +603,7 @@
  "params": {
   "rs_min": 75,
   "rs_min_bear": 85,
-  "breakout_vol": 1.75,
+  "breakout_vol": 2.0,
   "pullback_vol": 1.0,
   "pullback_rsi_lo": 45,
   "pullback_rsi_hi": 62,
@@ -611,7 +611,7 @@
   "ext_gap_min": 0.02,
   "ext_gap_max": 0.15,
   "weight": {
-   "breakout": 5,
+   "breakout": 0,
    "pullback": 0,
    "ext": 0,
    "value": 0,
@@ -640,20 +640,6 @@
   "theme_max": 2
  },
  "recentChanges": [
-  {
-   "at": "2026-12-04T12:21+09:00",
-   "param": "weight.swing",
-   "old": 0,
-   "new": -5,
-   "reason": "swing 신호 최근 8건 적중 0.0%, 평균 -11.22%p → 기준 강화"
-  },
-  {
-   "at": "2026-12-04T13:21+09:00",
-   "param": "flow_bonus",
-   "old": 10,
-   "new": 5,
-   "reason": "수급 동반 종목이 평균 -5.9%p 열위 → 가산점 하향"
-  },
   {
    "at": "2026-12-07T09:31+09:00",
    "param": "theme_max",
@@ -709,6 +695,20 @@
    "old": -5,
    "new": -10,
    "reason": "swing 신호 최근 11건 적중 18.2%, 평균 -7.55%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-15T04:21+09:00",
+   "param": "breakout_vol",
+   "old": 1.75,
+   "new": 2.0,
+   "reason": "breakout 신호 최근 14건 적중 21.4%, 평균 -3.49%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-15T04:21+09:00",
+   "param": "weight.breakout",
+   "old": 5,
+   "new": 0,
+   "reason": "breakout 신호 최근 14건 적중 21.4%, 평균 -3.49%p → 기준 강화"
   }
  ]
 }
