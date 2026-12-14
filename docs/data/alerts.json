@@ -91,39 +91,6 @@
    "lastAt": "2026-12-11T16:00:00-05:00"
   },
   {
-   "id": "hold-2026-12-02-NASDAQ-strategy-AEP-12100048",
-   "kind": "holding",
-   "ticker": "AEP",
-   "name": "American Electric Power Company, Inc.",
-   "msg": "American Electric Power Company, Inc. — 전량 손절: 현재 $125.28(-3.7%) · 매도 전량 · $125.28 부근(지정가) | 손절선 $125.30(-3.7%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-10T00:48+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme_cand-125490.KQ-12100906",
-   "kind": "holding",
-   "ticker": "125490.KQ",
-   "name": "한라캐스트",
-   "msg": "한라캐스트 — 1차 익절 근접: 현재 13,880원(+12.7%) · 지정가 매도 준비 · 절반 14,030원 | 1차 목표 14,035원(+14.0%)까지 1.1% — 닿으면 절반 익절 준비",
-   "active": false,
-   "hitAt": "2026-12-10T09:06+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-kw-2026-12-09-KOSDAQ-theme_cand-125490.KQ-12100910",
-   "kind": "holding",
-   "ticker": "125490.KQ",
-   "name": "한라캐스트",
-   "msg": "한라캐스트 — 영웅문 감시가 변경(12,010원): 현재 14,140원(+14.9%) · 자동감시주문 손절가 11,440원 → 12,010원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-10T09:10+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
    "id": "hold-2026-12-09-KOSDAQ-theme_cand-125490.KQ-12100910",
    "kind": "holding",
    "ticker": "125490.KQ",
@@ -454,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-14T09:08+09:00"
+ "checkedAt": "2026-12-14T09:12+09:00"
 }
