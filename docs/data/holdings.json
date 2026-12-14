@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:58",
+ "updated": "2026-12-14T09:14",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -62,15 +62,6 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 6498,
-   "at": "2026-12-07"
-  },
-  {
-   "id": "2026-12-07-KOSDAQ-strategy-035900.KQ",
-   "ticker": "035900.KQ",
-   "name": "JYP Ent.",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 47250,
    "at": "2026-12-07"
   },
   {
@@ -541,9 +532,14 @@
   "2026-12-07-KOSDAQ-strategy-035900.KQ": {
    "price": 47250,
    "at": "2026-12-07",
-   "u": 1796606183121,
+   "u": 1797207298582,
    "ticker": "035900.KQ",
-   "name": "JYP Ent."
+   "name": "JYP Ent.",
+   "sold": {
+    "price": 47950,
+    "at": "2026-12-14"
+   },
+   "by": "체결 수집기"
   },
   "2026-12-07-KOSPI-strategy-175330.KS": {
    "price": 23725,
