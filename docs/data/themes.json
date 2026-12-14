@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-14T14:26+09:00",
+ "updated": "2026-12-14T15:22+09:00",
  "mode": "실전",
  "max": 2,
  "themes": [
   {
    "no": "55",
    "name": "보안주(정보)",
-   "chg": 7.0,
-   "chg3": 4.17,
-   "up": 41,
-   "flat": 2,
-   "down": 10,
+   "chg": 8.79,
+   "chg3": 5.95,
+   "up": 46,
+   "flat": 1,
+   "down": 6,
    "kind": "산업·기술",
-   "score": 9.09,
+   "score": 11.76,
    "focus": "보안",
    "desc": "컴퓨터 또는 네트워크상 정보의 훼손, 변조, 유출 등을 방지하기 위한 보안제품 및 서비스를 제공하는 업체들. 안티바이러스, 안티스팸 등의 S/W업체와 방화벽(firewall), 침입탐지시스템(IDS), 가상사설망(VPN) 등의 H/W업체로 분류할 수 있음. 주로 IT경기와 밀접한 관련을 갖고 있지만, 디도스(DDoS) 공격 등과 같은 보안 사고에 의해서도 ",
    "focusHot": true,
@@ -24,48 +24,48 @@
      "name": "휴네시온",
      "ticker": "290270.KQ",
      "market": "KOSDAQ",
-     "chg": 26.15
+     "chg": 32.2
     },
     {
      "name": "한국전자인증",
      "ticker": "041460.KQ",
      "market": "KOSDAQ",
-     "chg": 25.47
-    },
-    {
-     "name": "싸이버원",
-     "ticker": "356890.KQ",
-     "market": "KOSDAQ",
-     "chg": 21.86
-    },
-    {
-     "name": "파이오링크",
-     "ticker": "170790.KQ",
-     "market": "KOSDAQ",
-     "chg": 20.05
-    },
-    {
-     "name": "안랩",
-     "ticker": "053800.KQ",
-     "market": "KOSDAQ",
-     "chg": 19.3
+     "chg": 29.47
     },
     {
      "name": "샌즈랩",
      "ticker": "411080.KQ",
      "market": "KOSDAQ",
-     "chg": 18.77
+     "chg": 29.31
+    },
+    {
+     "name": "파수AI",
+     "ticker": "150900.KQ",
+     "market": "KOSDAQ",
+     "chg": 27.77
+    },
+    {
+     "name": "안랩",
+     "ticker": "053800.KQ",
+     "market": "KOSDAQ",
+     "chg": 23.95
+    },
+    {
+     "name": "파이오링크",
+     "ticker": "170790.KQ",
+     "market": "KOSDAQ",
+     "chg": 21.53
     }
    ],
    "count": 51,
    "leaders": [
     {
      "name": "휴네시온",
-     "chg": 26.15
+     "chg": 32.2
     },
     {
      "name": "한국전자인증",
-     "chg": 25.47
+     "chg": 29.47
     }
    ],
    "picked": [
@@ -73,83 +73,148 @@
    ]
   },
   {
-   "no": "166",
-   "name": "항공/저가 항공사(LCC)",
-   "chg": 6.98,
-   "chg3": 8.87,
-   "up": 7,
-   "flat": 1,
-   "down": 1,
-   "kind": "문화·소비",
-   "score": 11.41,
-   "desc": "항공운송업 영위 종목군. 국내 대표 항공사(Full Service Carrier)로는 대한항공과 아시아나항공이 있으며, 저가항공사(Low Cost Carrier)로는 진에어, 제주항공, 에어부산, 티웨이항공 등이 있음. 한편, 대한항공·아시아나 기업결합이 완료됨에 따라 아시아나항공은 대한항공의 자회사로 편입. 항공/저가항공사의 실적과 주가는 무엇보다 항공수",
+   "no": "566",
+   "name": "딥페이크(deepfake)",
+   "chg": 7.87,
+   "chg3": 7.29,
+   "up": 10,
+   "flat": 0,
+   "down": 3,
+   "kind": "산업·기술",
+   "score": 11.52,
+   "desc": "딥페이크(deepfake)는 딥러닝(deep learning)과 페이크(fake)의 합성어로 인공지능(AI)을 기반으로 한 인간 이미지 합성 기술. 얼굴 인식 알고리즘과 변분 오토인코더(VAE), 생성적 적대 신경망(GAN) 등의 인경신경망 기술과 같은 기계 학습과 인공지능 기술을 활용해 기존의 사진이나 영상을 원본이 되는 사진이나 영상에 겹쳐서 만들어 냄",
    "focusHot": false,
    "hot": true,
-   "why": "국제유가 4개월 최저(브렌트 -6%)·중동 긴장 완화, 한중 노선 여객 최대(머니투데이·이투데이 12/14)",
+   "why": "크라우드웍스 피지컬AI 데이터 상한가·이스트소프트 PQC 점검도구 공개 17%↑(와이드경제 12/10)",
+   "whyDate": "2026-12-10",
+   "top": [
+    {
+     "name": "샌즈랩",
+     "ticker": "411080.KQ",
+     "market": "KOSDAQ",
+     "chg": 29.31
+    },
+    {
+     "name": "파수AI",
+     "ticker": "150900.KQ",
+     "market": "KOSDAQ",
+     "chg": 27.77
+    },
+    {
+     "name": "라온시큐어",
+     "ticker": "042510.KQ",
+     "market": "KOSDAQ",
+     "chg": 16.94
+    },
+    {
+     "name": "스톤브릿지벤처스",
+     "ticker": "330730.KQ",
+     "market": "KOSDAQ",
+     "chg": 15.62
+    },
+    {
+     "name": "에스피소프트",
+     "ticker": "443670.KQ",
+     "market": "KOSDAQ",
+     "chg": 7.18
+    },
+    {
+     "name": "M83",
+     "ticker": "476080.KQ",
+     "market": "KOSDAQ",
+     "chg": 4.77
+    }
+   ],
+   "count": 13,
+   "leaders": [
+    {
+     "name": "샌즈랩",
+     "chg": 29.31
+    },
+    {
+     "name": "파수AI",
+     "chg": 27.77
+    }
+   ]
+  },
+  {
+   "no": "387",
+   "name": "블록체인",
+   "chg": 7.4,
+   "chg3": 5.4,
+   "up": 22,
+   "flat": 0,
+   "down": 1,
+   "kind": "산업·기술",
+   "score": 10.1,
+   "desc": "블록체인이란 계약 및 금융 거래에 대한 정보를 중앙기관 없이 P2P 네트워크에 분산하여 참가자가 공동으로 기록 및 관리하는 기술을 뜻함. 제3자를 거치지 않기 때문에 수수료 및 관리 비용을 절감할 수 있으며, 정보의 공동 소유로 데이터의 임의 조작이 어려워 보안성이 높다는 장점이 있음. 비트코인 등 대부분의 가상화폐들이 이 기술에 바탕을 두고 있으며, 공공",
+   "focusHot": false,
+   "hot": true,
+   "why": "유수홀딩스 공개매수·자진상폐 상한가(뉴스핌 12/14)와 보안주 강세 겹침",
    "whyDate": "2026-12-14",
    "top": [
     {
-     "name": "에어부산",
-     "ticker": "298690.KS",
-     "market": "KOSPI",
-     "chg": 14.29
+     "name": "한국전자인증",
+     "ticker": "041460.KQ",
+     "market": "KOSDAQ",
+     "chg": 29.47
     },
     {
-     "name": "트리니티항공",
-     "ticker": "091810.KS",
-     "market": "KOSPI",
-     "chg": 12.07
+     "name": "파수AI",
+     "ticker": "150900.KQ",
+     "market": "KOSDAQ",
+     "chg": 27.77
     },
     {
-     "name": "진에어",
-     "ticker": "272450.KS",
+     "name": "유수홀딩스",
+     "ticker": "000700.KS",
      "market": "KOSPI",
-     "chg": 12.03
+     "chg": 26.0
     },
     {
-     "name": "제주항공",
-     "ticker": "089590.KS",
-     "market": "KOSPI",
-     "chg": 9.68
+     "name": "라온시큐어",
+     "ticker": "042510.KQ",
+     "market": "KOSDAQ",
+     "chg": 16.94
     },
     {
-     "name": "티웨이홀딩스",
-     "ticker": "004870.KS",
-     "market": "KOSPI",
-     "chg": 5.19
+     "name": "SGA솔루션즈",
+     "ticker": "184230.KQ",
+     "market": "KOSDAQ",
+     "chg": 13.8
     },
     {
-     "name": "AK홀딩스",
-     "ticker": "006840.KS",
-     "market": "KOSPI",
-     "chg": 3.66
+     "name": "케이사인",
+     "ticker": "192250.KQ",
+     "market": "KOSDAQ",
+     "chg": 7.58
     }
    ],
-   "count": 9,
+   "count": 23,
    "leaders": [
     {
-     "name": "에어부산",
-     "chg": 14.29
+     "name": "한국전자인증",
+     "chg": 29.47
     },
     {
-     "name": "트리니티항공",
-     "chg": 12.07
+     "name": "파수AI",
+     "chg": 27.77
     }
    ],
-   "picked": [
-    "진에어"
-   ]
+   "cand": {
+    "name": "한컴위드"
+   }
   },
   {
    "no": "575",
    "name": "지역화폐",
-   "chg": 6.41,
-   "chg3": 7.69,
+   "chg": 6.8,
+   "chg3": 8.25,
    "up": 5,
    "flat": 0,
    "down": 0,
    "kind": "정책·제도",
-   "score": 10.26,
+   "score": 10.93,
    "desc": "지역화폐는 지자체(지방자치단체)가 지역경제를 활성화하기 위해 발행하는 화폐. 해당 지역 내 가맹점에서만 사용할 수 있는 상품권 형태의 결제 수단이며, 정부나 지자체가 소비를 촉진하고 소상공인을 지원하기 위해 할인 혜택이나 캐시백 등을 제공하고, 경기부양 수단으로도 활용. 지역화폐 발행, 운영 시스템 구축, 결제 인프라 등을 제공하는 업체들이 부각.",
    "focusHot": false,
    "hot": true,
@@ -160,247 +225,188 @@
      "name": "쿠콘",
      "ticker": "294570.KQ",
      "market": "KOSDAQ",
-     "chg": 11.48
+     "chg": 11.07
     },
     {
      "name": "코나아이",
      "ticker": "052400.KQ",
      "market": "KOSDAQ",
-     "chg": 8.09
+     "chg": 10.02
     },
     {
      "name": "웹케시",
      "ticker": "053580.KQ",
      "market": "KOSDAQ",
-     "chg": 3.5
+     "chg": 3.18
     },
     {
      "name": "갤럭시아머니트리",
      "ticker": "094480.KQ",
      "market": "KOSDAQ",
-     "chg": 1.54
+     "chg": 2.88
     },
     {
      "name": "유라클",
      "ticker": "088340.KQ",
      "market": "KOSDAQ",
-     "chg": 1.5
+     "chg": 1.88
     }
    ],
    "count": 5,
    "leaders": [
     {
      "name": "쿠콘",
-     "chg": 11.48
+     "chg": 11.07
     },
     {
      "name": "코나아이",
-     "chg": 8.09
+     "chg": 10.02
     }
    ]
   },
   {
-   "no": "387",
-   "name": "블록체인",
-   "chg": 5.83,
-   "chg3": 3.9,
-   "up": 20,
+   "no": "166",
+   "name": "항공/저가 항공사(LCC)",
+   "chg": 6.67,
+   "chg3": 8.48,
+   "up": 7,
    "flat": 1,
-   "down": 2,
-   "kind": "산업·기술",
-   "score": 7.78,
-   "desc": "블록체인이란 계약 및 금융 거래에 대한 정보를 중앙기관 없이 P2P 네트워크에 분산하여 참가자가 공동으로 기록 및 관리하는 기술을 뜻함. 제3자를 거치지 않기 때문에 수수료 및 관리 비용을 절감할 수 있으며, 정보의 공동 소유로 데이터의 임의 조작이 어려워 보안성이 높다는 장점이 있음. 비트코인 등 대부분의 가상화폐들이 이 기술에 바탕을 두고 있으며, 공공",
+   "down": 1,
+   "kind": "문화·소비",
+   "score": 10.91,
+   "desc": "항공운송업 영위 종목군. 국내 대표 항공사(Full Service Carrier)로는 대한항공과 아시아나항공이 있으며, 저가항공사(Low Cost Carrier)로는 진에어, 제주항공, 에어부산, 티웨이항공 등이 있음. 한편, 대한항공·아시아나 기업결합이 완료됨에 따라 아시아나항공은 대한항공의 자회사로 편입. 항공/저가항공사의 실적과 주가는 무엇보다 항공수",
    "focusHot": false,
    "hot": true,
-   "why": "유수홀딩스 공개매수·자진상폐 상한가(뉴스핌 12/14)와 보안주 강세 겹침",
+   "why": "국제유가 4개월 최저(브렌트 -6%)·중동 긴장 완화, 한중 노선 여객 최대(머니투데이·이투데이 12/14)",
    "whyDate": "2026-12-14",
    "top": [
     {
-     "name": "유수홀딩스",
-     "ticker": "000700.KS",
+     "name": "에어부산",
+     "ticker": "298690.KS",
      "market": "KOSPI",
-     "chg": 26.0
+     "chg": 14.05
     },
     {
-     "name": "한국전자인증",
-     "ticker": "041460.KQ",
-     "market": "KOSDAQ",
-     "chg": 25.47
+     "name": "트리니티항공",
+     "ticker": "091810.KS",
+     "market": "KOSPI",
+     "chg": 12.61
     },
     {
-     "name": "라온시큐어",
-     "ticker": "042510.KQ",
+     "name": "진에어",
+     "ticker": "272450.KS",
+     "market": "KOSPI",
+     "chg": 9.39
+    },
+    {
+     "name": "제주항공",
+     "ticker": "089590.KS",
+     "market": "KOSPI",
+     "chg": 7.83
+    },
+    {
+     "name": "티웨이홀딩스",
+     "ticker": "004870.KS",
+     "market": "KOSPI",
+     "chg": 5.09
+    },
+    {
+     "name": "AK홀딩스",
+     "ticker": "006840.KS",
+     "market": "KOSPI",
+     "chg": 3.78
+    }
+   ],
+   "count": 9,
+   "leaders": [
+    {
+     "name": "에어부산",
+     "chg": 14.05
+    },
+    {
+     "name": "트리니티항공",
+     "chg": 12.61
+    }
+   ],
+   "picked": [
+    "진에어"
+   ]
+  },
+  {
+   "no": "435",
+   "name": "재택근무/스마트워크",
+   "chg": 5.85,
+   "chg3": 6.78,
+   "up": 9,
+   "flat": 2,
+   "down": 4,
+   "kind": "산업·기술",
+   "score": 9.24,
+   "desc": "시간과 장소에 얽매이지 않고 언제 어디서나 일할 수 있는 체제. 근로자가 사업장이 아니라 본인의 집이나 그 주변에서 스마트폰, 컴퓨터 등 정보 통신 기기를 활용하여 공간의 제약 없이 근무를 하는 근로형태. 관련 기술은 크게 인프라 기술과 보안관리 기술, 운영관리 기술, 시스템 관리 기술로 나뉠 수 있으며, 텔레프레즌스, 웹 컨퍼런싱, 협업 도구, 모바일 오",
+   "focusHot": false,
+   "hot": true,
+   "why": "근거 불확실 — 개별 재료 미확인, 잇단 해킹 사고발 보안주 급등(12/7)에 동반 강세 추정",
+   "whyDate": "2026-12-07",
+   "top": [
+    {
+     "name": "휴네시온",
+     "ticker": "290270.KQ",
      "market": "KOSDAQ",
-     "chg": 15.92
+     "chg": 32.2
     },
     {
      "name": "파수AI",
      "ticker": "150900.KQ",
      "market": "KOSDAQ",
-     "chg": 13.28
+     "chg": 27.77
     },
     {
-     "name": "SGA솔루션즈",
-     "ticker": "184230.KQ",
+     "name": "링네트",
+     "ticker": "042500.KQ",
      "market": "KOSDAQ",
-     "chg": 8.35
+     "chg": 11.18
     },
     {
-     "name": "시큐브",
-     "ticker": "131090.KQ",
+     "name": "오파스넷",
+     "ticker": "173130.KQ",
      "market": "KOSDAQ",
-     "chg": 5.72
+     "chg": 7.77
+    },
+    {
+     "name": "폴라리스오피스",
+     "ticker": "041020.KQ",
+     "market": "KOSDAQ",
+     "chg": 4.78
+    },
+    {
+     "name": "소프트캠프",
+     "ticker": "258790.KQ",
+     "market": "KOSDAQ",
+     "chg": 4.55
     }
    ],
-   "count": 23,
+   "count": 15,
    "leaders": [
     {
-     "name": "유수홀딩스",
-     "chg": 26.0
+     "name": "휴네시온",
+     "chg": 32.2
     },
     {
-     "name": "한국전자인증",
-     "chg": 25.47
-    }
-   ],
-   "cand": {
-    "name": "한컴위드"
-   }
-  },
-  {
-   "no": "124",
-   "name": "제대혈",
-   "chg": 5.51,
-   "chg3": 1.71,
-   "up": 5,
-   "flat": 0,
-   "down": 0,
-   "kind": "질병·보건",
-   "score": 6.37,
-   "desc": "제대혈(출산시 태반과 탯줄에 있는 혈액)이 백혈병과 혈액암, 심근경색증, 퇴행성관절염 등의 각종 질병에 이용될 것으로 기대되는 가운데, 제대혈을 초저온 상태로 보관해 두는 제대혈 은행 운영 종목군 및 제대혈 관련 연구를 진행중인 종목군.",
-   "focusHot": false,
-   "hot": true,
-   "why": "근거 불확실 — 12/14 제대혈 관련 새 뉴스·정책 미확인, 바이오 동반 강세 추정",
-   "whyDate": "2026-12-14",
-   "top": [
-    {
-     "name": "메디포스트",
-     "ticker": "078160.KQ",
-     "market": "KOSDAQ",
-     "chg": 6.59
-    },
-    {
-     "name": "지씨셀",
-     "ticker": "144510.KQ",
-     "market": "KOSDAQ",
-     "chg": 5.41
-    },
-    {
-     "name": "차바이오텍",
-     "ticker": "085660.KQ",
-     "market": "KOSDAQ",
-     "chg": 4.64
-    },
-    {
-     "name": "강스템바이오텍",
-     "ticker": "217730.KQ",
-     "market": "KOSDAQ",
-     "chg": 1.41
-    },
-    {
-     "name": "녹십자",
-     "ticker": "006280.KS",
-     "market": "KOSPI",
-     "chg": 1.39
-    }
-   ],
-   "count": 5,
-   "leaders": [
-    {
-     "name": "메디포스트",
-     "chg": 6.59
-    },
-    {
-     "name": "지씨셀",
-     "chg": 5.41
-    }
-   ]
-  },
-  {
-   "no": "389",
-   "name": "면역항암제",
-   "chg": 5.27,
-   "chg3": -0.01,
-   "up": 31,
-   "flat": 0,
-   "down": 5,
-   "kind": "산업·기술",
-   "score": 5.26,
-   "desc": "암 환자의 면역력을 키워 주는 항암제로 1세대 화학항암제, 2세대 표적항암제에 이어 3세대 항암제로 불리고 있음. 기존 화학 및 표적항암제와 달리 암세포를 직접 파괴하는 것이 아니라 자신의 면역 세포를 활성화시켜 암세포 만을 죽이기 때문에 부작용이 거의 없고 치료 중의 고통 또한 경감이 된다고 알려져 있음. 작용 기전에 따라 CTLA-4 억제제, PD-1 ",
-   "focusHot": false,
-   "hot": true,
-   "why": "리가켐바이오 차세대 혈액암 신약 부각 15%↑, 에이비엘·와이바이오 동반 강세(아주경제·한경 12/14)",
-   "whyDate": "2026-12-14",
-   "top": [
-    {
-     "name": "넥스아이",
-     "ticker": "493410.KQ",
-     "market": "KOSDAQ",
-     "chg": 24.82
-    },
-    {
-     "name": "에이비엘바이오",
-     "ticker": "298380.KQ",
-     "market": "KOSDAQ",
-     "chg": 19.45
-    },
-    {
-     "name": "리가켐바이오",
-     "ticker": "141080.KQ",
-     "market": "KOSDAQ",
-     "chg": 13.54
-    },
-    {
-     "name": "CG인바이츠",
-     "ticker": "083790.KQ",
-     "market": "KOSDAQ",
-     "chg": 12.42
-    },
-    {
-     "name": "와이바이오로직스",
-     "ticker": "338840.KQ",
-     "market": "KOSDAQ",
-     "chg": 12.05
-    },
-    {
-     "name": "지아이이노베이션",
-     "ticker": "358570.KQ",
-     "market": "KOSDAQ",
-     "chg": 8.68
-    }
-   ],
-   "count": 34,
-   "leaders": [
-    {
-     "name": "넥스아이",
-     "chg": 24.82
-    },
-    {
-     "name": "에이비엘바이오",
-     "chg": 19.45
+     "name": "파수AI",
+     "chg": 27.77
     }
    ]
   },
   {
    "no": "276",
    "name": "클라우드 컴퓨팅",
-   "chg": 2.67,
-   "chg3": 1.66,
-   "up": 24,
-   "flat": 2,
-   "down": 10,
+   "chg": 3.86,
+   "chg3": 2.81,
+   "up": 25,
+   "flat": 3,
+   "down": 8,
    "kind": "산업·기술",
-   "score": 3.5,
+   "score": 5.26,
    "focus": "소프트웨어",
    "focusHot": true,
    "desc": "클라우드 컴퓨팅이란 인터넷 기반(Cloud)의 컴퓨팅(Computing) 기술을 의미함. 개인 또는 회사의 PC나 서버에 담겨 있던 각종 프로그램 및 자료를 중앙시스템인 클라우드 컴퓨팅 서버에 모아 놓고 이용하는 시스템임. 시스템을 만들기 위해선 큰 규모의 저장장치 확보가 우선돼야 하기 때문에 대용량 서버 설치 및 공급업체들이 수혜주로 분류.",
@@ -412,48 +418,48 @@
      "name": "휴네시온",
      "ticker": "290270.KQ",
      "market": "KOSDAQ",
-     "chg": 26.15
-    },
-    {
-     "name": "파이오링크",
-     "ticker": "170790.KQ",
-     "market": "KOSDAQ",
-     "chg": 20.05
+     "chg": 32.2
     },
     {
      "name": "안랩",
      "ticker": "053800.KQ",
      "market": "KOSDAQ",
-     "chg": 19.3
+     "chg": 23.95
+    },
+    {
+     "name": "파이오링크",
+     "ticker": "170790.KQ",
+     "market": "KOSDAQ",
+     "chg": 21.53
     },
     {
      "name": "SGA솔루션즈",
      "ticker": "184230.KQ",
      "market": "KOSDAQ",
-     "chg": 8.35
+     "chg": 13.8
     },
     {
      "name": "케이사인",
      "ticker": "192250.KQ",
      "market": "KOSDAQ",
-     "chg": 4.44
+     "chg": 7.58
     },
     {
-     "name": "엠로",
-     "ticker": "058970.KQ",
+     "name": "에스피소프트",
+     "ticker": "443670.KQ",
      "market": "KOSDAQ",
-     "chg": 3.99
+     "chg": 7.18
     }
    ],
    "count": 35,
    "leaders": [
     {
      "name": "휴네시온",
-     "chg": 26.15
+     "chg": 32.2
     },
     {
-     "name": "파이오링크",
-     "chg": 20.05
+     "name": "안랩",
+     "chg": 23.95
     }
    ],
    "cand": {
@@ -463,13 +469,13 @@
   {
    "no": "99",
    "name": "지능형로봇/인공지능(AI)",
-   "chg": 2.34,
-   "chg3": 3.37,
-   "up": 47,
-   "flat": 3,
-   "down": 21,
+   "chg": 2.59,
+   "chg3": 3.61,
+   "up": 50,
+   "flat": 2,
+   "down": 19,
    "kind": "산업·기술",
-   "score": 4.03,
+   "score": 4.39,
    "watch": {
     "why": "CES 2027(1월 초, 라스베이거스) 휴머노이드 대거 공개 기대 — 12/11 급락장에도 로봇주 강세(뉴스핌 12/11)",
     "until": "2027-01-10",
@@ -484,48 +490,48 @@
      "name": "한국전자인증",
      "ticker": "041460.KQ",
      "market": "KOSDAQ",
-     "chg": 25.47
+     "chg": 29.47
     },
     {
      "name": "다이나믹솔루션",
      "ticker": "290660.KQ",
      "market": "KOSDAQ",
-     "chg": 7.91
+     "chg": 8.79
     },
     {
      "name": "에스투더블유",
      "ticker": "488280.KQ",
      "market": "KOSDAQ",
-     "chg": 7.69
+     "chg": 8.21
+    },
+    {
+     "name": "아티스트컴퍼니",
+     "ticker": "321820.KQ",
+     "market": "KOSDAQ",
+     "chg": 7.73
+    },
+    {
+     "name": "마키나락스",
+     "ticker": "477850.KQ",
+     "market": "KOSDAQ",
+     "chg": 6.14
     },
     {
      "name": "와이즈넛",
      "ticker": "096250.KQ",
      "market": "KOSDAQ",
-     "chg": 6.13
-    },
-    {
-     "name": "씨이랩",
-     "ticker": "189330.KQ",
-     "market": "KOSDAQ",
-     "chg": 5.32
-    },
-    {
-     "name": "링크제니시스",
-     "ticker": "219420.KQ",
-     "market": "KOSDAQ",
-     "chg": 5.2
+     "chg": 5.97
     }
    ],
    "count": 67,
    "leaders": [
     {
      "name": "한국전자인증",
-     "chg": 25.47
+     "chg": 29.47
     },
     {
      "name": "다이나믹솔루션",
-     "chg": 7.91
+     "chg": 8.79
     }
    ],
    "cand": {
@@ -535,13 +541,13 @@
   {
    "no": "234",
    "name": "보안주(물리)",
-   "chg": 2.22,
-   "chg3": 2.24,
-   "up": 13,
+   "chg": 2.57,
+   "chg3": 2.65,
+   "up": 14,
    "flat": 0,
-   "down": 8,
+   "down": 7,
    "kind": "전쟁·지정학",
-   "score": 3.34,
+   "score": 3.89,
    "focus": "보안",
    "focusHot": true,
    "desc": "주요 시설의 안전한 운영과 재난, 재해, 범죄 등의 방지를 위한 보안제품 및 서비스를 공급하는 기업군. 대표 제품으로는 경비서비스, CCTV카메라, 바이오인식(생체인식), DVR 등이 있음.",
@@ -551,48 +557,48 @@
      "name": "싸이버원",
      "ticker": "356890.KQ",
      "market": "KOSDAQ",
-     "chg": 21.86
+     "chg": 21.0
     },
     {
-     "name": "슈프리마에이치큐",
-     "ticker": "094840.KQ",
+     "name": "카티스",
+     "ticker": "140430.KQ",
      "market": "KOSDAQ",
-     "chg": 8.54
-    },
-    {
-     "name": "슈프리마",
-     "ticker": "236200.KQ",
-     "market": "KOSDAQ",
-     "chg": 8.41
+     "chg": 9.09
     },
     {
      "name": "벨로크",
      "ticker": "424760.KQ",
      "market": "KOSDAQ",
-     "chg": 7.2
+     "chg": 7.73
+    },
+    {
+     "name": "슈프리마",
+     "ticker": "236200.KQ",
+     "market": "KOSDAQ",
+     "chg": 7.63
+    },
+    {
+     "name": "슈프리마에이치큐",
+     "ticker": "094840.KQ",
+     "market": "KOSDAQ",
+     "chg": 7.52
     },
     {
      "name": "아이디스",
      "ticker": "143160.KQ",
      "market": "KOSDAQ",
      "chg": 4.82
-    },
-    {
-     "name": "카티스",
-     "ticker": "140430.KQ",
-     "market": "KOSDAQ",
-     "chg": 3.6
     }
    ],
    "count": 21,
    "leaders": [
     {
      "name": "싸이버원",
-     "chg": 21.86
+     "chg": 21.0
     },
     {
-     "name": "슈프리마에이치큐",
-     "chg": 8.54
+     "name": "카티스",
+     "chg": 9.09
     }
    ],
    "cand": {
@@ -602,13 +608,13 @@
   {
    "no": "587",
    "name": "피지컬 AI/휴머노이드 로봇",
-   "chg": 1.63,
-   "chg3": 4.82,
-   "up": 34,
-   "flat": 0,
-   "down": 14,
+   "chg": 1.86,
+   "chg3": 5.09,
+   "up": 36,
+   "flat": 2,
+   "down": 10,
    "kind": "산업·기술",
-   "score": 4.04,
+   "score": 4.41,
    "watch": {
     "why": "CES 2027(1월 초, 라스베이거스) 휴머노이드 대거 공개 기대 — 12/11 급락장에도 로봇주 강세(뉴스핌 12/11)",
     "until": "2027-01-10",
@@ -625,13 +631,13 @@
      "name": "에이엘로봇",
      "ticker": "471800.KQ",
      "market": "KOSDAQ",
-     "chg": 7.96
+     "chg": 8.22
     },
     {
      "name": "마키나락스",
      "ticker": "477850.KQ",
      "market": "KOSDAQ",
-     "chg": 5.09
+     "chg": 6.14
     },
     {
      "name": "아이엘",
@@ -640,33 +646,33 @@
      "chg": 4.58
     },
     {
-     "name": "씨메스로보틱스",
-     "ticker": "475400.KQ",
-     "market": "KOSDAQ",
-     "chg": 3.77
-    },
-    {
      "name": "슈어소프트테크",
      "ticker": "298830.KQ",
      "market": "KOSDAQ",
-     "chg": 3.5
+     "chg": 4.38
     },
     {
-     "name": "코윈로보틱스",
-     "ticker": "282880.KQ",
+     "name": "롯데이노베이트",
+     "ticker": "286940.KS",
+     "market": "KOSPI",
+     "chg": 3.39
+    },
+    {
+     "name": "나우로보틱스",
+     "ticker": "459510.KQ",
      "market": "KOSDAQ",
-     "chg": 3.48
+     "chg": 3.33
     }
    ],
    "count": 46,
    "leaders": [
     {
      "name": "에이엘로봇",
-     "chg": 7.96
+     "chg": 8.22
     },
     {
      "name": "마키나락스",
-     "chg": 5.09
+     "chg": 6.14
     }
    ],
    "cand": {
@@ -676,13 +682,13 @@
   {
    "no": "505",
    "name": "로봇(산업용/협동로봇 등)",
-   "chg": 1.04,
-   "chg3": 2.86,
-   "up": 49,
-   "flat": 1,
-   "down": 32,
+   "chg": 1.15,
+   "chg3": 2.95,
+   "up": 51,
+   "flat": 2,
+   "down": 29,
    "kind": "산업·기술",
-   "score": 2.47,
+   "score": 2.62,
    "watch": {
     "why": "CES 2027(1월 초, 라스베이거스) 휴머노이드 대거 공개 기대 — 12/11 급락장에도 로봇주 강세(뉴스핌 12/11)",
     "until": "2027-01-10",
@@ -699,48 +705,48 @@
      "name": "포메탈",
      "ticker": "119500.KQ",
      "market": "KOSDAQ",
-     "chg": 14.87
+     "chg": 11.93
     },
     {
      "name": "모베이스전자",
      "ticker": "012860.KQ",
      "market": "KOSDAQ",
-     "chg": 10.95
+     "chg": 9.92
     },
     {
      "name": "에이엘로봇",
      "ticker": "471800.KQ",
      "market": "KOSDAQ",
-     "chg": 7.96
-    },
-    {
-     "name": "아이로보틱스",
-     "ticker": "066430.KQ",
-     "market": "KOSDAQ",
-     "chg": 5.2
+     "chg": 8.22
     },
     {
      "name": "싸이맥스",
      "ticker": "160980.KQ",
      "market": "KOSDAQ",
-     "chg": 4.9
+     "chg": 5.88
+    },
+    {
+     "name": "아이로보틱스",
+     "ticker": "066430.KQ",
+     "market": "KOSDAQ",
+     "chg": 5.45
     },
     {
      "name": "에스엘",
      "ticker": "005850.KS",
      "market": "KOSPI",
-     "chg": 4.76
+     "chg": 4.96
     }
    ],
    "count": 81,
    "leaders": [
     {
      "name": "포메탈",
-     "chg": 14.87
+     "chg": 11.93
     },
     {
      "name": "모베이스전자",
-     "chg": 10.95
+     "chg": 9.92
     }
    ],
    "cand": {
@@ -750,13 +756,13 @@
   {
    "no": "108",
    "name": "백신/진단시약/방역(신종플루, AI 등)",
-   "chg": 1.95,
-   "chg3": -0.68,
-   "up": 34,
+   "chg": 2.18,
+   "chg3": -0.51,
+   "up": 36,
    "flat": 0,
-   "down": 7,
+   "down": 5,
    "kind": "질병·보건",
-   "score": 1.61,
+   "score": 1.93,
    "watch": {
     "why": "질병청 2026-27절기 독감 유행주의보(9/11) 발령 중, 11/6 발생 재증가 발표 — 겨울 정점 대비",
     "until": "2027-01-31",
@@ -769,13 +775,19 @@
      "name": "아리바이오랩",
      "ticker": "261780.KQ",
      "market": "KOSDAQ",
-     "chg": 8.82
+     "chg": 8.56
     },
     {
      "name": "인벤티지랩",
      "ticker": "389470.KQ",
      "market": "KOSDAQ",
-     "chg": 5.15
+     "chg": 7.38
+    },
+    {
+     "name": "유한양행",
+     "ticker": "000100.KS",
+     "market": "KOSPI",
+     "chg": 4.95
     },
     {
      "name": "광동제약",
@@ -784,33 +796,27 @@
      "chg": 4.1
     },
     {
+     "name": "한미약품",
+     "ticker": "128940.KS",
+     "market": "KOSPI",
+     "chg": 3.94
+    },
+    {
      "name": "파루",
      "ticker": "043200.KQ",
      "market": "KOSDAQ",
-     "chg": 4.07
-    },
-    {
-     "name": "유한양행",
-     "ticker": "000100.KS",
-     "market": "KOSPI",
-     "chg": 4.04
-    },
-    {
-     "name": "유바이오로직스",
-     "ticker": "206650.KQ",
-     "market": "KOSDAQ",
-     "chg": 3.85
+     "chg": 3.88
     }
    ],
    "count": 41,
    "leaders": [
     {
      "name": "아리바이오랩",
-     "chg": 8.82
+     "chg": 8.56
     },
     {
      "name": "인벤티지랩",
-     "chg": 5.15
+     "chg": 7.38
     }
    ],
    "cand": {
@@ -822,62 +828,62 @@
   {
    "name": "에스엘",
    "theme": "로봇(산업용/협동로봇 등)",
-   "chg": 4.8,
-   "score": 33.5
+   "chg": 5.0,
+   "score": 33.8
+  },
+  {
+   "name": "제주항공",
+   "theme": "항공/저가 항공사(LCC)",
+   "chg": 7.8,
+   "score": 32.3
   },
   {
    "name": "현대오토에버",
    "theme": "피지컬 AI/휴머노이드 로봇",
-   "chg": -0.8,
-   "score": 29.2
-  },
-  {
-   "name": "마키나락스",
-   "theme": "지능형로봇/인공지능(AI)",
-   "chg": 5.1,
-   "score": 28.6
+   "chg": -0.6,
+   "score": 29.8
   },
   {
    "name": "현대모비스",
    "theme": "피지컬 AI/휴머노이드 로봇",
    "chg": 2.5,
-   "score": 28.6
+   "score": 29.2
+  },
+  {
+   "name": "마키나락스",
+   "theme": "지능형로봇/인공지능(AI)",
+   "chg": 6.1,
+   "score": 29.1
   },
   {
    "name": "한라캐스트",
    "theme": "피지컬 AI/휴머노이드 로봇",
-   "chg": -2.3,
-   "score": 28.5
+   "chg": -2.1,
+   "score": 29.0
   },
   {
    "name": "아진엑스텍",
    "theme": "피지컬 AI/휴머노이드 로봇",
-   "chg": 0.2,
-   "score": 28.4
-  },
-  {
-   "name": "한라캐스트",
-   "theme": "지능형로봇/인공지능(AI)",
-   "chg": -2.3,
-   "score": 28.2
-  },
-  {
-   "name": "LG이노텍",
-   "theme": "피지컬 AI/휴머노이드 로봇",
-   "chg": -0.6,
-   "score": 28.0
+   "chg": 0.7,
+   "score": 29.0
   },
   {
    "name": "LG전자",
    "theme": "피지컬 AI/휴머노이드 로봇",
-   "chg": 2.3,
-   "score": 28.0
+   "chg": 2.4,
+   "score": 28.8
+  },
+  {
+   "name": "LG이노텍",
+   "theme": "피지컬 AI/휴머노이드 로봇",
+   "chg": -0.5,
+   "score": 28.8
   },
   {
    "name": "현대차",
    "theme": "피지컬 AI/휴머노이드 로봇",
    "chg": -0.9,
-   "score": 28.0
+   "score": 28.7
   }
  ]
 }
