@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:19+09:00",
+ "updated": "2026-12-15T08:22+09:00",
  "metric": "10거래일 시점 지수 대비 초과수익(%p), 손절 종료는 종료 시점 값",
  "overall": {
   "combined": {
@@ -25,6 +25,10 @@
    "avg": 4.65,
    "best": 67.37,
    "worst": -16.51
+  },
+  "theme_lead": {
+   "n": 0,
+   "open": 0
   },
   "investor": {
    "n": 14,
@@ -85,6 +89,10 @@
     "best": 13.4,
     "worst": -11.03
    },
+   "theme_lead": {
+    "n": 0,
+    "open": 0
+   },
    "investor": {
     "n": 3,
     "open": 0,
@@ -139,6 +147,10 @@
     "best": 67.37,
     "worst": -16.51
    },
+   "theme_lead": {
+    "n": 0,
+    "open": 0
+   },
    "investor": {
     "n": 2,
     "open": 0,
@@ -189,6 +201,10 @@
     "n": 0,
     "open": 0
    },
+   "theme_lead": {
+    "n": 0,
+    "open": 0
+   },
    "investor": {
     "n": 6,
     "open": 0,
@@ -235,6 +251,10 @@
     "n": 0,
     "open": 0
    },
+   "theme_lead": {
+    "n": 0,
+    "open": 0
+   },
    "investor": {
     "n": 3,
     "open": 0,
@@ -277,6 +297,10 @@
     "n": 0,
     "open": 0
    },
+   "theme_lead": {
+    "n": 0,
+    "open": 0
+   },
    "investor": {
     "n": 0,
     "open": 0
@@ -304,6 +328,10 @@
     "open": 0
    },
    "theme_cand": {
+    "n": 0,
+    "open": 0
+   },
+   "theme_lead": {
     "n": 0,
     "open": 0
    },
