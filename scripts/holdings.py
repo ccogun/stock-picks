@@ -18,7 +18,7 @@ from common import DATA, load_json, now_kst, save_json
 HOLD = DATA / "holdings.json"
 STATE = DATA / "holdings_state.json"
 ALERTS = DATA / "alerts.json"
-SHORT = {"swing", "theme", "theme_cand"}
+SHORT = {"swing", "theme", "theme_cand", "theme_lead"}
 QUIET = {"보유", "보유 · 추가 매수 금지", "보유 (추적 손절)", "경계 · 손절선 이탈 확인 중"}   # 이 상태로 바뀔 때는 알리지 않음
 EXIT = {"전량 손절", "본전 정리", "남은 물량 정리", "절반 부분 손절"}
 

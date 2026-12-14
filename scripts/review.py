@@ -20,7 +20,7 @@ WINDOW = 30   # 최근 30건 기준
 
 def outcome(p: dict) -> float | None:
     snap = p.get("snap") or {}
-    key = "5" if p.get("method") in ("swing", "theme", "theme_cand") else "10"   # 단기 스윙은 5거래일 기준
+    key = "5" if p.get("method") in ("swing", "theme", "theme_cand", "theme_lead") else "10"   # 단기 스윙은 5거래일 기준
     if key in snap:
         return snap[key]
     if p.get("status") == "closed":
@@ -84,15 +84,16 @@ def main() -> None:
     comb = [p for p in picks if p["method"] == "combined"]
     theme = [p for p in picks if p["method"] == "theme"]
     theme_c = [p for p in picks if p["method"] == "theme_cand"]
+    theme_l = [p for p in picks if p["method"] == "theme_lead"]
     tech = chart + strat + swing
     sig = lambda p: (p.get("features") or {}).get("signal")  # noqa: E731
 
     review = {
         "updated": now.isoformat(timespec="minutes"),
         "metric": "10거래일 시점 지수 대비 초과수익(%p), 손절 종료는 종료 시점 값",
-        "overall": {"combined": stats(comb), "theme": stats(theme), "theme_cand": stats(theme_c), "investor": stats(inv), "chart": stats(chart), "strategy": stats(strat), "swing": stats(swing)},
+        "overall": {"combined": stats(comb), "theme": stats(theme), "theme_cand": stats(theme_c), "theme_lead": stats(theme_l), "investor": stats(inv), "chart": stats(chart), "strategy": stats(strat), "swing": stats(swing)},
         "byMarket": {m: {k: stats([p for p in lst if p["market"] == m])
-                         for k, lst in (("combined", comb), ("theme", theme), ("theme_cand", theme_c), ("investor", inv), ("chart", chart), ("strategy", strat), ("swing", swing))}
+                         for k, lst in (("combined", comb), ("theme", theme), ("theme_cand", theme_c), ("theme_lead", theme_l), ("investor", inv), ("chart", chart), ("strategy", strat), ("swing", swing))}
                      for m in MARKETS},
         "bySignal": group(tech, sig),
         "byRegime": group(picks, lambda p: (p.get("features") or {}).get("regime")),

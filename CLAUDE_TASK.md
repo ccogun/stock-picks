@@ -159,6 +159,12 @@ n=$(gh run list -w market-loop -L 5 --json status -q '[.[]|select(.status=="in_p
    보고에 적는다(그게 진짜 신호). 이 파일은 Actions가 쓰지 않으므로 직접 commit·push(push 전 `git pull --rebase`).
 5. 관심목록은 매수 추천이 아니다. 정책만으로 추천(picks)을 만들지 않는다.
 
+## 4-2-c. 대장주 후보·놓친 종목 점검 (자동, 참고만)
+- `theme_lead`(테마 대장주 후보)는 Actions가 뜬 테마마다 그날 가장 많이 오른 종목을 **학습용으로만** 기록한다(알림 없음, 성적표 제외).
+  후발주 방식(theme·theme_cand)과 성적을 비교하려는 것이니 승인·보류·수정하지 않는다.
+- `docs/data/missed.json`은 장 마감 뒤 네이버 상승률 상위 종목을 앱이 잡았는지(pick/theme/miss) 기록한다. 매주 보고에 놓침 비율과
+  대장주 vs 후발주 비교(학습 탭 '놓친 종목 점검')를 한 줄로 적는다. 대장주 후보가 20건 이상에서 후발주보다 확실히 나으면 사용자에게 알린다.
+
 ## 4-3. 가격 알림 (매 실행 맨 먼저, 거래시간이 아니어도 확인)
 새 가격 알림은 `docs/data/alert_levels.json`의 `levels`에 추가한다(id·ticker·name·level·dir·note·source). 알림 진행 상태는 스크립트가 alerts.json에 관리한다.
 `docs/data/alerts.json`의 `alerts` 중 `hitAt`이 있고 `notified`가 false인 항목이 있으면:

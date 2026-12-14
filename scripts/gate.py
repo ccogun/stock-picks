@@ -60,7 +60,7 @@ def check(p: dict, fund: dict, flows: dict) -> tuple[str, list[str]]:
             spike = f"추천 직전 하루 {max(day, prev) * 100:+.1f}% 급등"
         if spike:
             # 테마 추천은 원래 달아오른 테마를 단기로 노리는 방식이라 '주의'로만 표시
-            (warns if p["method"] in ("theme", "theme_cand") else fails).append("급등 직후 진입: " + spike)
+            (warns if p["method"] in ("theme", "theme_cand", "theme_lead") else fails).append("급등 직후 진입: " + spike)
 
     # G2 재무 위험
     f = fund.get(p["ticker"]) or {}

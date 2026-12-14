@@ -364,7 +364,7 @@ def run(picks: list[dict], now, idx_data: dict, mkt_info: dict, regular: bool, f
                  "status": "active", "verdict": "판단 중", "stop": round(x["stop"], 2),
                  "target": round(x["target"], 2),
                  "chartNote": "이슈 테마 안에서 대장주보다 덜 오른 종목을 20일선(주황) 위 추세일 때 잡은 자리(▲)입니다. "
-                              "테마주는 변동이 커서 손절선(빨간 점선)을 짧게 잡았고 5거래일이 지나면 종료합니다."}
+                              "테마주는 변동이 커서 손절선(빨간 점선)을 -7%로 잡았고 5거래일이 지나면 종료합니다."}
             if method == "theme":
                 p["paper"] = paper
             if (ef := entry_from(m, now)):
@@ -402,6 +402,28 @@ def run(picks: list[dict], now, idx_data: dict, mkt_info: dict, regular: bool, f
                 make(x, "theme_cand", "테마별 후보 (학습용 — 정식 추천 아님)")
                 t["cand"] = {"name": x["s"]["name"], "chg": round(x["chg"], 1)}
                 added.append(f"{x['s']['market']}:{x['s']['name']}(테마 후보)")
+        # ③ 대장주 후보(학습용, 알림 없음): 뜬 테마마다 오늘 가장 많이 오른 종목 — 후발주 방식과 성적 비교용
+        lead_done = {(p.get("features") or {}).get("theme") for p in picks
+                     if p["method"] == "theme_lead" and p["recDate"] == today_kr}
+        for t in sel:
+            top = (t.get("top") or [None])[0]
+            if not top or t["name"] in lead_done or top.get("ticker") in active:
+                continue
+            df = data.get(top["ticker"])
+            if df is None or len(df) < 60:
+                continue
+            c, prev = float(df["Close"].iloc[-1]), float(df["Close"].iloc[-2])
+            chg = (c / prev - 1) * 100
+            if not (3 <= chg < 29):   # 상한가 근처는 살 수 없어 제외
+                continue
+            vr = float(df["Volume"].iloc[-1]) / (float(df["Volume"].iloc[-21:-1].mean()) * max(frac, 0.05) or 1)
+            x = {"t": t, "s": next(s for s in t["stocks"] if s.get("ticker") == top["ticker"]), "c": c, "chg": chg,
+                 "rsi": float(rsi(df["Close"]).iloc[-1]), "vr": vr, "flow": flow_tag(flows.get(top["ticker"])),
+                 "stop": c * 0.93, "target": c * 1.14, "corr": None, "df": df}
+            p = make(x, "theme_lead", "테마 대장주 후보 (학습용 — 정식 추천 아님, 후발주와 비교)")
+            p["reasons"][2] = f"종목: 오늘 {chg:+.1f}% — 테마 대장주(테마 안에서 가장 많이 오름) · 거래량 평소의 {vr:.1f}배(장중 보정)"
+            p["chartNote"] = "이슈 테마에서 그날 가장 많이 오른 대장주를 그 자리(▲)에서 샀다고 기록한 학습용 후보입니다. 후발주 방식과 성적을 비교하려고 남깁니다."
+            added.append(f"{x['s']['market']}:{x['s']['name']}(대장주 후보)")
         # 오늘 이미 기록된 정식 추천·후보도 카드에 표시
         for p in picks:
             if p["method"] == "theme" and p["recDate"] == today_kr:
@@ -417,11 +439,15 @@ def run(picks: list[dict], now, idx_data: dict, mkt_info: dict, regular: bool, f
     # 나중에 재료가 확인되면 진행 중 테마 추천의 '재료' 줄을 채운다
     notes = load_json(NOTES_FILE, {})
     for p in picks:
-        if p["method"] in ("theme", "theme_cand") and p["status"] == "active" and len(p.get("reasons", [])) > 1 \
+        if p["method"] in ("theme", "theme_cand", "theme_lead") and p["status"] == "active" and len(p.get("reasons", [])) > 1 \
                 and "재료 확인 전" in p["reasons"][1]:
             w = (notes.get((p.get("features") or {}).get("theme")) or {}).get("why")
             if w:
                 p["reasons"][1] = p["reasons"][1].replace("재료 확인 전 — 예약 작업이 뉴스로 보강", w)
+    # 놓친 종목 점검(missed.py)용: 오늘 띄운 테마의 구성 종목 코드(최근 10거래일 보관)
+    mem = load_json(DATA / "theme_members.json", {})
+    mem[market_date("KOSPI", now)] = {t["name"]: sorted(t.get("codes") or []) for t in sel}
+    save_json(DATA / "theme_members.json", dict(sorted(mem.items())[-10:]))
     for t in sel:
         t.pop("stocks", None)
         t.pop("codes", None)

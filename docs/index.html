@@ -92,12 +92,12 @@ document.addEventListener("DOMContentLoaded",()=>{ const b=document.getElementBy
 const MK = {KOSPI:"코스피",KOSDAQ:"코스닥",SP500:"S&P 500",NASDAQ:"나스닥",ETF_KR:"한국 ETF",ETF_US:"미국 ETF"};
 // 테마 추천이면 어떤 테마인지: 저장된 이름(없으면 사유 첫 줄 '테마: 이름(분류) 오늘…'에서 꺼냄)
 function themeOf(p){ const t=themeRaw(p); return t.replace(/\(([^()]*)\)/g,"-$1").trim(); }   // 보안주(정보) → 보안주-정보
-function themeRaw(p){ if(!p||(p.method!=="theme"&&p.method!=="theme_cand")) return "";
+function themeRaw(p){ if(!p||!["theme","theme_cand","theme_lead"].includes(p.method)) return "";
   if(p.theme) return p.theme; const r=(p.reasons||[])[0]||""; const m=r.match(/^테마: (.+?) 오늘/); if(!m) return "";
   return m[1].replace(/\((산업·기술|정치·선거|전쟁·안보|계절·날씨|문화·소비|정책·제도|사회·이슈|[^()]*·[^()]*)\)$/,""); }
-const MLS={combined:"종합",theme:"테마",theme_cand:"테마후보",chart:"차트",investor:"투자자",strategy:"전략",swing:"스윙"};
+const MLS={combined:"종합",theme:"테마",theme_cand:"테마후보",theme_lead:"대장주후보",chart:"차트",investor:"투자자",strategy:"전략",swing:"스윙"};
 function methodLabel(p, short){ const base=short?(MLS[p.method]||p.method):(METHOD[p.method]||p.method); const t=themeOf(p); return t?base+"("+t+")":base; }
-const METHOD = {combined:"종합 추천",theme:"이슈 테마",theme_cand:"테마 후보",investor:"투자자 방식",chart:"차트 분석",strategy:"전통 전략",swing:"단기 스윙"};
+const METHOD = {combined:"종합 추천",theme:"이슈 테마",theme_cand:"테마 후보",theme_lead:"테마 대장주 후보",investor:"투자자 방식",chart:"차트 분석",strategy:"전통 전략",swing:"단기 스윙"};
 let state = {picks:[], market:{}, tab:"ALL"};
 const $ = (s)=>document.querySelector(s);
 const REGION = {KR:{label:"한국",mk:["KOSPI","KOSDAQ","ETF_KR"]}, US:{label:"미국",mk:["SP500","NASDAQ","ETF_US"]}};
@@ -216,7 +216,7 @@ function drawMarkets(){
 }
 // 성적표 숫자를 누르면: 해당 종목 목록 + 분석 글
 function openScore(k){
-  const P=state.picks, avgOf=a=>a.length?a.reduce((x,p)=>x+p.excess,0)/a.length:null;
+  const P=state.picks.filter(p=>p.method!=="theme_lead"), avgOf=a=>a.length?a.reduce((x,p)=>x+p.excess,0)/a.length:null;
   const act=P.filter(p=>p.status==="active"), actEx=act.filter(p=>p.excess!=null&&counting(p));
   const closed=P.filter(p=>p.status==="closed"), isGood=p=>(p.verdict||"").startsWith("잘한");
   const withEx=P.filter(p=>p.excess!=null&&counting(p));
@@ -278,12 +278,13 @@ function openScore(k){
     it.addEventListener("click",()=>openDetail(p)); c.append(it); });
 }
 function drawScore(){
-  const closed = state.picks.filter(p=>p.status==="closed");
+  const SP=state.picks.filter(p=>p.method!=="theme_lead");   // 대장주 후보(비교용)는 성적표에서 제외
+  const closed = SP.filter(p=>p.status==="closed");
   const good = closed.filter(p=>(p.verdict||"").startsWith("잘한")).length;
-  const withEx = state.picks.filter(p=>p.excess!=null && counting(p));
+  const withEx = SP.filter(p=>p.excess!=null && counting(p));
   const avgEx = withEx.length? withEx.reduce((a,p)=>a+p.excess,0)/withEx.length : null;
-  const act=state.picks.filter(p=>p.status==="active"), actEx=act.filter(p=>p.excess!=null&&counting(p));
-  const items = [["전체 추천", String(state.picks.length)],
+  const act=SP.filter(p=>p.status==="active"), actEx=act.filter(p=>p.excess!=null&&counting(p));
+  const items = [["전체 추천", String(SP.length)],
     ["진행 중", String(act.length)],
     ["지수 상회", actEx.length?String(actEx.filter(p=>p.excess>0).length):"–"],
     ["적중률", closed.length? Math.round(good/closed.length*100)+"%|("+good+"/"+closed.length+")" : "–"],
@@ -611,7 +612,41 @@ async function drawRuleSim(box){
   c.append(el("div","note","추천가에 샀다고 가정, 손절가(최대 -8%)·1차 목표 절반·2차 목표 1/4·손절선 상향·추적 손절을 하루 단위로 적용. 같은 날 손절·익절이 겹치면 손절 먼저. 보유 중인 건 최근 시세로 평가. 매시간 갱신 ("+(rs.updated||"").slice(5,16).replace("T"," ")+")"));
   box.append(c);
 }
+// 놓친 종목 점검: 이번 주 상승률 상위 종목을 앱이 잡았는지 + 대장주 후보 vs 후발주 성적
+async function drawMissed(box){
+  const mj=await fetch("data/missed.json?t="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
+  box.append(el("h2",null,"🔎 놓친 종목 점검"));
+  const c=el("div","card"); box.append(c);
+  // ① 대장주 후보 vs 후발주(정식+후보)
+  const st=a=>{ const x=a.filter(p=>p.excess!=null&&counting(p)); if(!x.length) return null; const av=x.reduce((s,p)=>s+p.excess,0)/x.length; return {n:x.length,av,win:Math.round(x.filter(p=>p.excess>0).length/x.length*100)}; };
+  const L=state.picks.filter(p=>p.method==="theme_lead"), first=L.map(p=>p.recDate).sort()[0];
+  const F=state.picks.filter(p=>(p.method==="theme"||p.method==="theme_cand")&&(!first||p.recDate>=first));
+  const a=st(L), b=st(F);
+  const t=el("table"); t.style.fontSize="13px"; const h=el("tr"); ["방식","건수","평균 지수 대비","지수 상회"].forEach((x,i)=>h.append(el("th",i?"r":"",x))); t.append(h);
+  [["대장주 후보",a,"theme_lead"],["후발주(테마·후보)",b,"f"]].forEach(([nm,v])=>{ const tr=el("tr"); tr.append(el("td",null,nm), el("td","r",v?String(v.n):"0"), el("td","r "+(v?cls(v.av):""),v?pct(v.av):"–"), el("td","r",v?v.win+"%":"–")); t.append(tr); });
+  c.append(el("b",null,"대장주 vs 후발주 (같은 기간)")); c.append(t);
+  c.append(el("div","note","대장주 후보는 뜬 테마에서 그날 가장 많이 오른 종목(학습용, 알림 없음)이에요. 손절 −7%·목표 +14%·5거래일로 똑같이 평가해요."+(a&&a.n>=20&&b?(a.av>b.av+1?" 지금까지는 대장주 쪽이 나아요.":b.av>a.av+1?" 지금까지는 후발주 쪽이 나아요.":" 아직 차이가 크지 않아요."):" 20건 이상 쌓이면 비교해요.")));
+  // ② 이번 주 상승률 상위
+  const days=mj&&mj.days?Object.keys(mj.days).sort():[];
+  if(!days.length){ c.append(el("div","meta","상승률 상위 점검은 장 마감 뒤(15:40~)부터 쌓여요.")); return; }
+  const last=days.at(-1), mon=(()=>{ const d=new Date(last+"T00:00:00Z"); d.setUTCDate(d.getUTCDate()-((d.getUTCDay()+6)%7)); return d.toISOString().slice(0,10); })();
+  const wk=days.filter(d=>d>=mon), M={};
+  wk.forEach(d=>mj.days[d].forEach(r=>{ const o=M[r.code]; const rank={pick:2,theme:1,miss:0};
+    if(!o) M[r.code]={...r,n:1,best:r.chg,day:d}; else { o.n++; if(r.chg>o.best){o.best=r.chg;o.day=d;} if(rank[r.cls]>rank[o.cls]) Object.assign(o,{cls:r.cls,theme:r.theme||o.theme,pick:r.pick||o.pick,method:r.method||o.method}); } }));
+  const all=Object.values(M).sort((x,y)=>y.best-x.best), cnt=k=>all.filter(r=>r.cls===k).length;
+  c.append(el("div",null,"")); const hd=el("b",null,"이번 주 상승률 상위 "+all.length+"종목 ("+mon.slice(5)+"~"+last.slice(5)+")"); hd.style.display="block"; hd.style.marginTop="10px"; c.append(hd);
+  const g=el("div","score"); g.style.gridTemplateColumns="1fr 1fr 1fr"; g.style.margin="6px 0";
+  [["✅ 종목까지",cnt("pick")],["🟡 테마만",cnt("theme")],["❌ 놓침",cnt("miss")]].forEach(([k,v])=>{ const d=el("div"); d.append(el("div","sub",k), el("div","n",String(v))); g.append(d); }); c.append(g);
+  const lab={pick:"✅",theme:"🟡",miss:"❌"};
+  all.slice(0,30).forEach(r=>{ const it=el("div"); Object.assign(it.style,{display:"flex",gap:"6px",alignItems:"center",padding:"6px 0",borderTop:"1px solid var(--line)",fontSize:"13px"});
+    const nm=el("span",null,lab[r.cls]+" "+r.name); Object.assign(nm.style,{flex:"1",minWidth:"0",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap",fontWeight:"600"});
+    const th=el("span","meta",r.cls==="pick"?(MLS[r.method]||"")+" "+(r.recDate||"").slice(5):(r.theme||"")); Object.assign(th.style,{flex:"none",maxWidth:"38%",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"});
+    const v=el("b","up",(r.best>0?"+":"")+r.best.toFixed(1)+"%"); v.style.flex="none";
+    it.append(nm,th,v); const p=r.pick&&state.picks.find(p=>p.id===r.pick); if(p){ it.style.cursor="pointer"; it.addEventListener("click",()=>openDetail(p)); } c.append(it); });
+  c.append(el("div","note","네이버 상승률 상위(코스피·코스닥 각 20개, ETF·스팩 제외)를 장 마감 뒤 매일 기록해요. %는 이번 주 하루 최고 상승률이에요. ✅ 최근 2주 안 추천·후보에 있었음 · 🟡 최근 5거래일 앱이 띄운 테마의 구성 종목 · ❌ 둘 다 아님. 이미 오른 뒤에 뽑은 목록이라 미리 알 수는 없었다는 점은 감안하세요."));
+}
 async function drawLearn(box){
+  await drawMissed(box);
   await drawRuleSim(box);
   box.append(el("div","note","추천 결과를 분석해 다음 추천 기준을 자동으로 조정합니다. 성과 지표는 추천 후 10거래일(단기 스윙은 5거래일) 시점의 지수 대비 초과수익이며, 표본 8건 이상일 때만 조금씩 바꿉니다."));
   const bust="?t="+Date.now();
@@ -1004,7 +1039,7 @@ async function holdingPlan(p, hd){
   let stop=Math.max(p.stop?(+p.stop<b?+p.stop:p.stop*k):b-2*atr, b*0.92); const t1=Math.max(p.target?(+p.target>b?+p.target:p.target*k):0, b+2*(b-stop)), t2=b+(t1-b)*1.8, R=Math.max(b-stop,1e-9);
   const gain=(cur/b-1)*100, P=v=>price(v,cu), pc=v=>((v/b-1)*100>0?"+":"")+((v/b-1)*100).toFixed(1)+"%";
   const below20=C[n-1]<ma20&&C[n-2]<ma20, reachedT1=hiC>=t1, trail=Math.max(b,hiC-2*atr);
-  const days=after.length, short=["swing","theme","theme_cand"].includes(p.method);
+  const days=after.length, short=["swing","theme","theme_cand","theme_lead"].includes(p.method);
   const o={why:[]};
   // 한 번 '손절선을 매수가로 올리기'가 나온 뒤에는(최고 종가가 손절 폭만큼 올랐던 적이 있으면) 손절선을 매수가로 고정
   const be=hiC-b>=R&&!reachedT1; if(be) stop=Math.max(stop,b);
@@ -1165,7 +1200,7 @@ function openDetail(p){
   if(p.entryNote) info.append(el("div","note",p.entryNote));
   const MEANING={combined:"종합 추천 — 투자자 근거와 차트 근거가 함께 있는 종목(주 추천)",investor:"투자자 방식 — 내부자·기관 등 투자자 근거 추천",
     chart:"방식별 후보(차트) — 학습용, 매수 추천 아님",strategy:"방식별 후보(전통 전략) — 학습용, 매수 추천 아님",swing:"방식별 후보(단기 스윙 1~5일, 모의 검증) — 학습용",
-    theme:"이슈 테마 추천 — 고위험·단기(최대 5거래일)",theme_cand:"테마별 후보 — 학습용, 매수 추천 아님"};
+    theme:"이슈 테마 추천 — 고위험·단기(최대 5거래일)",theme_cand:"테마별 후보 — 학습용, 매수 추천 아님",theme_lead:"테마 대장주 후보 — 학습용, 후발주 방식과 비교(매수 추천 아님)"};
   if(MEANING[p.method]) info.append(el("div","note","구분: "+MEANING[p.method]));
   { const m=state.market[p.market]; if(m) info.append(el("div","note","시장: "+(MK[p.market]||p.market)+" "+m.regime+" — "+m.note)); }
   sh.append(info);
@@ -1410,7 +1445,7 @@ function drawHistory(box){
   ["종목","등락률","수익률","추천일"].forEach((x,i)=>{ const c=el("th",i>=1?"r":"",x); if(i) c.style.width=["","62px","64px","46px"][i]; h.append(c); });
   t.append(h);
   // 같은 종목은 한 줄로: 먼저 추천된 건을 대표로, 방식은 "테마 외"처럼 표기
-  const ML={combined:"종합",theme:"테마",theme_cand:"테마후보",chart:"차트",investor:"투자자",strategy:"전략",swing:"스윙"};
+  const ML={combined:"종합",theme:"테마",theme_cand:"테마후보",theme_lead:"대장주후보",chart:"차트",investor:"투자자",strategy:"전략",swing:"스윙"};
   const groups={};
   const hidden=getHidden();
   // 단기 스윙은 숨김 모의 기록(성적 부진) — 내가 산 적 있는 것만 보임
