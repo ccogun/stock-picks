@@ -1,14 +1,5 @@
 [
  {
-  "at": "2026-12-04T12:20+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "ETF_KR"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-04T13:20+09:00",
   "scanned": [
    "KOSPI",
@@ -2033,5 +2024,24 @@
    "ETF_US"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-15T00:22+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": [
+   "SP500:Cisco",
+   "SP500:Visa Inc.",
+   "SP500:Edwards Lifesciences(strategy)",
+   "SP500:Otis Worldwide(strategy)",
+   "SP500:Chevron Corporation(strategy)",
+   "NASDAQ:Shopify Inc.",
+   "NASDAQ:GE HealthCare Technologies Inc.(strategy)",
+   "NASDAQ:Linde plc(strategy)",
+   "NASDAQ:Starbucks Corporation(strategy)"
+  ]
  }
 ]

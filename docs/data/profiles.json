@@ -594,7 +594,7 @@
   "industry": "Insurance - Diversified",
   "summaryEn": "Berkshire Hathaway Inc., together with its subsidiaries, engages in the insurance, freight rail transportation, and utility businesses. The company provides property, casualty, life, accident, and health insurance and reinsurance; operates railroad systems in North America; generates, transmits, stores, and distributes electricity from natural gas, coal, wind, solar, hydroelectric, nuclear, and ge",
   "ko": "버크셔 해서웨이. 워런 버핏이 이끈 지주회사로 보험(가이코)·철도·에너지 사업과 대규모 주식 투자를 합니다.",
-  "at": "2026-12-14T23:21+09:00"
+  "at": "2026-12-15T00:23+09:00"
  },
  "AAPL": {
   "summary": "애플은 스마트폰, 개인용 컴퓨터, 태블릿, 웨어러블 및 액세서리를 설계, 제조 및 판매하고 다양한 관련 서비스를 판매한다. 제품 카테고리는 iPhone, Mac, iPad, Wearables, Home 및 액세서리를 포함한다. 소프트웨어 플랫폼은 iOS, iPadOS, macOS, watchOS 및 tvOS를 포함한다.",
@@ -1548,7 +1548,7 @@
   "industry": "Beverages - Wineries & Distilleries",
   "summaryEn": "Brown-Forman Corporation, together with its subsidiaries, manufactures, distills, bottles, imports, exports, markets, and sells a variety of alcohol beverages. The company provides spirits, wines, whiskey spirits, whiskey-based flavored liqueurs, ready-to-drink cocktails, ready-to-pour products, vodkas, tequilas, gin, brandy, rum, bourbons, and liqueurs.",
   "ko": "잭다니엘 위스키로 유명한 미국 주류 회사로, 우드포드 리저브·핀리커 진 등 증류주를 만들어 세계 각국에 판매한다.",
-  "at": "2026-12-14T23:21+09:00"
+  "at": "2026-12-15T00:23+09:00"
  },
  "035900.KQ": {
   "sector": "코스닥 오락·문화",
@@ -2098,5 +2098,50 @@
   "industry": "전자장비와기기",
   "summary": "동사는 2015년 인적분할로 설립된 법인으로, 7개 해외 비상장 자회사를 보유하고 있음. 바이오인식 기반 통합보안 시스템과 솔루션 사업을 영위하며, 출입통제·근태관리 시스템 및 스마트폰 지문인식 알고리즘과 지문·얼굴 인식 모듈을 공급하고 있음. AI 기반 얼굴인식 솔루션, 클라우드 서비스, AI 통합보안 플랫폼 등 신기술을 적용하여 사업 경쟁력을 강화하고 있음.",
   "at": "2026-12-14T14:21+09:00"
+ },
+ "CVX": {
+  "summary": "셰브론은 통합 에너지 회사다. 1) 원유와 천연가스를 생산하고, 2) 운송 연료, 윤활유, 석유화학 및 첨가제를 제조하며, 3) 비즈니스와 산업을 향상시키는 기술을 개발한다. 업스트림 사업은 1) 원유 및 천연가스 탐사, 개발, 생산, 운송, 2) LNG와 관련된 액화, 운송 및 재기화, 3) 주요 국제 석유 수출 파이프라인을 통한 원유 운송, 4) 천연가스 가공, 운송, 저장 및 마케팅, 5) 탄소 포집 및 저장, 6) 가스-액체 플랜트로 구성된다.",
+  "nameKo": "셰브론",
+  "src": "naver",
+  "sector": "에너지",
+  "industry": "Oil & Gas Integrated",
+  "summaryEn": "Chevron Corporation, through its subsidiaries, engages in the integrated energy and chemicals operations. It operates through Upstream and Downstream segments.",
+  "at": "2026-12-15T00:23+09:00"
+ },
+ "OTIS": {
+  "summary": "이 회사는 엘리베이터 및 에스컬레이터 제조, 설치 및 서비스 회사다. 이 회사의 부문은 신규 장비와 서비스로 나뉜다. 신규 장비 부문은 주거, 상업 및 인프라 프로젝트를 위한 다양한 여객 및 화물용 엘리베이터, 에스컬레이터 및 무빙워크를 설계, 제조, 판매 및 설치한다.",
+  "nameKo": "오티스 월드와이드",
+  "src": "naver",
+  "sector": "산업재",
+  "industry": "Specialty Industrial Machinery",
+  "summaryEn": "Otis Worldwide Corporation engages in manufacturing, installation, and servicing of elevators and escalators in the United States, China, and internationally. The company operates in two segments, New Equipment and Service.",
+  "at": "2026-12-15T00:23+09:00"
+ },
+ "EW": {
+  "summary": "이 회사는 환자의 질병이나 결함이 있는 심장 판막을 교체하거나 수리하는 데 사용되는 심장 판막 시스템 및 수리 제품을 제조하는 회사다. 이 회사의 제품과 기술은 경카테터 대동맥 판막 교체, 경카테터 승모판 및 삼첨판 치료, 외과적 구조 심장, 중환자 치료의 네 가지 주요 분야로 분류된다. 또한 병원 환경에서 환자의 심혈관 기능을 측정하는 데 사용되는 혈역학 및 비침습적 뇌 및 조직 산소화 모니터링 시스템을 개발한다.",
+  "nameKo": "에드워즈 라이프사이언시스",
+  "src": "naver",
+  "sector": "헬스케어",
+  "industry": "Medical Devices",
+  "summaryEn": "Edwards Lifesciences Corporation provides products and technologies to treat advanced cardiovascular diseases in the United States, Europe, Japan, and internationally. It offers transcatheter heart valve replacement products for minimally invasive replacement of aortic heart valves under the Edwards SAPIEN family of valves system; and transcatheter heart valve repair and replacement products to tr",
+  "at": "2026-12-15T00:23+09:00"
+ },
+ "V": {
+  "summary": "비자는 글로벌 결제 기술 회사다. 이 회사는 200개 이상의 국가 및 지역에서 디지털 결제를 제공한다. 기술을 통해 소비자, 가맹점, 금융 기관, 기업, 전략적 파트너 및 정부 기관을 연결한다.",
+  "nameKo": "비자",
+  "src": "naver",
+  "sector": "금융",
+  "industry": "Credit Services",
+  "summaryEn": "Visa Inc. operates as a payments technology company in the United States and internationally.",
+  "at": "2026-12-15T00:23+09:00"
+ },
+ "CSCO": {
+  "summary": "이 회사는 인터넷을 구동하는 다양한 기술을 설계하고 판매한다. 이 회사는 네트워킹, 보안, 협업, 애플리케이션 및 클라우드 전반에 걸쳐 제품 포트폴리오를 통합한다. 이 회사의 부문에는 미주, 유럽, 중동 및 아프리카(EMEA), 아시아 태평양, 일본 및 중국(APJC)이 포함된다.",
+  "nameKo": "시스코 시스템즈",
+  "src": "naver",
+  "sector": "정보기술",
+  "industry": "Communication Equipment",
+  "summaryEn": "Cisco Systems, Inc. designs, develops, and sells technologies to power, help, secure, and draw insights from the internet in the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and China.",
+  "at": "2026-12-15T00:23+09:00"
  }
 }
