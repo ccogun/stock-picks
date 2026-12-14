@@ -1,23 +1,5 @@
 [
  {
-  "at": "2026-12-04T00:20+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": [
-   "SP500:Thermo Fisher Scientific",
-   "SP500:Dexcom(strategy)",
-   "SP500:Mettler Toledo(strategy)",
-   "SP500:Intuit(strategy)",
-   "SP500:IBM(swing)",
-   "NASDAQ:Starbucks Corporation(strategy)",
-   "NASDAQ:Costco Wholesale Corporation(strategy)",
-   "NASDAQ:Constellation Energy Corporation(strategy)"
-  ]
- },
- {
   "at": "2026-12-04T01:22+09:00",
   "scanned": [
    "SP500",
@@ -2048,5 +2030,14 @@
   "added": [
    "KOSPI:SK이터닉스(strategy)"
   ]
+ },
+ {
+  "at": "2026-12-14T13:22+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": []
  }
 ]
