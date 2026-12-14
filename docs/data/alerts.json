@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 133.88,
-   "lastAt": "2026-12-14T09:23:51-05:00"
+   "last": 134.87,
+   "lastAt": "2026-12-14T09:37:03-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 133.88,
-   "lastAt": "2026-12-14T09:23:51-05:00"
+   "last": 134.87,
+   "lastAt": "2026-12-14T09:37:03-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 133.88,
-   "lastAt": "2026-12-14T09:23:51-05:00"
+   "last": 134.87,
+   "lastAt": "2026-12-14T09:37:03-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 34.2,
-   "lastAt": "2026-12-14T09:24:18-05:00"
+   "last": 34.93,
+   "lastAt": "2026-12-14T09:36:53-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 420.38,
-   "lastAt": "2026-12-14T09:23:24-05:00"
+   "last": 423.27,
+   "lastAt": "2026-12-14T09:36:53-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 420.38,
-   "lastAt": "2026-12-14T09:23:24-05:00"
+   "last": 423.27,
+   "lastAt": "2026-12-14T09:36:53-05:00"
   },
   {
    "id": "hold-kw-2026-12-09-KOSDAQ-theme_cand-125490.KQ-12101306",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-14T12:28+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-01-SP500-chart-LLY-12142337",
+   "kind": "holding",
+   "ticker": "LLY",
+   "name": "Lilly (Eli)",
+   "msg": "Lilly (Eli) — 절반 부분 손절: 현재 $1,360.00(-2.9%) · 매도 절반 · $1,360.00 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 $1,325.90",
+   "active": false,
+   "hitAt": "2026-12-14T23:37+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-14T23:24+09:00"
+ "checkedAt": "2026-12-14T23:36+09:00"
 }
