@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 129.4,
-   "lastAt": "2026-12-15T18:03:19-05:00"
+   "last": 129.24,
+   "lastAt": "2026-12-15T18:07:11-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 129.4,
-   "lastAt": "2026-12-15T18:03:19-05:00"
+   "last": 129.24,
+   "lastAt": "2026-12-15T18:07:11-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 129.4,
-   "lastAt": "2026-12-15T18:03:19-05:00"
+   "last": 129.24,
+   "lastAt": "2026-12-15T18:07:11-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 30.81,
-   "lastAt": "2026-12-15T18:03:28-05:00"
+   "last": 30.7,
+   "lastAt": "2026-12-15T18:07:32-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 418.1,
-   "lastAt": "2026-12-15T18:03:23-05:00"
+   "last": 418.0,
+   "lastAt": "2026-12-15T18:05:12-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 418.1,
-   "lastAt": "2026-12-15T18:03:23-05:00"
-  },
-  {
-   "id": "hold-2026-12-01-SP500-chart-LLY-12142345",
-   "kind": "holding",
-   "ticker": "LLY",
-   "name": "Lilly (Eli)",
-   "msg": "Lilly (Eli) — 경계 · 추가 매수 금지: 현재 $1,358.55(-3.0%) · 손절선 $1,325.90까지 2.5% 남음",
-   "active": false,
-   "hitAt": "2026-12-14T23:45+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 418.0,
+   "lastAt": "2026-12-15T18:05:12-05:00"
   },
   {
    "id": "hold-2026-12-08-KOSPI-theme-001430.KS-12150903",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-16T08:03+09:00"
+ "checkedAt": "2026-12-16T08:07+09:00"
 }
