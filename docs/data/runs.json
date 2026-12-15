@@ -1,16 +1,5 @@
 [
  {
-  "at": "2026-12-05T02:22+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": [
-   "SP500:Brown–Forman"
-  ]
- },
- {
   "at": "2026-12-05T03:22+09:00",
   "scanned": [
    "SP500",
@@ -2044,6 +2033,17 @@
   ],
   "added": [
    "KOSPI:금호건설(strategy)"
+  ]
+ },
+ {
+  "at": "2026-12-15T16:22+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": [
+   "KOSPI:금호건설(종합)"
   ]
  }
 ]
