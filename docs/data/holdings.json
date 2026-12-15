@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:16",
+ "updated": "2026-12-15T16:35",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -143,15 +143,6 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 63500,
-   "at": "2026-12-11"
-  },
-  {
-   "id": "2026-12-11-KOSDAQ-strategy-332570.KQ",
-   "ticker": "332570.KQ",
-   "name": "PS일렉트로닉스",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 7486.25,
    "at": "2026-12-11"
   },
   {
@@ -683,10 +674,14 @@
   "2026-12-11-KOSDAQ-strategy-332570.KQ": {
    "price": 7486.25,
    "at": "2026-12-11",
-   "u": 1796969710256,
+   "u": 1797320157325,
    "ticker": "332570.KQ",
    "name": "PS일렉트로닉스",
-   "by": "체결 수집기"
+   "by": "체결 수집기",
+   "sold": {
+    "price": 7850,
+    "at": "2026-12-15"
+   }
   },
   "2026-12-14-KOSDAQ-theme_cand-294570.KQ": {
    "price": 29417.5,
