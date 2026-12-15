@@ -91,17 +91,6 @@
    "lastAt": "2026-12-14T16:00:00-05:00"
   },
   {
-   "id": "hold-2026-12-09-KOSDAQ-theme_cand-319400.KQ-12140848",
-   "kind": "holding",
-   "ticker": "319400.KQ",
-   "name": "현대무벡스",
-   "msg": "현대무벡스 — 경계 · 추가 매수 금지: 현재 19,340원(-3.6%) · 손절선 18,650원까지 3.7% 남음",
-   "active": false,
-   "hitAt": "2026-12-14T08:48+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
    "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12140900",
    "kind": "holding",
    "ticker": "067920.KQ",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-15T10:20+09:00"
+ "checkedAt": "2026-12-15T10:27+09:00"
 }
