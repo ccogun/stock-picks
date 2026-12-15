@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.36,
-   "lastAt": "2026-12-14T19:10:35-05:00"
+   "last": 130.14,
+   "lastAt": "2026-12-14T19:14:49-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.36,
-   "lastAt": "2026-12-14T19:10:35-05:00"
+   "last": 130.14,
+   "lastAt": "2026-12-14T19:14:49-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.36,
-   "lastAt": "2026-12-14T19:10:35-05:00"
+   "last": 130.14,
+   "lastAt": "2026-12-14T19:14:49-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 31.39,
-   "lastAt": "2026-12-14T19:10:47-05:00"
+   "last": 31.25,
+   "lastAt": "2026-12-14T19:14:53-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 410.79,
-   "lastAt": "2026-12-14T19:10:25-05:00"
+   "last": 410.75,
+   "lastAt": "2026-12-14T19:14:52-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 410.79,
-   "lastAt": "2026-12-14T19:10:25-05:00"
-  },
-  {
-   "id": "hold-2026-12-10-KOSDAQ-theme_cand-434480.KQ-12110927",
-   "kind": "holding",
-   "ticker": "434480.KQ",
-   "name": "모니터랩",
-   "msg": "모니터랩 — 경계 · 추가 매수 금지: 현재 3,445원(-5.1%) · 손절선 3,377원까지 2.0% 남음",
-   "active": false,
-   "hitAt": "2026-12-11T09:27+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 410.75,
+   "lastAt": "2026-12-14T19:14:52-05:00"
   },
   {
    "id": "hold-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12110937",
@@ -430,7 +419,29 @@
    "hitAt": "2026-12-15T09:11+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12150915",
+   "kind": "holding",
+   "ticker": "294570.KQ",
+   "name": "쿠콘",
+   "msg": "쿠콘 — 영웅문 감시가 변경(26,300원): 현재 31,150원(+15.4%) · 자동감시주문 손절가 25,100원 → 26,300원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-15T09:15+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12150915",
+   "kind": "holding",
+   "ticker": "294570.KQ",
+   "name": "쿠콘",
+   "msg": "쿠콘 — 절반 익절: 현재 31,150원(+15.4%) · 매도 절반 · 31,150원 부근(지정가) | 1차 목표 30,780원(+14.0%) 도달 — 나머지는 손절선을 매수가로 | 나머지 2차 목표 33,804원",
+   "active": false,
+   "hitAt": "2026-12-15T09:15+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-15T09:10+09:00"
+ "checkedAt": "2026-12-15T09:14+09:00"
 }
