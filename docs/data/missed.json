@@ -23,31 +23,31 @@
     "cls": "miss"
    },
    {
-    "code": "002630",
-    "name": "오리엔트바이오",
-    "mk": "KOSPI",
-    "chg": 18.16,
-    "cls": "miss"
-   },
-   {
     "code": "051630",
     "name": "진양화학",
     "mk": "KOSPI",
-    "chg": 15.69,
+    "chg": 21.87,
+    "cls": "miss"
+   },
+   {
+    "code": "002630",
+    "name": "오리엔트바이오",
+    "mk": "KOSPI",
+    "chg": 18.41,
     "cls": "miss"
    },
    {
     "code": "004540",
     "name": "깨끗한나라",
     "mk": "KOSPI",
-    "chg": 14.8,
+    "chg": 14.93,
     "cls": "miss"
    },
    {
     "code": "281820",
     "name": "케이씨텍",
     "mk": "KOSPI",
-    "chg": 13.21,
+    "chg": 13.61,
     "cls": "miss"
    },
    {
@@ -61,7 +61,7 @@
     "code": "377300",
     "name": "카카오페이",
     "mk": "KOSPI",
-    "chg": 12.15,
+    "chg": 12.55,
     "cls": "theme",
     "theme": "전자결제(전자화폐)"
    },
@@ -69,21 +69,21 @@
     "code": "004830",
     "name": "덕성",
     "mk": "KOSPI",
-    "chg": 10.18,
-    "cls": "miss"
-   },
-   {
-    "code": "200880",
-    "name": "서연이화",
-    "mk": "KOSPI",
-    "chg": 8.78,
+    "chg": 11.88,
     "cls": "miss"
    },
    {
     "code": "010640",
     "name": "진양폴리",
     "mk": "KOSPI",
-    "chg": 7.76,
+    "chg": 11.53,
+    "cls": "miss"
+   },
+   {
+    "code": "200880",
+    "name": "서연이화",
+    "mk": "KOSPI",
+    "chg": 9.18,
     "cls": "miss"
    },
    {
@@ -104,7 +104,7 @@
     "code": "082740",
     "name": "한화엔진",
     "mk": "KOSPI",
-    "chg": 6.17,
+    "chg": 6.35,
     "cls": "miss"
    },
    {
@@ -112,6 +112,13 @@
     "name": "코리아써우",
     "mk": "KOSPI",
     "chg": 5.71,
+    "cls": "miss"
+   },
+   {
+    "code": "020150",
+    "name": "롯데에너지머티리얼즈",
+    "mk": "KOSPI",
+    "chg": 5.5,
     "cls": "miss"
    },
    {
@@ -126,24 +133,17 @@
     "theme": null
    },
    {
-    "code": "020150",
-    "name": "롯데에너지머티리얼즈",
+    "code": "047400",
+    "name": "유니온머티리얼",
     "mk": "KOSPI",
-    "chg": 5.29,
+    "chg": 4.91,
     "cls": "miss"
    },
    {
-    "code": "003160",
-    "name": "디아이",
+    "code": "00781K",
+    "name": "코리아써키트2우B",
     "mk": "KOSPI",
-    "chg": 5.19,
-    "cls": "miss"
-   },
-   {
-    "code": "084680",
-    "name": "이월드",
-    "mk": "KOSPI",
-    "chg": 4.95,
+    "chg": 4.86,
     "cls": "miss"
    },
    {
@@ -182,7 +182,7 @@
     "code": "294570",
     "name": "쿠콘",
     "mk": "KOSDAQ",
-    "chg": 29.41,
+    "chg": 29.6,
     "cls": "pick",
     "pick": "2026-12-14-KOSDAQ-theme_cand-294570.KQ",
     "method": "theme_cand",
@@ -193,14 +193,14 @@
     "code": "0147B0",
     "name": "래블업",
     "mk": "KOSDAQ",
-    "chg": 23.88,
+    "chg": 27.2,
     "cls": "miss"
    },
    {
     "code": "498150",
     "name": "엠비디",
     "mk": "KOSDAQ",
-    "chg": 22.95,
+    "chg": 23.28,
     "cls": "miss"
    },
    {
@@ -214,7 +214,7 @@
     "code": "052400",
     "name": "코나아이",
     "mk": "KOSDAQ",
-    "chg": 21.58,
+    "chg": 21.05,
     "cls": "pick",
     "pick": "2026-12-03-KOSDAQ-theme-052400.KQ",
     "method": "theme",
@@ -225,38 +225,38 @@
     "code": "0039P0",
     "name": "매드업",
     "mk": "KOSDAQ",
-    "chg": 19.79,
+    "chg": 19.71,
     "cls": "miss"
    },
    {
     "code": "0011A0",
     "name": "액스비스",
     "mk": "KOSDAQ",
-    "chg": 19.37,
+    "chg": 19.59,
     "cls": "miss"
    },
    {
     "code": "420610",
     "name": "인텔리빅스",
     "mk": "KOSDAQ",
-    "chg": 18.78,
+    "chg": 19.53,
     "cls": "theme",
     "theme": "지능형로봇/인공지능(AI)"
-   },
-   {
-    "code": "054220",
-    "name": "비츠로시스",
-    "mk": "KOSDAQ",
-    "chg": 17.46,
-    "cls": "miss"
    },
    {
     "code": "094480",
     "name": "갤럭시아머니트리",
     "mk": "KOSDAQ",
-    "chg": 16.47,
+    "chg": 17.26,
     "cls": "theme",
     "theme": "지역화폐"
+   },
+   {
+    "code": "054220",
+    "name": "비츠로시스",
+    "mk": "KOSDAQ",
+    "chg": 17.0,
+    "cls": "miss"
    },
    {
     "code": "471800",
@@ -270,38 +270,38 @@
     "code": "476830",
     "name": "알지노믹스",
     "mk": "KOSDAQ",
-    "chg": 14.78,
+    "chg": 15.64,
+    "cls": "miss"
+   },
+   {
+    "code": "101730",
+    "name": "위메이드맥스",
+    "mk": "KOSDAQ",
+    "chg": 14.91,
     "cls": "miss"
    },
    {
     "code": "458870",
     "name": "씨어스",
     "mk": "KOSDAQ",
-    "chg": 14.43,
+    "chg": 14.74,
     "cls": "miss"
    },
    {
-    "code": "065660",
-    "name": "안트로젠",
+    "code": "460470",
+    "name": "아이빔테크놀로지",
     "mk": "KOSDAQ",
-    "chg": 14.22,
+    "chg": 14.29,
     "cls": "miss"
    },
    {
-    "code": "039980",
-    "name": "폴라리스AI",
+    "code": "106240",
+    "name": "파인테크닉스",
     "mk": "KOSDAQ",
-    "chg": 13.49,
-    "cls": "miss"
-   },
-   {
-    "code": "493330",
-    "name": "지에프아이",
-    "mk": "KOSDAQ",
-    "chg": 13.11,
+    "chg": 13.59,
     "cls": "miss"
    }
   ]
  },
- "updated": "2026-12-15T17:22+09:00"
+ "updated": "2026-12-15T18:24+09:00"
 }
