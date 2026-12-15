@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.4,
-   "lastAt": "2026-12-14T19:24:31-05:00"
+   "last": 130.5,
+   "lastAt": "2026-12-14T19:28:20-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.4,
-   "lastAt": "2026-12-14T19:24:31-05:00"
+   "last": 130.5,
+   "lastAt": "2026-12-14T19:28:20-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.4,
-   "lastAt": "2026-12-14T19:24:31-05:00"
+   "last": 130.5,
+   "lastAt": "2026-12-14T19:28:20-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 31.57,
-   "lastAt": "2026-12-14T19:25:16-05:00"
+   "last": 31.63,
+   "lastAt": "2026-12-14T19:29:02-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 411.93,
-   "lastAt": "2026-12-14T19:25:10-05:00"
+   "last": 412.36,
+   "lastAt": "2026-12-14T19:28:13-05:00"
   },
   {
    "id": "amd-265",
@@ -87,41 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 411.93,
-   "lastAt": "2026-12-14T19:25:10-05:00"
-  },
-  {
-   "id": "hold-kw-2026-12-09-KOSDAQ-theme_cand-125490.KQ-12110945",
-   "kind": "holding",
-   "ticker": "125490.KQ",
-   "name": "한라캐스트",
-   "msg": "한라캐스트 — 영웅문 감시가 변경(13,080원): 현재 15,410원(+25.2%) · 자동감시주문 손절가 12,510원 → 13,080원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-11T09:45+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme_cand-125490.KQ-12110955",
-   "kind": "holding",
-   "ticker": "125490.KQ",
-   "name": "한라캐스트",
-   "msg": "한라캐스트 — 1/4 추가 익절, 나머지는 추적: 현재 15,620원(+26.9%) · 매도 1/4 · 15,620원 부근(지정가) | 2차 목표 15,413원(+25.2%) 도달, 추적 손절선 13,116원",
-   "active": false,
-   "hitAt": "2026-12-11T09:55+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme-192250.KQ-12111053",
-   "kind": "holding",
-   "ticker": "192250.KQ",
-   "name": "케이사인",
-   "msg": "케이사인 — 남은 물량 정리: 현재 12,420원(-3.9%) · 매도 남은 물량 전부 · 12,420원 부근(지정가) | 최고 종가 14,730원에서 2ATR 넘게 하락(추적 손절선 12,575원)",
-   "active": false,
-   "hitAt": "2026-12-11T10:53+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 412.36,
+   "lastAt": "2026-12-14T19:28:13-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme_cand-048770.KQ-12111350",
@@ -452,7 +419,18 @@
    "hitAt": "2026-12-15T09:25+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-07-KOSPI-strategy-175330.KS-12150929",
+   "kind": "holding",
+   "ticker": "175330.KS",
+   "name": "JB금융지주",
+   "msg": "JB금융지주 — 경계 · 추가 매수 금지: 현재 22,500원(-5.2%) · 손절선 21,827원까지 3.1% 남음",
+   "active": false,
+   "hitAt": "2026-12-15T09:29+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-15T09:25+09:00"
+ "checkedAt": "2026-12-15T09:29+09:00"
 }
