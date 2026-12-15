@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.23,
-   "lastAt": "2026-12-14T19:56:33-05:00"
+   "last": 129.36,
+   "lastAt": "2026-12-14T16:00:00-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.23,
-   "lastAt": "2026-12-14T19:56:33-05:00"
+   "last": 129.36,
+   "lastAt": "2026-12-14T16:00:00-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.23,
-   "lastAt": "2026-12-14T19:56:33-05:00"
+   "last": 129.36,
+   "lastAt": "2026-12-14T16:00:00-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 31.39,
-   "lastAt": "2026-12-14T19:56:47-05:00"
+   "last": 30.71,
+   "lastAt": "2026-12-14T16:00:00-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 411.05,
-   "lastAt": "2026-12-14T19:56:44-05:00"
+   "last": 408.5,
+   "lastAt": "2026-12-14T16:00:00-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 411.05,
-   "lastAt": "2026-12-14T19:56:44-05:00"
-  },
-  {
-   "id": "hold-2026-12-10-KOSPI-strategy-005940.KS-12111530",
-   "kind": "holding",
-   "ticker": "005940.KS",
-   "name": "NH투자증권",
-   "msg": "NH투자증권 — 경계 · 추가 매수 금지: 현재 24,150원(-4.4%) · 손절선 23,493원까지 2.8% 남음",
-   "active": false,
-   "hitAt": "2026-12-11T15:30+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 408.5,
+   "lastAt": "2026-12-14T16:00:00-05:00"
   },
   {
    "id": "hold-2026-12-01-SP500-strategy-WAT-12112330",
@@ -430,7 +419,29 @@
    "hitAt": "2026-12-15T09:57+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-07-KOSPI-strategy-175330.KS-12151001",
+   "kind": "holding",
+   "ticker": "175330.KS",
+   "name": "JB금융지주",
+   "msg": "JB금융지주 — 전량 손절: 현재 21,750원(-8.3%) · 매도 전량 · 21,750원 부근(지정가) | 손절선 21,827원(-8.0%) 이탈",
+   "active": false,
+   "hitAt": "2026-12-15T10:01+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-10-KOSPI-strategy-005940.KS-12151001",
+   "kind": "holding",
+   "ticker": "005940.KS",
+   "name": "NH투자증권",
+   "msg": "NH투자증권 — 전량 손절: 현재 23,400원(-7.4%) · 매도 전량 · 23,400원 부근(지정가) | 손절선 23,493원(-7.0%) 이탈",
+   "active": false,
+   "hitAt": "2026-12-15T10:01+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-15T09:56+09:00"
+ "checkedAt": "2026-12-15T10:00+09:00"
 }
