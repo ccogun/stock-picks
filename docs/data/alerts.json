@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.66,
-   "lastAt": "2026-12-14T19:44:21-05:00"
+   "last": 130.47,
+   "lastAt": "2026-12-14T19:48:47-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.66,
-   "lastAt": "2026-12-14T19:44:21-05:00"
+   "last": 130.47,
+   "lastAt": "2026-12-14T19:48:47-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.66,
-   "lastAt": "2026-12-14T19:44:21-05:00"
+   "last": 130.47,
+   "lastAt": "2026-12-14T19:48:47-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 31.63,
-   "lastAt": "2026-12-14T19:44:50-05:00"
+   "last": 31.47,
+   "lastAt": "2026-12-14T19:48:52-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 412.12,
-   "lastAt": "2026-12-14T19:44:54-05:00"
+   "last": 411.6,
+   "lastAt": "2026-12-14T19:48:51-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 412.12,
-   "lastAt": "2026-12-14T19:44:54-05:00"
-  },
-  {
-   "id": "hold-2026-12-10-KOSDAQ-theme_cand-434480.KQ-12111354",
-   "kind": "holding",
-   "ticker": "434480.KQ",
-   "name": "모니터랩",
-   "msg": "모니터랩 — 전량 손절: 현재 3,370원(-7.2%) · 매도 전량 · 3,370원 부근(지정가) | 손절선 3,377원(-7.0%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-11T13:54+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 411.6,
+   "lastAt": "2026-12-14T19:48:51-05:00"
   },
   {
    "id": "hold-2026-12-10-KOSPI-strategy-005940.KS-12111530",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-15T09:44+09:00"
+ "checkedAt": "2026-12-15T09:48+09:00"
 }
