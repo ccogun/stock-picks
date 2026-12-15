@@ -4,19 +4,19 @@
    "no": 575,
    "name": "지역화폐",
    "totalCount": 5,
-   "changeRate": "3.98",
+   "changeRate": "3.79",
    "riseCount": 4,
    "fallCount": 1,
    "steadyCount": 0
   },
   {
-   "no": 28,
-   "name": "CCTV＆DVR",
-   "totalCount": 8,
-   "changeRate": "3.06",
-   "riseCount": 3,
-   "fallCount": 3,
-   "steadyCount": 2
+   "no": 228,
+   "name": "국내 상장 중국기업",
+   "totalCount": 11,
+   "changeRate": "2.71",
+   "riseCount": 9,
+   "fallCount": 2,
+   "steadyCount": 0
   }
  ],
  "detailSample": {
@@ -40,18 +40,18 @@
     "reutersCode": "294570",
     "stockName": "쿠콘",
     "sosok": "1",
-    "closePrice": "31,325",
-    "compareToPreviousClosePrice": "4,125",
+    "closePrice": "31,450",
+    "compareToPreviousClosePrice": "4,250",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "15.17",
-    "accumulatedTradingVolume": "341,291",
-    "accumulatedTradingValue": "10,322",
-    "localTradedAt": "2026-12-15T09:19:15+09:00",
-    "marketValue": "3,161",
+    "fluctuationsRatio": "15.63",
+    "accumulatedTradingVolume": "371,957",
+    "accumulatedTradingValue": "11,288",
+    "localTradedAt": "2026-12-15T09:21:15+09:00",
+    "marketValue": "3,174",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/294570",
     "newPcUrl": "https://stock.naver.com/domestic/stock/294570",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/294570_interest.png",
-    "compareToPreviousClosePriceRaw": "4125",
-    "accumulatedTradingValueRaw": "10322000000",
-    "marketValueRaw": "316123504900",
-    "closePriceRaw": "31325",
-    "accumulatedTradingVolumeRaw": "341291"
+    "marketValueRaw": "317384971400",
+    "accumulatedTradingValueRaw": "11288000000",
+    "compareToPreviousClosePriceRaw": "4250",
+    "closePriceRaw": "31450",
+    "accumulatedTradingVolumeRaw": "371957"
    },
    {
     "stockType": "domestic",
@@ -94,17 +94,17 @@
     "reutersCode": "088340",
     "stockName": "유라클",
     "sosok": "1",
-    "closePrice": "5,580",
-    "compareToPreviousClosePrice": "160",
+    "closePrice": "5,600",
+    "compareToPreviousClosePrice": "180",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "2.95",
-    "accumulatedTradingVolume": "13,260",
-    "accumulatedTradingValue": "75",
-    "localTradedAt": "2026-12-15T09:19:13+09:00",
+    "fluctuationsRatio": "3.32",
+    "accumulatedTradingVolume": "13,385",
+    "accumulatedTradingValue": "76",
+    "localTradedAt": "2026-12-15T09:21:16+09:00",
     "marketValue": "244",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/088340",
     "newPcUrl": "https://stock.naver.com/domestic/stock/088340",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/088340_interest.png",
-    "compareToPreviousClosePriceRaw": "160",
-    "accumulatedTradingValueRaw": "75000000",
-    "marketValueRaw": "24353173440",
-    "closePriceRaw": "5580",
-    "accumulatedTradingVolumeRaw": "13260"
+    "marketValueRaw": "24440460800",
+    "accumulatedTradingValueRaw": "76000000",
+    "compareToPreviousClosePriceRaw": "180",
+    "closePriceRaw": "5600",
+    "accumulatedTradingVolumeRaw": "13385"
    }
   ]
  }
