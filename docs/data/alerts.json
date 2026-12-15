@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 129.73,
-   "lastAt": "2026-12-14T23:32:31-05:00"
+   "last": 129.76,
+   "lastAt": "2026-12-14T23:36:27-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 129.73,
-   "lastAt": "2026-12-14T23:32:31-05:00"
+   "last": 129.76,
+   "lastAt": "2026-12-14T23:36:27-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 129.73,
-   "lastAt": "2026-12-14T23:32:31-05:00"
+   "last": 129.76,
+   "lastAt": "2026-12-14T23:36:27-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 31.13,
-   "lastAt": "2026-12-14T23:32:57-05:00"
+   "last": 31.1,
+   "lastAt": "2026-12-14T23:36:52-05:00"
   },
   {
    "id": "amd-359",
@@ -73,7 +73,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 410.9,
-   "lastAt": "2026-12-14T23:32:19-05:00"
+   "lastAt": "2026-12-14T23:36:28-05:00"
   },
   {
    "id": "amd-265",
@@ -88,18 +88,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 410.9,
-   "lastAt": "2026-12-14T23:32:19-05:00"
-  },
-  {
-   "id": "hold-2026-12-08-KOSPI-theme-001430.KS-12140908",
-   "kind": "holding",
-   "ticker": "001430.KS",
-   "name": "세아베스틸지주",
-   "msg": "세아베스틸지주 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 36,850원(-0.4%) · 손절 34,399원(-7.0%)",
-   "active": false,
-   "hitAt": "2026-12-14T09:08+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "lastAt": "2026-12-14T23:36:28-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme_cand-083450.KQ-12141010",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-15T13:32+09:00"
+ "checkedAt": "2026-12-15T13:36+09:00"
 }
