@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "date": "2026-12-17",
+   "type": "실적",
+   "summary": "회계 1분기 실적 발표 12/17 장 마감 뒤(산지시간 14:30 콘퍼런스콜, 회사 보도자료 11/19) — 오늘 차트 후보, 규칙 1로 신규 추천 보류",
+   "strength": "중",
+   "upcoming": true,
+   "source": "Micron IR"
+  },
+  {
    "ticker": "326030.KS",
    "name": "SK바이오팜",
    "date": "2026-12-31",
@@ -399,57 +409,7 @@
    "strength": "중",
    "upcoming": false,
    "source": "공시/비건뉴스"
-  },
-  {
-   "ticker": "DGX",
-   "name": "Quest Diagnostics",
-   "date": "2026-12-01",
-   "type": "내부자",
-   "summary": "CEO J.E. Davis 1만주(약 265만$) 매도 Form 4(12/3 제출) — 매수 아님, 오늘 차트 후보지만 투자자 근거 없음",
-   "strength": "약",
-   "upcoming": false,
-   "source": "Form 4/finviz"
-  },
-  {
-   "ticker": "BIIB",
-   "name": "Biogen",
-   "date": "2026-12-01",
-   "type": "임상",
-   "summary": "루푸스 신약 litifilimab 3상 혼재 — 피부 루푸스(CLE) 1차 지표 성공, 전신 루푸스(SLE) 실패, 주가 약 +13~15%(12/1 전후, Investing.com·Benzinga)",
-   "strength": "중",
-   "upcoming": false,
-   "source": "Investing.com/Benzinga/thepharmaletter"
-  },
-  {
-   "ticker": "OKTA",
-   "name": "Okta",
-   "date": "2026-12-01",
-   "type": "실적",
-   "summary": "3Q FY27 매출 +12%·순이익 1.21억$(전년 0.43억$)로 예상 상회, 4Q 가이던스·마진 전망 약해 발표 후 하락(12/1 발표)",
-   "strength": "중",
-   "upcoming": false,
-   "source": "Okta 보도자료/Yahoo Finance"
-  },
-  {
-   "ticker": "LLY",
-   "name": "Lilly (Eli)",
-   "date": "2026-12-01",
-   "type": "기타",
-   "summary": "Biolojic과 항체 개발 협업 발표, UBS 목표가 1,720달러로 상향(12/1)",
-   "strength": "약",
-   "upcoming": false,
-   "source": "ad-hoc-news 12/1"
-  },
-  {
-   "ticker": "003670.KS",
-   "name": "포스코퓨처엠",
-   "date": "2026-12-01",
-   "type": "내부자",
-   "summary": "엄기천 사장 10/16~11/30 장내매수 66주(소액, 1,391→1,457주), 12/1 공시",
-   "strength": "약",
-   "upcoming": false,
-   "source": "DART/파이낸스투데이 12/1"
   }
  ],
- "updated": "2026-12-15T08:50+09:00"
+ "updated": "2026-12-16T00:55+09:00"
 }
