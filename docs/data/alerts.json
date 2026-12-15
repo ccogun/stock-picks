@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.27,
-   "lastAt": "2026-12-14T19:02:06-05:00"
+   "last": 130.22,
+   "lastAt": "2026-12-14T19:06:19-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.27,
-   "lastAt": "2026-12-14T19:02:06-05:00"
+   "last": 130.22,
+   "lastAt": "2026-12-14T19:06:19-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.27,
-   "lastAt": "2026-12-14T19:02:06-05:00"
+   "last": 130.22,
+   "lastAt": "2026-12-14T19:06:19-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 31.49,
-   "lastAt": "2026-12-14T19:02:55-05:00"
+   "last": 31.41,
+   "lastAt": "2026-12-14T19:06:54-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 410.73,
-   "lastAt": "2026-12-14T19:02:45-05:00"
+   "last": 410.72,
+   "lastAt": "2026-12-14T19:06:12-05:00"
   },
   {
    "id": "amd-265",
@@ -87,74 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 410.73,
-   "lastAt": "2026-12-14T19:02:45-05:00"
-  },
-  {
-   "id": "hold-2026-12-07-KOSDAQ-strategy-035900.KQ-12110901",
-   "kind": "holding",
-   "ticker": "035900.KQ",
-   "name": "JYP Ent.",
-   "msg": "JYP Ent. — 절반 부분 손절: 현재 46,250원(-2.1%) · 매도 절반 · 46,250원 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 45,957원",
-   "active": false,
-   "hitAt": "2026-12-11T09:01+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme_cand-319400.KQ-12110901",
-   "kind": "holding",
-   "ticker": "319400.KQ",
-   "name": "현대무벡스",
-   "msg": "현대무벡스 — 경계 · 추가 매수 금지: 현재 19,230원(-4.1%) · 손절선 18,650원까지 3.1% 남음",
-   "active": false,
-   "hitAt": "2026-12-11T09:01+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme_cand-083450.KQ-12110901",
-   "kind": "holding",
-   "ticker": "083450.KQ",
-   "name": "GST",
-   "msg": "GST — 경계 · 추가 매수 금지: 현재 45,450원(-4.1%) · 손절선 44,065원까지 3.1% 남음",
-   "active": false,
-   "hitAt": "2026-12-11T09:01+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-10-KOSDAQ-theme_cand-098460.KQ-12110901",
-   "kind": "holding",
-   "ticker": "098460.KQ",
-   "name": "고영",
-   "msg": "고영 — 경계 · 추가 매수 금지: 현재 23,500원(-4.3%) · 손절선 22,832원까지 2.9% 남음",
-   "active": false,
-   "hitAt": "2026-12-11T09:01+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-07-KOSDAQ-theme-184230.KQ-12110905",
-   "kind": "holding",
-   "ticker": "184230.KQ",
-   "name": "SGA솔루션즈",
-   "msg": "SGA솔루션즈 — 경계 · 추가 매수 금지: 현재 3,085원(-5.3%) · 손절선 3,031원까지 1.8% 남음",
-   "active": false,
-   "hitAt": "2026-12-11T09:05+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-07-KOSDAQ-theme_cand-046970.KQ-12110905",
-   "kind": "holding",
-   "ticker": "046970.KQ",
-   "name": "우리로",
-   "msg": "우리로 — 본전 정리: 현재 6,190원(-4.7%) · 매도 전량 · 6,190원 부근(지정가) | 매수가로 올린 손절선 6,330원 이탈 — 최고가 6,990원(+7.6%)에서 되돌림",
-   "active": false,
-   "hitAt": "2026-12-11T09:05+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 410.72,
+   "lastAt": "2026-12-14T19:06:12-05:00"
   },
   {
    "id": "hold-2026-12-07-KOSDAQ-strategy-035900.KQ-12110905",
@@ -485,7 +419,29 @@
    "hitAt": "2026-12-15T09:03+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12150907",
+   "kind": "holding",
+   "ticker": "059120.KQ",
+   "name": "아진엑스텍",
+   "msg": "아진엑스텍 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 8,010원(-0.4%) · 손절 7,476원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-15T09:07+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme_cand-083450.KQ-12150907",
+   "kind": "holding",
+   "ticker": "083450.KQ",
+   "name": "GST",
+   "msg": "GST — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 45,200원(-4.6%) · 손절선 44,065원까지 2.6% 남음",
+   "active": false,
+   "hitAt": "2026-12-15T09:07+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-15T09:02+09:00"
+ "checkedAt": "2026-12-15T09:06+09:00"
 }
