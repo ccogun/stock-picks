@@ -4,19 +4,19 @@
    "no": 575,
    "name": "지역화폐",
    "totalCount": 5,
-   "changeRate": "12.15",
+   "changeRate": "15.45",
    "riseCount": 5,
    "fallCount": 0,
    "steadyCount": 0
   },
   {
-   "no": 139,
-   "name": "출산장려정책",
-   "totalCount": 23,
-   "changeRate": "1.50",
-   "riseCount": 8,
-   "fallCount": 13,
-   "steadyCount": 2
+   "no": 272,
+   "name": "전자결제(전자화폐)",
+   "totalCount": 13,
+   "changeRate": "2.07",
+   "riseCount": 7,
+   "fallCount": 6,
+   "steadyCount": 0
   }
  ],
  "detailSample": {
@@ -40,18 +40,18 @@
     "reutersCode": "053580",
     "stockName": "웹케시",
     "sosok": "1",
-    "closePrice": "8,320",
-    "compareToPreviousClosePrice": "1,810",
+    "closePrice": "8,460",
+    "compareToPreviousClosePrice": "1,950",
     "compareToPreviousPrice": {
-     "code": "2",
-     "text": "상승",
-     "name": "RISING"
+     "code": "1",
+     "text": "상한",
+     "name": "UPPER_LIMIT"
     },
-    "fluctuationsRatio": "27.80",
-    "accumulatedTradingVolume": "2,069,391",
-    "accumulatedTradingValue": "16,630",
-    "localTradedAt": "2026-12-15T12:22:23+09:00",
-    "marketValue": "1,078",
+    "fluctuationsRatio": "29.95",
+    "accumulatedTradingVolume": "2,348,973",
+    "accumulatedTradingValue": "18,989",
+    "localTradedAt": "2026-12-15T13:20:24+09:00",
+    "marketValue": "1,096",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/053580",
     "newPcUrl": "https://stock.naver.com/domestic/stock/053580",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/053580_interest.png",
-    "closePriceRaw": "8320",
-    "compareToPreviousClosePriceRaw": "1810",
-    "accumulatedTradingVolumeRaw": "2069391",
-    "accumulatedTradingValueRaw": "16630000000",
-    "marketValueRaw": "107780907520"
+    "accumulatedTradingVolumeRaw": "2348973",
+    "accumulatedTradingValueRaw": "18989000000",
+    "marketValueRaw": "109594528560",
+    "compareToPreviousClosePriceRaw": "1950",
+    "closePriceRaw": "8460"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "294570",
     "stockName": "쿠콘",
     "sosok": "1",
-    "closePrice": "32,700",
-    "compareToPreviousClosePrice": "5,500",
+    "closePrice": "32,900",
+    "compareToPreviousClosePrice": "5,700",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "20.22",
-    "accumulatedTradingVolume": "1,371,898",
-    "accumulatedTradingValue": "43,845",
-    "localTradedAt": "2026-12-15T12:22:20+09:00",
-    "marketValue": "3,300",
+    "fluctuationsRatio": "20.96",
+    "accumulatedTradingVolume": "1,495,744",
+    "accumulatedTradingValue": "47,909",
+    "localTradedAt": "2026-12-15T13:20:21+09:00",
+    "marketValue": "3,320",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/294570",
     "newPcUrl": "https://stock.naver.com/domestic/stock/294570",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/294570_interest.png",
-    "closePriceRaw": "32700",
-    "compareToPreviousClosePriceRaw": "5500",
-    "accumulatedTradingVolumeRaw": "1371898",
-    "accumulatedTradingValueRaw": "43845000000",
-    "marketValueRaw": "329999636400"
+    "accumulatedTradingVolumeRaw": "1495744",
+    "accumulatedTradingValueRaw": "47909000000",
+    "marketValueRaw": "332017982800",
+    "compareToPreviousClosePriceRaw": "5700",
+    "closePriceRaw": "32900"
    }
   ]
  }
