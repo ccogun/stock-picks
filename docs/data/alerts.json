@@ -419,7 +419,18 @@
    "hitAt": "2026-12-15T10:01+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme_cand-083450.KQ-12151021",
+   "kind": "holding",
+   "ticker": "083450.KQ",
+   "name": "GST",
+   "msg": "GST — 전량 손절: 현재 43,500원(-8.2%) · 매도 전량 · 43,500원 부근(지정가) | 손절선 44,065원(-7.0%) 이탈",
+   "active": false,
+   "hitAt": "2026-12-15T10:21+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-15T10:04+09:00"
+ "checkedAt": "2026-12-15T10:20+09:00"
 }
