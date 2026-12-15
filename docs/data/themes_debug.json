@@ -4,7 +4,7 @@
    "no": 575,
    "name": "지역화폐",
    "totalCount": 5,
-   "changeRate": "15.45",
+   "changeRate": "18.88",
    "riseCount": 5,
    "fallCount": 0,
    "steadyCount": 0
@@ -13,9 +13,9 @@
    "no": 272,
    "name": "전자결제(전자화폐)",
    "totalCount": 13,
-   "changeRate": "2.07",
-   "riseCount": 7,
-   "fallCount": 6,
+   "changeRate": "3.62",
+   "riseCount": 10,
+   "fallCount": 3,
    "steadyCount": 0
   }
  ],
@@ -48,9 +48,9 @@
      "name": "UPPER_LIMIT"
     },
     "fluctuationsRatio": "29.95",
-    "accumulatedTradingVolume": "2,348,973",
-    "accumulatedTradingValue": "18,989",
-    "localTradedAt": "2026-12-15T13:20:24+09:00",
+    "accumulatedTradingVolume": "2,364,936",
+    "accumulatedTradingValue": "19,125",
+    "localTradedAt": "2026-12-15T14:01:34+09:00",
     "marketValue": "1,096",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/053580",
     "newPcUrl": "https://stock.naver.com/domestic/stock/053580",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/053580_interest.png",
-    "accumulatedTradingVolumeRaw": "2348973",
-    "accumulatedTradingValueRaw": "18989000000",
+    "accumulatedTradingValueRaw": "19125000000",
     "marketValueRaw": "109594528560",
     "compareToPreviousClosePriceRaw": "1950",
-    "closePriceRaw": "8460"
+    "closePriceRaw": "8460",
+    "accumulatedTradingVolumeRaw": "2364936"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "294570",
     "stockName": "쿠콘",
     "sosok": "1",
-    "closePrice": "32,900",
-    "compareToPreviousClosePrice": "5,700",
+    "closePrice": "34,100",
+    "compareToPreviousClosePrice": "6,900",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "20.96",
-    "accumulatedTradingVolume": "1,495,744",
-    "accumulatedTradingValue": "47,909",
-    "localTradedAt": "2026-12-15T13:20:21+09:00",
-    "marketValue": "3,320",
+    "fluctuationsRatio": "25.37",
+    "accumulatedTradingVolume": "1,700,179",
+    "accumulatedTradingValue": "54,818",
+    "localTradedAt": "2026-12-15T14:03:00+09:00",
+    "marketValue": "3,441",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/294570",
     "newPcUrl": "https://stock.naver.com/domestic/stock/294570",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/294570_interest.png",
-    "accumulatedTradingVolumeRaw": "1495744",
-    "accumulatedTradingValueRaw": "47909000000",
-    "marketValueRaw": "332017982800",
-    "compareToPreviousClosePriceRaw": "5700",
-    "closePriceRaw": "32900"
+    "accumulatedTradingValueRaw": "54818000000",
+    "marketValueRaw": "344128061200",
+    "compareToPreviousClosePriceRaw": "6900",
+    "closePriceRaw": "34100",
+    "accumulatedTradingVolumeRaw": "1700179"
    }
   ]
  }

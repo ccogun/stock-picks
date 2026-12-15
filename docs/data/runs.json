@@ -1,24 +1,5 @@
 [
  {
-  "at": "2026-12-05T00:22+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": [
-   "SP500:Verisk Analytics",
-   "SP500:Fastenal",
-   "SP500:eBay Inc.(strategy)",
-   "SP500:McKesson(strategy)",
-   "SP500:HCA Healthcare(strategy)",
-   "NASDAQ:Automatic Data Processing, Inc.(strategy)",
-   "NASDAQ:Cintas Corporation(strategy)",
-   "NASDAQ:Linde plc(strategy)",
-   "ETF_US:헬스케어 섹터 ETF"
-  ]
- },
- {
   "at": "2026-12-05T01:22+09:00",
   "scanned": [
    "SP500",
@@ -2047,6 +2028,15 @@
  },
  {
   "at": "2026-12-15T13:20+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-15T14:02+09:00",
   "scanned": [
    "KOSPI",
    "KOSDAQ",
