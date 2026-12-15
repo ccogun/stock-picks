@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.7,
-   "lastAt": "2026-12-14T18:54:28-05:00"
+   "last": 130.27,
+   "lastAt": "2026-12-14T19:02:06-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.7,
-   "lastAt": "2026-12-14T18:54:28-05:00"
+   "last": 130.27,
+   "lastAt": "2026-12-14T19:02:06-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 130.7,
-   "lastAt": "2026-12-14T18:54:28-05:00"
+   "last": 130.27,
+   "lastAt": "2026-12-14T19:02:06-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 31.62,
-   "lastAt": "2026-12-14T18:54:53-05:00"
+   "last": 31.49,
+   "lastAt": "2026-12-14T19:02:55-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 412.24,
-   "lastAt": "2026-12-14T18:54:44-05:00"
+   "last": 410.73,
+   "lastAt": "2026-12-14T19:02:45-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 412.24,
-   "lastAt": "2026-12-14T18:54:44-05:00"
+   "last": 410.73,
+   "lastAt": "2026-12-14T19:02:45-05:00"
   },
   {
    "id": "hold-2026-12-07-KOSDAQ-strategy-035900.KQ-12110901",
@@ -419,7 +419,73 @@
    "hitAt": "2026-12-14T23:45+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-08-KOSPI-theme-001430.KS-12150903",
+   "kind": "holding",
+   "ticker": "001430.KS",
+   "name": "세아베스틸지주",
+   "msg": "세아베스틸지주 — 보유 · 보유 기한(5거래일) 지남: 현재 37,050원(+0.2%) · 1차 익절 42,167원, 손절 34,399원",
+   "active": false,
+   "hitAt": "2026-12-15T09:03+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme_cand-319400.KQ-12150903",
+   "kind": "holding",
+   "ticker": "319400.KQ",
+   "name": "현대무벡스",
+   "msg": "현대무벡스 — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 19,330원(-3.6%) · 손절선 18,650원까지 3.6% 남음",
+   "active": false,
+   "hitAt": "2026-12-15T09:03+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme_cand-048770.KQ-12150903",
+   "kind": "holding",
+   "ticker": "048770.KQ",
+   "name": "TPC로보틱스",
+   "msg": "TPC로보틱스 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 4,105원(-2.7%) · 손절 3,925원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-15T09:03+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12150903",
+   "kind": "holding",
+   "ticker": "059120.KQ",
+   "name": "아진엑스텍",
+   "msg": "아진엑스텍 — 보유 · 보유 기한(5거래일) 지남: 현재 8,110원(+0.9%) · 1차 익절 9,164원, 손절 7,476원",
+   "active": false,
+   "hitAt": "2026-12-15T09:03+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme_cand-083450.KQ-12150903",
+   "kind": "holding",
+   "ticker": "083450.KQ",
+   "name": "GST",
+   "msg": "GST — 절반 부분 손절: 현재 45,400원(-4.2%) · 매도 절반 · 45,400원 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 44,065원",
+   "active": false,
+   "hitAt": "2026-12-15T09:03+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12150903",
+   "kind": "holding",
+   "ticker": "294570.KQ",
+   "name": "쿠콘",
+   "msg": "쿠콘 — 1/3 부분 익절: 현재 29,200원(+8.1%) · 매도 1/3 · 29,200원 부근(지정가) | 단기 과열(RSI 75, 20일선 위 2.5ATR 이상) | 나머지: 1차 목표 30,780원, 손절선은 매수가 27,000원로",
+   "active": false,
+   "hitAt": "2026-12-15T09:03+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-15T08:54+09:00"
+ "checkedAt": "2026-12-15T09:02+09:00"
 }
