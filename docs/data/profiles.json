@@ -594,7 +594,7 @@
   "industry": "Insurance - Diversified",
   "summaryEn": "Berkshire Hathaway Inc., together with its subsidiaries, engages in the insurance, freight rail transportation, and utility businesses. The company provides property, casualty, life, accident, and health insurance and reinsurance; operates railroad systems in North America; generates, transmits, stores, and distributes electricity from natural gas, coal, wind, solar, hydroelectric, nuclear, and ge",
   "ko": "버크셔 해서웨이. 워런 버핏이 이끈 지주회사로 보험(가이코)·철도·에너지 사업과 대규모 주식 투자를 합니다.",
-  "at": "2026-12-15T09:22+09:00"
+  "at": "2026-12-15T10:24+09:00"
  },
  "AAPL": {
   "summary": "애플은 스마트폰, 개인용 컴퓨터, 태블릿, 웨어러블 및 액세서리를 설계, 제조 및 판매하고 다양한 관련 서비스를 판매한다. 제품 카테고리는 iPhone, Mac, iPad, Wearables, Home 및 액세서리를 포함한다. 소프트웨어 플랫폼은 iOS, iPadOS, macOS, watchOS 및 tvOS를 포함한다.",
@@ -1549,7 +1549,7 @@
   "industry": "Beverages - Wineries & Distilleries",
   "summaryEn": "Brown-Forman Corporation, together with its subsidiaries, manufactures, distills, bottles, imports, exports, markets, and sells a variety of alcohol beverages. The company provides spirits, wines, whiskey spirits, whiskey-based flavored liqueurs, ready-to-drink cocktails, ready-to-pour products, vodkas, tequilas, gin, brandy, rum, bourbons, and liqueurs.",
   "ko": "잭다니엘 위스키로 유명한 미국 주류 회사로, 우드포드 리저브·핀리커 진 등 증류주를 만들어 세계 각국에 판매한다.",
-  "at": "2026-12-15T09:22+09:00"
+  "at": "2026-12-15T10:24+09:00"
  },
  "035900.KQ": {
   "sector": "코스닥 오락·문화",
@@ -2184,5 +2184,41 @@
   "summaryEn": "Cisco Systems, Inc. designs, develops, and sells technologies to power, help, secure, and draw insights from the internet in the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and China.",
   "at": "2026-12-15T00:23+09:00",
   "ko": "시스코. 네트워크 장비(스위치·라우터)와 보안·협업 소프트웨어를 공급한다."
+ },
+ "261780.KQ": {
+  "sector": "코스닥 일반서비스",
+  "industry": "제약",
+  "summary": "동사는 2000년 설립된 바이오 벤처로, 2021년 코스닥에 상장함. 면역증강 플랫폼을 활용해 차세대 백신과 면역치료제를 개발하며, 만성 B형 간염 치료백신, 3세대 B형 간염 예방백신, 재조합 대상포진 백신이 임상 단계에 있음. 동사는 Unmet medical needs 기반 백신과 신약 개발에 집중하며, 항암백신과 면역항암치료제로 파이프라인 확장하고 있음.",
+  "at": "2026-12-15T10:24+09:00"
+ },
+ "368600.KQ": {
+  "sector": "코스닥 전기·전자",
+  "industry": "전자장비와기기",
+  "summary": "동사는 2012년 설립된 친환경 소재 전문기업으로, 2022년 코스닥에 상장했으며 베트남과 인도에 자회사를 보유하고 있음. 독자 개발한 친환경 패터닝 기술로 세계 최초 친환경 박막 회로 제품(Eco-Flex)을 출시했고, 2023년 폴리우레탄 사업을 인수하여 수직계열화를 완료함. 자동차 전장용 Eco-Flex, EV 배터리 및 ESS용 난연 PU폼 등 신규 아이템 개발을 통해 사업을 다각화하고 있음.",
+  "at": "2026-12-15T10:24+09:00"
+ },
+ "053580.KQ": {
+  "sector": "코스닥 IT 서비스",
+  "industry": "소프트웨어",
+  "summary": "동사는 1999년 설립된 B2B 금융 서비스 기업으로, 2019년 코스닥에 상장했음. 국내 모든 금융기관 및 44개국 482개 금융기관을 실시간 연결하는 금융 네트워크 보유하고 있으며, 지방자치단체 74%, 교육청 94%, 상장사 30% 이상의 시장 점유율 확보하고 있음. 공공/금융기관, 중견/대기업, 중소기업으로 사업 구분해 CMS 중심의 다양한 서비스 제공하고 있음.",
+  "at": "2026-12-15T10:24+09:00"
+ },
+ "484810.KQ": {
+  "sector": "코스닥 기계·장비",
+  "industry": "기계",
+  "summary": "동사는 2017년 설립되어 2024년 자회사 로탈을 흡수합병하고, 2025년 코스닥시장에 상장한 로봇 및 물류자동화 솔루션 전문기업임. 물류자동화사업부문에서는 지능형 설비를 중심으로 턴키 솔루션 제공하며, 쿠팡, CJ대한통운 등에 납품하고 해외에 수출하고 있음. 로봇자동화사업부문에서는 AMR 등으로 자동화 솔루션을 제공하며, 다양한 서비스로봇 신사업을 추진하고 있음.",
+  "at": "2026-12-15T10:24+09:00"
+ },
+ "298830.KQ": {
+  "sector": "코스닥 IT 서비스",
+  "industry": "소프트웨어",
+  "summary": "동사는 2002년 설립되어 2023년 코스닥시장에 상장된 소프트웨어 자동화 검증 전문 기업임. 동사는 Mission Critical Software의 안전성 검증을 위한 자동화 도구 개발 및 3자 검증 서비스를 제공하며, 자동차, 국방, 원자력, 철도, 항공 등 분야에 시험검증 솔루션을 제공하고 있음. 동사는 AI 검증과 AI 활용 검증을 추진하며, Trustworthy AI, Vertical AI 등으로 사업을 확장하고 있음.",
+  "at": "2026-12-15T10:24+09:00"
+ },
+ "402030.KQ": {
+  "sector": "코스닥 IT 서비스",
+  "industry": "소프트웨어",
+  "summary": "동사는 1999년 설립된 AI 기술 전문기업으로, 대한민국 대표 Agentic AI 파트너로서 고객의 업무 혁신을 구현하고 있음. 주요 기술은 Text AI(Agent-X, 코난 RAG-X, 코난서치 등)와 Vision AI(코난와처, VisionFlow 등)로 나뉨. 자체 개발 Foundation Model로 생성형 AI, Agentic AI 등 시장에 대응하며 산업별 특화 AI 고도화를 추진하고 있음.",
+  "at": "2026-12-15T10:24+09:00"
  }
 }
