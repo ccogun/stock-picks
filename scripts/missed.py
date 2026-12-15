@@ -28,9 +28,7 @@ def top(market: str, n: int = 20) -> list[dict]:
         except (TypeError, ValueError):
             continue
         out.append({"code": code, "name": nm, "mk": market, "chg": round(chg, 2)})
-        if len(out) >= n:
-            break
-    return out
+    return sorted(out, key=lambda r: -r["chg"])[:n]   # 네이버 순서가 가끔 어긋나 등락률로 다시 정렬
 
 
 def main() -> None:
