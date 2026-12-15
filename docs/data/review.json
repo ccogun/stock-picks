@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:20+09:00",
+ "updated": "2026-12-16T03:20+09:00",
  "metric": "10거래일 시점 지수 대비 초과수익(%p), 손절 종료는 종료 시점 값",
  "overall": {
   "combined": {
@@ -459,7 +459,7 @@
    "open": 7,
    "hit": 0.0,
    "avg": -9.75,
-   "best": -4.13,
+   "best": -4.14,
    "worst": -15.37
   },
   "book_granville1": {
@@ -639,7 +639,7 @@
    "open": 1
   }
  },
- "stopOuts": 114,
+ "stopOuts": 115,
  "params": {
   "rs_min": 80,
   "rs_min_bear": 85,
