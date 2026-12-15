@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 129.36,
-   "lastAt": "2026-12-14T20:59:01-05:00"
+   "last": 129.22,
+   "lastAt": "2026-12-14T21:14:43-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 129.36,
-   "lastAt": "2026-12-14T20:59:01-05:00"
+   "last": 129.22,
+   "lastAt": "2026-12-14T21:14:43-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 129.36,
-   "lastAt": "2026-12-14T20:59:01-05:00"
+   "last": 129.22,
+   "lastAt": "2026-12-14T21:14:43-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 30.71,
-   "lastAt": "2026-12-14T20:59:01-05:00"
+   "last": 30.75,
+   "lastAt": "2026-12-14T21:14:51-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 408.5,
-   "lastAt": "2026-12-14T20:59:00-05:00"
+   "last": 408.65,
+   "lastAt": "2026-12-14T21:14:40-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 408.5,
-   "lastAt": "2026-12-14T20:59:00-05:00"
+   "last": 408.65,
+   "lastAt": "2026-12-14T21:14:40-05:00"
   },
   {
    "id": "hold-kw-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12140900",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-15T10:21+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12151115",
+   "kind": "holding",
+   "ticker": "294570.KQ",
+   "name": "쿠콘",
+   "msg": "쿠콘 — 1차 익절 근접: 현재 33,000원(+12.2%) · 지정가 매도 준비 · 절반 33,500원 | 1차 목표 33,536원(+14.0%)까지 1.6% — 닿으면 절반 익절 준비",
+   "active": false,
+   "hitAt": "2026-12-15T11:15+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-15T10:59+09:00"
+ "checkedAt": "2026-12-15T11:15+09:00"
 }
