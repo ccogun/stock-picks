@@ -1,17 +1,5 @@
 [
  {
-  "at": "2026-12-07T09:30+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "ETF_KR"
-  ],
-  "added": [
-   "KOSDAQ:JYP Ent.(strategy)",
-   "KOSDAQ:JYP Ent.(종합)"
-  ]
- },
- {
   "at": "2026-12-07T09:43+09:00",
   "scanned": [
    "KOSPI",
@@ -2060,6 +2048,15 @@
  },
  {
   "at": "2026-12-16T01:20+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-16T01:30+09:00",
   "scanned": [
    "SP500",
    "NASDAQ",
