@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:54",
+ "updated": "2026-12-15T15:16",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -36,15 +36,6 @@
    "currency": "USD",
    "price": 166.7433,
    "at": "2026-12-04"
-  },
-  {
-   "id": "2026-12-07-KOSDAQ-theme_cand-046970.KQ",
-   "ticker": "046970.KQ",
-   "name": "우리로",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 6498,
-   "at": "2026-12-07"
   },
   {
    "id": "2026-12-07-KOSPI-strategy-175330.KS",
@@ -525,9 +516,14 @@
   "2026-12-07-KOSDAQ-theme_cand-046970.KQ": {
    "price": 6498,
    "at": "2026-12-07",
-   "u": 1796606089347,
+   "u": 1797315383353,
    "ticker": "046970.KQ",
-   "name": "우리로"
+   "name": "우리로",
+   "sold": {
+    "price": 6630,
+    "at": "2026-12-15"
+   },
+   "by": "체결 수집기"
   },
   "2026-12-07-KOSDAQ-strategy-035900.KQ": {
    "price": 47250,
