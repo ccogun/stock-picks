@@ -26,22 +26,28 @@
     "code": "002630",
     "name": "오리엔트바이오",
     "mk": "KOSPI",
-    "chg": 17.99,
+    "chg": 18.16,
+    "cls": "miss"
+   },
+   {
+    "code": "051630",
+    "name": "진양화학",
+    "mk": "KOSPI",
+    "chg": 15.69,
     "cls": "miss"
    },
    {
     "code": "004540",
     "name": "깨끗한나라",
     "mk": "KOSPI",
-    "chg": 15.97,
-    "cls": "theme",
-    "theme": "출산장려정책"
+    "chg": 14.8,
+    "cls": "miss"
    },
    {
-    "code": "051630",
-    "name": "진양화학",
+    "code": "281820",
+    "name": "케이씨텍",
     "mk": "KOSPI",
-    "chg": 15.08,
+    "chg": 13.21,
     "cls": "miss"
    },
    {
@@ -52,59 +58,32 @@
     "cls": "miss"
    },
    {
-    "code": "281820",
-    "name": "케이씨텍",
+    "code": "377300",
+    "name": "카카오페이",
     "mk": "KOSPI",
-    "chg": 12.7,
-    "cls": "miss"
-   },
-   {
-    "code": "036580",
-    "name": "팜스코",
-    "mk": "KOSPI",
-    "chg": 11.91,
-    "cls": "miss"
+    "chg": 12.15,
+    "cls": "theme",
+    "theme": "전자결제(전자화폐)"
    },
    {
     "code": "004830",
     "name": "덕성",
     "mk": "KOSPI",
-    "chg": 9.94,
-    "cls": "miss"
-   },
-   {
-    "code": "007280",
-    "name": "한국특강",
-    "mk": "KOSPI",
-    "chg": 8.92,
+    "chg": 10.18,
     "cls": "miss"
    },
    {
     "code": "200880",
     "name": "서연이화",
     "mk": "KOSPI",
-    "chg": 8.27,
+    "chg": 8.78,
     "cls": "miss"
    },
    {
     "code": "010640",
     "name": "진양폴리",
     "mk": "KOSPI",
-    "chg": 8.18,
-    "cls": "miss"
-   },
-   {
-    "code": "024900",
-    "name": "디와이덕양",
-    "mk": "KOSPI",
-    "chg": 7.55,
-    "cls": "miss"
-   },
-   {
-    "code": "26490K",
-    "name": "크라운제과우",
-    "mk": "KOSPI",
-    "chg": 7.31,
+    "chg": 7.76,
     "cls": "miss"
    },
    {
@@ -115,24 +94,17 @@
     "cls": "miss"
    },
    {
+    "code": "26490K",
+    "name": "크라운제과우",
+    "mk": "KOSPI",
+    "chg": 6.89,
+    "cls": "miss"
+   },
+   {
     "code": "082740",
     "name": "한화엔진",
     "mk": "KOSPI",
-    "chg": 6.0,
-    "cls": "miss"
-   },
-   {
-    "code": "002360",
-    "name": "SH에너지화학",
-    "mk": "KOSPI",
-    "chg": 5.92,
-    "cls": "miss"
-   },
-   {
-    "code": "005720",
-    "name": "넥센",
-    "mk": "KOSPI",
-    "chg": 5.75,
+    "chg": 6.17,
     "cls": "miss"
    },
    {
@@ -143,15 +115,36 @@
     "cls": "miss"
    },
    {
-    "code": "294570",
-    "name": "쿠콘",
-    "mk": "KOSDAQ",
-    "chg": 29.96,
+    "code": "443060",
+    "name": "HD현대마린솔루션",
+    "mk": "KOSPI",
+    "chg": 5.36,
     "cls": "pick",
-    "pick": "2026-12-14-KOSDAQ-theme_cand-294570.KQ",
-    "method": "theme_cand",
-    "recDate": "2026-12-14",
-    "theme": "마이데이터"
+    "pick": "2026-12-08-KOSPI-strategy-443060.KS",
+    "method": "strategy",
+    "recDate": "2026-12-08",
+    "theme": null
+   },
+   {
+    "code": "020150",
+    "name": "롯데에너지머티리얼즈",
+    "mk": "KOSPI",
+    "chg": 5.29,
+    "cls": "miss"
+   },
+   {
+    "code": "003160",
+    "name": "디아이",
+    "mk": "KOSPI",
+    "chg": 5.19,
+    "cls": "miss"
+   },
+   {
+    "code": "084680",
+    "name": "이월드",
+    "mk": "KOSPI",
+    "chg": 4.95,
+    "cls": "miss"
    },
    {
     "code": "053580",
@@ -163,6 +156,13 @@
     "method": "theme_lead",
     "recDate": "2026-12-15",
     "theme": "지역화폐"
+   },
+   {
+    "code": "462860",
+    "name": "더즌",
+    "mk": "KOSDAQ",
+    "chg": 29.91,
+    "cls": "miss"
    },
    {
     "code": "0161M0",
@@ -179,17 +179,21 @@
     "cls": "miss"
    },
    {
-    "code": "462860",
-    "name": "더즌",
+    "code": "294570",
+    "name": "쿠콘",
     "mk": "KOSDAQ",
-    "chg": 29.02,
-    "cls": "miss"
+    "chg": 29.41,
+    "cls": "pick",
+    "pick": "2026-12-14-KOSDAQ-theme_cand-294570.KQ",
+    "method": "theme_cand",
+    "recDate": "2026-12-14",
+    "theme": "마이데이터"
    },
    {
     "code": "0147B0",
     "name": "래블업",
     "mk": "KOSDAQ",
-    "chg": 24.38,
+    "chg": 23.88,
     "cls": "miss"
    },
    {
@@ -200,17 +204,6 @@
     "cls": "miss"
    },
    {
-    "code": "052400",
-    "name": "코나아이",
-    "mk": "KOSDAQ",
-    "chg": 21.93,
-    "cls": "pick",
-    "pick": "2026-12-03-KOSDAQ-theme-052400.KQ",
-    "method": "theme",
-    "recDate": "2026-12-03",
-    "theme": "지역화폐"
-   },
-   {
     "code": "123840",
     "name": "뉴온",
     "mk": "KOSDAQ",
@@ -218,24 +211,35 @@
     "cls": "miss"
    },
    {
+    "code": "052400",
+    "name": "코나아이",
+    "mk": "KOSDAQ",
+    "chg": 21.58,
+    "cls": "pick",
+    "pick": "2026-12-03-KOSDAQ-theme-052400.KQ",
+    "method": "theme",
+    "recDate": "2026-12-03",
+    "theme": "지역화폐"
+   },
+   {
     "code": "0039P0",
     "name": "매드업",
     "mk": "KOSDAQ",
-    "chg": 19.71,
+    "chg": 19.79,
     "cls": "miss"
    },
    {
     "code": "0011A0",
     "name": "액스비스",
     "mk": "KOSDAQ",
-    "chg": 19.48,
+    "chg": 19.37,
     "cls": "miss"
    },
    {
     "code": "420610",
     "name": "인텔리빅스",
     "mk": "KOSDAQ",
-    "chg": 19.44,
+    "chg": 18.78,
     "cls": "theme",
     "theme": "지능형로봇/인공지능(AI)"
    },
@@ -243,14 +247,14 @@
     "code": "054220",
     "name": "비츠로시스",
     "mk": "KOSDAQ",
-    "chg": 18.78,
+    "chg": 17.46,
     "cls": "miss"
    },
    {
     "code": "094480",
     "name": "갤럭시아머니트리",
     "mk": "KOSDAQ",
-    "chg": 16.27,
+    "chg": 16.47,
     "cls": "theme",
     "theme": "지역화폐"
    },
@@ -266,39 +270,38 @@
     "code": "476830",
     "name": "알지노믹스",
     "mk": "KOSDAQ",
-    "chg": 15.29,
+    "chg": 14.78,
     "cls": "miss"
    },
    {
     "code": "458870",
     "name": "씨어스",
     "mk": "KOSDAQ",
-    "chg": 14.31,
+    "chg": 14.43,
+    "cls": "miss"
+   },
+   {
+    "code": "065660",
+    "name": "안트로젠",
+    "mk": "KOSDAQ",
+    "chg": 14.22,
     "cls": "miss"
    },
    {
     "code": "039980",
     "name": "폴라리스AI",
     "mk": "KOSDAQ",
-    "chg": 12.85,
+    "chg": 13.49,
     "cls": "miss"
    },
    {
-    "code": "106240",
-    "name": "파인테크닉스",
+    "code": "493330",
+    "name": "지에프아이",
     "mk": "KOSDAQ",
-    "chg": 12.7,
+    "chg": 13.11,
     "cls": "miss"
-   },
-   {
-    "code": "129920",
-    "name": "대성하이텍",
-    "mk": "KOSDAQ",
-    "chg": 12.66,
-    "cls": "theme",
-    "theme": "로봇(산업용/협동로봇 등)"
    }
   ]
  },
- "updated": "2026-12-15T16:24+09:00"
+ "updated": "2026-12-15T17:22+09:00"
 }
