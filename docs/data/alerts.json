@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.07,
-   "lastAt": "2026-12-15T09:43:21-05:00"
+   "last": 131.31,
+   "lastAt": "2026-12-15T09:47:24-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.07,
-   "lastAt": "2026-12-15T09:43:21-05:00"
+   "last": 131.31,
+   "lastAt": "2026-12-15T09:47:24-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.07,
-   "lastAt": "2026-12-15T09:43:21-05:00"
+   "last": 131.31,
+   "lastAt": "2026-12-15T09:47:24-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 32.04,
-   "lastAt": "2026-12-15T09:43:21-05:00"
+   "last": 32.22,
+   "lastAt": "2026-12-15T09:47:23-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 413.68,
-   "lastAt": "2026-12-15T09:43:20-05:00"
+   "last": 415.5,
+   "lastAt": "2026-12-15T09:47:23-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 413.68,
-   "lastAt": "2026-12-15T09:43:20-05:00"
+   "last": 415.5,
+   "lastAt": "2026-12-15T09:47:23-05:00"
   },
   {
    "id": "hold-2026-12-01-SP500-chart-LLY-12142337",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-15T23:35+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-01-SP500-strategy-WAT-12152347",
+   "kind": "holding",
+   "ticker": "WAT",
+   "name": "Waters Corporation",
+   "msg": "Waters Corporation — 경계 · 추가 매수 금지: 현재 $456.47(-3.2%) · 손절선 $441.46까지 3.4% 남음",
+   "active": false,
+   "hitAt": "2026-12-15T23:47+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-15T23:43+09:00"
+ "checkedAt": "2026-12-15T23:47+09:00"
 }
