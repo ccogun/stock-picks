@@ -1,14 +1,5 @@
 [
  {
-  "at": "2026-12-07T08:43+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "ETF_KR"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-07T09:30+09:00",
   "scanned": [
    "KOSPI",
@@ -2066,5 +2057,14 @@
    "NASDAQ:Monster Beverage Corporation(strategy)",
    "NASDAQ:Micron Technology, Inc.(strategy)"
   ]
+ },
+ {
+  "at": "2026-12-16T01:20+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": []
  }
 ]
