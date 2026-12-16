@@ -79,6 +79,7 @@ details.cands{margin-top:18px;border-top:1px solid #ddd;padding-top:6px}details.
   </div>
   <div class="sub" id="updated">불러오는 중…</div>
   <div class="grid" id="markets"></div>
+  <div id="isig"></div>
   <div class="score" id="score"></div>
   <div class="tabs" id="tabs"></div>
   <div id="list"></div>
@@ -127,7 +128,7 @@ async function load(){
     if(qj&&qj.q&&(qj.updated||"").slice(0,16)>(p.updated||"").slice(0,16)){ qt=qj.updated; applyQuotes(qj.q); } }catch(e){}
   state.anaAt=p.updated||""; state.qAt=qt||state.qAt||"";
   $("#updated").textContent = "분석 " + (p.updated||"–").replace("T"," ").slice(5,16) + (state.qAt?" · 시세 "+state.qAt.slice(11,16):"") + " (한국시간)";
-  drawMarkets(); drawScore(); drawTabs(); drawList();
+  drawMarkets(); drawIndexSignal(); drawScore(); drawTabs(); drawList();
 }
 // 실시간에 가까운 시세: 실행기가 2분마다 'live' 브랜치에 올리는 시세를 1분마다 읽는다(화면 배포를 기다리지 않음)
 async function liveFile(name){ const tk=ghToken(); let j=null;
@@ -213,6 +214,41 @@ function drawMarkets(){
     d.style.cursor="pointer"; d.addEventListener("click",()=>openMarket(k));
     box.append(d);
   }
+}
+// 지수 신호 한 줄(코스피200 60일선 ±2%) — 누르면 설명·이력·백테스트
+async function drawIndexSignal(){
+  const box=$("#isig"); if(!box) return;
+  const j=await fetch("data/index_signal.json?t="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
+  box.replaceChildren(); if(!j||!j.signals) return; state.isig=j;
+  const s=j.signals.main, hold=s.state==="보유";
+  const c=el("div","card"); Object.assign(c.style,{display:"flex",alignItems:"center",gap:"8px",padding:"9px 12px",cursor:"pointer",margin:"8px 0 0"});
+  const b=el("b",null,(hold?"🟢 지수 ETF 보유":"⚪ 현금 대기")); b.style.flex="none";
+  const m=el("span","meta","코스피200 60일선 "+(j.gap60>0?"+":"")+j.gap60.toFixed(1)+"% · "+(hold?"매도선 "+j.sellAt.toLocaleString():"매수선 "+j.buyAt.toLocaleString())+"원");
+  Object.assign(m.style,{flex:"1",minWidth:"0",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"});
+  c.append(el("span","meta","지수 신호"),b,m); box.append(c);
+  if(j.hint){ const h=el("div","note","👀 "+j.hintText); h.style.margin="4px 2px 0"; box.append(h); }
+  c.addEventListener("click",openIndexSignal);
+}
+async function openIndexSignal(){
+  const j=state.isig; if(!j) return; const s=j.signals.main; const {sh}=makeSheet("지수 신호 (코스피200)");
+  const c=el("div","card"); sh.append(c);
+  c.append(el("b",null,(s.state==="보유"?"🟢 지금: 지수 ETF 보유":"⚪ 지금: 현금 대기")+(s.since?" ("+s.since.slice(5)+"부터)":"")));
+  c.append(el("div",null,"KODEX 200 종가 "+j.close.toLocaleString()+"원 ("+j.date.slice(5)+") · 60일선 "+j.ma60.toLocaleString()+"원("+(j.gap60>0?"+":"")+j.gap60.toFixed(1)+"%) · 20일선 "+j.ma20.toLocaleString()+"원("+(j.gap20>0?"+":"")+j.gap20.toFixed(1)+"%)"));
+  c.append(el("div","meta","매도선 "+j.sellAt.toLocaleString()+"원(60일선 −2%) 아래로 마감하면 현금 · 매수선 "+j.buyAt.toLocaleString()+"원(60일선 +2%) 위로 마감하면 보유. 사이에서는 신호를 바꾸지 않아요(헛신호 줄이기)."));
+  if(j.hint) c.append(el("div","note","👀 "+j.hintText));
+  const r=el("div","card"); sh.append(r); r.append(el("b",null,"규칙"));
+  ["매일 장 마감 뒤 종가로만 판단해요(장중 등락은 무시).","보유 = 지수 1배 ETF(KODEX 200·ACE 200). 현금 = 팔고 CMA 등에서 대기.","인버스는 쓰지 않아요 — 백테스트에서 하락 때 인버스보다 현금이 나았어요.","👀 반등 조짐: 현금 구간인데 20일선 위로 올라오면 알려요. 매매 신호가 아니라 '일부 먼저 들어갈지 볼 때'라는 단서예요.","신호가 바뀌는 날에만 폰 알림(연 4번 안팎)."].forEach(t=>r.append(el("div",null,"· "+t)));
+  const bt=await fetch("data/index_dir_bt.json?t="+Date.now()).then(x=>x.ok?x.json():null).catch(()=>null);
+  if(bt){ const k=el("div","card"); sh.append(k); k.append(el("b",null,"백테스트 ("+bt.from.slice(0,7)+" ~ "+bt.to.slice(0,7)+", KODEX 200 실제 가격·비용 포함)"));
+    const t=el("table"); t.style.fontSize="13px"; const h=el("tr"); ["전략","연수익","최대손실","매매/년"].forEach((x,i)=>h.append(el("th",i?"r":"",x))); t.append(h);
+    const pick=[["그냥 보유(1배 KODEX 200)","그냥 보유"],["60일선 여유 ±2%(현금)","★ 기본 신호(60일선 ±2%)"],["추세 60일선(위 롱·아래 현금)","60일선 그대로"],["빠른 재진입: 60일선 아래 매도 → 20일선 위 매수","20일선 빠른 재진입"],["추세 60일선(위 롱·아래 인버스)","60일선 아래 인버스"],["모멘텀(오늘 오르면 내일 롱)","매일 방향 맞히기"]];
+    for(const per of ["전체","2024~"]){ const tr0=el("tr"); const td0=el("td",null,per==="전체"?"전체 기간":"2024년 이후"); td0.colSpan=4; td0.style.fontWeight="700"; tr0.append(td0); t.append(tr0);
+      pick.forEach(([nm,lab])=>{ const x=bt.rows.find(r=>r.per===per&&r.lev===1&&r.name===nm); if(!x) return; const tr=el("tr");
+        tr.append(el("td",null,lab), el("td","r "+cls(x.cagr),x.cagr.toFixed(1)+"%"), el("td","r down",x.mdd.toFixed(1)+"%"), el("td","r",String(x.trades_y))); t.append(tr); }); }
+    k.append(t); k.append(el("div","note","결과를 보고 고른 기준이라 앞으로도 같다는 보장은 없어요. 2배(레버리지)에 쓰면 수익은 커지지만 최대 손실이 −60%대까지 커졌어요.")); }
+  if(s.changes&&s.changes.length){ const h=el("div","card"); sh.append(h); h.append(el("b",null,"최근 신호 변경"));
+    [...s.changes].reverse().forEach(x=>h.append(el("div",null,x.date+" → "+(x.to?"보유":"현금")+" ("+x.px.toLocaleString()+"원)"))); }
+  sh.append(el("div","note","참고용 신호예요. 투자 판단은 본인 몫이에요."));
 }
 // 성적표 숫자를 누르면: 해당 종목 목록 + 분석 글
 function openScore(k){
