@@ -594,7 +594,7 @@
   "industry": "Insurance - Diversified",
   "summaryEn": "Berkshire Hathaway Inc., together with its subsidiaries, engages in the insurance, freight rail transportation, and utility businesses. The company provides property, casualty, life, accident, and health insurance and reinsurance; operates railroad systems in North America; generates, transmits, stores, and distributes electricity from natural gas, coal, wind, solar, hydroelectric, nuclear, and ge",
   "ko": "버크셔 해서웨이. 워런 버핏이 이끈 지주회사로 보험(가이코)·철도·에너지 사업과 대규모 주식 투자를 합니다.",
-  "at": "2026-12-16T23:23+09:00"
+  "at": "2026-12-17T00:23+09:00"
  },
  "AAPL": {
   "summary": "애플은 스마트폰, 개인용 컴퓨터, 태블릿, 웨어러블 및 액세서리를 설계, 제조 및 판매하고 다양한 관련 서비스를 판매한다. 제품 카테고리는 iPhone, Mac, iPad, Wearables, Home 및 액세서리를 포함한다. 소프트웨어 플랫폼은 iOS, iPadOS, macOS, watchOS 및 tvOS를 포함한다.",
@@ -1549,7 +1549,7 @@
   "industry": "Beverages - Wineries & Distilleries",
   "summaryEn": "Brown-Forman Corporation, together with its subsidiaries, manufactures, distills, bottles, imports, exports, markets, and sells a variety of alcohol beverages. The company provides spirits, wines, whiskey spirits, whiskey-based flavored liqueurs, ready-to-drink cocktails, ready-to-pour products, vodkas, tequilas, gin, brandy, rum, bourbons, and liqueurs.",
   "ko": "잭다니엘 위스키로 유명한 미국 주류 회사로, 우드포드 리저브·핀리커 진 등 증류주를 만들어 세계 각국에 판매한다.",
-  "at": "2026-12-16T23:23+09:00"
+  "at": "2026-12-17T00:23+09:00"
  },
  "035900.KQ": {
   "sector": "코스닥 오락·문화",
@@ -2372,5 +2372,23 @@
   "industry": "디스플레이패널",
   "summary": "동사는 1985년 금성소프트웨어로 설립되었으며, 1998년 LG로부터 LCD사업을 이관받아 생산·판매하고 있음. 연결대상 종속회사는 19개이며, 글로벌 시장에서 전략적 협업을 강화하기 위해 세계 곳곳에 생산 거점과 판매법인을 운영 중임. 주요 제품 매출 비중은 TV 19%, IT 33%, Mobile 및 기타 38%, Auto 10%이며, 상위 10개 고객사향 매출이 전체의 약 92%임.",
   "at": "2026-12-16T16:24+09:00"
+ },
+ "LEN": {
+  "summary": "이 회사는 주택 건설업체이자 주거용 및 상업용 모기지 대출의 원조 업체다. 또한 소유권 보험 및 클로징 서비스를 제공하고 다가구 임대 부동산 개발업체이기도 한다. 사업 부문에는 주택 건설 동부, 주택 건설 중부, 주택 건설 텍사스, 주택 건설 서부, 금융 서비스, 다가구 및 Lennar 등이 있다.",
+  "nameKo": "레나 Class A",
+  "src": "naver",
+  "sector": "경기소비재",
+  "industry": "Residential Construction",
+  "summaryEn": "Lennar Corporation, together with its subsidiaries, operates as a homebuilder primarily under the Lennar brand in the United States. It operates through Homebuilding East, Homebuilding Central, Homebuilding South Central, Homebuilding West, Financial Services, Multifamily, and Lennar Other segments.",
+  "at": "2026-12-17T00:23+09:00"
+ },
+ "EVRG": {
+  "summary": "이 회사는 유틸리티 지주 회사다. 전액 출자 자회사인 Evergy Kansas Central, Inc. (Evergy Kansas Central), Evergy Metro, Inc. (Evergy Metro), Evergy Missouri West, Inc. (Evergy Missouri West), Evergy Transmission Company, LLC (Evergy Transmission Company)를 통해 운영된다. Evergy Kansas Central은 캔자스 주에서 고객에게 전기를 공급하는 통합 규제 전기 유틸리티다.",
+  "nameKo": "에버지",
+  "src": "naver",
+  "sector": "유틸리티",
+  "industry": "Utilities - Regulated Electric",
+  "summaryEn": "Evergy, Inc., together with its subsidiaries, engages in the generation, transmission, distribution, and sale of electricity in the United States. The company generates electricity through coal, landfill gas, uranium, and natural gas and oil sources, as well as solar, wind, and other renewable sources.",
+  "at": "2026-12-17T00:23+09:00"
  }
 }

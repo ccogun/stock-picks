@@ -1,51 +1,51 @@
 {
- "updated": "2026-12-16T23:22+09:00",
+ "updated": "2026-12-17T00:23+09:00",
  "amt": 10000000,
  "all": {
-  "n": 332,
-  "pnl": -28192918,
-  "pnlNet": -33696918,
-  "avg": -0.85,
-  "win": 29,
-  "open": 143,
-  "bench": -0.31
+  "n": 338,
+  "pnl": -27273490,
+  "pnlNet": -32837490,
+  "avg": -0.81,
+  "win": 30,
+  "open": 141,
+  "bench": -0.14
  },
  "byMethod": {
   "chart": {
    "n": 47,
-   "pnl": -11943115,
-   "pnlNet": -12439115,
-   "avg": -2.54,
-   "win": 17,
-   "open": 19,
-   "bench": -2.84
+   "pnl": -12232543,
+   "pnlNet": -12728543,
+   "avg": -2.6,
+   "win": 15,
+   "open": 15,
+   "bench": -2.54
   },
   "combined": {
    "n": 21,
-   "pnl": 4679176,
-   "pnlNet": 4222176,
-   "avg": 2.23,
+   "pnl": 4780776,
+   "pnlNet": 4323776,
+   "avg": 2.28,
    "win": 52,
    "open": 10,
-   "bench": 1.5
+   "bench": 1.55
   },
   "investor": {
    "n": 14,
-   "pnl": -1616173,
-   "pnlNet": -1821173,
-   "avg": -1.15,
+   "pnl": -1743473,
+   "pnlNet": -1948473,
+   "avg": -1.25,
    "win": 36,
-   "open": 8,
-   "bench": 0.73
+   "open": 7,
+   "bench": 1.04
   },
   "strategy": {
-   "n": 157,
-   "pnl": -22830541,
-   "pnlNet": -25128541,
-   "avg": -1.45,
-   "win": 27,
-   "open": 68,
-   "bench": -0.99
+   "n": 163,
+   "pnl": -21595985,
+   "pnlNet": -23953985,
+   "avg": -1.32,
+   "win": 29,
+   "open": 71,
+   "bench": -0.72
   },
   "swing": {
    "n": 13,
@@ -95,21 +95,21 @@
    "bench": 2.05
   },
   "US": {
-   "n": 164,
-   "pnl": -41980114,
-   "pnlNet": -43620114,
-   "avg": -2.56,
-   "win": 18,
-   "open": 74,
-   "bench": -2.74
+   "n": 170,
+   "pnl": -41060686,
+   "pnlNet": -42760686,
+   "avg": -2.42,
+   "win": 21,
+   "open": 72,
+   "bench": -2.3
   }
  },
  "exits": {
-  "손절": 133,
-  "보유 중": 122,
-  "본전 정리": 32,
-  "추적 손절": 24,
-  "1차 익절 후 보유": 17,
+  "손절": 139,
+  "보유 중": 121,
+  "본전 정리": 33,
+  "추적 손절": 25,
+  "1차 익절 후 보유": 16,
   "2차 익절 후 보유": 4
  },
  "best": [
@@ -134,9 +134,9 @@
    "r": 24.8
   },
   {
-   "name": "쿠콘",
-   "m": "theme_cand",
-   "r": 21.8
+   "name": "iRhythm Holdings",
+   "m": "investor",
+   "r": 22.0
   }
  ],
  "worst": [
@@ -161,7 +161,7 @@
    "r": -9.9
   },
   {
-   "name": "Constellation Energy Corporation",
+   "name": "eBay Inc.",
    "m": "strategy",
    "r": -9.0
   }
@@ -170,7 +170,7 @@
   "chart": 0.7,
   "combined": 1.4,
   "investor": 1.0,
-  "strategy": 0.8,
+  "strategy": 0.9,
   "swing": 0.0,
   "theme": 1.2,
   "theme_cand": 1.4,
@@ -283,9 +283,9 @@
    ],
    [
     "2026-12-16",
-    -25625749,
-    -33329793,
-    309
+    -25762948,
+    -23747787,
+    317
    ]
   ],
   "KR": [
@@ -503,32 +503,32 @@
    ],
    [
     "2026-12-16",
-    -40946223,
-    -64313736,
-    156
+    -41083422,
+    -54731730,
+    164
    ]
   ]
  },
  "v2": {
   "all": {
-   "n": 332,
-   "old": -0.82,
-   "new": -0.86,
-   "oldWin": 29,
+   "n": 338,
+   "old": -0.78,
+   "new": -0.76,
+   "oldWin": 30,
    "newWin": 33
   },
   "good": {
-   "n": 52,
-   "old": -2.77,
-   "new": -2.04,
-   "oldWin": 21,
-   "newWin": 27
+   "n": 53,
+   "old": -2.73,
+   "new": -1.87,
+   "oldWin": 23,
+   "newWin": 28
   },
   "weak": {
-   "n": 280,
-   "old": -0.46,
-   "new": -0.64,
-   "oldWin": 30,
+   "n": 285,
+   "old": -0.42,
+   "new": -0.55,
+   "oldWin": 31,
    "newWin": 34
   },
   "note": "같은 추천을 옛 손절 규칙 vs 새 규칙(손절 -7% 고정·1차 +14%·본전 상향 없음)으로 계산. 좋은 신호 = RSI≤65 + (돌파·급락회귀·거래량 2배)"
@@ -866,6 +866,12 @@
   "2026-12-16-KOSDAQ-theme_lead-125490.KQ": false,
   "2026-12-16-KOSPI-theme_lead-005850.KS": false,
   "2026-12-16-KOSPI-theme_lead-008970.KS": false,
-  "2026-12-16-KOSPI-theme_lead-285130.KS": false
+  "2026-12-16-KOSPI-theme_lead-285130.KS": false,
+  "2026-12-16-SP500-strategy-ACGL": false,
+  "2026-12-16-SP500-strategy-EVRG": false,
+  "2026-12-16-SP500-strategy-LEN": true,
+  "2026-12-16-NASDAQ-strategy-ISRG": false,
+  "2026-12-16-NASDAQ-strategy-XEL": false,
+  "2026-12-16-NASDAQ-strategy-PEP": false
  }
 }

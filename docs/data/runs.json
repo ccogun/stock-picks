@@ -1,14 +1,5 @@
 [
  {
-  "at": "2026-12-07T13:56+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "ETF_KR"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-07T15:22+09:00",
   "scanned": [
    "KOSPI",
@@ -2080,5 +2071,21 @@
    "ETF_US"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-17T00:22+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": [
+   "SP500:Arch Capital Group(strategy)",
+   "SP500:Evergy(strategy)",
+   "SP500:Lennar(strategy)",
+   "NASDAQ:Intuitive Surgical, Inc.(strategy)",
+   "NASDAQ:Xcel Energy Inc.(strategy)",
+   "NASDAQ:PepsiCo, Inc.(strategy)"
+  ]
  }
 ]

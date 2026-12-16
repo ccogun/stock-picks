@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:22+09:00",
+ "updated": "2026-12-17T00:23+09:00",
  "items": {
   "2026-11-20-KOSPI-investor-015760.KS": {
    "r": "pass",
@@ -2032,23 +2032,53 @@
    "r": "pass",
    "why": [],
    "at": "2026-12-16T16:24+09:00"
+  },
+  "2026-12-16-SP500-strategy-ACGL": {
+   "r": "pass",
+   "why": [],
+   "at": "2026-12-17T00:23+09:00"
+  },
+  "2026-12-16-SP500-strategy-EVRG": {
+   "r": "pass",
+   "why": [],
+   "at": "2026-12-17T00:23+09:00"
+  },
+  "2026-12-16-SP500-strategy-LEN": {
+   "r": "pass",
+   "why": [],
+   "at": "2026-12-17T00:23+09:00"
+  },
+  "2026-12-16-NASDAQ-strategy-ISRG": {
+   "r": "pass",
+   "why": [],
+   "at": "2026-12-17T00:23+09:00"
+  },
+  "2026-12-16-NASDAQ-strategy-XEL": {
+   "r": "pass",
+   "why": [],
+   "at": "2026-12-17T00:23+09:00"
+  },
+  "2026-12-16-NASDAQ-strategy-PEP": {
+   "r": "pass",
+   "why": [],
+   "at": "2026-12-17T00:23+09:00"
   }
  },
  "stats": {
   "pass": {
-   "n": 150,
-   "avgExcess": -0.27,
-   "win": 42.7
+   "n": 157,
+   "avgExcess": -0.37,
+   "win": 38.9
   },
   "warn": {
    "n": 38,
-   "avgExcess": 6.56,
+   "avgExcess": 6.45,
    "win": 55.3
   },
   "fail": {
    "n": 56,
-   "avgExcess": 1.34,
-   "win": 44.6
+   "avgExcess": 1.31,
+   "win": 50.0
   }
  }
 }
