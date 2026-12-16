@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.81,
-   "lastAt": "2026-12-16T00:08:52-05:00"
+   "last": 132.07,
+   "lastAt": "2026-12-16T00:21:02-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.81,
-   "lastAt": "2026-12-16T00:08:52-05:00"
+   "last": 132.07,
+   "lastAt": "2026-12-16T00:21:02-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.81,
-   "lastAt": "2026-12-16T00:08:52-05:00"
+   "last": 132.07,
+   "lastAt": "2026-12-16T00:21:02-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 32.53,
-   "lastAt": "2026-12-16T00:09:07-05:00"
+   "last": 32.72,
+   "lastAt": "2026-12-16T00:21:05-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 429.98,
-   "lastAt": "2026-12-16T00:08:56-05:00"
+   "last": 430.81,
+   "lastAt": "2026-12-16T00:20:54-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 429.98,
-   "lastAt": "2026-12-16T00:08:56-05:00"
+   "last": 430.81,
+   "lastAt": "2026-12-16T00:20:54-05:00"
   },
   {
    "id": "hold-2026-12-07-KOSPI-strategy-175330.KS-12150925",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-16T13:41+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-16-KOSPI-theme_lead-008970.KS-12161421",
+   "kind": "holding",
+   "ticker": "008970.KS",
+   "name": "KBI동양철관",
+   "msg": "KBI동양철관 — 절반 익절: 현재 1,458원(+14.9%) · 매도 절반 · 1,458원 부근(지정가) | 1차 목표 1,446원(+14.0%) 도달 — 나머지는 손절선을 매수가로 | 나머지 2차 목표 1,588원",
+   "active": false,
+   "hitAt": "2026-12-16T14:21+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-16T14:09+09:00"
+ "checkedAt": "2026-12-16T14:21+09:00"
 }
