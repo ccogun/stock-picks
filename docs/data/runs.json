@@ -1,14 +1,5 @@
 [
  {
-  "at": "2026-12-07T11:38+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "ETF_KR"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-07T11:57+09:00",
   "scanned": [
    "KOSPI",
@@ -2062,6 +2053,21 @@
   "added": [
    "KOSPI:LS에코에너지(strategy)",
    "KOSDAQ:LS머트리얼즈(strategy)"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:22+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": [
+   "KOSDAQ:제우스(테마)",
+   "KOSPI:LG전자(테마)",
+   "KOSPI:현대모비스(테마 후보)",
+   "KOSDAQ:한라캐스트(대장주 후보)",
+   "KOSPI:에스엘(대장주 후보)"
   ]
  }
 ]
