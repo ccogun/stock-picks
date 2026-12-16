@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.03,
-   "lastAt": "2026-12-15T23:40:33-05:00"
+   "last": 130.98,
+   "lastAt": "2026-12-15T23:44:33-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.03,
-   "lastAt": "2026-12-15T23:40:33-05:00"
+   "last": 130.98,
+   "lastAt": "2026-12-15T23:44:33-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 131.03,
-   "lastAt": "2026-12-15T23:40:33-05:00"
+   "last": 130.98,
+   "lastAt": "2026-12-15T23:44:33-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 31.96,
-   "lastAt": "2026-12-15T23:41:03-05:00"
+   "last": 31.92,
+   "lastAt": "2026-12-15T23:45:05-05:00"
   },
   {
    "id": "amd-359",
@@ -89,17 +89,6 @@
    "notified": false,
    "last": 426.55,
    "lastAt": "2026-12-15T23:40:07-05:00"
-  },
-  {
-   "id": "hold-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12150915",
-   "kind": "holding",
-   "ticker": "294570.KQ",
-   "name": "쿠콘",
-   "msg": "쿠콘 — 절반 익절: 현재 31,150원(+15.4%) · 매도 절반 · 31,150원 부근(지정가) | 1차 목표 30,780원(+14.0%) 도달 — 나머지는 손절선을 매수가로 | 나머지 2차 목표 33,804원",
-   "active": false,
-   "hitAt": "2026-12-15T09:15+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
   },
   {
    "id": "hold-2026-12-07-KOSPI-strategy-175330.KS-12150925",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-16T13:41+09:00"
+ "checkedAt": "2026-12-16T13:45+09:00"
 }
