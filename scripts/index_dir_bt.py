@@ -36,6 +36,34 @@ def main():
                                               np.where((k < k.rolling(20).mean()) & (k < k.rolling(60).mean()), -1, 0))
     for n in (20, 60, 120):
         sig[f"추세 {n}일선(위 롱·아래 현금)"] = np.where(k > k.rolling(n).mean(), 1, 0)
+    # 상태 기계: 나갈 때와 들어올 때 기준을 다르게(더 빨리 재진입) / 여유 구간
+    def state(exit_fn, enter_fn):
+        pos, st = [], 1
+        for i in range(len(k)):
+            if st == 1 and exit_fn(i):
+                st = 0
+            elif st == 0 and enter_fn(i):
+                st = 1
+            pos.append(st)
+        return pos
+    m20, m60, m120 = k.rolling(20).mean(), k.rolling(60).mean(), k.rolling(120).mean()
+    hi20 = k.rolling(20).max()
+    lo = k.rolling(60).min()
+    v = lambda x, i: x.iloc[i] if pd.notna(x.iloc[i]) else None
+    for b in (0.01, 0.02):
+        sig[f"60일선 여유 ±{int(b*100)}%(현금)"] = state(lambda i: v(m60, i) and k.iloc[i] < m60.iloc[i] * (1 - b),
+                                                     lambda i: v(m60, i) and k.iloc[i] > m60.iloc[i] * (1 + b))
+    sig["빠른 재진입: 60일선 아래 매도 → 20일선 위 매수"] = state(lambda i: v(m60, i) and k.iloc[i] < m60.iloc[i],
+                                                         lambda i: v(m20, i) and k.iloc[i] > m20.iloc[i])
+    sig["빠른 재진입: 60일선 아래 매도 → 20일선 위+5일선>20일선"] = state(
+        lambda i: v(m60, i) and k.iloc[i] < m60.iloc[i],
+        lambda i: v(m20, i) and k.iloc[i] > m20.iloc[i] and k.rolling(5).mean().iloc[i] > m20.iloc[i])
+    sig["빠른 재진입: 60일선 아래 매도 → 60일 저점서 +8% 반등"] = state(lambda i: v(m60, i) and k.iloc[i] < m60.iloc[i],
+                                                          lambda i: (v(m60, i) and k.iloc[i] > m60.iloc[i]) or (v(lo, i) and k.iloc[i] > lo.iloc[i] * 1.08))
+    sig["빠른 재진입: 60일선 아래 매도 → 20일 신고가"] = state(lambda i: v(m60, i) and k.iloc[i] < m60.iloc[i],
+                                                     lambda i: (v(m60, i) and k.iloc[i] > m60.iloc[i]) or (v(hi20, i) and k.iloc[i] >= hi20.iloc[i]))
+    sig["120일선 아래 매도 → 20일선 위 매수"] = state(lambda i: v(m120, i) and k.iloc[i] < m120.iloc[i],
+                                                lambda i: v(m20, i) and k.iloc[i] > m20.iloc[i])
     sig = {a: pd.Series(b, index=C.index).shift(1) for a, b in sig.items()}   # 전날 결정 → 오늘 보유
     # 아침 미국 신호: 미국 전날 상승이면 시가 롱, 하락이면 시가 인버스, 종가 청산(시가→종가)
     morning = {"미국 S&P 전날 방향(시가 진입·종가 청산)": np.sign(us_prev["spx"]),
