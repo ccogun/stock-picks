@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:49",
+ "updated": "2026-12-16T09:53",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -206,6 +206,15 @@
    "market": "KOSPI",
    "currency": "KRW",
    "price": 41050,
+   "at": "2026-12-16"
+  },
+  {
+   "id": "2026-12-15-KOSPI-strategy-012030.KS",
+   "ticker": "012030.KS",
+   "name": "DB",
+   "market": "KOSPI",
+   "currency": "KRW",
+   "price": 2115,
    "at": "2026-12-16"
   }
  ],
@@ -755,6 +764,14 @@
    "u": 1797382168173,
    "ticker": "229640.KS",
    "name": "LS에코에너지",
+   "by": "체결 수집기"
+  },
+  "2026-12-15-KOSPI-strategy-012030.KS": {
+   "price": 2115,
+   "at": "2026-12-16",
+   "u": 1797382421243,
+   "ticker": "012030.KS",
+   "name": "DB",
    "by": "체결 수집기"
   }
  },
