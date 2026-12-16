@@ -1,20 +1,5 @@
 [
  {
-  "at": "2026-12-08T00:22+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": [
-   "SP500:Ulta Beauty(strategy)",
-   "SP500:Microsoft(strategy)",
-   "SP500:Constellation Brands(strategy)",
-   "NASDAQ:Shopify Inc.",
-   "NASDAQ:Paychex, Inc.(strategy)"
-  ]
- },
- {
   "at": "2026-12-08T01:22+09:00",
   "scanned": [
    "SP500",
@@ -2077,6 +2062,18 @@
  },
  {
   "at": "2026-12-17T08:24+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "SP500",
+   "NASDAQ",
+   "ETF_KR",
+   "ETF_US"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-17T08:28+09:00",
   "scanned": [
    "KOSPI",
    "KOSDAQ",
