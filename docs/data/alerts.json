@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.63,
-   "lastAt": "2026-12-15T19:07:25-05:00"
+   "last": 127.34,
+   "lastAt": "2026-12-15T19:11:10-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.63,
-   "lastAt": "2026-12-15T19:07:25-05:00"
+   "last": 127.34,
+   "lastAt": "2026-12-15T19:11:10-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.63,
-   "lastAt": "2026-12-15T19:07:25-05:00"
+   "last": 127.34,
+   "lastAt": "2026-12-15T19:11:10-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 29.6,
-   "lastAt": "2026-12-15T19:07:29-05:00"
+   "last": 29.36,
+   "lastAt": "2026-12-15T19:11:35-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 412.05,
-   "lastAt": "2026-12-15T19:06:55-05:00"
+   "last": 410.58,
+   "lastAt": "2026-12-15T19:11:08-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 412.05,
-   "lastAt": "2026-12-15T19:06:55-05:00"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme_cand-048770.KQ-12150903",
-   "kind": "holding",
-   "ticker": "048770.KQ",
-   "name": "TPC로보틱스",
-   "msg": "TPC로보틱스 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 4,105원(-2.7%) · 손절 3,925원(-7.0%)",
-   "active": false,
-   "hitAt": "2026-12-15T09:03+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 410.58,
+   "lastAt": "2026-12-15T19:11:08-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12150903",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-16T09:07+09:00"
+ "checkedAt": "2026-12-16T09:11+09:00"
 }
