@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.84,
-   "lastAt": "2026-12-15T19:48:57-05:00"
+   "last": 127.8,
+   "lastAt": "2026-12-15T19:55:12-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.84,
-   "lastAt": "2026-12-15T19:48:57-05:00"
+   "last": 127.8,
+   "lastAt": "2026-12-15T19:55:12-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 127.84,
-   "lastAt": "2026-12-15T19:48:57-05:00"
+   "last": 127.8,
+   "lastAt": "2026-12-15T19:55:12-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 29.66,
-   "lastAt": "2026-12-15T19:51:25-05:00"
+   "last": 29.88,
+   "lastAt": "2026-12-15T19:55:39-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 411.5,
-   "lastAt": "2026-12-15T19:51:26-05:00"
+   "last": 413.0,
+   "lastAt": "2026-12-15T19:55:16-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 411.5,
-   "lastAt": "2026-12-15T19:51:26-05:00"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme_cand-083450.KQ-12150903",
-   "kind": "holding",
-   "ticker": "083450.KQ",
-   "name": "GST",
-   "msg": "GST — 절반 부분 손절: 현재 45,400원(-4.2%) · 매도 절반 · 45,400원 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 44,065원",
-   "active": false,
-   "hitAt": "2026-12-15T09:03+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 413.0,
+   "lastAt": "2026-12-15T19:55:16-05:00"
   },
   {
    "id": "hold-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12150903",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-16T09:51+09:00"
+ "checkedAt": "2026-12-16T09:55+09:00"
 }
