@@ -13,7 +13,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 134.92,
-   "lastAt": "2026-12-16T09:31:29-05:00"
+   "lastAt": "2026-12-16T09:36:04-05:00"
   },
   {
    "id": "soxx-103",
@@ -28,7 +28,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 134.92,
-   "lastAt": "2026-12-16T09:31:29-05:00"
+   "lastAt": "2026-12-16T09:36:04-05:00"
   },
   {
    "id": "soxx-87",
@@ -43,7 +43,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 134.92,
-   "lastAt": "2026-12-16T09:31:29-05:00"
+   "lastAt": "2026-12-16T09:36:04-05:00"
   },
   {
    "id": "soxl-11",
@@ -58,7 +58,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 34.74,
-   "lastAt": "2026-12-16T09:31:27-05:00"
+   "lastAt": "2026-12-16T09:36:03-05:00"
   },
   {
    "id": "amd-359",
@@ -73,7 +73,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 444.17,
-   "lastAt": "2026-12-16T09:31:28-05:00"
+   "lastAt": "2026-12-16T09:36:02-05:00"
   },
   {
    "id": "amd-265",
@@ -88,18 +88,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 444.17,
-   "lastAt": "2026-12-16T09:31:28-05:00"
-  },
-  {
-   "id": "hold-2026-12-10-KOSPI-strategy-005940.KS-12150925",
-   "kind": "holding",
-   "ticker": "005940.KS",
-   "name": "NH투자증권",
-   "msg": "NH투자증권 — 경계 · 추가 매수 금지: 현재 24,300원(-3.8%) · 손절선 23,493원까지 3.4% 남음",
-   "active": false,
-   "hitAt": "2026-12-15T09:25+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "lastAt": "2026-12-16T09:36:02-05:00"
   },
   {
    "id": "hold-kw-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12150925",
@@ -430,7 +419,18 @@
    "hitAt": "2026-12-16T23:31+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-08-SP500-chart-WM-12162336",
+   "kind": "holding",
+   "ticker": "WM",
+   "name": "Waste Management",
+   "msg": "Waste Management — 경계 · 추가 매수 금지: 현재 $231.89(-4.9%) · 손절선 $226.74까지 2.3% 남음",
+   "active": false,
+   "hitAt": "2026-12-16T23:36+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-16T23:31+09:00"
+ "checkedAt": "2026-12-16T23:36+09:00"
 }
