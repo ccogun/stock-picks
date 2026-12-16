@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "ticker": "SHOP",
+   "name": "Shopify Inc.",
+   "date": "2026-12-15",
+   "type": "기타",
+   "summary": "FTSE Russell, 12/11 장 마감 후 Russell 1000 편입 + JPMorgan 2027 인터넷 최선호주 지목에 7일 +12%(Kalshi 요약 12/16) — 지수 편입·애널리스트 재료, 실적 숫자 아님",
+   "strength": "약",
+   "upcoming": false,
+   "source": "GuruFocus·Globe and Mail 12/15"
+  },
+  {
    "ticker": "008970.KS",
    "name": "KBI동양철관",
    "date": "2026-12-16",
@@ -421,5 +431,5 @@
    "source": "공시/비건뉴스"
   }
  ],
- "updated": "2026-12-16T11:50+09:00"
+ "updated": "2026-12-16T22:50+09:00"
 }
