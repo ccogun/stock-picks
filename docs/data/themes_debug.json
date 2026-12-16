@@ -4,7 +4,7 @@
    "no": 575,
    "name": "지역화폐",
    "totalCount": 5,
-   "changeRate": "8.03",
+   "changeRate": "7.88",
    "riseCount": 2,
    "fallCount": 3,
    "steadyCount": 0
@@ -13,9 +13,9 @@
    "no": 313,
    "name": "남-북-러 가스관사업",
    "totalCount": 13,
-   "changeRate": "5.57",
-   "riseCount": 8,
-   "fallCount": 5,
+   "changeRate": "5.61",
+   "riseCount": 9,
+   "fallCount": 4,
    "steadyCount": 0
   }
  ],
@@ -48,9 +48,9 @@
      "name": "UPPER_LIMIT"
     },
     "fluctuationsRatio": "29.98",
-    "accumulatedTradingVolume": "52,667,276",
-    "accumulatedTradingValue": "71,895",
-    "localTradedAt": "2026-12-16T18:23:23+09:00",
+    "accumulatedTradingVolume": "52,693,591",
+    "accumulatedTradingValue": "71,933",
+    "localTradedAt": "2026-12-16T18:44:24+09:00",
     "marketValue": "1,516",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,10 +81,10 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/008970",
     "newPcUrl": "https://stock.naver.com/domestic/stock/008970",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/008970_interest.png",
-    "accumulatedTradingVolumeRaw": "52667276",
-    "accumulatedTradingValueRaw": "71895000000",
-    "marketValueRaw": "151577332830",
+    "accumulatedTradingVolumeRaw": "52693591",
     "closePriceRaw": "1461",
+    "accumulatedTradingValueRaw": "71933000000",
+    "marketValueRaw": "151577332830",
     "compareToPreviousClosePriceRaw": "337"
    },
    {
@@ -94,18 +94,18 @@
     "reutersCode": "071090",
     "stockName": "하이스틸",
     "sosok": "0",
-    "closePrice": "3,265",
-    "compareToPreviousClosePrice": "345",
+    "closePrice": "3,230",
+    "compareToPreviousClosePrice": "310",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "11.82",
-    "accumulatedTradingVolume": "8,683,508",
-    "accumulatedTradingValue": "28,131",
-    "localTradedAt": "2026-12-16T18:23:23+09:00",
-    "marketValue": "659",
+    "fluctuationsRatio": "10.62",
+    "accumulatedTradingVolume": "8,733,483",
+    "accumulatedTradingValue": "28,294",
+    "localTradedAt": "2026-12-16T18:44:25+09:00",
+    "marketValue": "652",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/071090",
     "newPcUrl": "https://stock.naver.com/domestic/stock/071090",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/071090_interest.png",
-    "accumulatedTradingVolumeRaw": "8683508",
-    "accumulatedTradingValueRaw": "28131000000",
-    "marketValueRaw": "65925152815",
-    "closePriceRaw": "3265",
-    "compareToPreviousClosePriceRaw": "345"
+    "accumulatedTradingVolumeRaw": "8733483",
+    "closePriceRaw": "3230",
+    "accumulatedTradingValueRaw": "28294000000",
+    "marketValueRaw": "65218451330",
+    "compareToPreviousClosePriceRaw": "310"
    }
   ]
  }
