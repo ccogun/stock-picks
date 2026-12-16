@@ -91,28 +91,6 @@
    "lastAt": "2026-12-15T16:00:00-05:00"
   },
   {
-   "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12150907",
-   "kind": "holding",
-   "ticker": "059120.KQ",
-   "name": "아진엑스텍",
-   "msg": "아진엑스텍 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 8,010원(-0.4%) · 손절 7,476원(-7.0%)",
-   "active": false,
-   "hitAt": "2026-12-15T09:07+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme_cand-083450.KQ-12150907",
-   "kind": "holding",
-   "ticker": "083450.KQ",
-   "name": "GST",
-   "msg": "GST — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 45,200원(-4.6%) · 손절선 44,065원까지 2.6% 남음",
-   "active": false,
-   "hitAt": "2026-12-15T09:07+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
    "id": "hold-2026-12-09-KOSDAQ-theme_cand-048770.KQ-12150911",
    "kind": "holding",
    "ticker": "048770.KQ",
@@ -441,7 +419,18 @@
    "hitAt": "2026-12-16T10:43+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme_cand-048770.KQ-12161047",
+   "kind": "holding",
+   "ticker": "048770.KQ",
+   "name": "TPC로보틱스",
+   "msg": "TPC로보틱스 — 전량 손절: 현재 3,910원(-7.3%) · 매도 전량 · 3,910원 부근(지정가) | 손절선 3,925원(-7.0%) 이탈",
+   "active": false,
+   "hitAt": "2026-12-16T10:47+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-16T10:43+09:00"
+ "checkedAt": "2026-12-16T10:47+09:00"
 }
