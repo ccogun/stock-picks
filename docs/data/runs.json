@@ -1,14 +1,5 @@
 [
  {
-  "at": "2026-12-07T15:22+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "ETF_KR"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-07T16:20+09:00",
   "scanned": [
    "KOSPI",
@@ -2086,6 +2077,17 @@
    "NASDAQ:Intuitive Surgical, Inc.(strategy)",
    "NASDAQ:Xcel Energy Inc.(strategy)",
    "NASDAQ:PepsiCo, Inc.(strategy)"
+  ]
+ },
+ {
+  "at": "2026-12-17T00:30+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": [
+   "SP500:Humana"
   ]
  }
 ]
