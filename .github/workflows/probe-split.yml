@@ -1,0 +1,47 @@
+name: probe-split
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q yfinance pandas numpy
+      - run: |
+          python - <<'PY'
+          import yfinance as yf, pandas as pd, numpy as np
+          d=yf.download(["069500.KS","^GSPC","KRW=X"],start="2016-01-01",auto_adjust=True,progress=False)["Close"]
+          d.index=d.index.tz_localize(None) if d.index.tz else d.index
+          d=d.ffill().dropna()
+          COST=0.0005; CASH=0.025/245
+          def sig(k):
+              m20,m60=k.rolling(20).mean(),k.rolling(60).mean(); st=1; out=[];h=[]
+              for i in range(len(k)):
+                  c,a,b=k.iloc[i],m20.iloc[i],m60.iloc[i]
+                  if b==b:
+                      if st and c<b*0.98: st=0
+                      elif not st and c>b*1.02: st=1
+                  out.append(st); h.append(1 if (st==0 and a==a and c>a) else 0)
+              return pd.Series(out,k.index).shift(1).fillna(1), pd.Series(h,k.index).shift(1).fillna(0)
+          def run(px, w, start):
+              r=px.pct_change().fillna(0); w=w.reindex(px.index).ffill().fillna(1)
+              dr=w*r+(1-w)*CASH-(w.diff().abs().fillna(0))*COST
+              dr=dr[dr.index>=start]; eq=(1+dr).cumprod(); y=len(dr)/245
+              return eq, f"연 {(eq.iloc[-1]**(1/y)-1)*100:5.1f}% · 최대손실 {((eq/eq.cummax()-1).min()*100):6.1f}% · 누적 {(eq.iloc[-1]-1)*100:6.0f}%"
+          kr=d["069500.KS"]; us=d["^GSPC"]*d["KRW=X"]   # 원화 환산 S&P500
+          s_kr,h_kr=sig(kr); s_us,h_us=sig(d["^GSPC"])
+          V={"A 그냥 보유":pd.Series(1.0,kr.index),
+             "B 신호 100%":s_kr,
+             "C 절반 고정 + 절반 신호":0.5+0.5*s_kr,
+             "D 신호 + 반등조짐 1/3 선진입":s_kr.where(s_kr==1, h_kr/3),
+             "E 70% 신호(+조짐 1/3) + 30% 고정":0.3+0.7*s_kr.where(s_kr==1, h_kr/3)}
+          for st in ["2016-09-01","2024-01-01"]:
+              print("==",st)
+              for n,w in V.items(): print("KR",n, run(kr,w,st)[1])
+              # 한국 50 + 미국(원화) 50, 각자 신호
+              for n,(wk,wu) in {"A 그냥 보유 반반":(pd.Series(1.0,kr.index),pd.Series(1.0,kr.index)),
+                                 "B 각자 신호 반반":(s_kr,s_us.reindex(kr.index).ffill()),
+                                 "E 각자 70%신호+30%고정 반반":(0.3+0.7*s_kr.where(s_kr==1,h_kr/3),0.3+0.7*s_us.where(s_us==1,h_us/3).reindex(kr.index).ffill())}.items():
+                  e1,_=run(kr,wk,st); e2,_=run(us,wu,st); eq=(e1+e2)/2; y=len(eq)/245
+                  print("KR+US",n,f"연 {(eq.iloc[-1]**(1/y)-1)*100:5.1f}% · 최대손실 {((eq/eq.cummax()-1).min()*100):6.1f}% · 누적 {(eq.iloc[-1]-1)*100:6.0f}%")
+          PY
