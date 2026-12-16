@@ -13,6 +13,7 @@ jobs:
         with: {python-version: "3.12", cache: pip}
       - run: pip install -r requirements.txt
       - run: python scripts/index_dir_bt.py
+        continue-on-error: true
       - run: python scripts/index_signal.py --force
       - name: Commit
         run: |
