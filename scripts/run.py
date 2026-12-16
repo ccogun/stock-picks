@@ -22,6 +22,14 @@ from common import (KST, NY, DATA, HOLD_DAYS, MARKETS, MAX_NEW_PER_DAY, GOOD_EXC
 PICKS_FILE = DATA / "picks.json"
 MARKET_FILE = DATA / "market.json"
 LOG_FILE = DATA / "runs.json"
+# 2026-12-17 방식 정리(사용자 결정): 지수를 못 이긴 방식은 새 추천을 멈춘다. 진행 중 추천·과거 기록은 그대로 추적.
+#   남김: 이슈 테마(theme·theme_cand·theme_lead, themes.py) + 한국 차트 '돌파'(10년 재현에서 지수를 이긴 유일한 방식)
+#   멈춤: 전통 전략·단기 스윙·종합·투자자 방식, 미국 개별종목 전부(대신 지수 신호 index_signal.py)
+PAUSED_OTHERS = True
+
+
+def ONLY_KEEP_OK(cfg, c) -> bool:
+    return cfg["region"] == "KR" and not cfg.get("etf") and bool(c.get("breakout")) and not c.get("ext")
 
 
 # ───────────────────────── 시세 수집 ─────────────────────────
@@ -623,6 +631,8 @@ def main() -> None:
                     break
                 if c["ticker"] in active:
                     continue
+                if PAUSED_OTHERS and not ONLY_KEEP_OK(cfg, c):   # 한국 차트 '돌파'만 새로 추천
+                    continue
                 reasons, extra = chart_reasons(c, m, mkt_info[m])
                 p = {"id": f"{today}-{m}-chart-{c['ticker']}", "market": m, "method": "chart",
                      "ticker": c["ticker"], "name": c["name"], "currency": cfg["currency"],
@@ -654,8 +664,8 @@ def main() -> None:
             from strategies import screen_strategies, screen_swing, strategy_reasons, swing_reasons
             P = load_params()
             is_etf = bool(cfg.get("etf"))
-            fund = {} if is_etf else refresh([t for t, _ in uni[m]])   # ETF는 재무 정보 없음
-            groups = [] if ext_us else ([
+            fund = {} if (is_etf or PAUSED_OTHERS) else refresh([t for t, _ in uni[m]])   # ETF는 재무 정보 없음
+            groups = [] if (ext_us or PAUSED_OTHERS) else ([
                 ("swing", screen_swing(m, uni[m], data, mkt_info[m], P, frac if open_ else 1.0)
                  if phase == "regular" and mkt_info[m].get("regime") != "하락" else [],   # 하락장에선 스윙 안 고름(성적 나쁨, 12/7)
                  swing_reasons, "단기 스윙(1~5일, 숨김 모의 기록)")] if is_etf else [
@@ -703,7 +713,7 @@ def main() -> None:
             cands_c = build_candidates(m, tech, fund, flows if cfg["region"] == "KR" else {}, mkt_info[m], data,
                                        {"chart": chart_reasons, "strategy": strategy_reasons, "swing": swing_reasons})
             all_cands[m] = {"phase": phase, "items": cands_c}
-            for p in auto_combined(m, cands_c, picks, today, now, idx, mkt_info[m]):
+            for p in ([] if PAUSED_OTHERS else auto_combined(m, cands_c, picks, today, now, idx, mkt_info[m])):
                 if (ef := entry_from(m, now)):
                     p.update(entry="pending", entryFrom=ef, verdict="진입 대기")
                 picks.append(p)
