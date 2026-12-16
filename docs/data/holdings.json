@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:12",
+ "updated": "2026-12-16T12:02",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -224,6 +224,15 @@
    "market": "KOSPI",
    "currency": "KRW",
    "price": 52220,
+   "at": "2026-12-16"
+  },
+  {
+   "id": "2026-12-16-KOSPI-theme_lead-008970.KS",
+   "ticker": "008970.KS",
+   "name": "KBI동양철관",
+   "market": "KOSPI",
+   "currency": "KRW",
+   "price": 1297,
    "at": "2026-12-16"
   }
  ],
@@ -801,6 +810,14 @@
    "u": 1797385478619,
    "ticker": "005850.KS",
    "name": "에스엘",
+   "by": "체결 수집기"
+  },
+  "2026-12-16-KOSPI-theme_lead-008970.KS": {
+   "price": 1297,
+   "at": "2026-12-16",
+   "u": 1797390152454,
+   "ticker": "008970.KS",
+   "name": "KBI동양철관",
    "by": "체결 수집기"
   }
  },
