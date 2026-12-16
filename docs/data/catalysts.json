@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "ticker": "008970.KS",
+   "name": "KBI동양철관",
+   "date": "2026-12-16",
+   "type": "기타",
+   "summary": "트럼프 대통령 한일 정상에 알래스카 LNG 투자 재언급에 장초반 +15~19%, 강관 테마 주도 — 수주 계약은 미확인(리틀빗 12/16)",
+   "strength": "약",
+   "upcoming": false,
+   "source": "언론"
+  },
+  {
    "ticker": "MU",
    "name": "Micron Technology",
    "date": "2026-12-17",
@@ -411,5 +421,5 @@
    "source": "공시/비건뉴스"
   }
  ],
- "updated": "2026-12-16T00:55+09:00"
+ "updated": "2026-12-16T11:50+09:00"
 }
