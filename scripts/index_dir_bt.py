@@ -12,7 +12,7 @@ from common import DATA, now_kst  # noqa: E402
 from replay import yf_download  # noqa: E402
 
 COST = 0.0005
-T = {"k200": "069500.KS", "inv": "114800.KS", "lev": "122630.KS", "inv2": "252670.KS", "idx": "^KS200", "spx": "^GSPC", "ndx": "^IXIC"}
+T = {"k200": "069500.KS", "inv": "114800.KS", "lev": "122630.KS", "inv2": "252670.KS", "spx": "^GSPC", "ndx": "^IXIC"}
 
 
 def main():
@@ -25,7 +25,7 @@ def main():
     us_prev = us.shift(0).reindex(pd.date_range(us.index.min(), C.index.max())).ffill().shift(1).reindex(C.index)
     r = C.pct_change()            # 종가→종가
     oc = C / O - 1                # 시가→종가
-    k = C["idx"]
+    k = C["k200"]   # 코스피200 지수 대신 KODEX 200 가격(거의 같음)
     sig = {}  # +1 상승 예상(롱), -1 하락 예상(인버스), 0 현금 — 값은 '다음 날' 포지션(전날 종가에 결정)
     d1 = k.pct_change()
     sig["모멘텀(오늘 오르면 내일 롱)"] = np.sign(d1)
@@ -49,7 +49,7 @@ def main():
         dr = pd.Series(dr, index=C.index).fillna(0)
         trade = (p != p.shift(1)).astype(float) if not intraday else (p != 0).astype(float) * 2
         dr = dr - trade * COST
-        hit_base = np.sign(k.pct_change() if not intraday else (C["idx"] / O["idx"] - 1))
+        hit_base = np.sign(k.pct_change() if not intraday else (C["k200"] / O["k200"] - 1))
         m = (p != 0)
         if start:
             sel = dr.index >= start
