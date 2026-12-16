@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 134.64,
-   "lastAt": "2026-12-16T09:26:30-05:00"
+   "last": 134.92,
+   "lastAt": "2026-12-16T09:31:29-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 134.64,
-   "lastAt": "2026-12-16T09:26:30-05:00"
+   "last": 134.92,
+   "lastAt": "2026-12-16T09:31:29-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 134.64,
-   "lastAt": "2026-12-16T09:26:30-05:00"
+   "last": 134.92,
+   "lastAt": "2026-12-16T09:31:29-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 34.54,
-   "lastAt": "2026-12-16T09:26:32-05:00"
+   "last": 34.74,
+   "lastAt": "2026-12-16T09:31:27-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 444.89,
-   "lastAt": "2026-12-16T09:26:31-05:00"
+   "last": 444.17,
+   "lastAt": "2026-12-16T09:31:28-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 444.89,
-   "lastAt": "2026-12-16T09:26:31-05:00"
+   "last": 444.17,
+   "lastAt": "2026-12-16T09:31:28-05:00"
   },
   {
    "id": "hold-2026-12-10-KOSPI-strategy-005940.KS-12150925",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-16T14:21+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-08-SP500-chart-WM-12162331",
+   "kind": "holding",
+   "ticker": "WM",
+   "name": "Waste Management",
+   "msg": "Waste Management — 절반 부분 손절: 현재 $231.89(-4.9%) · 매도 절반 · $231.89 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 $226.74",
+   "active": false,
+   "hitAt": "2026-12-16T23:31+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-16T23:26+09:00"
+ "checkedAt": "2026-12-16T23:31+09:00"
 }
