@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 132.07,
-   "lastAt": "2026-12-16T00:21:02-05:00"
+   "last": 132.0,
+   "lastAt": "2026-12-16T00:26:55-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 132.07,
-   "lastAt": "2026-12-16T00:21:02-05:00"
+   "last": 132.0,
+   "lastAt": "2026-12-16T00:26:55-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 132.07,
-   "lastAt": "2026-12-16T00:21:02-05:00"
+   "last": 132.0,
+   "lastAt": "2026-12-16T00:26:55-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 32.72,
-   "lastAt": "2026-12-16T00:21:05-05:00"
+   "last": 32.65,
+   "lastAt": "2026-12-16T00:26:56-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 430.81,
-   "lastAt": "2026-12-16T00:20:54-05:00"
+   "last": 430.62,
+   "lastAt": "2026-12-16T00:26:50-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 430.81,
-   "lastAt": "2026-12-16T00:20:54-05:00"
-  },
-  {
-   "id": "hold-2026-12-07-KOSPI-strategy-175330.KS-12150925",
-   "kind": "holding",
-   "ticker": "175330.KS",
-   "name": "JB금융지주",
-   "msg": "JB금융지주 — 절반 부분 손절: 현재 22,650원(-4.5%) · 매도 절반 · 22,650원 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 21,827원",
-   "active": false,
-   "hitAt": "2026-12-15T09:25+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 430.62,
+   "lastAt": "2026-12-16T00:26:50-05:00"
   },
   {
    "id": "hold-2026-12-10-KOSPI-strategy-005940.KS-12150925",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-16T14:21+09:00"
+ "checkedAt": "2026-12-16T14:26+09:00"
 }
