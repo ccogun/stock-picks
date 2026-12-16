@@ -91,17 +91,6 @@
    "lastAt": "2026-12-15T16:00:00-05:00"
   },
   {
-   "id": "hold-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12150903",
-   "kind": "holding",
-   "ticker": "294570.KQ",
-   "name": "쿠콘",
-   "msg": "쿠콘 — 1/3 부분 익절: 현재 29,200원(+8.1%) · 매도 1/3 · 29,200원 부근(지정가) | 단기 과열(RSI 75, 20일선 위 2.5ATR 이상) | 나머지: 1차 목표 30,780원, 손절선은 매수가 27,000원로",
-   "active": false,
-   "hitAt": "2026-12-15T09:03+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
    "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12150907",
    "kind": "holding",
    "ticker": "059120.KQ",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-16T10:11+09:00"
+ "checkedAt": "2026-12-16T10:15+09:00"
 }
