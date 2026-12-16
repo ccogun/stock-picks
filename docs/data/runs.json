@@ -1,14 +1,5 @@
 [
  {
-  "at": "2026-12-07T11:59+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "ETF_KR"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-07T12:05+09:00",
   "scanned": [
    "KOSPI",
@@ -2071,6 +2062,18 @@
   "added": [
    "KOSPI:KBI동양철관(대장주 후보)",
    "KOSPI:SK케미칼(대장주 후보)"
+  ]
+ },
+ {
+  "at": "2026-12-16T16:22+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": [
+   "KOSPI:LG디스플레이(strategy)",
+   "KOSDAQ:KBI메탈(strategy)"
   ]
  }
 ]
