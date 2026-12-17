@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:22+09:00",
+ "updated": "2026-12-18T00:20+09:00",
  "markets": {
   "KOSPI": {
    "phase": "after",
@@ -10,11 +10,126 @@
    "items": []
   },
   "SP500": {
-   "phase": "pre",
-   "items": []
+   "phase": "regular",
+   "items": [
+    {
+     "ticker": "A",
+     "name": "Agilent Technologies",
+     "price": 186.235,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 92.8,
+     "flow": null,
+     "stop": 176.49,
+     "target": 205.72,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.3
+    },
+    {
+     "ticker": "NDAQ",
+     "name": "Nasdaq, Inc.",
+     "price": 111.01,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 92.4,
+     "flow": null,
+     "stop": 105.87,
+     "target": 121.29,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.2
+    },
+    {
+     "ticker": "CPAY",
+     "name": "Corpay",
+     "price": 459.645,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 88.2,
+     "flow": null,
+     "stop": 433.39,
+     "target": 512.15,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.8
+    },
+    {
+     "ticker": "WAT",
+     "name": "Waters Corporation",
+     "price": 486.39,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 87.6,
+     "flow": null,
+     "stop": 459.12,
+     "target": 540.94,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.8
+    },
+    {
+     "ticker": "CTAS",
+     "name": "Cintas",
+     "price": 222.61,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 83.5,
+     "flow": null,
+     "stop": 215.78,
+     "target": 236.27,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.4
+    },
+    {
+     "ticker": "HUM",
+     "name": "Humana",
+     "price": 430.605,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 80.9,
+     "flow": null,
+     "stop": 411.52,
+     "target": 468.77,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.1
+    }
+   ]
   },
   "NASDAQ": {
-   "phase": "pre",
+   "phase": "regular",
    "items": []
   }
  }
