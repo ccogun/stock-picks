@@ -3,6 +3,16 @@
   {
    "ticker": "MU",
    "name": "Micron Technology",
+   "date": "2026-12-17",
+   "type": "실적",
+   "summary": "회계 1분기 매출 636.1억$(+366%, 예상 621.6억$)·조정 EPS 39.93$(예상 38.44$), 2분기 가이던스 680억$±15억$(예상 673.8억$)·자사주 360억$ 추가 — 장후 -4~5%(stockanalysis·Investing 12/17)",
+   "strength": "강",
+   "upcoming": false,
+   "source": "회사 실적 발표/stockanalysis.com·Investing.com"
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology",
    "date": "2026-12-16",
    "type": "계약",
    "summary": "애플과 메모리 협력 발표에 12/16 약 8%↑, 반도체 ETF SMH +5%(Benzinga 12/17) — 계약 규모 숫자 미공개, 회계 1분기 실적은 12/17 장 마감 뒤",
@@ -49,16 +59,6 @@
    "strength": "약",
    "upcoming": false,
    "source": "언론"
-  },
-  {
-   "ticker": "MU",
-   "name": "Micron Technology",
-   "date": "2026-12-17",
-   "type": "실적",
-   "summary": "회계 1분기 실적 발표 12/17 장 마감 뒤(산지시간 14:30 콘퍼런스콜, 회사 보도자료 11/19) — 오늘 차트 후보, 규칙 1로 신규 추천 보류",
-   "strength": "중",
-   "upcoming": true,
-   "source": "Micron IR"
   },
   {
    "ticker": "326030.KS",
@@ -321,5 +321,5 @@
    "source": "와이드경제"
   }
  ],
- "updated": "2026-12-18T00:50+09:00"
+ "updated": "2026-12-18T06:55+09:00"
 }
