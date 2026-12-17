@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:10+09:00",
+ "updated": "2026-12-17T21:22+09:00",
  "picks": [
   {
    "id": "2026-11-20-KOSPI-investor-015760.KS",
@@ -29,8 +29,8 @@
    "ret": 7.62,
    "maxRet": 11.33,
    "minRet": -5.47,
-   "benchRet": 5.83,
-   "excess": 1.79,
+   "benchRet": 6.43,
+   "excess": 1.19,
    "daysHeld": 19,
    "chartNote": "차트 상태: 20일선을 회복했지만 50일선 아래(반등 시도) · 200일선 아래. RSI 53(중립), 52주 고점 대비 -60.4%. 주황선 20일선(26,440원), 파란선 50일선(27,729원), 보라색 점이 추천 시점·가격입니다.",
    "features": {
@@ -118,8 +118,8 @@
    "ret": -0.29,
    "maxRet": 9.77,
    "minRet": -3.74,
-   "benchRet": 5.83,
-   "excess": -6.12,
+   "benchRet": 6.43,
+   "excess": -6.72,
    "daysHeld": 19,
    "chartNote": "차트 상태: 50일선 위에서 숨 고르는 중 · 200일선 위. RSI 49(중립), 52주 고점 대비 -17.9%. 주황선 20일선(141,305원), 파란선 50일선(134,968원), 보라색 점이 추천 시점·가격입니다.",
    "features": {
@@ -208,8 +208,8 @@
    "ret": -0.32,
    "maxRet": 13.0,
    "minRet": -12.84,
-   "benchRet": 14.15,
-   "excess": -14.47,
+   "benchRet": 15.07,
+   "excess": -15.39,
    "snap": {
     "5": 2.69,
     "10": -11.57
@@ -411,9 +411,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 254.293,
-    "at": "2026-12-17T06:10:10-05:00",
-    "ret": 0.32
+    "price": 254.11,
+    "at": "2026-12-17T07:20:00-05:00",
+    "ret": 0.25
    }
   },
   {
@@ -820,9 +820,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 642.2,
-    "at": "2026-12-17T04:25:00-05:00",
-    "ret": 1.21
+    "price": 642.4,
+    "at": "2026-12-17T07:06:32-05:00",
+    "ret": 1.24
    }
   },
   {
@@ -867,9 +867,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 116.74,
-    "at": "2026-12-17T04:55:00-05:00",
-    "ret": 0.08
+    "price": 116.59,
+    "at": "2026-12-17T07:19:25-05:00",
+    "ret": -0.05
    }
   },
   {
@@ -916,9 +916,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 216.75,
-    "at": "2026-12-17T06:05:00-05:00",
-    "ret": -3.4
+    "price": 237.8858,
+    "at": "2026-12-17T07:20:00-05:00",
+    "ret": 6.02
    }
   },
   {
@@ -1067,9 +1067,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 25.45,
-    "at": "2026-12-17T04:40:00-05:00",
-    "ret": 0.95
+    "price": 25.44,
+    "at": "2026-12-17T06:55:00-05:00",
+    "ret": 0.91
    }
   },
   {
@@ -1116,9 +1116,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 464.71,
-    "at": "2026-12-16T19:45:00-05:00",
-    "ret": 5.77
+    "price": 467.0,
+    "at": "2026-12-17T07:18:25-05:00",
+    "ret": 6.29
    }
   },
   {
@@ -1304,8 +1304,8 @@
    "ret": 19.62,
    "maxRet": 21.18,
    "minRet": -7.99,
-   "benchRet": 5.23,
-   "excess": 14.39,
+   "benchRet": 5.83,
+   "excess": 13.79,
    "daysHeld": 18,
    "snap": {
     "5": 1.67,
@@ -1347,8 +1347,8 @@
    "ret": -3.69,
    "maxRet": 9.99,
    "minRet": -4.67,
-   "benchRet": 5.23,
-   "excess": -8.92,
+   "benchRet": 5.83,
+   "excess": -9.52,
    "daysHeld": 18,
    "snap": {
     "5": 4.79,
@@ -1391,8 +1391,8 @@
    "ret": 4.15,
    "maxRet": 10.98,
    "minRet": -2.93,
-   "benchRet": 5.23,
-   "excess": -1.08,
+   "benchRet": 5.83,
+   "excess": -1.68,
    "daysHeld": 18,
    "snap": {
     "5": 5.89,
@@ -1623,8 +1623,8 @@
    "ret": -12.54,
    "maxRet": 12.83,
    "minRet": -20.65,
-   "benchRet": 12.72,
-   "excess": -25.26,
+   "benchRet": 13.63,
+   "excess": -26.17,
    "daysHeld": 17,
    "entry": "open",
    "entryFrom": "2026-11-24",
@@ -1784,9 +1784,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 172.42,
-    "at": "2026-12-16T17:45:00-05:00",
-    "ret": 1.75
+    "price": 171.45,
+    "at": "2026-12-17T06:30:00-05:00",
+    "ret": 1.17
    }
   },
   {
@@ -2082,9 +2082,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 186.8,
-    "at": "2026-12-17T06:05:00-05:00",
-    "ret": 16.37
+    "price": 187.32,
+    "at": "2026-12-17T07:20:00-05:00",
+    "ret": 16.69
    }
   },
   {
@@ -2131,9 +2131,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 87.14,
-    "at": "2026-12-17T06:10:49-05:00",
-    "ret": 1.25
+    "price": 87.15,
+    "at": "2026-12-17T07:20:00-05:00",
+    "ret": 1.27
    }
   },
   {
@@ -2169,8 +2169,8 @@
    "lastPrice": 138800.0,
    "lastDate": "2026-12-17",
    "ret": 21.12,
-   "benchRet": 5.01,
-   "excess": 16.11,
+   "benchRet": 5.6,
+   "excess": 15.52,
    "daysHeld": 17,
    "maxRet": 26.53,
    "minRet": 0.0,
@@ -2216,8 +2216,8 @@
    "lastPrice": 62900.0,
    "lastDate": "2026-12-17",
    "ret": 24.8,
-   "benchRet": 5.01,
-   "excess": 19.79,
+   "benchRet": 5.6,
+   "excess": 19.2,
    "daysHeld": 17,
    "maxRet": 25.4,
    "minRet": -0.2,
@@ -2312,8 +2312,8 @@
    "lastPrice": 78100.0,
    "lastDate": "2026-12-17",
    "ret": 26.99,
-   "benchRet": 12.72,
-   "excess": 14.27,
+   "benchRet": 13.63,
+   "excess": 13.36,
    "daysHeld": 17,
    "maxRet": 28.78,
    "minRet": -11.22,
@@ -2358,8 +2358,8 @@
    "lastPrice": 75300.0,
    "lastDate": "2026-12-17",
    "ret": 3.15,
-   "benchRet": 12.72,
-   "excess": -9.57,
+   "benchRet": 13.63,
+   "excess": -10.48,
    "daysHeld": 17,
    "maxRet": 16.16,
    "minRet": 0.0,
@@ -2405,8 +2405,8 @@
    "lastPrice": 42900.0,
    "lastDate": "2026-12-17",
    "ret": 3.25,
-   "benchRet": 12.72,
-   "excess": -9.47,
+   "benchRet": 13.63,
+   "excess": -10.38,
    "daysHeld": 17,
    "maxRet": 33.09,
    "minRet": -1.44,
@@ -2905,9 +2905,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 241.0,
-    "at": "2026-12-17T06:10:55-05:00",
-    "ret": 15.27
+    "price": 241.94,
+    "at": "2026-12-17T07:20:45-05:00",
+    "ret": 15.72
    }
   },
   {
@@ -2993,8 +2993,8 @@
    "lastPrice": 89700.0,
    "lastDate": "2026-12-17",
    "ret": 12.13,
-   "benchRet": 2.37,
-   "excess": 9.76,
+   "benchRet": 2.95,
+   "excess": 9.18,
    "daysHeld": 16,
    "maxRet": 18.87,
    "minRet": -11.25,
@@ -3039,8 +3039,8 @@
    "lastPrice": 97700.0,
    "lastDate": "2026-12-17",
    "ret": -2.69,
-   "benchRet": 2.37,
-   "excess": -5.06,
+   "benchRet": 2.95,
+   "excess": -5.64,
    "daysHeld": 16,
    "maxRet": 8.07,
    "minRet": -6.77,
@@ -3085,8 +3085,8 @@
    "lastPrice": 462000.0,
    "lastDate": "2026-12-17",
    "ret": -1.6,
-   "benchRet": 2.37,
-   "excess": -3.97,
+   "benchRet": 2.95,
+   "excess": -4.55,
    "daysHeld": 16,
    "maxRet": 11.4,
    "minRet": -7.99,
@@ -3132,8 +3132,8 @@
    "lastPrice": 46150.0,
    "lastDate": "2026-12-17",
    "ret": -2.74,
-   "benchRet": 10.76,
-   "excess": -13.5,
+   "benchRet": 11.65,
+   "excess": -14.39,
    "daysHeld": 16,
    "maxRet": 10.12,
    "minRet": -5.27,
@@ -3179,8 +3179,8 @@
    "lastPrice": 121900.0,
    "lastDate": "2026-12-17",
    "ret": 1.58,
-   "benchRet": 10.76,
-   "excess": -9.18,
+   "benchRet": 11.65,
+   "excess": -10.07,
    "daysHeld": 16,
    "maxRet": 12.92,
    "minRet": -8.25,
@@ -3228,8 +3228,8 @@
    "ret": 148.05,
    "maxRet": 148.05,
    "minRet": -4.05,
-   "benchRet": 10.76,
-   "excess": 137.29,
+   "benchRet": 11.65,
+   "excess": 136.4,
    "daysHeld": 16,
    "snap": {
     "5": 29.68,
@@ -3320,8 +3320,8 @@
    "ret": 11.01,
    "maxRet": 15.72,
    "minRet": -10.69,
-   "benchRet": 2.37,
-   "excess": 8.64,
+   "benchRet": 2.95,
+   "excess": 8.06,
    "daysHeld": 16,
    "snap": {
     "5": -2.89,
@@ -3514,9 +3514,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 74.3,
-    "at": "2026-12-17T06:05:57-05:00",
-    "ret": -1.64
+    "price": 74.44,
+    "at": "2026-12-17T07:00:00-05:00",
+    "ret": -1.46
    }
   },
   {
@@ -3664,9 +3664,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 60.15,
-    "at": "2026-12-17T04:30:00-05:00",
-    "ret": 3.14
+    "price": 60.1,
+    "at": "2026-12-17T06:50:00-05:00",
+    "ret": 3.05
    }
   },
   {
@@ -3709,8 +3709,8 @@
    "ret": 3.84,
    "maxRet": 13.32,
    "minRet": -2.26,
-   "benchRet": 9.09,
-   "excess": -5.25,
+   "benchRet": 9.71,
+   "excess": -5.87,
    "snap": {
     "5": -9.35,
     "10": 0.65
@@ -3807,8 +3807,8 @@
    "ret": -8.75,
    "maxRet": 2.43,
    "minRet": -9.6,
-   "benchRet": 9.09,
-   "excess": -17.84,
+   "benchRet": 9.71,
+   "excess": -18.46,
    "snap": {
     "5": -17.88,
     "10": -16.12
@@ -3909,8 +3909,8 @@
    "ret": -1.22,
    "maxRet": 7.32,
    "minRet": -3.66,
-   "benchRet": 13.35,
-   "excess": -14.57,
+   "benchRet": 14.27,
+   "excess": -15.49,
    "snap": {
     "5": -10.58,
     "10": -11.13
@@ -3952,8 +3952,8 @@
    "ret": 6.72,
    "maxRet": 14.06,
    "minRet": -17.0,
-   "benchRet": 13.35,
-   "excess": -6.63,
+   "benchRet": 14.27,
+   "excess": -7.55,
    "daysHeld": 15,
    "snap": {
     "5": -13.72,
@@ -4199,8 +4199,8 @@
    "ret": 5.02,
    "maxRet": 13.9,
    "minRet": -6.56,
-   "benchRet": 13.35,
-   "excess": -8.33,
+   "benchRet": 14.27,
+   "excess": -9.25,
    "daysHeld": 15,
    "snap": {
     "5": -7.32,
@@ -4253,9 +4253,9 @@
    "minRet": -1.6,
    "ext": {
     "phase": "pre",
-    "price": 125.58,
-    "at": "2026-12-17T05:35:00-05:00",
-    "ret": -0.02
+    "price": 125.81,
+    "at": "2026-12-17T07:05:48-05:00",
+    "ret": 0.17
    }
   },
   {
@@ -4615,9 +4615,9 @@
    "minRet": -0.25,
    "ext": {
     "phase": "pre",
-    "price": 454.8,
-    "at": "2026-12-17T05:20:00-05:00",
-    "ret": 20.02
+    "price": 455.7402,
+    "at": "2026-12-17T07:21:07-05:00",
+    "ret": 20.26
    }
   },
   {
@@ -4664,9 +4664,9 @@
    "minRet": -4.24,
    "ext": {
     "phase": "pre",
-    "price": 280.22,
-    "at": "2026-12-17T05:08:00-05:00",
-    "ret": 3.71
+    "price": 280.0,
+    "at": "2026-12-17T07:16:53-05:00",
+    "ret": 3.63
    }
   },
   {
@@ -4812,8 +4812,8 @@
    "ret": 6.8,
    "maxRet": 11.24,
    "minRet": -5.82,
-   "benchRet": 8.78,
-   "excess": -1.98,
+   "benchRet": 9.39,
+   "excess": -2.59,
    "daysHeld": 14,
    "snap": {
     "5": -9.29,
@@ -4856,8 +4856,8 @@
    "ret": 0.0,
    "maxRet": 13.57,
    "minRet": -2.35,
-   "benchRet": 8.78,
-   "excess": -8.78,
+   "benchRet": 9.39,
+   "excess": -9.39,
    "daysHeld": 14,
    "snap": {
     "5": -11.52,
@@ -4904,8 +4904,8 @@
    "ret": 0.0,
    "maxRet": 13.57,
    "minRet": -2.35,
-   "benchRet": 8.78,
-   "excess": -8.78,
+   "benchRet": 9.39,
+   "excess": -9.39,
    "daysHeld": 14,
    "snap": {
     "5": -11.52,
@@ -4952,8 +4952,8 @@
    "ret": 6.8,
    "maxRet": 11.24,
    "minRet": -5.82,
-   "benchRet": 8.78,
-   "excess": -1.98,
+   "benchRet": 9.39,
+   "excess": -2.59,
    "daysHeld": 14,
    "snap": {
     "5": -9.29,
@@ -5000,8 +5000,8 @@
    "ret": 0.45,
    "maxRet": 30.36,
    "minRet": -4.76,
-   "benchRet": 8.78,
-   "excess": -8.33,
+   "benchRet": 9.39,
+   "excess": -8.94,
    "daysHeld": 14,
    "snap": {
     "5": -11.62,
@@ -5044,8 +5044,8 @@
    "ret": 18.3,
    "maxRet": 27.32,
    "minRet": -9.54,
-   "benchRet": 12.48,
-   "excess": 5.82,
+   "benchRet": 13.38,
+   "excess": 4.92,
    "daysHeld": 14,
    "snap": {
     "5": 6.46,
@@ -5139,8 +5139,8 @@
    "ret": 2.16,
    "maxRet": 3.04,
    "minRet": -0.18,
-   "benchRet": 12.48,
-   "excess": -10.32,
+   "benchRet": 13.38,
+   "excess": -11.22,
    "daysHeld": 14,
    "snap": {
     "5": -12.8,
@@ -5178,7 +5178,7 @@
     "style": "수급"
    },
    "status": "active",
-   "verdict": "판단 중",
+   "verdict": "아쉬운 추천",
    "stop": 150858.7,
    "target": 249982.6,
    "chartNote": "차트 상태: 50일선 위에서 숨 고르는 중 · 200일선 아래. RSI 57(중립), 52주 고점 대비 -83.9%. 주황선 20일선(182,205원), 파란선 50일선(185,022원), 보라색 점이 추천 시점·가격입니다.",
@@ -5187,8 +5187,8 @@
    "ret": 7.61,
    "maxRet": 11.75,
    "minRet": -7.83,
-   "benchRet": 12.48,
-   "excess": -4.87,
+   "benchRet": 13.38,
+   "excess": -5.77,
    "daysHeld": 14,
    "snap": {
     "5": -8.84,
@@ -5501,9 +5501,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 67.5136,
-    "at": "2026-12-17T04:10:00-05:00",
-    "ret": 0.06
+    "price": 69.25,
+    "at": "2026-12-17T05:45:00-05:00",
+    "ret": 2.64
    }
   },
   {
@@ -5946,8 +5946,8 @@
    "ret": 7.0,
    "maxRet": 10.99,
    "minRet": -7.0,
-   "benchRet": 4.02,
-   "excess": 2.98,
+   "benchRet": 4.86,
+   "excess": 2.14,
    "snap": {
     "5": -0.1,
     "10": -1.66
@@ -5989,8 +5989,8 @@
    "ret": 3.27,
    "maxRet": 10.93,
    "minRet": -1.04,
-   "benchRet": 4.25,
-   "excess": -0.98,
+   "benchRet": 4.84,
+   "excess": -1.57,
    "daysHeld": 13,
    "snap": {
     "5": -1.69,
@@ -6033,8 +6033,8 @@
    "ret": 0.6,
    "maxRet": 12.5,
    "minRet": -6.01,
-   "benchRet": 4.02,
-   "excess": -3.42,
+   "benchRet": 4.86,
+   "excess": -4.26,
    "daysHeld": 13,
    "snap": {
     "5": -4.43,
@@ -6338,9 +6338,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 225.14,
-    "at": "2026-12-17T06:08:34-05:00",
-    "ret": -7.76
+    "price": 280.8,
+    "at": "2026-12-17T07:20:00-05:00",
+    "ret": 15.04
    }
   },
   {
@@ -6389,9 +6389,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 307.03,
-    "at": "2026-12-16T17:45:00-05:00",
-    "ret": -5.73
+    "price": 307.1,
+    "at": "2026-12-17T07:10:00-05:00",
+    "ret": -5.7
    }
   },
   {
@@ -6440,9 +6440,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 1326.41,
-    "at": "2026-12-17T05:50:00-05:00",
-    "ret": -5.61
+    "price": 1331.5,
+    "at": "2026-12-17T07:20:00-05:00",
+    "ret": -5.25
    }
   },
   {
@@ -6844,9 +6844,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 1442.4879,
-    "at": "2026-12-17T05:30:00-05:00",
-    "ret": 5.38
+    "price": 1436.75,
+    "at": "2026-12-17T07:13:15-05:00",
+    "ret": 4.97
    }
   },
   {
@@ -6889,8 +6889,8 @@
    "ret": 2.84,
    "maxRet": 16.55,
    "minRet": -9.34,
-   "benchRet": 0.79,
-   "excess": 2.05,
+   "benchRet": 1.6,
+   "excess": 1.24,
    "snap": {
     "5": -1.43,
     "10": 2.45
@@ -6932,8 +6932,8 @@
    "ret": 30.82,
    "maxRet": 31.22,
    "minRet": -1.85,
-   "benchRet": -3.03,
-   "excess": 33.85,
+   "benchRet": -2.48,
+   "excess": 33.3,
    "daysHeld": 11,
    "snap": {
     "5": 20.6,
@@ -6980,8 +6980,8 @@
    "ret": 30.82,
    "maxRet": 31.22,
    "minRet": -1.85,
-   "benchRet": -3.03,
-   "excess": 33.85,
+   "benchRet": -2.48,
+   "excess": 33.3,
    "daysHeld": 11,
    "snap": {
     "5": 20.6,
@@ -7024,8 +7024,8 @@
    "ret": 1.04,
    "maxRet": 7.45,
    "minRet": -1.45,
-   "benchRet": -3.03,
-   "excess": 4.07,
+   "benchRet": -2.48,
+   "excess": 3.52,
    "daysHeld": 11,
    "snap": {
     "5": 2.69,
@@ -7221,8 +7221,8 @@
    "ret": 4.9,
    "maxRet": 9.81,
    "minRet": -0.91,
-   "benchRet": -3.03,
-   "excess": 7.93,
+   "benchRet": -2.48,
+   "excess": 7.38,
    "daysHeld": 11,
    "snap": {
     "5": 3.85,
@@ -7887,9 +7887,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 218.38,
-    "at": "2026-12-17T05:40:00-05:00",
-    "ret": -3.33
+    "price": 224.56,
+    "at": "2026-12-17T07:15:00-05:00",
+    "ret": -0.6
    }
   },
   {
@@ -7932,8 +7932,8 @@
    "ret": 6.84,
    "maxRet": 9.13,
    "minRet": -1.9,
-   "benchRet": -4.19,
-   "excess": 11.03,
+   "benchRet": -3.65,
+   "excess": 10.49,
    "snap": {
     "5": 2.79,
     "10": 13.23
@@ -8280,8 +8280,8 @@
    "ret": 5.22,
    "maxRet": 7.99,
    "minRet": -10.91,
-   "benchRet": -4.19,
-   "excess": 9.41,
+   "benchRet": -3.65,
+   "excess": 8.87,
    "daysHeld": 10,
    "snap": {
     "5": 5.18,
@@ -8829,9 +8829,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 468.0,
-    "at": "2026-12-17T06:05:00-05:00",
-    "ret": 4.88
+    "price": 467.37,
+    "at": "2026-12-17T07:20:08-05:00",
+    "ret": 4.74
    }
   },
   {
@@ -9037,9 +9037,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 271.8,
-    "at": "2026-12-17T05:45:00-05:00",
-    "ret": 2.71
+    "price": 272.9,
+    "at": "2026-12-17T07:20:00-05:00",
+    "ret": 3.12
    }
   },
   {
@@ -9283,9 +9283,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 178.5,
-    "at": "2026-12-17T05:20:00-05:00",
-    "ret": 6.14
+    "price": 178.3,
+    "at": "2026-12-17T07:20:00-05:00",
+    "ret": 6.02
    }
   },
   {
@@ -9324,8 +9324,8 @@
    "ret": -3.44,
    "maxRet": 3.44,
    "minRet": -4.24,
-   "benchRet": -7.13,
-   "excess": 3.69,
+   "benchRet": -6.61,
+   "excess": 3.17,
    "daysHeld": 9,
    "snap": {
     "5": 4.3
@@ -9672,9 +9672,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 100.68,
-    "at": "2026-12-17T05:35:00-05:00",
-    "ret": -6.87
+    "price": 100.79,
+    "at": "2026-12-17T06:40:00-05:00",
+    "ret": -6.77
    }
   },
   {
@@ -10067,8 +10067,8 @@
    "ret": -2.63,
    "maxRet": 3.16,
    "minRet": -4.21,
-   "benchRet": 3.67,
-   "excess": -6.3,
+   "benchRet": 4.51,
+   "excess": -7.14,
    "daysHeld": 8,
    "snap": {
     "5": 2.7
@@ -10114,8 +10114,8 @@
    "ret": -2.63,
    "maxRet": 3.16,
    "minRet": -4.21,
-   "benchRet": 3.67,
-   "excess": -6.3,
+   "benchRet": 4.51,
+   "excess": -7.14,
    "daysHeld": 8,
    "snap": {
     "5": 2.7
@@ -10879,9 +10879,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 218.6,
-    "at": "2026-12-17T06:00:00-05:00",
-    "ret": 18.3
+    "price": 219.09,
+    "at": "2026-12-17T07:20:54-05:00",
+    "ret": 18.56
    }
   },
   {
@@ -10927,9 +10927,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 181.47,
-    "at": "2026-12-17T06:10:53-05:00",
-    "ret": 17.51
+    "price": 186.2908,
+    "at": "2026-12-17T07:20:00-05:00",
+    "ret": 20.63
    }
   },
   {
@@ -11101,8 +11101,8 @@
    "ret": 4.98,
    "maxRet": 7.8,
    "minRet": -3.44,
-   "benchRet": -1.9,
-   "excess": 6.88,
+   "benchRet": -1.35,
+   "excess": 6.33,
    "daysHeld": 7,
    "snap": {
     "5": 5.73
@@ -11533,9 +11533,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 146.35,
-    "at": "2026-12-17T05:53:14-05:00",
-    "ret": -3.98
+    "price": 146.89,
+    "at": "2026-12-17T07:05:00-05:00",
+    "ret": -3.63
    }
   },
   {
@@ -11768,8 +11768,8 @@
    "ret": 4.14,
    "maxRet": 6.78,
    "minRet": -5.02,
-   "benchRet": -3.82,
-   "excess": 7.96,
+   "benchRet": -3.28,
+   "excess": 7.42,
    "daysHeld": 6,
    "snap": {
     "5": 4.22
@@ -11889,8 +11889,8 @@
    "ret": 4.14,
    "maxRet": 6.78,
    "minRet": -5.02,
-   "benchRet": -3.82,
-   "excess": 7.96,
+   "benchRet": -3.28,
+   "excess": 7.42,
    "daysHeld": 6,
    "snap": {
     "5": 4.22
@@ -12393,8 +12393,8 @@
    "ret": -4.51,
    "maxRet": 0.65,
    "minRet": -5.63,
-   "benchRet": -2.77,
-   "excess": -1.74,
+   "benchRet": -2.22,
+   "excess": -2.29,
    "daysHeld": 6,
    "snap": {
     "5": 1.21
@@ -12755,9 +12755,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 516.94,
-    "at": "2026-12-16T16:45:00-05:00",
-    "ret": -5.08
+    "price": 516.85,
+    "at": "2026-12-17T06:45:00-05:00",
+    "ret": -5.1
    }
   },
   {
@@ -13045,8 +13045,8 @@
    "ret": 8.64,
    "maxRet": 12.79,
    "minRet": -8.06,
-   "benchRet": 1.78,
-   "excess": 6.86,
+   "benchRet": 2.6,
+   "excess": 6.04,
    "daysHeld": 5,
    "snap": {
     "5": 0.87
@@ -13544,8 +13544,8 @@
    "ret": 25.0,
    "maxRet": 25.0,
    "minRet": -6.25,
-   "benchRet": 1.78,
-   "excess": 23.22,
+   "benchRet": 2.6,
+   "excess": 22.4,
    "daysHeld": 5,
    "snap": {
     "5": 21.23
@@ -13602,8 +13602,8 @@
    "ret": 25.0,
    "maxRet": 25.0,
    "minRet": -6.25,
-   "benchRet": 1.78,
-   "excess": 23.22,
+   "benchRet": 2.6,
+   "excess": 22.4,
    "daysHeld": 5,
    "snap": {
     "5": 21.23
@@ -13664,8 +13664,8 @@
    "ret": 18.17,
    "maxRet": 22.68,
    "minRet": 0.0,
-   "benchRet": 0.51,
-   "excess": 17.66,
+   "benchRet": 1.32,
+   "excess": 16.85,
    "snap": {},
    "chartStop": 37103.2568,
    "chartTarget": 52396.8755,
@@ -13900,9 +13900,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 374.84,
-    "at": "2026-12-17T06:10:00-05:00",
-    "ret": 5.51
+    "price": 376.3,
+    "at": "2026-12-17T07:20:00-05:00",
+    "ret": 5.92
    }
   },
   {
@@ -14136,8 +14136,8 @@
    "ret": -2.4,
    "maxRet": 1.84,
    "minRet": -6.92,
-   "benchRet": -4.23,
-   "excess": 1.83,
+   "benchRet": -3.69,
+   "excess": 1.29,
    "daysHeld": 4,
    "snap": {},
    "chartStop": 68586.82,
@@ -14310,8 +14310,8 @@
    "ret": 21.44,
    "maxRet": 23.39,
    "minRet": -5.4,
-   "benchRet": 0.51,
-   "excess": 20.93,
+   "benchRet": 1.32,
+   "excess": 20.12,
    "daysHeld": 4,
    "snap": {},
    "chartStop": 64673.52,
@@ -14362,8 +14362,8 @@
    "ret": 15.94,
    "maxRet": 23.78,
    "minRet": -2.52,
-   "benchRet": 0.51,
-   "excess": 15.43,
+   "benchRet": 1.32,
+   "excess": 14.62,
    "daysHeld": 4,
    "snap": {},
    "chartStop": 6710.79,
@@ -14418,8 +14418,8 @@
    "ret": -2.18,
    "maxRet": 3.14,
    "minRet": -6.05,
-   "benchRet": 0.51,
-   "excess": -2.69,
+   "benchRet": 1.32,
+   "excess": -3.5,
    "daysHeld": 4,
    "snap": {},
    "chartStop": 3943.64,
@@ -14470,8 +14470,8 @@
    "ret": 18.2,
    "maxRet": 19.27,
    "minRet": -10.17,
-   "benchRet": 0.51,
-   "excess": 17.69,
+   "benchRet": 1.32,
+   "excess": 16.88,
    "daysHeld": 4,
    "snap": {},
    "chartStop": 7524.0,
@@ -14528,8 +14528,8 @@
    "ret": 0.7,
    "maxRet": 3.71,
    "minRet": -3.71,
-   "benchRet": -4.23,
-   "excess": 4.93,
+   "benchRet": -3.69,
+   "excess": 4.39,
    "daysHeld": 4,
    "snap": {},
    "chartStop": 202251.83,
@@ -14586,8 +14586,8 @@
    "ret": 10.36,
    "maxRet": 15.34,
    "minRet": -9.26,
-   "benchRet": 0.51,
-   "excess": 9.85,
+   "benchRet": 1.32,
+   "excess": 9.04,
    "daysHeld": 4,
    "snap": {},
    "chartStop": 14368.5,
@@ -14643,8 +14643,8 @@
    "ret": -2.99,
    "maxRet": 5.04,
    "minRet": -5.04,
-   "benchRet": 0.51,
-   "excess": -3.5,
+   "benchRet": 1.32,
+   "excess": -4.31,
    "daysHeld": 4,
    "snap": {},
    "chartStop": 59055.0,
@@ -14699,8 +14699,8 @@
    "ret": 3.0,
    "maxRet": 3.79,
    "minRet": -8.2,
-   "benchRet": -4.23,
-   "excess": 7.23,
+   "benchRet": -3.69,
+   "excess": 6.69,
    "daysHeld": 4,
    "snap": {},
    "chartStop": 299236.36,
@@ -14759,8 +14759,8 @@
    "ret": 3.31,
    "maxRet": 5.51,
    "minRet": -1.62,
-   "benchRet": 1.19,
-   "excess": 2.12,
+   "benchRet": 1.76,
+   "excess": 1.55,
    "snap": {},
    "chartStop": 126657.0065,
    "chartTarget": 154685.987,
@@ -14932,9 +14932,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 166.06,
-    "at": "2026-12-16T16:45:00-05:00",
-    "ret": -2.83
+    "price": 168.3837,
+    "at": "2026-12-17T07:04:09-05:00",
+    "ret": -1.47
    }
   },
   {
@@ -14989,9 +14989,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 98.0,
-    "at": "2026-12-17T06:10:00-05:00",
-    "ret": 15.57
+    "price": 97.81,
+    "at": "2026-12-17T07:20:00-05:00",
+    "ret": 15.35
    }
   },
   {
@@ -15215,8 +15215,8 @@
    "ret": -2.16,
    "maxRet": 3.41,
    "minRet": -4.21,
-   "benchRet": 1.19,
-   "excess": -3.35,
+   "benchRet": 1.76,
+   "excess": -3.92,
    "snap": {},
    "chartStop": 84263.6431,
    "chartTarget": 109124.1458,
@@ -15270,8 +15270,8 @@
    "ret": -0.12,
    "maxRet": 8.9,
    "minRet": -2.31,
-   "benchRet": 1.19,
-   "excess": -1.31,
+   "benchRet": 1.76,
+   "excess": -1.88,
    "snap": {},
    "chartStop": 82729.0335,
    "chartTarget": 94694.887,
@@ -15325,8 +15325,8 @@
    "ret": 3.98,
    "maxRet": 6.59,
    "minRet": -3.85,
-   "benchRet": 4.19,
-   "excess": -0.21,
+   "benchRet": 5.03,
+   "excess": -1.05,
    "snap": {},
    "chartStop": 34453.7956,
    "chartTarget": 40332.2628,
@@ -15384,8 +15384,8 @@
    "ret": 8.65,
    "maxRet": 15.99,
    "minRet": -4.33,
-   "benchRet": 4.19,
-   "excess": 4.46,
+   "benchRet": 5.03,
+   "excess": 3.62,
    "snap": {},
    "chartStop": 6737.28,
    "chartTarget": 8389.6569,
@@ -15435,8 +15435,8 @@
    "ret": 10.73,
    "maxRet": 10.73,
    "minRet": -3.18,
-   "benchRet": 4.19,
-   "excess": 6.54,
+   "benchRet": 5.03,
+   "excess": 5.7,
    "daysHeld": 3,
    "snap": {},
    "chartStop": 94372.27,
@@ -15487,8 +15487,8 @@
    "ret": 2.41,
    "maxRet": 4.05,
    "minRet": -5.48,
-   "benchRet": 4.19,
-   "excess": -1.78,
+   "benchRet": 5.03,
+   "excess": -2.62,
    "daysHeld": 3,
    "snap": {},
    "chartStop": 44220.68,
@@ -15738,8 +15738,8 @@
    "ret": 7.51,
    "maxRet": 8.06,
    "minRet": -3.3,
-   "benchRet": 1.19,
-   "excess": 6.32,
+   "benchRet": 1.76,
+   "excess": 5.75,
    "daysHeld": 3,
    "snap": {},
    "chartStop": 253890.0,
@@ -15923,8 +15923,8 @@
    "ret": -4.63,
    "maxRet": 2.03,
    "minRet": -6.66,
-   "benchRet": 4.19,
-   "excess": -8.82,
+   "benchRet": 5.03,
+   "excess": -9.66,
    "daysHeld": 3,
    "snap": {},
    "chartStop": 6426.3,
@@ -15980,8 +15980,8 @@
    "ret": 37.43,
    "maxRet": 46.37,
    "minRet": -9.5,
-   "benchRet": 4.19,
-   "excess": 33.24,
+   "benchRet": 5.03,
+   "excess": 32.4,
    "daysHeld": 3,
    "snap": {},
    "chartStop": 24970.5,
@@ -16032,8 +16032,8 @@
    "ret": -2.39,
    "maxRet": 2.84,
    "minRet": -7.03,
-   "benchRet": 1.19,
-   "excess": -3.58,
+   "benchRet": 1.76,
+   "excess": -4.15,
    "daysHeld": 3,
    "snap": {},
    "chartStop": 31065.94,
@@ -16153,8 +16153,8 @@
    "ret": -0.96,
    "maxRet": 0.77,
    "minRet": -3.45,
-   "benchRet": 4.19,
-   "excess": -5.15,
+   "benchRet": 5.03,
+   "excess": -5.99,
    "daysHeld": 3,
    "snap": {},
    "chartStop": 24273.0,
@@ -16215,9 +16215,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 122.46,
-    "at": "2026-12-17T05:40:00-05:00",
-    "ret": -0.93
+    "price": 122.17,
+    "at": "2026-12-17T07:15:25-05:00",
+    "ret": -1.17
    }
   },
   {
@@ -16274,8 +16274,8 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 419.0,
-    "at": "2026-12-17T05:10:00-05:00",
+    "price": 419.01,
+    "at": "2026-12-17T07:20:00-05:00",
     "ret": -2.92
    }
   },
@@ -16331,9 +16331,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 106.93,
-    "at": "2026-12-16T18:15:00-05:00",
-    "ret": -0.22
+    "price": 107.0,
+    "at": "2026-12-17T07:00:00-05:00",
+    "ret": -0.15
    }
   },
   {
@@ -16389,7 +16389,7 @@
    "ext": {
     "phase": "pre",
     "price": 68.55,
-    "at": "2026-12-17T05:55:36-05:00",
+    "at": "2026-12-17T05:55:00-05:00",
     "ret": -3.45
    }
   },
@@ -16445,9 +16445,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 194.01,
-    "at": "2026-12-17T04:50:00-05:00",
-    "ret": -2.36
+    "price": 194.6,
+    "at": "2026-12-17T07:10:00-05:00",
+    "ret": -2.06
    }
   },
   {
@@ -16504,9 +16504,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 168.22,
-    "at": "2026-12-17T05:00:00-05:00",
-    "ret": 0.43
+    "price": 168.03,
+    "at": "2026-12-17T07:10:08-05:00",
+    "ret": 0.32
    }
   },
   {
@@ -16618,9 +16618,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 488.25,
-    "at": "2026-12-17T05:40:00-05:00",
-    "ret": -3.65
+    "price": 487.36,
+    "at": "2026-12-17T07:20:00-05:00",
+    "ret": -3.83
    }
   },
   {
@@ -16675,9 +16675,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 100.49,
-    "at": "2026-12-17T05:00:00-05:00",
-    "ret": -3.12
+    "price": 100.1391,
+    "at": "2026-12-17T07:05:00-05:00",
+    "ret": -3.46
    }
   },
   {
@@ -16730,8 +16730,8 @@
    "ret": -0.23,
    "maxRet": 3.87,
    "minRet": -7.23,
-   "benchRet": 0.46,
-   "excess": -0.69,
+   "benchRet": 1.27,
+   "excess": -1.5,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 16330.8,
@@ -16788,8 +16788,8 @@
    "ret": 2.16,
    "maxRet": 11.35,
    "minRet": -2.92,
-   "benchRet": 0.46,
-   "excess": 1.7,
+   "benchRet": 1.27,
+   "excess": 0.89,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 4301.25,
@@ -16845,8 +16845,8 @@
    "ret": -0.19,
    "maxRet": 6.21,
    "minRet": -2.43,
-   "benchRet": 0.46,
-   "excess": -0.65,
+   "benchRet": 1.27,
+   "excess": -1.46,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 9579.0,
@@ -16902,8 +16902,8 @@
    "ret": 18.88,
    "maxRet": 30.06,
    "minRet": -20.12,
-   "benchRet": 0.46,
-   "excess": 18.42,
+   "benchRet": 1.27,
+   "excess": 17.61,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 7486.5,
@@ -17023,8 +17023,8 @@
    "ret": 7.67,
    "maxRet": 9.05,
    "minRet": -6.64,
-   "benchRet": 0.46,
-   "excess": 7.21,
+   "benchRet": 1.27,
+   "excess": 6.4,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 4059.45,
@@ -17075,8 +17075,8 @@
    "ret": -0.58,
    "maxRet": 4.81,
    "minRet": -6.54,
-   "benchRet": -0.13,
-   "excess": -0.45,
+   "benchRet": 0.44,
+   "excess": -1.02,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 9569.62,
@@ -17135,8 +17135,8 @@
    "ret": 0.49,
    "maxRet": 5.93,
    "minRet": -2.53,
-   "benchRet": 2.29,
-   "excess": -1.8,
+   "benchRet": 2.87,
+   "excess": -2.38,
    "snap": {},
    "chartStop": 9532.5644,
    "chartTarget": 11804.8613,
@@ -17190,8 +17190,8 @@
    "ret": 1.9,
    "maxRet": 4.29,
    "minRet": -3.57,
-   "benchRet": 2.29,
-   "excess": -0.39,
+   "benchRet": 2.87,
+   "excess": -0.97,
    "snap": {},
    "chartStop": 1953.0,
    "chartTarget": 2394.0,
@@ -17541,9 +17541,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 160.48,
-    "at": "2026-12-17T05:30:00-05:00",
-    "ret": 8.11
+    "price": 161.26,
+    "at": "2026-12-17T07:22:08-05:00",
+    "ret": 8.64
    }
   },
   {
@@ -17655,9 +17655,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 826.0,
-    "at": "2026-12-17T06:10:00-05:00",
-    "ret": 7.92
+    "price": 822.49,
+    "at": "2026-12-17T07:20:00-05:00",
+    "ret": 7.46
    }
   },
   {
@@ -17704,8 +17704,8 @@
    "ret": 3.36,
    "maxRet": 4.35,
    "minRet": -1.62,
-   "benchRet": 2.29,
-   "excess": 1.07,
+   "benchRet": 2.87,
+   "excess": 0.49,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 38987.81,
@@ -17756,8 +17756,8 @@
    "ret": 3.58,
    "maxRet": 4.84,
    "minRet": -1.35,
-   "benchRet": -0.41,
-   "excess": 3.99,
+   "benchRet": 0.4,
+   "excess": 3.18,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 9982.61,
@@ -17814,8 +17814,8 @@
    "ret": 14.33,
    "maxRet": 17.46,
    "minRet": -1.9,
-   "benchRet": -0.41,
-   "excess": 14.74,
+   "benchRet": 0.4,
+   "excess": 13.93,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 9802.2,
@@ -17872,8 +17872,8 @@
    "ret": 9.75,
    "maxRet": 9.82,
    "minRet": -1.56,
-   "benchRet": 2.29,
-   "excess": 7.46,
+   "benchRet": 2.87,
+   "excess": 6.88,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 137361.0,
@@ -17929,8 +17929,8 @@
    "ret": 1.16,
    "maxRet": 1.42,
    "minRet": -4.5,
-   "benchRet": 2.29,
-   "excess": -1.13,
+   "benchRet": 2.87,
+   "excess": -1.71,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 361305.0,
@@ -17977,7 +17977,7 @@
     }
    },
    "status": "active",
-   "verdict": "판단 중",
+   "verdict": "아쉬운 추천",
    "stop": 14070.9,
    "target": 17248.2,
    "chartNote": "차트 상태: 20일선·50일선 위에서 오르는 상승 추세 · 200일선 위. RSI 62(중립), 52주 고점 대비 -43.3%. 주황선 20일선(12,816원), 파란선 50일선(11,076원), 보라색 점이 추천 시점·가격입니다.",
@@ -17986,8 +17986,8 @@
    "ret": -4.96,
    "maxRet": 2.12,
    "minRet": -8.13,
-   "benchRet": -0.41,
-   "excess": -4.55,
+   "benchRet": 0.4,
+   "excess": -5.36,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 14070.9,
@@ -18043,8 +18043,8 @@
    "ret": -0.19,
    "maxRet": 2.51,
    "minRet": -4.63,
-   "benchRet": 2.29,
-   "excess": -2.48,
+   "benchRet": 2.87,
+   "excess": -3.06,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 48174.0,
@@ -18100,8 +18100,8 @@
    "ret": 5.71,
    "maxRet": 17.82,
    "minRet": -15.04,
-   "benchRet": 2.29,
-   "excess": 3.42,
+   "benchRet": 2.87,
+   "excess": 2.84,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 1236.9,
@@ -18157,8 +18157,8 @@
    "ret": -2.96,
    "maxRet": 0.53,
    "minRet": -5.5,
-   "benchRet": 2.29,
-   "excess": -5.25,
+   "benchRet": 2.87,
+   "excess": -5.83,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 43942.5,
@@ -18213,8 +18213,8 @@
    "ret": 0.72,
    "maxRet": 1.01,
    "minRet": -1.73,
-   "benchRet": 1.69,
-   "excess": -0.97,
+   "benchRet": 2.26,
+   "excess": -1.54,
    "snap": {},
    "chartStop": 6688.5847,
    "chartTarget": 7412.8204,
@@ -18448,9 +18448,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 65.15,
-    "at": "2026-12-17T06:10:53-05:00",
-    "ret": -6.33
+    "price": 65.2,
+    "at": "2026-12-17T07:20:46-05:00",
+    "ret": -6.25
    }
   },
   {
@@ -18505,9 +18505,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 408.0,
-    "at": "2026-12-17T04:35:00-05:00",
-    "ret": 0.78
+    "price": 412.44,
+    "at": "2026-12-17T07:00:00-05:00",
+    "ret": 1.88
    }
   },
   {
@@ -18619,9 +18619,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 135.07,
-    "at": "2026-12-17T05:35:00-05:00",
-    "ret": 0.05
+    "price": 135.2,
+    "at": "2026-12-17T06:45:00-05:00",
+    "ret": 0.14
    }
   },
   {
@@ -18679,7 +18679,7 @@
    "ext": {
     "phase": "pre",
     "price": 422.0,
-    "at": "2026-12-16T19:45:00-05:00",
+    "at": "2026-12-17T07:08:27-05:00",
     "ret": -0.15
    }
   }
