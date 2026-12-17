@@ -1,22 +1,22 @@
 {
  "listSample": [
   {
-   "no": 164,
-   "name": "손해보험",
-   "totalCount": 8,
-   "changeRate": "5.91",
-   "riseCount": 8,
-   "fallCount": 0,
-   "steadyCount": 0
-  },
-  {
    "no": 55,
    "name": "보안주(정보)",
    "totalCount": 53,
-   "changeRate": "5.88",
-   "riseCount": 43,
-   "fallCount": 8,
-   "steadyCount": 2
+   "changeRate": "6.16",
+   "riseCount": 46,
+   "fallCount": 6,
+   "steadyCount": 1
+  },
+  {
+   "no": 164,
+   "name": "손해보험",
+   "totalCount": 8,
+   "changeRate": "5.70",
+   "riseCount": 8,
+   "fallCount": 0,
+   "steadyCount": 0
   }
  ],
  "detailSample": {
@@ -40,18 +40,18 @@
     "reutersCode": "085620",
     "stockName": "미래에셋생명",
     "sosok": "0",
-    "closePrice": "22,650",
-    "compareToPreviousClosePrice": "1,550",
+    "closePrice": "22,800",
+    "compareToPreviousClosePrice": "1,700",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "7.35",
-    "accumulatedTradingVolume": "169,983",
-    "accumulatedTradingValue": "3,793",
-    "localTradedAt": "2026-12-17T14:29:24+09:00",
-    "marketValue": "30,618",
+    "fluctuationsRatio": "8.06",
+    "accumulatedTradingVolume": "196,546",
+    "accumulatedTradingValue": "4,393",
+    "localTradedAt": "2026-12-17T15:20:24+09:00",
+    "marketValue": "30,821",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/085620",
     "newPcUrl": "https://stock.naver.com/domestic/stock/085620",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/085620_interest.png",
-    "accumulatedTradingVolumeRaw": "169983",
-    "closePriceRaw": "22650",
-    "accumulatedTradingValueRaw": "3793000000",
-    "marketValueRaw": "3061827000000",
-    "compareToPreviousClosePriceRaw": "1550"
+    "closePriceRaw": "22800",
+    "accumulatedTradingValueRaw": "4393000000",
+    "marketValueRaw": "3082104000000",
+    "compareToPreviousClosePriceRaw": "1700",
+    "accumulatedTradingVolumeRaw": "196546"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "032830",
     "stockName": "삼성생명",
     "sosok": "0",
-    "closePrice": "260,500",
-    "compareToPreviousClosePrice": "15,000",
+    "closePrice": "262,000",
+    "compareToPreviousClosePrice": "16,500",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "6.11",
-    "accumulatedTradingVolume": "196,571",
-    "accumulatedTradingValue": "51,020",
-    "localTradedAt": "2026-12-17T14:29:23+09:00",
-    "marketValue": "521,000",
+    "fluctuationsRatio": "6.72",
+    "accumulatedTradingVolume": "221,507",
+    "accumulatedTradingValue": "57,554",
+    "localTradedAt": "2026-12-17T15:20:24+09:00",
+    "marketValue": "524,000",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/032830",
     "newPcUrl": "https://stock.naver.com/domestic/stock/032830",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/032830_interest.png",
-    "accumulatedTradingVolumeRaw": "196571",
-    "closePriceRaw": "260500",
-    "accumulatedTradingValueRaw": "51020000000",
-    "marketValueRaw": "52100000000000",
-    "compareToPreviousClosePriceRaw": "15000"
+    "closePriceRaw": "262000",
+    "accumulatedTradingValueRaw": "57554000000",
+    "marketValueRaw": "52400000000000",
+    "compareToPreviousClosePriceRaw": "16500",
+    "accumulatedTradingVolumeRaw": "221507"
    }
   ]
  }
