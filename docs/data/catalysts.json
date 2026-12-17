@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "ticker": "326030.KS",
+   "name": "SK바이오팜",
+   "date": "2026-12-31",
+   "type": "임상",
+   "summary": "도입 뇌전증 신약 오파칼림 RISE-3 톱라인 연말 발표 예정(8/26 바이오헤이븐서 선급금 4억$ 도입, 위키트리 8/31)",
+   "strength": "중",
+   "upcoming": true,
+   "source": "위키트리"
+  },
+  {
+   "ticker": "083450.KQ",
+   "name": "GST",
+   "date": "2026-12-18",
+   "type": "자사주",
+   "summary": "자사주 소각분 주권변경상장 12/18(서울경제 12/17 거래소 일정) — 소각 규모 미확인",
+   "strength": "약",
+   "upcoming": false,
+   "source": "서울경제"
+  },
+  {
    "ticker": "MU",
    "name": "Micron Technology",
    "date": "2026-12-17",
@@ -9,26 +29,6 @@
    "strength": "강",
    "upcoming": false,
    "source": "회사 실적 발표/stockanalysis.com·Investing.com"
-  },
-  {
-   "ticker": "MU",
-   "name": "Micron Technology",
-   "date": "2026-12-16",
-   "type": "계약",
-   "summary": "애플과 메모리 협력 발표에 12/16 약 8%↑, 반도체 ETF SMH +5%(Benzinga 12/17) — 계약 규모 숫자 미공개, 회계 1분기 실적은 12/17 장 마감 뒤",
-   "strength": "중",
-   "upcoming": false,
-   "source": "Benzinga"
-  },
-  {
-   "ticker": "WM",
-   "name": "Waste Management",
-   "date": "2026-12-14",
-   "type": "자사주",
-   "summary": "2027년 분기 배당 9.3% 인상(0.945$→1.0325$, 연 4.13$)·최대 30억$ 자사주 매입 승인, 24년 연속 배당 인상(Business Wire 12/14)",
-   "strength": "중",
-   "upcoming": false,
-   "source": "Business Wire"
   },
   {
    "ticker": "008970.KS",
@@ -41,14 +41,34 @@
    "source": "이투데이"
   },
   {
-   "ticker": "SHOP",
-   "name": "Shopify Inc.",
-   "date": "2026-12-15",
+   "ticker": "003490.KS",
+   "name": "대한항공",
+   "date": "2026-12-17",
    "type": "기타",
-   "summary": "FTSE Russell, 12/11 장 마감 후 Russell 1000 편입 + JPMorgan 2027 인터넷 최선호주 지목에 7일 +12%(Kalshi 요약 12/16) — 지수 편입·애널리스트 재료, 실적 숫자 아님",
-   "strength": "약",
+   "summary": "아시아나 합병 '통합 대한항공' 12/17 출범 예정(통합비용 최대 1조, 합병계약 5/14)",
+   "strength": "중",
+   "upcoming": true,
+   "source": "CEO스코어데일리"
+  },
+  {
+   "ticker": "267260.KS",
+   "name": "HD현대일렉트릭",
+   "date": "2026-12-16",
+   "type": "기타",
+   "summary": "변압기 2,655억·발전기 2,147억 등 신공장 총 4,802억원 시설투자 공시(자기자본 대비 23.6%) — 증설, 수주 숫자 아님(글로벌이코노믹 12/16)",
+   "strength": "중",
    "upcoming": false,
-   "source": "GuruFocus·Globe and Mail 12/15"
+   "source": "공시/글로벌이코노믹"
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "date": "2026-12-16",
+   "type": "계약",
+   "summary": "애플과 메모리 협력 발표에 12/16 약 8%↑, 반도체 ETF SMH +5%(Benzinga 12/17) — 계약 규모 숫자 미공개, 회계 1분기 실적은 12/17 장 마감 뒤",
+   "strength": "중",
+   "upcoming": false,
+   "source": "Benzinga"
   },
   {
    "ticker": "008970.KS",
@@ -61,34 +81,24 @@
    "source": "언론"
   },
   {
-   "ticker": "326030.KS",
-   "name": "SK바이오팜",
-   "date": "2026-12-31",
-   "type": "임상",
-   "summary": "도입 뇌전증 신약 오파칼림 RISE-3 톱라인 연말 발표 예정(8/26 바이오헤이븐서 선급금 4억$ 도입, 위키트리 8/31)",
-   "strength": "중",
-   "upcoming": true,
-   "source": "위키트리"
+   "ticker": "SHOP",
+   "name": "Shopify Inc.",
+   "date": "2026-12-15",
+   "type": "기타",
+   "summary": "FTSE Russell, 12/11 장 마감 후 Russell 1000 편입 + JPMorgan 2027 인터넷 최선호주 지목에 7일 +12%(Kalshi 요약 12/16) — 지수 편입·애널리스트 재료, 실적 숫자 아님",
+   "strength": "약",
+   "upcoming": false,
+   "source": "GuruFocus·Globe and Mail 12/15"
   },
   {
-   "ticker": "RKT",
-   "name": "Rocket Companies",
-   "date": "2026-12-04",
-   "type": "내부자",
-   "summary": "10% 대주주 Jennifer Gilbert 약 6억$ 규모 지분 매도(Investing.com 12/7) — 매수 아닌 대규모 매도, 후보 근거 약화",
+   "ticker": "WM",
+   "name": "Waste Management",
+   "date": "2026-12-14",
+   "type": "자사주",
+   "summary": "2027년 분기 배당 9.3% 인상(0.945$→1.0325$, 연 4.13$)·최대 30억$ 자사주 매입 승인, 24년 연속 배당 인상(Business Wire 12/14)",
    "strength": "중",
    "upcoming": false,
-   "source": "Form 4/Investing.com"
-  },
-  {
-   "ticker": "LLY",
-   "name": "Lilly (Eli)",
-   "date": "2026-12-11",
-   "type": "허가",
-   "summary": "먹는 GLP-1 '파운다요(오르포글리프론)' 2형 당뇨 적응증 FDA 승인, 경구 세마글루타이드 대비 당화혈색소 개선 우월(PR Newswire 12/11)",
-   "strength": "중",
-   "upcoming": false,
-   "source": "PR Newswire"
+   "source": "Business Wire"
   },
   {
    "ticker": "141080.KQ",
@@ -131,6 +141,16 @@
    "source": "머니투데이"
   },
   {
+   "ticker": "LLY",
+   "name": "Lilly (Eli)",
+   "date": "2026-12-11",
+   "type": "허가",
+   "summary": "먹는 GLP-1 '파운다요(오르포글리프론)' 2형 당뇨 적응증 FDA 승인, 경구 세마글루타이드 대비 당화혈색소 개선 우월(PR Newswire 12/11)",
+   "strength": "중",
+   "upcoming": false,
+   "source": "PR Newswire"
+  },
+  {
    "ticker": "WY",
    "name": "Weyerhaeuser",
    "date": "2026-12-10",
@@ -139,36 +159,6 @@
    "strength": "약",
    "upcoming": false,
    "source": "Form 4/quantisnow"
-  },
-  {
-   "ticker": "CPRT",
-   "name": "Copart",
-   "date": "2026-12-09",
-   "type": "내부자",
-   "summary": "이사 David Joel Berger 1,400주(28.29$, 약 4만$) 장내 매수 — 시총 대비 극소액(quantisnow 12/9)",
-   "strength": "약",
-   "upcoming": false,
-   "source": "Form 4/quantisnow"
-  },
-  {
-   "ticker": "003490.KS",
-   "name": "대한항공",
-   "date": "2026-12-17",
-   "type": "기타",
-   "summary": "아시아나 합병 '통합 대한항공' 12/17 출범 예정(통합비용 최대 1조, 합병계약 5/14)",
-   "strength": "중",
-   "upcoming": true,
-   "source": "CEO스코어데일리"
-  },
-  {
-   "ticker": "FTNT",
-   "name": "Fortinet",
-   "date": "2026-12-08",
-   "type": "기타",
-   "summary": "양자내성암호·암호화 규제 논의로 보안주 강세 속 12/8 +9.6%, 애널리스트 2곳 목표가 상향(Trefis 12/9) — 회사 자체 재료 아님",
-   "strength": "약",
-   "upcoming": false,
-   "source": "Trefis/Unusual Whales"
   },
   {
    "ticker": "NVDA",
@@ -189,6 +179,16 @@
    "strength": "약",
    "upcoming": false,
    "source": "와이드경제"
+  },
+  {
+   "ticker": "CPRT",
+   "name": "Copart",
+   "date": "2026-12-09",
+   "type": "내부자",
+   "summary": "이사 David Joel Berger 1,400주(28.29$, 약 4만$) 장내 매수 — 시총 대비 극소액(quantisnow 12/9)",
+   "strength": "약",
+   "upcoming": false,
+   "source": "Form 4/quantisnow"
   },
   {
    "ticker": "124500.KQ",
@@ -229,6 +229,16 @@
    "strength": "중",
    "upcoming": false,
    "source": "더페어"
+  },
+  {
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "date": "2026-12-08",
+   "type": "기타",
+   "summary": "양자내성암호·암호화 규제 논의로 보안주 강세 속 12/8 +9.6%, 애널리스트 2곳 목표가 상향(Trefis 12/9) — 회사 자체 재료 아님",
+   "strength": "약",
+   "upcoming": false,
+   "source": "Trefis/Unusual Whales"
   },
   {
    "ticker": "282330.KS",
@@ -281,6 +291,16 @@
    "source": "브릿지경제"
   },
   {
+   "ticker": "RKT",
+   "name": "Rocket Companies",
+   "date": "2026-12-04",
+   "type": "내부자",
+   "summary": "10% 대주주 Jennifer Gilbert 약 6억$ 규모 지분 매도(Investing.com 12/7) — 매수 아닌 대규모 매도, 후보 근거 약화",
+   "strength": "중",
+   "upcoming": false,
+   "source": "Form 4/Investing.com"
+  },
+  {
    "ticker": "FTNT",
    "name": "Fortinet",
    "date": "2026-12-04",
@@ -321,5 +341,5 @@
    "source": "와이드경제"
   }
  ],
- "updated": "2026-12-18T06:55+09:00"
+ "updated": "2026-12-18T08:55+09:00"
 }
