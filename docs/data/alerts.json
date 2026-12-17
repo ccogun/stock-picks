@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 145.19,
-   "lastAt": "2026-12-17T10:19:31-05:00"
+   "last": 144.84,
+   "lastAt": "2026-12-17T10:25:04-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 145.19,
-   "lastAt": "2026-12-17T10:19:31-05:00"
+   "last": 144.84,
+   "lastAt": "2026-12-17T10:25:04-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 145.19,
-   "lastAt": "2026-12-17T10:19:31-05:00"
+   "last": 144.84,
+   "lastAt": "2026-12-17T10:25:04-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 42.7,
-   "lastAt": "2026-12-17T10:19:30-05:00"
+   "last": 42.4,
+   "lastAt": "2026-12-17T10:25:02-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 488.41,
-   "lastAt": "2026-12-17T10:19:30-05:00"
+   "last": 486.69,
+   "lastAt": "2026-12-17T10:25:02-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 488.41,
-   "lastAt": "2026-12-17T10:19:30-05:00"
+   "last": 486.69,
+   "lastAt": "2026-12-17T10:25:02-05:00"
   },
   {
    "id": "hold-kw-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12151414",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-17T19:37+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-08-SP500-chart-WM-12180025",
+   "kind": "holding",
+   "ticker": "WM",
+   "name": "Waste Management",
+   "msg": "Waste Management — 경계 · 추가 매수 금지: 현재 $235.14(-3.6%) · 손절선 $226.74까지 3.7% 남음",
+   "active": false,
+   "hitAt": "2026-12-18T00:25+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-18T00:19+09:00"
+ "checkedAt": "2026-12-18T00:25+09:00"
 }
