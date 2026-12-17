@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "date": "2026-12-16",
+   "type": "계약",
+   "summary": "애플과 메모리 협력 발표에 12/16 약 8%↑, 반도체 ETF SMH +5%(Benzinga 12/17) — 계약 규모 숫자 미공개, 회계 1분기 실적은 12/17 장 마감 뒤",
+   "strength": "중",
+   "upcoming": false,
+   "source": "Benzinga"
+  },
+  {
    "ticker": "WM",
    "name": "Waste Management",
    "date": "2026-12-14",
@@ -139,16 +149,6 @@
    "strength": "약",
    "upcoming": false,
    "source": "Form 4/quantisnow"
-  },
-  {
-   "ticker": "IDXX",
-   "name": "Idexx Laboratories",
-   "date": "2026-12-03",
-   "type": "자사주",
-   "summary": "이사회 자사주 매입 한도 500만주 추가 승인(기존 잔여 약 223만주, 금액 미공개, Business Wire 12/3) — 회사 매입이라 투자자 근거 아님",
-   "strength": "약",
-   "upcoming": false,
-   "source": "Business Wire"
   },
   {
    "ticker": "003490.KS",
@@ -319,77 +319,7 @@
    "strength": "약",
    "upcoming": false,
    "source": "와이드경제"
-  },
-  {
-   "ticker": "098460.KQ",
-   "name": "고영",
-   "date": "2026-12-03",
-   "type": "계약",
-   "summary": "스페이스X 스타링크 공급망 추가 수주, 26년 4분기~27년 순차 공급(금액 비공개, 와이드경제 12/3) — 3분기 매출 1,065억·영업익 193억",
-   "strength": "약",
-   "upcoming": false,
-   "source": "와이드경제"
-  },
-  {
-   "ticker": "HSIC",
-   "name": "Henry Schein",
-   "date": "2026-12-03",
-   "type": "내부자",
-   "summary": "이사 William K. Daniel 1만주(83.31$, 약 83만$) 장내 매수 Form 4(12/4 제출, 계획 매수 아님) — 5월 69$·작년 8월 67$에 이은 반복 매수",
-   "strength": "중",
-   "upcoming": false,
-   "source": "SEC Form 4"
-  },
-  {
-   "ticker": "192250.KQ",
-   "name": "케이사인",
-   "date": "2026-12-03",
-   "type": "자사주",
-   "summary": "12/3 상한가(11,420원), 11월 자사주 소각·최대주주 지분 36.43%로 확대가 배경, 당일 개별 공시 미확인(시사매거진 12/3)",
-   "strength": "약",
-   "upcoming": false,
-   "source": "시사매거진"
-  },
-  {
-   "ticker": "042510.KQ",
-   "name": "라온시큐어",
-   "date": "2026-12-03",
-   "type": "기타",
-   "summary": "투자경고종목 지정(12/2 적용) 뒤에도 장중 +9.9%·거래대금 285억(12/3) — 3Q 매출 -18.6%·영업익 -39.9%로 실적 재료 아님(잡포스트 12/3)",
-   "strength": "약",
-   "upcoming": false,
-   "source": "잡포스트"
-  },
-  {
-   "ticker": "CRWD",
-   "name": "CrowdStrike",
-   "date": "2026-12-03",
-   "type": "내부자",
-   "summary": "CEO George Kurtz 약 460만$·이사 Sameer Gandhi 약 330만$ 매도 Form 4(12/3 공개) — 매수 아님",
-   "strength": "약",
-   "upcoming": false,
-   "source": "Form 4/AlphaYou"
-  },
-  {
-   "ticker": "PANW",
-   "name": "Palo Alto Networks",
-   "date": "2026-12-03",
-   "type": "기타",
-   "summary": "NSA 암호화 보안 경고·빅테크 암호화 업그레이드 지원 소식에 사이버보안주 동반 강세, 프리마켓 약 +9%(12/3) — 업종 뉴스, 숫자 재료 아님",
-   "strength": "약",
-   "upcoming": false,
-   "source": "Investing.com/Yahoo Finance"
-  },
-  {
-   "ticker": "052400.KQ",
-   "name": "코나아이",
-   "date": "2026-12-03",
-   "type": "기타",
-   "summary": "스테이블코인법 입법 시동·지역화폐 예산 확대 기대에 상한가(아주경제·브릿지경제 12/3) — 정책 기대, 숫자 재료 아님",
-   "strength": "약",
-   "upcoming": false,
-   "source": "아주경제"
   }
  ],
- "updated": "2026-12-17T13:55+09:00"
+ "updated": "2026-12-18T00:50+09:00"
 }
