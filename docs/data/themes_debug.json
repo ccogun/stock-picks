@@ -4,19 +4,19 @@
    "no": 164,
    "name": "손해보험",
    "totalCount": 8,
-   "changeRate": "6.01",
-   "riseCount": 8,
+   "changeRate": "5.67",
+   "riseCount": 7,
    "fallCount": 0,
-   "steadyCount": 0
+   "steadyCount": 1
   },
   {
    "no": 55,
    "name": "보안주(정보)",
    "totalCount": 53,
-   "changeRate": "5.64",
-   "riseCount": 44,
-   "fallCount": 8,
-   "steadyCount": 1
+   "changeRate": "5.30",
+   "riseCount": 42,
+   "fallCount": 9,
+   "steadyCount": 2
   }
  ],
  "detailSample": {
@@ -36,22 +36,22 @@
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "000650",
-    "reutersCode": "000650",
-    "stockName": "천일고속",
+    "itemCode": "085620",
+    "reutersCode": "085620",
+    "stockName": "미래에셋생명",
     "sosok": "0",
-    "closePrice": "227,500",
-    "compareToPreviousClosePrice": "20,000",
+    "closePrice": "22,550",
+    "compareToPreviousClosePrice": "1,450",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "9.64",
-    "accumulatedTradingVolume": "40,605",
-    "accumulatedTradingValue": "9,284",
-    "localTradedAt": "2026-12-17T13:21:10+09:00",
-    "marketValue": "3,251",
+    "fluctuationsRatio": "6.87",
+    "accumulatedTradingVolume": "164,593",
+    "accumulatedTradingValue": "3,671",
+    "localTradedAt": "2026-12-17T14:20:24+09:00",
+    "marketValue": "30,483",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -62,7 +62,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-17T08:01:37.75+09:00",
+    "tradableStatusUpdatedAt": "2026-12-17T08:02:21.668+09:00",
     "stockExchangeType": {
      "code": "KS",
      "zoneId": "Asia/Seoul",
@@ -78,34 +78,34 @@
      "nationName": "대한민국",
      "name": "KOSPI"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/000650",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/000650",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/000650_interest.png",
-    "accumulatedTradingVolumeRaw": "40605",
-    "accumulatedTradingValueRaw": "9284000000",
-    "marketValueRaw": "325147550000",
-    "compareToPreviousClosePriceRaw": "20000",
-    "closePriceRaw": "227500"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/085620",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/085620",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/085620_interest.png",
+    "accumulatedTradingVolumeRaw": "164593",
+    "compareToPreviousClosePriceRaw": "1450",
+    "closePriceRaw": "22550",
+    "accumulatedTradingValueRaw": "3671000000",
+    "marketValueRaw": "3048309000000"
    },
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "004170",
-    "reutersCode": "004170",
-    "stockName": "신세계",
+    "itemCode": "032830",
+    "reutersCode": "032830",
+    "stockName": "삼성생명",
     "sosok": "0",
-    "closePrice": "252,000",
-    "compareToPreviousClosePrice": "11,500",
+    "closePrice": "260,000",
+    "compareToPreviousClosePrice": "14,500",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "4.78",
-    "accumulatedTradingVolume": "56,791",
-    "accumulatedTradingValue": "14,203",
-    "localTradedAt": "2026-12-17T13:20:54+09:00",
-    "marketValue": "23,802",
+    "fluctuationsRatio": "5.91",
+    "accumulatedTradingVolume": "192,460",
+    "accumulatedTradingValue": "49,950",
+    "localTradedAt": "2026-12-17T14:20:23+09:00",
+    "marketValue": "520,000",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -116,7 +116,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-17T08:01:43.677+09:00",
+    "tradableStatusUpdatedAt": "2026-12-17T08:02:06.817+09:00",
     "stockExchangeType": {
      "code": "KS",
      "zoneId": "Asia/Seoul",
@@ -132,14 +132,14 @@
      "nationName": "대한민국",
      "name": "KOSPI"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/004170",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/004170",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/004170_interest.png",
-    "accumulatedTradingVolumeRaw": "56791",
-    "accumulatedTradingValueRaw": "14203000000",
-    "marketValueRaw": "2380185612000",
-    "compareToPreviousClosePriceRaw": "11500",
-    "closePriceRaw": "252000"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/032830",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/032830",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/032830_interest.png",
+    "accumulatedTradingVolumeRaw": "192460",
+    "compareToPreviousClosePriceRaw": "14500",
+    "closePriceRaw": "260000",
+    "accumulatedTradingValueRaw": "49950000000",
+    "marketValueRaw": "52000000000000"
    }
   ]
  }
