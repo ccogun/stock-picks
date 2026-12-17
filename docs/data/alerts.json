@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.05,
-   "lastAt": "2026-12-16T19:21:25-05:00"
+   "last": 137.06,
+   "lastAt": "2026-12-16T19:27:18-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.05,
-   "lastAt": "2026-12-16T19:21:25-05:00"
+   "last": 137.06,
+   "lastAt": "2026-12-16T19:27:18-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.05,
-   "lastAt": "2026-12-16T19:21:25-05:00"
+   "last": 137.06,
+   "lastAt": "2026-12-16T19:27:18-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 36.29,
-   "lastAt": "2026-12-16T19:21:28-05:00"
+   "last": 36.25,
+   "lastAt": "2026-12-16T19:27:28-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 455.98,
-   "lastAt": "2026-12-16T19:21:25-05:00"
+   "last": 456.15,
+   "lastAt": "2026-12-16T19:27:00-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 455.98,
-   "lastAt": "2026-12-16T19:21:25-05:00"
+   "last": 456.15,
+   "lastAt": "2026-12-16T19:27:00-05:00"
   },
   {
    "id": "hold-kw-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12151125",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-17T09:15+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-11-KOSDAQ-theme_cand-388720.KQ-12170927",
+   "kind": "holding",
+   "ticker": "388720.KQ",
+   "name": "유일로보틱스",
+   "msg": "유일로보틱스 — 절반 부분 손절: 현재 61,100원(-3.8%) · 매도 절반 · 61,100원 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 59,055원",
+   "active": false,
+   "hitAt": "2026-12-17T09:27+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-17T09:21+09:00"
+ "checkedAt": "2026-12-17T09:27+09:00"
 }
