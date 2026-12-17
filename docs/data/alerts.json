@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.7,
-   "lastAt": "2026-12-16T19:35:59-05:00"
+   "last": 137.1,
+   "lastAt": "2026-12-16T19:41:19-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.7,
-   "lastAt": "2026-12-16T19:35:59-05:00"
+   "last": 137.1,
+   "lastAt": "2026-12-16T19:41:19-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.7,
-   "lastAt": "2026-12-16T19:35:59-05:00"
+   "last": 137.1,
+   "lastAt": "2026-12-16T19:41:19-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 36.6,
-   "lastAt": "2026-12-16T19:36:38-05:00"
+   "last": 36.29,
+   "lastAt": "2026-12-16T19:41:29-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 458.51,
-   "lastAt": "2026-12-16T19:36:24-05:00"
+   "last": 457.3,
+   "lastAt": "2026-12-16T19:41:22-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 458.51,
-   "lastAt": "2026-12-16T19:36:24-05:00"
-  },
-  {
-   "id": "hold-2026-12-14-KOSDAQ-theme_cand-236200.KQ-12151307",
-   "kind": "holding",
-   "ticker": "236200.KQ",
-   "name": "슈프리마",
-   "msg": "슈프리마 — 경계 · 추가 매수 금지: 현재 66,700원(-3.8%) · 손절선 64,449원까지 3.5% 남음",
-   "active": false,
-   "hitAt": "2026-12-15T13:07+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 457.3,
+   "lastAt": "2026-12-16T19:41:22-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme_cand-319400.KQ-12151315",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-17T09:36+09:00"
+ "checkedAt": "2026-12-17T09:41+09:00"
 }
