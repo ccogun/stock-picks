@@ -1,0 +1,45 @@
+name: probe-mkt
+# 임시: 국내 상장 전 종목·ETF의 종가·20/60일선을 받아 공개키로 암호화해 출력(특정 종목을 드러내지 않음)
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q yfinance pandas requests cryptography
+      - env: {PUB: "LS0tLS1CRUdJTiBQVUJMSUMgS0VZLS0tLS0KTUlJQklqQU5CZ2txaGtpRzl3MEJBUUVGQUFPQ0FROEFNSUlCQ2dLQ0FRRUFpZDJCVXFhZWdTZ05CbS9RdFdScgo2RjAyaUlHbnBqOHQvMTZYZ3N3UWdTWnF6NUpoNFlJY29WdkF1WmZKS2xoYmJqVmlnTmN1RktaNmovMW12ZW1qClRyWFJVd2d3YTBxREczYm9tcHNDQ3ZUSUZsMTRhdEUwOW9wQUhMUWZqV3R4eDlOdm1VNVBrVXhwQVkveUd1T1IKU3RsbEpCbUNobWo1L3lSQ0lNOHJDQ29KaUVFMFFjTGdIMU1ZaEVTZmJUbjlsdWFKUVkvZUlFaFJ5V3M4QW1GQQpBempBZ1ZJNUc3UGprQ1dZTkV0d05tTmYrMXFWZjFTc09vNmJaQi9DL29VOHpPcEtxbExrUjJGSDVoUjQ2QVhhCjZETEd1Y2pzM2JhNzB0dnR5QmE4alg3MVhtUW9ucGEwSGVyNzYvMVhJSWZuMUdYeThheCs2clZyZng5R3JTbFAKdXdJREFRQUIKLS0tLS1FTkQgUFVCTElDIEtFWS0tLS0tCg=="}
+        run: |
+          python - <<'PY'
+          import os, json, base64, requests, yfinance as yf, pandas as pd
+          from cryptography.hazmat.primitives import serialization, hashes
+          from cryptography.hazmat.primitives.asymmetric import padding
+          from cryptography.fernet import Fernet
+          UA={"User-Agent":"Mozilla/5.0"}
+          rows={}
+          for mk,suf in (("KOSPI",".KS"),("KOSDAQ",".KQ")):
+              for pg in range(1,40):
+                  j=requests.get(f"https://m.stock.naver.com/api/stocks/marketValue/{mk}",params={"page":pg,"pageSize":100},headers=UA,timeout=20).json()
+                  st=j.get("stocks") or []
+                  if not st: break
+                  for s in st: rows[s["itemCode"]+suf]=s["stockName"]
+          try:
+              e=requests.get("https://finance.naver.com/api/sise/etfItemList.nhn",headers=UA,timeout=20).json()
+              for s in e["result"]["etfItemList"]: rows[s["itemcode"]+".KS"]=s["itemname"]
+          except Exception as ex: print("etf fail",ex)
+          print("종목 수",len(rows))
+          tk=list(rows); out={}
+          for i in range(0,len(tk),400):
+              d=yf.download(tk[i:i+400],period="7mo",auto_adjust=True,progress=False,threads=True)["Close"]
+              for t in d.columns:
+                  c=d[t].dropna()
+                  if len(c)<25: continue
+                  out[rows[t]]=[t,round(float(c.iloc[-1]),2),round(float(c.tail(20).mean()),2),round(float(c.tail(60).mean()),2) if len(c)>=60 else None,str(c.index[-1].date())]
+          print("받은 수",len(out))
+          k=Fernet.generate_key(); ct=Fernet(k).encrypt(json.dumps(out,ensure_ascii=False).encode())
+          pub=serialization.load_pem_public_key(base64.b64decode(os.environ["PUB"]))
+          ek=pub.encrypt(k,padding.OAEP(mgf=padding.MGF1(hashes.SHA256()),algorithm=hashes.SHA256(),label=None))
+          blob=base64.b64encode(ek).decode()+"."+ct.decode()
+          for i in range(0,len(blob),20000): print("ENC",i//20000,blob[i:i+20000])
+          PY
