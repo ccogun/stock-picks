@@ -643,36 +643,36 @@
     "code": "000370",
     "name": "한화손해보험",
     "mk": "KOSPI",
-    "chg": 13.48,
+    "chg": 13.32,
     "cls": "theme",
     "theme": "손해보험"
-   },
-   {
-    "code": "267850",
-    "name": "아시아나IDT",
-    "mk": "KOSPI",
-    "chg": 13.11,
-    "cls": "miss"
    },
    {
     "code": "003780",
     "name": "진양산업",
     "mk": "KOSPI",
-    "chg": 11.6,
+    "chg": 12.45,
     "cls": "miss"
    },
    {
     "code": "009240",
     "name": "한샘",
     "mk": "KOSPI",
-    "chg": 10.8,
+    "chg": 11.68,
+    "cls": "miss"
+   },
+   {
+    "code": "26490K",
+    "name": "크라운제과우",
+    "mk": "KOSPI",
+    "chg": 10.99,
     "cls": "miss"
    },
    {
     "code": "181710",
     "name": "NHN",
     "mk": "KOSPI",
-    "chg": 10.52,
+    "chg": 10.84,
     "cls": "pick",
     "pick": "2026-12-03-KOSPI-strategy-181710.KS",
     "method": "strategy",
@@ -684,6 +684,13 @@
     "name": "한국단자",
     "mk": "KOSPI",
     "chg": 10.4,
+    "cls": "miss"
+   },
+   {
+    "code": "267850",
+    "name": "아시아나IDT",
+    "mk": "KOSPI",
+    "chg": 10.26,
     "cls": "miss"
    },
    {
@@ -704,15 +711,23 @@
     "code": "000150",
     "name": "두산",
     "mk": "KOSPI",
-    "chg": 9.09,
+    "chg": 9.43,
     "cls": "theme",
     "theme": "로봇(산업용/협동로봇 등)"
+   },
+   {
+    "code": "489790",
+    "name": "한화비전",
+    "mk": "KOSPI",
+    "chg": 8.99,
+    "cls": "theme",
+    "theme": "보안주(물리)"
    },
    {
     "code": "000810",
     "name": "삼성화재",
     "mk": "KOSPI",
-    "chg": 8.69,
+    "chg": 8.49,
     "cls": "theme",
     "theme": "손해보험"
    },
@@ -720,15 +735,22 @@
     "code": "085620",
     "name": "미래에셋생명",
     "mk": "KOSPI",
-    "chg": 8.06,
+    "chg": 8.29,
     "cls": "theme",
     "theme": "생명보험"
+   },
+   {
+    "code": "004710",
+    "name": "한솔테크닉스",
+    "mk": "KOSPI",
+    "chg": 8.26,
+    "cls": "miss"
    },
    {
     "code": "066570",
     "name": "LG전자",
     "mk": "KOSPI",
-    "chg": 8.01,
+    "chg": 8.21,
     "cls": "pick",
     "pick": "2026-12-16-KOSPI-theme-066570.KS",
     "method": "theme",
@@ -736,33 +758,11 @@
     "theme": "지능형로봇/인공지능(AI)"
    },
    {
-    "code": "008930",
-    "name": "한미사이언스",
-    "mk": "KOSPI",
-    "chg": 7.9,
-    "cls": "miss"
-   },
-   {
     "code": "062040",
     "name": "산일전기",
     "mk": "KOSPI",
-    "chg": 7.75,
+    "chg": 8.13,
     "cls": "miss"
-   },
-   {
-    "code": "004170",
-    "name": "신세계",
-    "mk": "KOSPI",
-    "chg": 7.69,
-    "cls": "miss"
-   },
-   {
-    "code": "032830",
-    "name": "삼성생명",
-    "mk": "KOSPI",
-    "chg": 7.54,
-    "cls": "theme",
-    "theme": "생명보험"
    },
    {
     "code": "123840",
@@ -816,24 +816,17 @@
     "theme": "보안주(정보)"
    },
    {
-    "code": "0091L0",
-    "name": "엔키화이트햇",
-    "mk": "KOSDAQ",
-    "chg": 28.44,
-    "cls": "miss"
-   },
-   {
     "code": "273060",
     "name": "와이즈버즈",
     "mk": "KOSDAQ",
-    "chg": 26.98,
+    "chg": 26.26,
     "cls": "miss"
    },
    {
-    "code": "371950",
-    "name": "풍원정밀",
+    "code": "0091L0",
+    "name": "엔키화이트햇",
     "mk": "KOSDAQ",
-    "chg": 23.65,
+    "chg": 25.97,
     "cls": "miss"
    },
    {
@@ -847,36 +840,43 @@
     "code": "131400",
     "name": "이브이첨단소재",
     "mk": "KOSDAQ",
-    "chg": 20.49,
-    "cls": "miss"
-   },
-   {
-    "code": "257370",
-    "name": "피엔티엠에스",
-    "mk": "KOSDAQ",
-    "chg": 20.07,
+    "chg": 21.56,
     "cls": "miss"
    },
    {
     "code": "122640",
     "name": "예스티",
     "mk": "KOSDAQ",
-    "chg": 19.88,
+    "chg": 20.47,
     "cls": "theme",
     "theme": "LED장비"
+   },
+   {
+    "code": "371950",
+    "name": "풍원정밀",
+    "mk": "KOSDAQ",
+    "chg": 19.48,
+    "cls": "miss"
+   },
+   {
+    "code": "257370",
+    "name": "피엔티엠에스",
+    "mk": "KOSDAQ",
+    "chg": 19.0,
+    "cls": "miss"
    },
    {
     "code": "059090",
     "name": "미코",
     "mk": "KOSDAQ",
-    "chg": 18.03,
+    "chg": 18.97,
     "cls": "miss"
    },
    {
     "code": "085910",
     "name": "네오티스",
     "mk": "KOSDAQ",
-    "chg": 17.33,
+    "chg": 18.44,
     "cls": "theme",
     "theme": "반도체 기판(FC-BGA/PCB/MLB 등)"
    },
@@ -889,13 +889,6 @@
     "theme": "보안주(정보)"
    },
    {
-    "code": "0147B0",
-    "name": "래블업",
-    "mk": "KOSDAQ",
-    "chg": 16.56,
-    "cls": "miss"
-   },
-   {
     "code": "101000",
     "name": "KS인더스트리",
     "mk": "KOSDAQ",
@@ -903,17 +896,20 @@
     "cls": "miss"
    },
    {
-    "code": "042510",
-    "name": "라온시큐어",
+    "code": "0147B0",
+    "name": "래블업",
     "mk": "KOSDAQ",
-    "chg": 16.36,
-    "cls": "pick",
-    "pick": "2026-12-14-KOSDAQ-theme-042510.KQ",
-    "method": "theme",
-    "recDate": "2026-12-14",
-    "theme": "보안주(정보)"
+    "chg": 16.23,
+    "cls": "miss"
+   },
+   {
+    "code": "032620",
+    "name": "GC메디아이",
+    "mk": "KOSDAQ",
+    "chg": 15.55,
+    "cls": "miss"
    }
   ]
  },
- "updated": "2026-12-17T19:24+09:00"
+ "updated": "2026-12-17T20:11+09:00"
 }
