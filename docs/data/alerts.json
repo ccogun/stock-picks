@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.4,
-   "lastAt": "2026-12-16T19:04:26-05:00"
+   "last": 137.03,
+   "lastAt": "2026-12-16T19:09:10-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.4,
-   "lastAt": "2026-12-16T19:04:26-05:00"
+   "last": 137.03,
+   "lastAt": "2026-12-16T19:09:10-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.4,
-   "lastAt": "2026-12-16T19:04:26-05:00"
+   "last": 137.03,
+   "lastAt": "2026-12-16T19:09:10-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 36.48,
-   "lastAt": "2026-12-16T19:05:28-05:00"
+   "last": 36.28,
+   "lastAt": "2026-12-16T19:09:47-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 457.32,
-   "lastAt": "2026-12-16T19:05:13-05:00"
+   "last": 456.88,
+   "lastAt": "2026-12-16T19:09:45-05:00"
   },
   {
    "id": "amd-265",
@@ -87,63 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 457.32,
-   "lastAt": "2026-12-16T19:05:13-05:00"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme_cand-319400.KQ-12150945",
-   "kind": "holding",
-   "ticker": "319400.KQ",
-   "name": "현대무벡스",
-   "msg": "현대무벡스 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 19,370원(-3.4%) · 손절 18,650원(-7.0%)",
-   "active": false,
-   "hitAt": "2026-12-15T09:45+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-kw-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12150957",
-   "kind": "holding",
-   "ticker": "294570.KQ",
-   "name": "쿠콘",
-   "msg": "쿠콘 — 영웅문 감시가 변경(27,600원): 현재 32,750원(+21.3%) · 자동감시주문 손절가 27,050원 → 27,600원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-15T09:57+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-07-KOSPI-strategy-175330.KS-12151001",
-   "kind": "holding",
-   "ticker": "175330.KS",
-   "name": "JB금융지주",
-   "msg": "JB금융지주 — 전량 손절: 현재 21,750원(-8.3%) · 매도 전량 · 21,750원 부근(지정가) | 손절선 21,827원(-8.0%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-15T10:01+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-10-KOSPI-strategy-005940.KS-12151001",
-   "kind": "holding",
-   "ticker": "005940.KS",
-   "name": "NH투자증권",
-   "msg": "NH투자증권 — 전량 손절: 현재 23,400원(-7.4%) · 매도 전량 · 23,400원 부근(지정가) | 손절선 23,493원(-7.0%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-15T10:01+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme_cand-083450.KQ-12151021",
-   "kind": "holding",
-   "ticker": "083450.KQ",
-   "name": "GST",
-   "msg": "GST — 전량 손절: 현재 43,500원(-8.2%) · 매도 전량 · 43,500원 부근(지정가) | 손절선 44,065원(-7.0%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-15T10:21+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 456.88,
+   "lastAt": "2026-12-16T19:09:45-05:00"
   },
   {
    "id": "hold-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12151115",
@@ -476,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-17T09:05+09:00"
+ "checkedAt": "2026-12-17T09:09+09:00"
 }
