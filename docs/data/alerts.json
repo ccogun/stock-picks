@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.25,
-   "lastAt": "2026-12-17T05:36:43-05:00"
+   "last": 141.39,
+   "lastAt": "2026-12-17T05:40:49-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.25,
-   "lastAt": "2026-12-17T05:36:43-05:00"
+   "last": 141.39,
+   "lastAt": "2026-12-17T05:40:49-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.25,
-   "lastAt": "2026-12-17T05:36:43-05:00"
+   "last": 141.39,
+   "lastAt": "2026-12-17T05:40:49-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 39.59,
-   "lastAt": "2026-12-17T05:36:57-05:00"
+   "last": 39.63,
+   "lastAt": "2026-12-17T05:41:01-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 471.6,
-   "lastAt": "2026-12-17T05:37:00-05:00"
+   "last": 471.5,
+   "lastAt": "2026-12-17T05:40:52-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 471.6,
-   "lastAt": "2026-12-17T05:37:00-05:00"
-  },
-  {
-   "id": "hold-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12151333",
-   "kind": "holding",
-   "ticker": "067920.KQ",
-   "name": "이글루",
-   "msg": "이글루 — 남은 물량 정리: 현재 11,180원(-4.1%) · 매도 남은 물량 전부 · 11,180원 부근(지정가) | 최고 종가 13,880원에서 2ATR 넘게 하락(추적 손절선 11,295원)",
-   "active": false,
-   "hitAt": "2026-12-15T13:33+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 471.5,
+   "lastAt": "2026-12-17T05:40:52-05:00"
   },
   {
    "id": "hold-kw-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12151414",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-17T19:37+09:00"
+ "checkedAt": "2026-12-17T19:41+09:00"
 }
