@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.09,
-   "lastAt": "2026-12-16T23:57:18-05:00"
+   "last": 138.92,
+   "lastAt": "2026-12-17T00:01:45-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.09,
-   "lastAt": "2026-12-16T23:57:18-05:00"
+   "last": 138.92,
+   "lastAt": "2026-12-17T00:01:45-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.09,
-   "lastAt": "2026-12-16T23:57:18-05:00"
+   "last": 138.92,
+   "lastAt": "2026-12-17T00:01:45-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.84,
-   "lastAt": "2026-12-16T23:57:25-05:00"
+   "last": 37.69,
+   "lastAt": "2026-12-17T00:01:47-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 463.63,
-   "lastAt": "2026-12-16T23:57:18-05:00"
+   "last": 463.53,
+   "lastAt": "2026-12-17T00:01:43-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 463.63,
-   "lastAt": "2026-12-16T23:57:18-05:00"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12151319",
-   "kind": "holding",
-   "ticker": "059120.KQ",
-   "name": "아진엑스텍",
-   "msg": "아진엑스텍 — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 7,720원(-4.0%) · 손절선 7,476원까지 3.3% 남음",
-   "active": false,
-   "hitAt": "2026-12-15T13:19+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 463.53,
+   "lastAt": "2026-12-17T00:01:43-05:00"
   },
   {
    "id": "hold-2026-12-07-KOSDAQ-theme_cand-067920.KQ-12151333",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-17T13:57+09:00"
+ "checkedAt": "2026-12-17T14:01+09:00"
 }
