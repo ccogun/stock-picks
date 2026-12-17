@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:20+09:00",
+ "updated": "2026-12-18T05:20+09:00",
  "markets": {
   "KOSPI": {
    "phase": "after",
@@ -15,17 +15,17 @@
     {
      "ticker": "CPAY",
      "name": "Corpay",
-     "price": 463.97,
+     "price": 464.19,
      "signals": [
       "pullback"
      ],
      "why": [
       "20일선 눌림 반등"
      ],
-     "rs_pct": 89.2,
+     "rs_pct": 88.8,
      "flow": null,
-     "stop": 437.1,
-     "target": 517.7,
+     "stop": 437.17,
+     "target": 518.22,
      "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
