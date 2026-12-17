@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.84,
-   "lastAt": "2026-12-17T10:25:04-05:00"
+   "last": 144.95,
+   "lastAt": "2026-12-17T10:29:34-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.84,
-   "lastAt": "2026-12-17T10:25:04-05:00"
+   "last": 144.95,
+   "lastAt": "2026-12-17T10:29:34-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.84,
-   "lastAt": "2026-12-17T10:25:04-05:00"
+   "last": 144.95,
+   "lastAt": "2026-12-17T10:29:34-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 42.4,
-   "lastAt": "2026-12-17T10:25:02-05:00"
+   "last": 42.46,
+   "lastAt": "2026-12-17T10:29:34-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 486.69,
-   "lastAt": "2026-12-17T10:25:02-05:00"
+   "last": 486.2,
+   "lastAt": "2026-12-17T10:29:33-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 486.69,
-   "lastAt": "2026-12-17T10:25:02-05:00"
-  },
-  {
-   "id": "hold-kw-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12151414",
-   "kind": "holding",
-   "ticker": "294570.KQ",
-   "name": "쿠콘",
-   "msg": "쿠콘 — 영웅문 감시가 변경(29,150원): 현재 35,000원(+19.0%) · 자동감시주문 손절가 28,700원 → 29,150원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-15T14:14+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 486.2,
+   "lastAt": "2026-12-17T10:29:33-05:00"
   },
   {
    "id": "hold-2026-12-01-SP500-chart-LLY-12152335",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-18T00:25+09:00"
+ "checkedAt": "2026-12-18T00:29+09:00"
 }
