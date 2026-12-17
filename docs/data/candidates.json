@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:24+09:00",
+ "updated": "2026-12-18T01:52+09:00",
  "markets": {
   "KOSPI": {
    "phase": "after",
@@ -15,7 +15,7 @@
     {
      "ticker": "MRNA",
      "name": "Moderna",
-     "price": 274.715,
+     "price": 275.69,
      "signals": [
       "breakout"
      ],
@@ -24,8 +24,8 @@
      ],
      "rs_pct": 99.8,
      "flow": null,
-     "stop": 235.0,
-     "target": 354.14,
+     "stop": 235.98,
+     "target": 355.12,
      "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
@@ -34,17 +34,17 @@
     {
      "ticker": "NDAQ",
      "name": "Nasdaq, Inc.",
-     "price": 110.265,
+     "price": 110.72,
      "signals": [
       "pullback"
      ],
      "why": [
       "20일선 눌림 반등"
      ],
-     "rs_pct": 91.6,
+     "rs_pct": 92.0,
      "flow": null,
-     "stop": 105.13,
-     "target": 120.54,
+     "stop": 105.58,
+     "target": 121.0,
      "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
@@ -53,21 +53,40 @@
     {
      "ticker": "CPAY",
      "name": "Corpay",
-     "price": 462.06,
+     "price": 462.165,
      "signals": [
       "pullback"
      ],
      "why": [
       "20일선 눌림 반등"
      ],
-     "rs_pct": 89.0,
+     "rs_pct": 88.8,
      "flow": null,
-     "stop": 435.46,
-     "target": 515.26,
+     "stop": 435.57,
+     "target": 515.36,
      "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
      "score": 18.9
+    },
+    {
+     "ticker": "CTAS",
+     "name": "Cintas",
+     "price": 222.92,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 83.5,
+     "flow": null,
+     "stop": 215.79,
+     "target": 237.18,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.4
     }
    ]
   },
@@ -77,7 +96,7 @@
     {
      "ticker": "MRNA",
      "name": "Moderna, Inc.",
-     "price": 274.62,
+     "price": 275.8,
      "signals": [
       "breakout"
      ],
@@ -86,8 +105,8 @@
      ],
      "rs_pct": 99.0,
      "flow": null,
-     "stop": 234.91,
-     "target": 354.05,
+     "stop": 236.09,
+     "target": 355.23,
      "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
