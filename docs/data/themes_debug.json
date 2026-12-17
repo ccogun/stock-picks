@@ -4,16 +4,16 @@
    "no": 55,
    "name": "보안주(정보)",
    "totalCount": 53,
-   "changeRate": "6.50",
-   "riseCount": 46,
-   "fallCount": 6,
+   "changeRate": "6.68",
+   "riseCount": 49,
+   "fallCount": 3,
    "steadyCount": 1
   },
   {
    "no": 164,
    "name": "손해보험",
    "totalCount": 8,
-   "changeRate": "6.33",
+   "changeRate": "6.59",
    "riseCount": 8,
    "fallCount": 0,
    "steadyCount": 0
@@ -48,9 +48,9 @@
      "name": "RISING"
     },
     "fluctuationsRatio": "8.06",
-    "accumulatedTradingVolume": "213,225",
-    "accumulatedTradingValue": "4,775",
-    "localTradedAt": "2026-12-17T17:23:19+09:00",
+    "accumulatedTradingVolume": "214,689",
+    "accumulatedTradingValue": "4,808",
+    "localTradedAt": "2026-12-17T18:23:24+09:00",
     "marketValue": "30,821",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/085620",
     "newPcUrl": "https://stock.naver.com/domestic/stock/085620",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/085620_interest.png",
-    "accumulatedTradingVolumeRaw": "213225",
-    "accumulatedTradingValueRaw": "4775000000",
-    "marketValueRaw": "3082104000000",
+    "accumulatedTradingVolumeRaw": "214689",
+    "compareToPreviousClosePriceRaw": "1700",
     "closePriceRaw": "22800",
-    "compareToPreviousClosePriceRaw": "1700"
+    "accumulatedTradingValueRaw": "4808000000",
+    "marketValueRaw": "3082104000000"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "032830",
     "stockName": "삼성생명",
     "sosok": "0",
-    "closePrice": "261,000",
-    "compareToPreviousClosePrice": "15,500",
+    "closePrice": "264,000",
+    "compareToPreviousClosePrice": "18,500",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "6.31",
-    "accumulatedTradingVolume": "248,977",
-    "accumulatedTradingValue": "64,751",
-    "localTradedAt": "2026-12-17T17:23:18+09:00",
-    "marketValue": "522,000",
+    "fluctuationsRatio": "7.54",
+    "accumulatedTradingVolume": "249,447",
+    "accumulatedTradingValue": "64,875",
+    "localTradedAt": "2026-12-17T18:23:23+09:00",
+    "marketValue": "528,000",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/032830",
     "newPcUrl": "https://stock.naver.com/domestic/stock/032830",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/032830_interest.png",
-    "accumulatedTradingVolumeRaw": "248977",
-    "accumulatedTradingValueRaw": "64751000000",
-    "marketValueRaw": "52200000000000",
-    "closePriceRaw": "261000",
-    "compareToPreviousClosePriceRaw": "15500"
+    "accumulatedTradingVolumeRaw": "249447",
+    "compareToPreviousClosePriceRaw": "18500",
+    "closePriceRaw": "264000",
+    "accumulatedTradingValueRaw": "64875000000",
+    "marketValueRaw": "52800000000000"
    }
   ]
  }
