@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.06,
-   "lastAt": "2026-12-16T19:27:18-05:00"
+   "last": 137.7,
+   "lastAt": "2026-12-16T19:35:59-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.06,
-   "lastAt": "2026-12-16T19:27:18-05:00"
+   "last": 137.7,
+   "lastAt": "2026-12-16T19:35:59-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.06,
-   "lastAt": "2026-12-16T19:27:18-05:00"
+   "last": 137.7,
+   "lastAt": "2026-12-16T19:35:59-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 36.25,
-   "lastAt": "2026-12-16T19:27:28-05:00"
+   "last": 36.6,
+   "lastAt": "2026-12-16T19:36:38-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 456.15,
-   "lastAt": "2026-12-16T19:27:00-05:00"
+   "last": 458.51,
+   "lastAt": "2026-12-16T19:36:24-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 456.15,
-   "lastAt": "2026-12-16T19:27:00-05:00"
-  },
-  {
-   "id": "hold-kw-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12151125",
-   "kind": "holding",
-   "ticker": "294570.KQ",
-   "name": "쿠콘",
-   "msg": "쿠콘 — 영웅문 감시가 변경(28,700원): 현재 33,550원(+14.0%) · 자동감시주문 손절가 27,350원 → 28,700원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-15T11:25+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 458.51,
+   "lastAt": "2026-12-16T19:36:24-05:00"
   },
   {
    "id": "hold-2026-12-14-KOSDAQ-theme_cand-236200.KQ-12151307",
@@ -430,7 +419,18 @@
    "hitAt": "2026-12-17T09:27+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-11-KOSDAQ-theme_cand-388720.KQ-12170936",
+   "kind": "holding",
+   "ticker": "388720.KQ",
+   "name": "유일로보틱스",
+   "msg": "유일로보틱스 — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 61,100원(-3.8%) · 손절선 59,055원까지 3.5% 남음",
+   "active": false,
+   "hitAt": "2026-12-17T09:36+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-17T09:27+09:00"
+ "checkedAt": "2026-12-17T09:36+09:00"
 }
