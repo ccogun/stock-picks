@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.94,
-   "lastAt": "2026-12-16T22:19:18-05:00"
+   "last": 138.89,
+   "lastAt": "2026-12-16T22:27:18-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.94,
-   "lastAt": "2026-12-16T22:19:18-05:00"
+   "last": 138.89,
+   "lastAt": "2026-12-16T22:27:18-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.94,
-   "lastAt": "2026-12-16T22:19:18-05:00"
+   "last": 138.89,
+   "lastAt": "2026-12-16T22:27:18-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.68,
-   "lastAt": "2026-12-16T22:19:41-05:00"
+   "last": 37.66,
+   "lastAt": "2026-12-16T22:27:38-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 463.22,
-   "lastAt": "2026-12-16T22:19:33-05:00"
+   "last": 463.0,
+   "lastAt": "2026-12-16T22:27:23-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 463.22,
-   "lastAt": "2026-12-16T22:19:33-05:00"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme_cand-319400.KQ-12151315",
-   "kind": "holding",
-   "ticker": "319400.KQ",
-   "name": "현대무벡스",
-   "msg": "현대무벡스 — 전량 손절: 현재 18,520원(-7.6%) · 매도 전량 · 18,520원 부근(지정가) | 손절선 18,650원(-7.0%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-15T13:15+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 463.0,
+   "lastAt": "2026-12-16T22:27:23-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12151319",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-17T12:19+09:00"
+ "checkedAt": "2026-12-17T12:27+09:00"
 }
