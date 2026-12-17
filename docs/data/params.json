@@ -9,7 +9,7 @@
    "dividend": 0,
    "quality": 0,
    "reversal": 0,
-   "macd": -5,
+   "macd": -10,
    "bollinger": 5,
    "swing": -10,
    "trendline": 0,
@@ -125,6 +125,13 @@
    "old": 2,
    "new": 1,
    "reason": "테마 추천 평균 -2.3%p 부진 → 하루 1종목"
+  },
+  {
+   "at": "2026-12-17T09:32+09:00",
+   "param": "weight.macd",
+   "old": -5,
+   "new": -10,
+   "reason": "macd 신호 최근 26건 적중 34.6%, 평균 -1.26%p → 기준 강화"
   }
  ],
  "lastChange": {
@@ -135,7 +142,7 @@
   "breakout_vol": "2026-12-15T04:21+09:00",
   "weight.breakout": "2026-12-15T04:21+09:00",
   "rs_min": "2026-12-16T01:20+09:00",
-  "weight.macd": "2026-12-10T09:22+09:00",
+  "weight.macd": "2026-12-17T09:32+09:00",
   "weight.bollinger": "2026-12-11T01:21+09:00"
  }
 }
