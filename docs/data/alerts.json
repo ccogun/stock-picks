@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.8,
-   "lastAt": "2026-12-16T18:50:43-05:00"
+   "last": 137.4,
+   "lastAt": "2026-12-16T19:04:26-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.8,
-   "lastAt": "2026-12-16T18:50:43-05:00"
+   "last": 137.4,
+   "lastAt": "2026-12-16T19:04:26-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.8,
-   "lastAt": "2026-12-16T18:50:43-05:00"
+   "last": 137.4,
+   "lastAt": "2026-12-16T19:04:26-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 36.83,
-   "lastAt": "2026-12-16T18:50:55-05:00"
+   "last": 36.48,
+   "lastAt": "2026-12-16T19:05:28-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 457.85,
-   "lastAt": "2026-12-16T18:50:13-05:00"
+   "last": 457.32,
+   "lastAt": "2026-12-16T19:05:13-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 457.85,
-   "lastAt": "2026-12-16T18:50:13-05:00"
+   "last": 457.32,
+   "lastAt": "2026-12-16T19:05:13-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme_cand-319400.KQ-12150945",
@@ -419,7 +419,62 @@
    "hitAt": "2026-12-17T05:53+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12170905",
+   "kind": "holding",
+   "ticker": "059120.KQ",
+   "name": "아진엑스텍",
+   "msg": "아진엑스텍 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 7,970원(-0.9%) · 손절 7,476원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-17T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-10-KOSDAQ-theme_cand-058610.KQ-12170905",
+   "kind": "holding",
+   "ticker": "058610.KQ",
+   "name": "에스피지",
+   "msg": "에스피지 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 109,900원(-1.7%) · 손절 103,977원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-17T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-11-KOSDAQ-theme_cand-388720.KQ-12170905",
+   "kind": "holding",
+   "ticker": "388720.KQ",
+   "name": "유일로보틱스",
+   "msg": "유일로보틱스 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 62,400원(-1.7%) · 손절 59,055원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-17T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-15-KOSDAQ-theme-402030.KQ-12170905",
+   "kind": "holding",
+   "ticker": "402030.KQ",
+   "name": "코난테크놀로지",
+   "msg": "코난테크놀로지 — 경계 · 추가 매수 금지: 현재 16,480원(-5.5%) · 손절선 16,215원까지 1.6% 남음",
+   "active": false,
+   "hitAt": "2026-12-17T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-16-KOSPI-theme_lead-008970.KS-12170905",
+   "kind": "holding",
+   "ticker": "008970.KS",
+   "name": "KBI동양철관",
+   "msg": "KBI동양철관 — 영웅문 감시가 변경(1,407원): 현재 1,475원(+16.3%) · 자동감시주문 손절가 1,298원 → 1,407원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-17T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-17T08:50+09:00"
+ "checkedAt": "2026-12-17T09:05+09:00"
 }
