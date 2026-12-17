@@ -18,7 +18,7 @@ from notify import TOPIC, link, name_button, post
 
 STATE = DATA / "rec_notified.json"
 MAIN = {"combined": "종합", "theme": "이슈 테마", "investor": "투자자"}
-LEARN = {"chart": "차트", "strategy": "전략", "theme_cand": "테마 후보"}   # 단기 스윙은 숨김 모의 기록이라 알리지 않음
+LEARN = {"chart": "차트", "strategy": "전략", "theme_cand": "테마 후보", "theme_lead": "대장주 후보"}   # 단기 스윙은 숨김 모의 기록이라 알리지 않음
 URL = "https://ccogun.github.io/stock-picks/"
 
 
@@ -31,6 +31,18 @@ def px(v, cur):
 def send(title, msg, tags, pr=4, acts=None, ticker=None, name=None):
     # 학습용 묶음처럼 여러 종목이면 종목 버튼(acts)을 붙이고, 한 종목이면 알림을 누르면 바로 그 분석창
     return post(ticker, name, title, msg, tags, pr, acts if not ticker else None)
+
+
+def leader_of(theme):
+    """테마 대장주 한 줄: 오늘 그 테마에서 가장 많이 오른 종목(themes.json)"""
+    if not theme:
+        return ""
+    for t in load_json(DATA / "themes.json", {}).get("themes", []):
+        if t.get("name") == theme and t.get("top"):
+            x = t["top"][0]
+            chg = x.get("chg")
+            return f"대장주: {x.get('name')}" + (f" ({chg:+.1f}%)" if isinstance(chg, (int, float)) else "")
+    return ""
 
 
 def recent(iso, hours):
@@ -61,6 +73,18 @@ def main(init=False) -> None:
                 continue
             done_rec.add(p["id"])
             fg = (p.get("features") or {}).get("focus")
+            if p["method"] == "theme_lead" and g["r"] != "fail" and recent(p["recAt"], 3):
+                # 테마 대장주(학습용): 그 테마에서 그날 가장 많이 오른 종목 — 후발주와 같이 알림(12/18 사용자 요청)
+                cur, rp = p.get("currency"), p.get("recPrice")
+                pc = lambda v: f" ({(v / rp - 1) * 100:+.1f}%)" if v and rp else ""   # noqa: E731
+                lines = [f"기록가 {px(rp, cur)} · 테마 {p.get('theme') or ''}",
+                         (p.get("reasons") or ["", "", ""])[2][:90],
+                         f"손절 {px(p.get('stop'), cur)}{pc(p.get('stop'))} · 목표 {px(p.get('target'), cur)}{pc(p.get('target'))} · 최대 5거래일",
+                         "대장주 후보(학습용, 정식 추천 아님) — 이미 많이 오른 뒤라 추격 매수는 위험"]
+                if send(f"[테마 대장주/{p.get('theme') or ''}] {p['name']}", "\n".join(lines), ["crown"], 3,
+                        ticker=p["ticker"], name=p["name"]):
+                    sent += 1
+                continue
             if p["method"] == "theme_cand" and fg and g["r"] != "fail" and recent(p["recAt"], 3):
                 # 집중 테마(소프트웨어·보안·로봇) 후보는 묶음 대신 한 건씩 바로
                 cur, rp = p.get("currency"), p.get("recPrice")
@@ -70,6 +94,9 @@ def main(init=False) -> None:
                          (p.get("reasons") or ["", ""])[1][:90]]
                 if g["r"] == "warn" and g.get("why"):
                     lines.append("주의: " + g["why"][0])
+                ld = leader_of(p.get("theme"))
+                if ld:
+                    lines.append(ld)
                 lines.append("학습용 후보(정식 추천 아님) — 테마주는 변동이 커서 손절을 짧게")
                 if send(f"[집중 테마/{fg}] {p['name']}", "\n".join(lines), ["dart"], 4, ticker=p["ticker"], name=p["name"]):
                     sent += 1
@@ -117,6 +144,8 @@ def main(init=False) -> None:
                  f"손절 {px(sp, cur)}{pct(sp)} · 1차 목표 {px(tp, cur)}{pct(tp)}"]
         if g["r"] == "warn" and g["why"]:
             lines.append("주의: " + g["why"][0])
+        if p["method"] == "theme" and (ld := leader_of(p.get("theme"))):
+            lines.append(ld)
         lines.append("Claude 검토 대기(보통 1시간 안) — 승인 알림을 보고 사도 늦지 않으면 그게 더 안전해요")
         if send(f"[{MAIN[p['method']]}/매수] {p['name']}", "\n".join(lines), ["green_circle"], 4,
                 ticker=p["ticker"], name=p["name"]):
