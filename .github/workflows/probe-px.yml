@@ -1,0 +1,16 @@
+name: probe-px
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q yfinance pandas
+      - run: |
+          python - <<'PY'
+          import yfinance as yf
+          d=yf.download("069500.KS",start="2021-12-01",auto_adjust=True,progress=False)["Close"].dropna()
+          s=d.iloc[:,0] if hasattr(d,"columns") else d
+          print("PX "+";".join(f"{i.strftime('%Y-%m-%d')},{v:.0f}" for i,v in s.items()))
+          PY
