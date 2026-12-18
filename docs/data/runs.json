@@ -1,16 +1,5 @@
 [
  {
-  "at": "2026-12-09T01:20+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": [
-   "SP500:Waste Management"
-  ]
- },
- {
   "at": "2026-12-09T02:20+09:00",
   "scanned": [
    "SP500",
@@ -2103,6 +2092,15 @@
  },
  {
   "at": "2026-12-18T14:22+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-18T14:30+09:00",
   "scanned": [
    "KOSPI",
    "KOSDAQ",
