@@ -14,6 +14,26 @@
    "ticker": "012330.KS",
    "name": "현대모비스",
    "date": "2026-12-18",
+   "type": "기타",
+   "summary": "자동차 램프 사업부문 물적분할 결정 공시, 신설 '현대모비스 램프(가칭)' 분할기일 2027-04-01(서울경제 12/18 공시)",
+   "strength": "중",
+   "upcoming": false,
+   "source": "공시/서울경제"
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "date": "2026-12-18",
+   "type": "실적",
+   "summary": "2분기 매출 가이던스 680억$로 일부 기대(700억$↑) 하회, 자사주 360억$ 추가에도 12/18 장전 -6.5%(804$)·SNDK -6%(야후파이낸스 12/18)",
+   "strength": "중",
+   "upcoming": false,
+   "source": "Yahoo Finance"
+  },
+  {
+   "ticker": "012330.KS",
+   "name": "현대모비스",
+   "date": "2026-12-18",
    "type": "자사주",
    "summary": "램프 물적분할 반대 주식매수청구분 약 1.6조원(시총 약 4.5%) 전량 매입 후 내년 중 대부분 소각 방침, 장중 +7%(아이뉴스24 12/18)",
    "strength": "강",
@@ -359,57 +379,7 @@
    "strength": "약",
    "upcoming": false,
    "source": "브릿지경제"
-  },
-  {
-   "ticker": "RKT",
-   "name": "Rocket Companies",
-   "date": "2026-12-04",
-   "type": "내부자",
-   "summary": "10% 대주주 Jennifer Gilbert 약 6억$ 규모 지분 매도(Investing.com 12/7) — 매수 아닌 대규모 매도, 후보 근거 약화",
-   "strength": "중",
-   "upcoming": false,
-   "source": "Form 4/Investing.com"
-  },
-  {
-   "ticker": "FTNT",
-   "name": "Fortinet",
-   "date": "2026-12-04",
-   "type": "기타",
-   "summary": "UBS 기술 콘퍼런스(12/2) 발언·NSA 양자내성암호 권고 업종 강세로 12/3 +11%·12/4 +8.3%, 개별 공시·실적 변화 없음(Trefis 12/7)",
-   "strength": "약",
-   "upcoming": false,
-   "source": "Trefis/InvestorsHub"
-  },
-  {
-   "ticker": "FTNT",
-   "name": "Fortinet",
-   "date": "2026-12-04",
-   "type": "기타",
-   "summary": "Scotiabank 투자의견 '섹터 상회'로 상향·목표가 71% 상향에 장중 +6~8%(MarketBeat 12/4) — 애널리스트 의견, 숫자 재료 아님",
-   "strength": "약",
-   "upcoming": false,
-   "source": "MarketBeat/GuruFocus"
-  },
-  {
-   "ticker": "097950.KS",
-   "name": "CJ제일제당",
-   "date": "2026-12-04",
-   "type": "기타",
-   "summary": "정기 인사로 식품부문 박린·소재부문 김대현 대표 선임(MTN 12/4) — 경영진 교체, 숫자 재료 아님",
-   "strength": "약",
-   "upcoming": false,
-   "source": "MTN"
-  },
-  {
-   "ticker": "054920.KQ",
-   "name": "한컴위드",
-   "date": "2026-12-04",
-   "type": "기타",
-   "summary": "美 양자내성암호(PQC) 전환 권고·보안주 급등 여파로 양자암호 테마 동반 20%대 강세(와이드경제 12/4) — 테마 기대, 숫자 재료 아님",
-   "strength": "약",
-   "upcoming": false,
-   "source": "와이드경제"
   }
  ],
- "updated": "2026-12-18T20:55+09:00"
+ "updated": "2026-12-19T00:55+09:00"
 }
