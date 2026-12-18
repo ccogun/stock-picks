@@ -7405,15 +7405,15 @@
  },
  "011780.KS": {
   "per": null,
-  "fper": 6.787024,
+  "fper": 7.3712244,
   "pbr": null,
-  "dy": 0.0182,
+  "dy": 0.016399999999999998,
   "roe": 0.0583,
   "de": 0.12243,
   "payout": 0.115,
   "om": 0.05014,
   "sector": "Basic Materials",
-  "at": "2026-12-08T10:23+09:00"
+  "at": "2026-12-18T14:23+09:00"
  },
  "023530.KS": {
   "per": null,
@@ -10761,7 +10761,7 @@
   "payout": null,
   "om": null,
   "sector": null,
-  "at": "2026-12-08T10:23+09:00"
+  "at": "2026-12-18T14:23+09:00"
  },
  "487400.KQ": {
   "per": null,
@@ -19095,13 +19095,13 @@
   "per": null,
   "fper": null,
   "pbr": null,
-  "dy": 0.024700000000000003,
+  "dy": 0.0248,
   "roe": 0.063260004,
   "de": 0.07206,
   "payout": 0.3012,
   "om": 0.06848,
   "sector": "Communication Services",
-  "at": "2026-12-08T10:23+09:00"
+  "at": "2026-12-18T14:23+09:00"
  },
  "466410.KQ": {
   "per": null,
@@ -21874,5 +21874,29 @@
   "om": -0.73688006,
   "sector": "Healthcare",
   "at": "2026-12-18T10:25+09:00"
+ },
+ "027580.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": null,
+  "roe": null,
+  "de": null,
+  "payout": null,
+  "om": null,
+  "sector": null,
+  "at": "2026-12-18T14:23+09:00"
+ },
+ "418550.KQ": {
+  "per": null,
+  "fper": null,
+  "pbr": null,
+  "dy": 0.0,
+  "roe": -0.054569997,
+  "de": 0.20976,
+  "payout": 0.0,
+  "om": -0.25111,
+  "sector": "Technology",
+  "at": "2026-12-18T14:23+09:00"
  }
 }

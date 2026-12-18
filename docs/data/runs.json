@@ -1,22 +1,5 @@
 [
  {
-  "at": "2026-12-09T00:20+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": [
-   "SP500:Cboe Global Markets(strategy)",
-   "SP500:PTC Inc.(strategy)",
-   "SP500:Apollo Global Management(strategy)",
-   "SP500:Charter Communications(swing)",
-   "NASDAQ:Take-Two Interactive Software, Inc.(strategy)",
-   "NASDAQ:Booking Holdings Inc.(strategy)",
-   "NASDAQ:Adobe Inc.(strategy)"
-  ]
- },
- {
   "at": "2026-12-09T01:20+09:00",
   "scanned": [
    "SP500",
@@ -2117,5 +2100,14 @@
   "added": [
    "KOSDAQ:지투파워(테마 후보)"
   ]
+ },
+ {
+  "at": "2026-12-18T14:22+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": []
  }
 ]
