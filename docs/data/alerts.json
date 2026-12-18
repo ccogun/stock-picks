@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.2,
-   "lastAt": "2026-12-17T22:35:40-05:00"
+   "last": 144.34,
+   "lastAt": "2026-12-17T22:41:30-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.2,
-   "lastAt": "2026-12-17T22:35:40-05:00"
+   "last": 144.34,
+   "lastAt": "2026-12-17T22:41:30-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.2,
-   "lastAt": "2026-12-17T22:35:40-05:00"
+   "last": 144.34,
+   "lastAt": "2026-12-17T22:41:30-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 41.24,
-   "lastAt": "2026-12-17T22:35:39-05:00"
+   "last": 41.41,
+   "lastAt": "2026-12-17T22:41:38-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 490.8,
-   "lastAt": "2026-12-17T22:35:13-05:00"
+   "last": 491.0,
+   "lastAt": "2026-12-17T22:40:50-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 490.8,
-   "lastAt": "2026-12-17T22:35:13-05:00"
+   "last": 491.0,
+   "lastAt": "2026-12-17T22:40:50-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme_cand-048770.KQ-12161047",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-18T11:33+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-15-KOSDAQ-theme-402030.KQ-12181241",
+   "kind": "holding",
+   "ticker": "402030.KQ",
+   "name": "코난테크놀로지",
+   "msg": "코난테크놀로지 — 전량 손절: 현재 16,170원(-7.3%) · 매도 전량 · 16,170원 부근(지정가) | 손절선 16,215원(-7.0%) 이탈",
+   "active": false,
+   "hitAt": "2026-12-18T12:41+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-18T12:35+09:00"
+ "checkedAt": "2026-12-18T12:41+09:00"
 }
