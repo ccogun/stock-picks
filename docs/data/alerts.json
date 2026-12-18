@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.5,
-   "lastAt": "2026-12-17T19:09:40-05:00"
+   "last": 144.74,
+   "lastAt": "2026-12-17T19:15:22-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.5,
-   "lastAt": "2026-12-17T19:09:40-05:00"
+   "last": 144.74,
+   "lastAt": "2026-12-17T19:15:22-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.5,
-   "lastAt": "2026-12-17T19:09:40-05:00"
+   "last": 144.74,
+   "lastAt": "2026-12-17T19:15:22-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 41.55,
-   "lastAt": "2026-12-17T19:09:49-05:00"
+   "last": 41.71,
+   "lastAt": "2026-12-17T19:15:29-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 493.0,
-   "lastAt": "2026-12-17T19:09:30-05:00"
+   "last": 493.8,
+   "lastAt": "2026-12-17T19:15:23-05:00"
   },
   {
    "id": "amd-265",
@@ -87,41 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 493.0,
-   "lastAt": "2026-12-17T19:09:30-05:00"
-  },
-  {
-   "id": "hold-kw-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12160903",
-   "kind": "holding",
-   "ticker": "294570.KQ",
-   "name": "쿠콘",
-   "msg": "쿠콘 — 영웅문 감시가 변경(32,300원): 현재 37,100원(+26.1%) · 자동감시주문 손절가 29,150원 → 32,300원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-16T09:03+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-14-KOSDAQ-theme_cand-236200.KQ-12160907",
-   "kind": "holding",
-   "ticker": "236200.KQ",
-   "name": "슈프리마",
-   "msg": "슈프리마 — 전량 손절: 현재 64,100원(-7.5%) · 매도 전량 · 64,100원 부근(지정가) | 손절선 64,449원(-7.0%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-16T09:07+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme_cand-048770.KQ-12160928",
-   "kind": "holding",
-   "ticker": "048770.KQ",
-   "name": "TPC로보틱스",
-   "msg": "TPC로보틱스 — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 4,060원(-3.8%) · 손절선 3,925원까지 3.5% 남음",
-   "active": false,
-   "hitAt": "2026-12-16T09:28+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 493.8,
+   "lastAt": "2026-12-17T19:15:23-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12160951",
@@ -454,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-18T09:09+09:00"
+ "checkedAt": "2026-12-18T09:15+09:00"
 }
