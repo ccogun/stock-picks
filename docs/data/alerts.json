@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.58,
-   "lastAt": "2026-12-18T01:06:00-05:00"
+   "last": 143.7,
+   "lastAt": "2026-12-18T01:11:39-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.58,
-   "lastAt": "2026-12-18T01:06:00-05:00"
+   "last": 143.7,
+   "lastAt": "2026-12-18T01:11:39-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.58,
-   "lastAt": "2026-12-18T01:06:00-05:00"
+   "last": 143.7,
+   "lastAt": "2026-12-18T01:11:39-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 40.68,
-   "lastAt": "2026-12-18T01:06:00-05:00"
+   "last": 40.83,
+   "lastAt": "2026-12-18T01:11:59-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 487.28,
-   "lastAt": "2026-12-18T01:05:19-05:00"
+   "last": 488.0,
+   "lastAt": "2026-12-18T01:11:40-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 487.28,
-   "lastAt": "2026-12-18T01:05:19-05:00"
-  },
-  {
-   "id": "hold-2026-12-16-KOSPI-theme_lead-008970.KS-12161421",
-   "kind": "holding",
-   "ticker": "008970.KS",
-   "name": "KBI동양철관",
-   "msg": "KBI동양철관 — 절반 익절: 현재 1,458원(+14.9%) · 매도 절반 · 1,458원 부근(지정가) | 1차 목표 1,446원(+14.0%) 도달 — 나머지는 손절선을 매수가로 | 나머지 2차 목표 1,588원",
-   "active": false,
-   "hitAt": "2026-12-16T14:21+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 488.0,
+   "lastAt": "2026-12-18T01:11:40-05:00"
   },
   {
    "id": "hold-2026-12-08-SP500-chart-WM-12162331",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-18T15:06+09:00"
+ "checkedAt": "2026-12-18T15:12+09:00"
 }
