@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18T12:25+09:00",
+ "updated": "2026-12-18T13:22+09:00",
  "amt": 10000000,
  "all": {
-  "n": 363,
-  "pnl": -14781923,
-  "pnlNet": -20907923,
-  "avg": -0.41,
+  "n": 364,
+  "pnl": -13073680,
+  "pnlNet": -19222680,
+  "avg": -0.36,
   "win": 32,
-  "open": 156,
-  "bench": 1.17
+  "open": 157,
+  "bench": 1.36
  },
  "byMethod": {
   "chart": {
@@ -18,16 +18,16 @@
    "avg": -2.26,
    "win": 21,
    "open": 16,
-   "bench": -0.71
+   "bench": -0.68
   },
   "combined": {
    "n": 21,
-   "pnl": 5838786,
-   "pnlNet": 5381786,
-   "avg": 2.78,
+   "pnl": 5980721,
+   "pnlNet": 5523721,
+   "avg": 2.85,
    "win": 48,
    "open": 10,
-   "bench": 3.29
+   "bench": 3.71
   },
   "investor": {
    "n": 14,
@@ -40,12 +40,12 @@
   },
   "strategy": {
    "n": 165,
-   "pnl": -13698193,
-   "pnlNet": -16102193,
-   "avg": -0.83,
+   "pnl": -13829156,
+   "pnlNet": -16233156,
+   "avg": -0.84,
    "win": 32,
    "open": 69,
-   "bench": 1.02
+   "bench": 1.18
   },
   "swing": {
    "n": 13,
@@ -58,41 +58,41 @@
   },
   "theme": {
    "n": 30,
-   "pnl": 3562540,
-   "pnlNet": 2872540,
-   "avg": 1.19,
+   "pnl": 3678562,
+   "pnlNet": 2988562,
+   "avg": 1.23,
    "win": 37,
    "open": 12,
-   "bench": 1.74
+   "bench": 1.86
   },
   "theme_cand": {
-   "n": 54,
-   "pnl": 5382867,
-   "pnlNet": 4140867,
-   "avg": 1.0,
-   "win": 37,
-   "open": 22,
-   "bench": 1.62
+   "n": 55,
+   "pnl": 6886704,
+   "pnlNet": 5621704,
+   "avg": 1.25,
+   "win": 38,
+   "open": 23,
+   "bench": 1.85
   },
   "theme_lead": {
    "n": 18,
-   "pnl": 1697010,
-   "pnlNet": 1283010,
-   "avg": 0.94,
+   "pnl": 1774422,
+   "pnlNet": 1360422,
+   "avg": 0.99,
    "win": 33,
    "open": 15,
-   "bench": 0.64
+   "bench": 1.49
   }
  },
  "byRegion": {
   "KR": {
-   "n": 192,
-   "pnl": 14822682,
-   "pnlNet": 10406682,
-   "avg": 0.77,
+   "n": 193,
+   "pnl": 16530924,
+   "pnlNet": 12091924,
+   "avg": 0.86,
    "win": 36,
-   "open": 86,
-   "bench": 2.63
+   "open": 87,
+   "bench": 2.97
   },
   "US": {
    "n": 171,
@@ -106,7 +106,7 @@
  },
  "exits": {
   "손절": 145,
-  "보유 중": 135,
+  "보유 중": 136,
   "본전 정리": 34,
   "추적 손절": 28,
   "1차 익절 후 보유": 17,
@@ -134,9 +134,9 @@
    "r": 24.8
   },
   {
-   "name": "삼성E&A",
-   "m": "strategy",
-   "r": 23.3
+   "name": "iRhythm Holdings",
+   "m": "investor",
+   "r": 22.9
   }
  ],
  "worst": [
@@ -295,8 +295,8 @@
    ],
    [
     "2026-12-18",
-    -9064985,
-    75709950,
+    -8987065,
+    88710670,
     336
    ]
   ],
@@ -417,8 +417,8 @@
    ],
    [
     "2026-12-18",
-    20539620,
-    61329445,
+    20617539,
+    74330165,
     165
    ]
   ],
@@ -547,23 +547,23 @@
  },
  "v2": {
   "all": {
-   "n": 363,
-   "old": -0.4,
-   "new": -0.28,
+   "n": 364,
+   "old": -0.35,
+   "new": -0.23,
    "oldWin": 32,
    "newWin": 37
   },
   "good": {
-   "n": 59,
-   "old": -2.17,
-   "new": -1.27,
-   "oldWin": 29,
-   "newWin": 34
+   "n": 58,
+   "old": -2.16,
+   "new": -1.24,
+   "oldWin": 28,
+   "newWin": 33
   },
   "weak": {
-   "n": 304,
-   "old": -0.05,
-   "new": -0.09,
+   "n": 306,
+   "old": -0.01,
+   "new": -0.04,
    "oldWin": 33,
    "newWin": 38
   },
@@ -927,12 +927,13 @@
   "2026-12-18-KOSDAQ-theme_lead-032190.KQ": false,
   "2026-12-18-KOSDAQ-theme_lead-424760.KQ": false,
   "2026-12-18-KOSDAQ-theme_lead-129920.KQ": false,
-  "2026-12-18-KOSDAQ-theme_cand-476830.KQ": true,
+  "2026-12-18-KOSDAQ-theme_cand-476830.KQ": false,
   "2026-12-18-KOSDAQ-theme_lead-397030.KQ": true,
   "2026-12-18-KOSDAQ-theme_lead-461030.KQ": false,
   "2026-12-18-KOSDAQ-theme_lead-389470.KQ": false,
   "2026-12-18-KOSDAQ-theme_cand-493280.KQ": false,
   "2026-12-18-KOSPI-theme_cand-034020.KS": false,
-  "2026-12-18-KOSDAQ-theme_lead-046120.KQ": false
+  "2026-12-18-KOSDAQ-theme_lead-046120.KQ": false,
+  "2026-12-18-KOSDAQ-theme_cand-388050.KQ": false
  }
 }

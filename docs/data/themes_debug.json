@@ -4,19 +4,19 @@
    "no": 597,
    "name": "오가노이드",
    "totalCount": 9,
-   "changeRate": "5.74",
+   "changeRate": "6.50",
    "riseCount": 7,
    "fallCount": 2,
    "steadyCount": 0
   },
   {
-   "no": 615,
-   "name": "2026 하반기 신규상장",
-   "totalCount": 46,
-   "changeRate": "5.08",
-   "riseCount": 24,
-   "fallCount": 20,
-   "steadyCount": 2
+   "no": 401,
+   "name": "원자력발전소 해체",
+   "totalCount": 15,
+   "changeRate": "4.79",
+   "riseCount": 13,
+   "fallCount": 2,
+   "steadyCount": 0
   }
  ],
  "detailSample": {
@@ -48,9 +48,9 @@
      "name": "RISING"
     },
     "fluctuationsRatio": "6.95",
-    "accumulatedTradingVolume": "255,362",
-    "accumulatedTradingValue": "70,296",
-    "localTradedAt": "2026-12-18T12:24:19+09:00",
+    "accumulatedTradingVolume": "282,963",
+    "accumulatedTradingValue": "77,924",
+    "localTradedAt": "2026-12-18T13:20:19+09:00",
     "marketValue": "290,743",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -73,19 +73,19 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
+     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국",
-     "name": "KOSPI"
+     "nationName": "대한민국"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/329180",
     "newPcUrl": "https://stock.naver.com/domestic/stock/329180",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/329180_interest.png",
-    "accumulatedTradingVolumeRaw": "255362",
-    "closePriceRaw": "277000",
     "compareToPreviousClosePriceRaw": "18000",
-    "accumulatedTradingValueRaw": "70296000000",
-    "marketValueRaw": "29074259325000"
+    "accumulatedTradingVolumeRaw": "282963",
+    "accumulatedTradingValueRaw": "77924000000",
+    "marketValueRaw": "29074259325000",
+    "closePriceRaw": "277000"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "009540",
     "stockName": "HD한국조선해양",
     "sosok": "0",
-    "closePrice": "252,500",
-    "compareToPreviousClosePrice": "11,000",
+    "closePrice": "253,000",
+    "compareToPreviousClosePrice": "11,500",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "4.55",
-    "accumulatedTradingVolume": "100,723",
-    "accumulatedTradingValue": "25,533",
-    "localTradedAt": "2026-12-18T12:24:19+09:00",
-    "marketValue": "178,702",
+    "fluctuationsRatio": "4.76",
+    "accumulatedTradingVolume": "111,619",
+    "accumulatedTradingValue": "28,282",
+    "localTradedAt": "2026-12-18T13:20:19+09:00",
+    "marketValue": "179,056",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -127,19 +127,19 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
+     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국",
-     "name": "KOSPI"
+     "nationName": "대한민국"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/009540",
     "newPcUrl": "https://stock.naver.com/domestic/stock/009540",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/009540_interest.png",
-    "accumulatedTradingVolumeRaw": "100723",
-    "closePriceRaw": "252500",
-    "compareToPreviousClosePriceRaw": "11000",
-    "accumulatedTradingValueRaw": "25533000000",
-    "marketValueRaw": "17870211790000"
+    "compareToPreviousClosePriceRaw": "11500",
+    "accumulatedTradingVolumeRaw": "111619",
+    "accumulatedTradingValueRaw": "28282000000",
+    "marketValueRaw": "17905598348000",
+    "closePriceRaw": "253000"
    }
   ]
  }
