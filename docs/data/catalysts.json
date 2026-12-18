@@ -91,6 +91,16 @@
    "source": "CEO스코어데일리"
   },
   {
+   "ticker": "LLY",
+   "name": "Lilly (Eli)",
+   "date": "2026-12-17",
+   "type": "계약",
+   "summary": "펩티드림과 2016년 PDPS 펩타이드 기술이전 제휴 확대, 릴리가 선급금 6,500만$ 지급(마일스톤 미공개, Business Wire 12/17) — 릴리 규모 대비 소액",
+   "strength": "약",
+   "upcoming": false,
+   "source": "Business Wire/BioSpace"
+  },
+  {
    "ticker": "267260.KS",
    "name": "HD현대일렉트릭",
    "date": "2026-12-16",
@@ -401,5 +411,5 @@
    "source": "와이드경제"
   }
  ],
- "updated": "2026-12-18T14:55+09:00"
+ "updated": "2026-12-18T20:55+09:00"
 }
