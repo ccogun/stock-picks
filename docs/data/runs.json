@@ -1,25 +1,5 @@
 [
  {
-  "at": "2026-12-09T10:20+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "ETF_KR"
-  ],
-  "added": [
-   "KOSPI:NC(strategy)",
-   "KOSPI:HL만도(strategy)",
-   "KOSPI:HMM(종합)",
-   "KOSPI:HL만도(종합)",
-   "KOSDAQ:케이사인(테마)",
-   "KOSDAQ:아진엑스텍(테마)",
-   "KOSDAQ:현대무벡스(테마 후보)",
-   "KOSDAQ:한라캐스트(테마 후보)",
-   "KOSDAQ:펄어비스(테마 후보)",
-   "KOSDAQ:TPC로보틱스(테마 후보)"
-  ]
- },
- {
   "at": "2026-12-09T10:44+09:00",
   "scanned": [
    "KOSPI",
@@ -2101,6 +2081,15 @@
  },
  {
   "at": "2026-12-18T23:20+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-19T00:20+09:00",
   "scanned": [
    "SP500",
    "NASDAQ",
