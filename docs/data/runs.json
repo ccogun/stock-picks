@@ -1,16 +1,5 @@
 [
  {
-  "at": "2026-12-09T12:22+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "ETF_KR"
-  ],
-  "added": [
-   "KOSPI:KT&G(strategy)"
-  ]
- },
- {
   "at": "2026-12-09T13:20+09:00",
   "scanned": [
    "KOSPI",
@@ -2088,6 +2077,15 @@
  },
  {
   "at": "2026-12-19T01:56+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-19T03:22+09:00",
   "scanned": [
    "SP500",
    "NASDAQ",
