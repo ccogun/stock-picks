@@ -909,7 +909,327 @@
     "chg": 15.55,
     "cls": "miss"
    }
+  ],
+  "2026-12-18": [
+   {
+    "code": "000157",
+    "name": "두산2우B",
+    "mk": "KOSPI",
+    "chg": 24.15,
+    "cls": "miss"
+   },
+   {
+    "code": "009240",
+    "name": "한샘",
+    "mk": "KOSPI",
+    "chg": 20.84,
+    "cls": "miss"
+   },
+   {
+    "code": "005430",
+    "name": "한국공항",
+    "mk": "KOSPI",
+    "chg": 12.16,
+    "cls": "miss"
+   },
+   {
+    "code": "019685",
+    "name": "대교우B",
+    "mk": "KOSPI",
+    "chg": 11.11,
+    "cls": "miss"
+   },
+   {
+    "code": "033240",
+    "name": "자화전자",
+    "mk": "KOSPI",
+    "chg": 9.3,
+    "cls": "miss"
+   },
+   {
+    "code": "017960",
+    "name": "한국카본",
+    "mk": "KOSPI",
+    "chg": 8.18,
+    "cls": "miss"
+   },
+   {
+    "code": "017370",
+    "name": "우신시스템",
+    "mk": "KOSPI",
+    "chg": 7.85,
+    "cls": "miss"
+   },
+   {
+    "code": "000155",
+    "name": "두산우",
+    "mk": "KOSPI",
+    "chg": 7.62,
+    "cls": "miss"
+   },
+   {
+    "code": "020120",
+    "name": "키다리스튜디오",
+    "mk": "KOSPI",
+    "chg": 7.34,
+    "cls": "miss"
+   },
+   {
+    "code": "000150",
+    "name": "두산",
+    "mk": "KOSPI",
+    "chg": 7.01,
+    "cls": "theme",
+    "theme": "로봇(산업용/협동로봇 등)"
+   },
+   {
+    "code": "105840",
+    "name": "우진",
+    "mk": "KOSPI",
+    "chg": 6.79,
+    "cls": "theme",
+    "theme": "원자력발전소 해체"
+   },
+   {
+    "code": "024090",
+    "name": "디씨엠",
+    "mk": "KOSPI",
+    "chg": 6.74,
+    "cls": "miss"
+   },
+   {
+    "code": "008355",
+    "name": "남선알미우",
+    "mk": "KOSPI",
+    "chg": 6.74,
+    "cls": "miss"
+   },
+   {
+    "code": "329180",
+    "name": "HD현대중공업",
+    "mk": "KOSPI",
+    "chg": 6.37,
+    "cls": "pick",
+    "pick": "2026-12-18-KOSPI-theme_lead-329180.KS",
+    "method": "theme_lead",
+    "recDate": "2026-12-18",
+    "theme": "조선"
+   },
+   {
+    "code": "000230",
+    "name": "일동홀딩스",
+    "mk": "KOSPI",
+    "chg": 6.3,
+    "cls": "miss"
+   },
+   {
+    "code": "006490",
+    "name": "프리티",
+    "mk": "KOSPI",
+    "chg": 6.23,
+    "cls": "miss"
+   },
+   {
+    "code": "088790",
+    "name": "진도",
+    "mk": "KOSPI",
+    "chg": 6.01,
+    "cls": "miss"
+   },
+   {
+    "code": "012330",
+    "name": "현대모비스",
+    "mk": "KOSPI",
+    "chg": 5.9,
+    "cls": "pick",
+    "pick": "2026-12-16-KOSPI-theme_cand-012330.KS",
+    "method": "theme_cand",
+    "recDate": "2026-12-16",
+    "theme": "피지컬 AI/휴머노이드 로봇"
+   },
+   {
+    "code": "029460",
+    "name": "케이씨",
+    "mk": "KOSPI",
+    "chg": 5.82,
+    "cls": "miss"
+   },
+   {
+    "code": "000720",
+    "name": "현대건설",
+    "mk": "KOSPI",
+    "chg": 5.61,
+    "cls": "theme",
+    "theme": "원자력발전소 해체"
+   },
+   {
+    "code": "0012G0",
+    "name": "다비오",
+    "mk": "KOSDAQ",
+    "chg": 181.0,
+    "cls": "miss"
+   },
+   {
+    "code": "498150",
+    "name": "엠비디",
+    "mk": "KOSDAQ",
+    "chg": 30.0,
+    "cls": "theme",
+    "theme": "오가노이드"
+   },
+   {
+    "code": "0015S0",
+    "name": "페스카로",
+    "mk": "KOSDAQ",
+    "chg": 29.93,
+    "cls": "miss"
+   },
+   {
+    "code": "371950",
+    "name": "풍원정밀",
+    "mk": "KOSDAQ",
+    "chg": 29.9,
+    "cls": "miss"
+   },
+   {
+    "code": "021045",
+    "name": "대호특수강우",
+    "mk": "KOSDAQ",
+    "chg": 29.88,
+    "cls": "miss"
+   },
+   {
+    "code": "461030",
+    "name": "아이엠비디엑스",
+    "mk": "KOSDAQ",
+    "chg": 29.86,
+    "cls": "pick",
+    "pick": "2026-12-18-KOSDAQ-theme_lead-461030.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-18",
+    "theme": "유전자 치료제/분석"
+   },
+   {
+    "code": "032190",
+    "name": "다우데이타",
+    "mk": "KOSDAQ",
+    "chg": 29.85,
+    "cls": "pick",
+    "pick": "2026-12-18-KOSDAQ-theme_lead-032190.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-18",
+    "theme": "보안주(정보)"
+   },
+   {
+    "code": "046120",
+    "name": "오르비텍",
+    "mk": "KOSDAQ",
+    "chg": 29.13,
+    "cls": "pick",
+    "pick": "2026-12-18-KOSDAQ-theme_lead-046120.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-18",
+    "theme": "원자력발전소 해체"
+   },
+   {
+    "code": "115440",
+    "name": "우리넷",
+    "mk": "KOSDAQ",
+    "chg": 26.67,
+    "cls": "theme",
+    "theme": "광통신(광케이블/광섬유 등)"
+   },
+   {
+    "code": "056360",
+    "name": "코위버",
+    "mk": "KOSDAQ",
+    "chg": 23.92,
+    "cls": "pick",
+    "pick": "2026-12-18-KOSDAQ-theme_cand-056360.KQ",
+    "method": "theme_cand",
+    "recDate": "2026-12-18",
+    "theme": "양자암호/양자컴퓨팅"
+   },
+   {
+    "code": "062970",
+    "name": "한국첨단소재",
+    "mk": "KOSDAQ",
+    "chg": 17.09,
+    "cls": "pick",
+    "pick": "2026-12-18-KOSDAQ-theme_lead-062970.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-18",
+    "theme": "광통신(광케이블/광섬유 등)"
+   },
+   {
+    "code": "051780",
+    "name": "큐로홀딩스",
+    "mk": "KOSDAQ",
+    "chg": 16.96,
+    "cls": "miss"
+   },
+   {
+    "code": "012210",
+    "name": "삼미금속",
+    "mk": "KOSDAQ",
+    "chg": 16.83,
+    "cls": "miss"
+   },
+   {
+    "code": "464280",
+    "name": "티디에스팜",
+    "mk": "KOSDAQ",
+    "chg": 16.78,
+    "cls": "miss"
+   },
+   {
+    "code": "389030",
+    "name": "지니너스",
+    "mk": "KOSDAQ",
+    "chg": 15.38,
+    "cls": "miss"
+   },
+   {
+    "code": "493410",
+    "name": "넥스아이",
+    "mk": "KOSDAQ",
+    "chg": 15.27,
+    "cls": "theme",
+    "theme": "면역항암제"
+   },
+   {
+    "code": "053290",
+    "name": "NE능률",
+    "mk": "KOSDAQ",
+    "chg": 14.45,
+    "cls": "miss"
+   },
+   {
+    "code": "297890",
+    "name": "HB솔루션",
+    "mk": "KOSDAQ",
+    "chg": 14.15,
+    "cls": "miss"
+   },
+   {
+    "code": "456160",
+    "name": "지투지바이오",
+    "mk": "KOSDAQ",
+    "chg": 13.66,
+    "cls": "miss"
+   },
+   {
+    "code": "397030",
+    "name": "에이프릴바이오",
+    "mk": "KOSDAQ",
+    "chg": 13.62,
+    "cls": "pick",
+    "pick": "2026-12-18-KOSDAQ-theme_lead-397030.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-18",
+    "theme": "면역항암제"
+   }
   ]
  },
- "updated": "2026-12-17T23:23+09:00"
+ "updated": "2026-12-18T16:25+09:00"
 }
