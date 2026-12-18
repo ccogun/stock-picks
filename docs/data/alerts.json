@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.2,
-   "lastAt": "2026-12-17T19:04:59-05:00"
+   "last": 144.5,
+   "lastAt": "2026-12-17T19:09:40-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.2,
-   "lastAt": "2026-12-17T19:04:59-05:00"
+   "last": 144.5,
+   "lastAt": "2026-12-17T19:09:40-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.2,
-   "lastAt": "2026-12-17T19:04:59-05:00"
+   "last": 144.5,
+   "lastAt": "2026-12-17T19:09:40-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 41.33,
-   "lastAt": "2026-12-17T19:05:28-05:00"
+   "last": 41.55,
+   "lastAt": "2026-12-17T19:09:49-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 491.17,
-   "lastAt": "2026-12-17T19:05:25-05:00"
+   "last": 493.0,
+   "lastAt": "2026-12-17T19:09:30-05:00"
   },
   {
    "id": "amd-265",
@@ -87,41 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 491.17,
-   "lastAt": "2026-12-17T19:05:25-05:00"
-  },
-  {
-   "id": "hold-2026-12-01-SP500-strategy-WAT-12152347",
-   "kind": "holding",
-   "ticker": "WAT",
-   "name": "Waters Corporation",
-   "msg": "Waters Corporation — 경계 · 추가 매수 금지: 현재 $456.47(-3.2%) · 손절선 $441.46까지 3.4% 남음",
-   "active": false,
-   "hitAt": "2026-12-15T23:47+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12160803",
-   "kind": "holding",
-   "ticker": "059120.KQ",
-   "name": "아진엑스텍",
-   "msg": "아진엑스텍 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 7,980원(-0.7%) · 손절 7,476원(-7.0%)",
-   "active": false,
-   "hitAt": "2026-12-16T08:03+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-10-KOSDAQ-theme_cand-058610.KQ-12160903",
-   "kind": "holding",
-   "ticker": "058610.KQ",
-   "name": "에스피지",
-   "msg": "에스피지 — 보유 · 보유 기한(5거래일) 지남: 현재 113,000원(+1.1%) · 1차 익절 127,455원, 손절 103,977원",
-   "active": false,
-   "hitAt": "2026-12-16T09:03+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 493.0,
+   "lastAt": "2026-12-17T19:09:30-05:00"
   },
   {
    "id": "hold-kw-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12160903",
@@ -452,7 +419,40 @@
    "hitAt": "2026-12-18T09:05+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-10-KOSDAQ-theme_cand-058610.KQ-12180909",
+   "kind": "holding",
+   "ticker": "058610.KQ",
+   "name": "에스피지",
+   "msg": "에스피지 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 108,700원(-2.8%) · 손절 103,977원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-18T09:09+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-11-KOSDAQ-theme_cand-388720.KQ-12180909",
+   "kind": "holding",
+   "ticker": "388720.KQ",
+   "name": "유일로보틱스",
+   "msg": "유일로보틱스 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 61,400원(-3.3%) · 손절 59,055원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-18T09:09+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-14-KOSDAQ-theme_cand-096530.KQ-12180909",
+   "kind": "holding",
+   "ticker": "096530.KQ",
+   "name": "씨젠",
+   "msg": "씨젠 — 보유 · 보유 기한(5거래일) 지남: 현재 26,150원(+0.2%) · 1차 익절 29,754원, 손절 24,273원",
+   "active": false,
+   "hitAt": "2026-12-18T09:09+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-18T09:05+09:00"
+ "checkedAt": "2026-12-18T09:09+09:00"
 }
