@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.13,
-   "lastAt": "2026-12-18T00:19:24-05:00"
+   "last": 143.75,
+   "lastAt": "2026-12-18T00:27:19-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.13,
-   "lastAt": "2026-12-18T00:19:24-05:00"
+   "last": 143.75,
+   "lastAt": "2026-12-18T00:27:19-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.13,
-   "lastAt": "2026-12-18T00:19:24-05:00"
+   "last": 143.75,
+   "lastAt": "2026-12-18T00:27:19-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 41.17,
-   "lastAt": "2026-12-18T00:19:37-05:00"
+   "last": 40.89,
+   "lastAt": "2026-12-18T00:28:07-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 490.39,
-   "lastAt": "2026-12-18T00:18:59-05:00"
+   "last": 488.85,
+   "lastAt": "2026-12-18T00:27:59-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 490.39,
-   "lastAt": "2026-12-18T00:18:59-05:00"
+   "last": 488.85,
+   "lastAt": "2026-12-18T00:27:59-05:00"
   },
   {
    "id": "hold-2026-12-16-KOSPI-theme_lead-008970.KS-12161333",
@@ -419,7 +419,29 @@
    "hitAt": "2026-12-18T12:41+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-18-KOSDAQ-theme_cand-056360.KQ-12181428",
+   "kind": "holding",
+   "ticker": "056360.KQ",
+   "name": "코위버",
+   "msg": "코위버 — 영웅문 감시가 변경(7,180원): 현재 8,530원(+14.7%) · 자동감시주문 손절가 6,910원 → 7,180원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-18T14:28+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_cand-056360.KQ-12181428",
+   "kind": "holding",
+   "ticker": "056360.KQ",
+   "name": "코위버",
+   "msg": "코위버 — 절반 익절: 현재 8,530원(+14.7%) · 매도 절반 · 8,530원 부근(지정가) | 1차 목표 8,476원(+14.0%) 도달 — 나머지는 손절선을 매수가로 | 나머지 2차 목표 9,308원",
+   "active": false,
+   "hitAt": "2026-12-18T14:28+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-18T14:19+09:00"
+ "checkedAt": "2026-12-18T14:28+09:00"
 }
