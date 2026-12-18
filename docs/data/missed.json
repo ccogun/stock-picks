@@ -912,74 +912,74 @@
   ],
   "2026-12-18": [
    {
-    "code": "005320",
-    "name": "온타이드",
-    "mk": "KOSPI",
-    "chg": 24.56,
-    "cls": "miss"
-   },
-   {
     "code": "000157",
     "name": "두산2우B",
     "mk": "KOSPI",
-    "chg": 23.01,
+    "chg": 22.44,
+    "cls": "miss"
+   },
+   {
+    "code": "005320",
+    "name": "온타이드",
+    "mk": "KOSPI",
+    "chg": 22.15,
     "cls": "miss"
    },
    {
     "code": "009240",
     "name": "한샘",
     "mk": "KOSPI",
-    "chg": 20.14,
+    "chg": 18.56,
     "cls": "miss"
    },
    {
     "code": "005430",
     "name": "한국공항",
     "mk": "KOSPI",
-    "chg": 10.83,
+    "chg": 12.36,
     "cls": "miss"
-   },
-   {
-    "code": "007570",
-    "name": "일양약품",
-    "mk": "KOSPI",
-    "chg": 10.42,
-    "cls": "theme",
-    "theme": "백신/진단시약/방역(신종플루, AI 등)"
    },
    {
     "code": "033240",
     "name": "자화전자",
     "mk": "KOSPI",
-    "chg": 9.53,
-    "cls": "miss"
-   },
-   {
-    "code": "000155",
-    "name": "두산우",
-    "mk": "KOSPI",
-    "chg": 9.42,
+    "chg": 9.77,
     "cls": "miss"
    },
    {
     "code": "017960",
     "name": "한국카본",
     "mk": "KOSPI",
-    "chg": 8.81,
+    "chg": 9.36,
     "cls": "miss"
+   },
+   {
+    "code": "000155",
+    "name": "두산우",
+    "mk": "KOSPI",
+    "chg": 8.97,
+    "cls": "miss"
+   },
+   {
+    "code": "007570",
+    "name": "일양약품",
+    "mk": "KOSPI",
+    "chg": 8.55,
+    "cls": "theme",
+    "theme": "백신/진단시약/방역(신종플루, AI 등)"
    },
    {
     "code": "020120",
     "name": "키다리스튜디오",
     "mk": "KOSPI",
-    "chg": 7.72,
+    "chg": 7.98,
     "cls": "miss"
    },
    {
     "code": "105840",
     "name": "우진",
     "mk": "KOSPI",
-    "chg": 7.56,
+    "chg": 7.78,
     "cls": "theme",
     "theme": "원자력발전소 해체"
    },
@@ -987,7 +987,7 @@
     "code": "329180",
     "name": "HD현대중공업",
     "mk": "KOSPI",
-    "chg": 7.53,
+    "chg": 7.72,
     "cls": "pick",
     "pick": "2026-12-18-KOSPI-theme_lead-329180.KS",
     "method": "theme_lead",
@@ -998,9 +998,16 @@
     "code": "000150",
     "name": "두산",
     "mk": "KOSPI",
-    "chg": 6.85,
+    "chg": 7.48,
     "cls": "theme",
     "theme": "로봇(산업용/협동로봇 등)"
+   },
+   {
+    "code": "088790",
+    "name": "진도",
+    "mk": "KOSPI",
+    "chg": 7.07,
+    "cls": "miss"
    },
    {
     "code": "008355",
@@ -1010,17 +1017,10 @@
     "cls": "miss"
    },
    {
-    "code": "088790",
-    "name": "진도",
-    "mk": "KOSPI",
-    "chg": 6.71,
-    "cls": "miss"
-   },
-   {
     "code": "012330",
     "name": "현대모비스",
     "mk": "KOSPI",
-    "chg": 6.54,
+    "chg": 6.41,
     "cls": "pick",
     "pick": "2026-12-16-KOSPI-theme_cand-012330.KS",
     "method": "theme_cand",
@@ -1035,39 +1035,39 @@
     "cls": "miss"
    },
    {
+    "code": "002810",
+    "name": "삼영무역",
+    "mk": "KOSPI",
+    "chg": 6.16,
+    "cls": "miss"
+   },
+   {
+    "code": "028050",
+    "name": "삼성E&A",
+    "mk": "KOSPI",
+    "chg": 5.99,
+    "cls": "miss"
+   },
+   {
     "code": "024090",
     "name": "디씨엠",
     "mk": "KOSPI",
-    "chg": 5.85,
+    "chg": 5.93,
     "cls": "miss"
    },
    {
     "code": "000720",
     "name": "현대건설",
     "mk": "KOSPI",
-    "chg": 5.74,
+    "chg": 5.87,
     "cls": "theme",
     "theme": "원자력발전소 해체"
-   },
-   {
-    "code": "028050",
-    "name": "삼성E&A",
-    "mk": "KOSPI",
-    "chg": 5.7,
-    "cls": "miss"
-   },
-   {
-    "code": "002810",
-    "name": "삼영무역",
-    "mk": "KOSPI",
-    "chg": 5.69,
-    "cls": "miss"
    },
    {
     "code": "0012G0",
     "name": "다비오",
     "mk": "KOSDAQ",
-    "chg": 174.5,
+    "chg": 182.5,
     "cls": "miss"
    },
    {
@@ -1125,7 +1125,7 @@
     "code": "046120",
     "name": "오르비텍",
     "mk": "KOSDAQ",
-    "chg": 29.0,
+    "chg": 26.56,
     "cls": "pick",
     "pick": "2026-12-18-KOSDAQ-theme_lead-046120.KQ",
     "method": "theme_lead",
@@ -1136,22 +1136,15 @@
     "code": "115440",
     "name": "우리넷",
     "mk": "KOSDAQ",
-    "chg": 24.91,
+    "chg": 22.27,
     "cls": "theme",
     "theme": "광통신(광케이블/광섬유 등)"
-   },
-   {
-    "code": "012210",
-    "name": "삼미금속",
-    "mk": "KOSDAQ",
-    "chg": 20.69,
-    "cls": "miss"
    },
    {
     "code": "056360",
     "name": "코위버",
     "mk": "KOSDAQ",
-    "chg": 18.68,
+    "chg": 18.95,
     "cls": "pick",
     "pick": "2026-12-18-KOSDAQ-theme_cand-056360.KQ",
     "method": "theme_cand",
@@ -1162,21 +1155,35 @@
     "code": "389030",
     "name": "지니너스",
     "mk": "KOSDAQ",
-    "chg": 17.81,
+    "chg": 18.61,
+    "cls": "miss"
+   },
+   {
+    "code": "012210",
+    "name": "삼미금속",
+    "mk": "KOSDAQ",
+    "chg": 17.66,
     "cls": "miss"
    },
    {
     "code": "464280",
     "name": "티디에스팜",
     "mk": "KOSDAQ",
-    "chg": 16.33,
+    "chg": 14.99,
+    "cls": "miss"
+   },
+   {
+    "code": "051780",
+    "name": "큐로홀딩스",
+    "mk": "KOSDAQ",
+    "chg": 14.35,
     "cls": "miss"
    },
    {
     "code": "062970",
     "name": "한국첨단소재",
     "mk": "KOSDAQ",
-    "chg": 15.81,
+    "chg": 14.32,
     "cls": "pick",
     "pick": "2026-12-18-KOSDAQ-theme_lead-062970.KQ",
     "method": "theme_lead",
@@ -1184,53 +1191,46 @@
     "theme": "광통신(광케이블/광섬유 등)"
    },
    {
-    "code": "493410",
-    "name": "넥스아이",
-    "mk": "KOSDAQ",
-    "chg": 15.27,
-    "cls": "theme",
-    "theme": "면역항암제"
-   },
-   {
     "code": "487400",
     "name": "케이앤에스아이앤씨",
     "mk": "KOSDAQ",
-    "chg": 14.68,
-    "cls": "miss"
-   },
-   {
-    "code": "456160",
-    "name": "지투지바이오",
-    "mk": "KOSDAQ",
-    "chg": 14.04,
+    "chg": 14.26,
     "cls": "miss"
    },
    {
     "code": "297890",
     "name": "HB솔루션",
     "mk": "KOSDAQ",
-    "chg": 14.02,
+    "chg": 13.75,
     "cls": "miss"
    },
    {
-    "code": "051780",
-    "name": "큐로홀딩스",
+    "code": "052460",
+    "name": "아이크래프트",
     "mk": "KOSDAQ",
-    "chg": 13.91,
+    "chg": 13.68,
     "cls": "miss"
    },
    {
     "code": "397030",
     "name": "에이프릴바이오",
     "mk": "KOSDAQ",
-    "chg": 13.68,
+    "chg": 13.62,
     "cls": "pick",
     "pick": "2026-12-18-KOSDAQ-theme_lead-397030.KQ",
     "method": "theme_lead",
     "recDate": "2026-12-18",
     "theme": "면역항암제"
+   },
+   {
+    "code": "471800",
+    "name": "에이엘로봇",
+    "mk": "KOSDAQ",
+    "chg": 13.38,
+    "cls": "theme",
+    "theme": "피지컬 AI/휴머노이드 로봇"
    }
   ]
  },
- "updated": "2026-12-18T19:23+09:00"
+ "updated": "2026-12-18T20:13+09:00"
 }
