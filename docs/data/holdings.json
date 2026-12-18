@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:11",
+ "updated": "2026-12-18T10:13",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -224,6 +224,15 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 11860,
+   "at": "2026-12-18"
+  },
+  {
+   "id": "2026-12-18-KOSDAQ-theme_cand-056360.KQ",
+   "ticker": "056360.KQ",
+   "name": "코위버",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 7530,
    "at": "2026-12-18"
   }
  ],
@@ -837,6 +846,14 @@
    "u": 1797556309346,
    "ticker": "072950.KQ",
    "name": "빛샘전자",
+   "by": "체결 수집기"
+  },
+  "2026-12-18-KOSDAQ-theme_cand-056360.KQ": {
+   "price": 7530,
+   "at": "2026-12-18",
+   "u": 1797556436044,
+   "ticker": "056360.KQ",
+   "name": "코위버",
    "by": "체결 수집기"
   }
  },
