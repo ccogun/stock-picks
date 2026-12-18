@@ -18,7 +18,8 @@
   "flow_bonus": 5,
   "theme_max": 1,
   "breakout_vol": 2.0,
-  "rs_min": 80
+  "rs_min": 80,
+  "investor_stop": 0.09
  },
  "history": [
   {
@@ -132,6 +133,13 @@
    "old": -5,
    "new": -10,
    "reason": "macd 신호 최근 26건 적중 34.6%, 평균 -1.26%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-18T09:30+09:00",
+   "param": "investor_stop",
+   "old": 0.08,
+   "new": 0.09,
+   "reason": "투자자 방식 손절 비율 62% → 손절 폭 확대"
   }
  ],
  "lastChange": {
@@ -143,6 +151,7 @@
   "weight.breakout": "2026-12-15T04:21+09:00",
   "rs_min": "2026-12-16T01:20+09:00",
   "weight.macd": "2026-12-17T09:32+09:00",
-  "weight.bollinger": "2026-12-11T01:21+09:00"
+  "weight.bollinger": "2026-12-11T01:21+09:00",
+  "investor_stop": "2026-12-18T09:30+09:00"
  }
 }
