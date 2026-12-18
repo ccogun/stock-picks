@@ -594,7 +594,7 @@
   "industry": "Insurance - Diversified",
   "summaryEn": "Berkshire Hathaway Inc., together with its subsidiaries, engages in the insurance, freight rail transportation, and utility businesses. The company provides property, casualty, life, accident, and health insurance and reinsurance; operates railroad systems in North America; generates, transmits, stores, and distributes electricity from natural gas, coal, wind, solar, hydroelectric, nuclear, and ge",
   "ko": "버크셔 해서웨이. 워런 버핏이 이끈 지주회사로 보험(가이코)·철도·에너지 사업과 대규모 주식 투자를 합니다.",
-  "at": "2026-12-18T09:30+09:00"
+  "at": "2026-12-18T09:59+09:00"
  },
  "AAPL": {
   "summary": "애플은 스마트폰, 개인용 컴퓨터, 태블릿, 웨어러블 및 액세서리를 설계, 제조 및 판매하고 다양한 관련 서비스를 판매한다. 제품 카테고리는 iPhone, Mac, iPad, Wearables, Home 및 액세서리를 포함한다. 소프트웨어 플랫폼은 iOS, iPadOS, macOS, watchOS 및 tvOS를 포함한다.",
@@ -1549,7 +1549,7 @@
   "industry": "Beverages - Wineries & Distilleries",
   "summaryEn": "Brown-Forman Corporation, together with its subsidiaries, manufactures, distills, bottles, imports, exports, markets, and sells a variety of alcohol beverages. The company provides spirits, wines, whiskey spirits, whiskey-based flavored liqueurs, ready-to-drink cocktails, ready-to-pour products, vodkas, tequilas, gin, brandy, rum, bourbons, and liqueurs.",
   "ko": "잭다니엘 위스키로 유명한 미국 주류 회사로, 우드포드 리저브·핀리커 진 등 증류주를 만들어 세계 각국에 판매한다.",
-  "at": "2026-12-18T09:30+09:00"
+  "at": "2026-12-18T09:59+09:00"
  },
  "035900.KQ": {
   "sector": "코스닥 오락·문화",
@@ -2402,5 +2402,71 @@
   "summaryEn": "Humana Inc. provides medical and specialty insurance products in the United States.",
   "at": "2026-12-17T00:32+09:00",
   "ko": "미국 건강보험사로 메디케어 어드밴티지(고령자 보험)가 주력이며 1차 진료·약국 서비스도 운영한다."
+ },
+ "129920.KQ": {
+  "sector": "코스닥 기계·장비",
+  "industry": "기계",
+  "summary": "동사는 1995년 대성정공으로 설립, 2001년 대성하이텍으로 법인 전환하고, 2014년 일본 NOMURA DS 인수로 스위스턴 자동선반 기술 확보함. 2022년 코스닥 상장, 베트남 DSNOMURA VINA, 루마니아 대성디펜테크 등 6개 종속회사 보유 중임. 동사는 정밀부품, 스위스턴 자동선반, 컴팩트 머시닝 센터 제조 및 판매를 주 사업으로 하며, 방산, 로봇, AI 데이터센터 냉각, 의료기기로 전방산업 확대하고 있음.",
+  "at": "2026-12-18T09:59+09:00"
+ },
+ "424760.KQ": {
+  "sector": "코스닥 IT 서비스",
+  "industry": "IT서비스",
+  "summary": "동사는 2009년 정보보안사업 설립을 목적으로 시작해, 2023년에 아이비케이에스제18호기업인수목적 주식회사와 합병을 완료함. 차세대 방화벽, 통합 관제 시스템, 취약점 점검 등 네트워크 및 보안 솔루션 구축과 운영을 주요 사업으로 함. 초기 보안 컨설팅부터 시스템 구축, 유지관리까지 원스톱 통합 보안 서비스 체계를 확립하고, AI 기반 안티드론 등 융합 보안 분야로 사업을 확대하고 있음.",
+  "at": "2026-12-18T09:59+09:00"
+ },
+ "032190.KQ": {
+  "sector": "코스닥 유통",
+  "industry": "증권",
+  "summary": "동사는 1992년 설립된 IT 솔루션 및 금융 서비스 기업으로, 1999년 코스닥 시장에 상장되었음. 키움증권, 키움저축은행 등 251개의 연결대상 종속회사를 보유하고 있으며, S/W 및 H/W 유통, VAN사업, 전자지급결제대행(PG) 사업을 영위하고 있음. 종속회사를 통해 금융투자업, 상호저축은행업, 집합투자업, 여신전문금융업 등 다양한 금융 서비스를 제공하고 있음.",
+  "at": "2026-12-18T09:59+09:00"
+ },
+ "189330.KQ": {
+  "sector": "코스닥 IT 서비스",
+  "industry": "IT서비스",
+  "summary": "동사는 2010년 설립, 2021년 코스닥 상장한 AI 전문기업임. AI Infra, Vision AI, Digital Twin 3개 사업부문에서 5개 솔루션을 전개하고 있음. GPU 오케스트레이션 솔루션 'AstraGo' 기반으로 글로벌 기업과 협력하며 데이터센터 시장 확대하고, Vision AI는 XAIVA와 VidiGo를 통해 다양한 산업에 적용하고 있음.",
+  "at": "2026-12-18T09:59+09:00"
+ },
+ "384470.KQ": {
+  "sector": "코스닥 IT 서비스",
+  "industry": "건강관리기술",
+  "summary": "동사는 2012년 AI 기반 3D 의료 영상 분석 솔루션 기업으로 설립되었으며, 2020년 유럽법인, 2021년 미국법인을 설립해 해외 진출을 본격화함. 주요 제품은 'AVIEW' 브랜드 솔루션으로, 폐암, 만성폐쇄성폐질환, 관상동맥석회화 진단 보조 서비스를 제공함. 국립암센터, 독일 HANSE, 이탈리아 ILSP 등의 글로벌 폐암검진 사업을 수주하며 시장을 선도하고, 심장CT, 두경부CT 영역으로 솔루션 확대를 추진하고 있음.",
+  "at": "2026-12-18T09:59+09:00"
+ },
+ "329180.KS": {
+  "sector": "코스피 운송장비·부품",
+  "industry": "조선",
+  "summary": "동사는 2019년 에이치디한국조선해양에서 물적분할되어 설립된 조선 전문 기업으로 2021년 유가증권시장에 상장함. 지배기업인 HD현대중공업과 4개의 연결대상 종속기업을 보유, 주요 종속회사로는 HD현대엠엔에스와 HD현대엔진 유한회사가 있음. 조선사업에서는 원유운반선, 컨테이너선, LNG선, 군함 등 일반상선과 고부가가치 가스선을 건조하며, 해양플랜트사업에서는 원유 생산·저장설비 및 발전·화공플랜트 공사를 수행함.",
+  "at": "2026-12-18T09:59+09:00"
+ },
+ "062970.KQ": {
+  "sector": "코스닥 전기·전자",
+  "industry": "통신장비",
+  "summary": "동사는 1999년 광통신 유선통신기기 관련 제품의 연구개발, 제조·판매업을 목적으로 설립되었으며, 2019년 코스닥시장에 상장함. 당기 중 퀀텀에이아이솔루션, 라이브커넥션, 한국첨단솔루션 등 다수의 자회사를 신규 설립 및 지분 매입하여 사업 영역을 확장함. 동사는 독자 개발한 평판형광회로(PLC) 원천기술을 바탕으로 PLC 광 파워 분배기와 PLC 광 파장 분할기 등을 세계시장과 국내 통신 3사에 공급하고 있음.",
+  "at": "2026-12-18T09:59+09:00"
+ },
+ "190510.KQ": {
+  "sector": "코스닥 전기·전자",
+  "industry": "핸드셋",
+  "summary": "동사는 2004년 설립, 2015년 코스닥 상장한 카메라 모듈 전문 기업으로, NAMUGA PHUTHO를 통해 제조 및 판매를 하고 있음. 스마트폰·태블릿용 카메라 모듈과 3D 깊이 인식 센싱 모듈 주력 생산, 삼성전자와 거래하며 드론, 자동차, 로봇으로 확대 중임. OIS 모듈 등 고부가가치 제품 기술을 강화하고, 자동차 및 XR 기기 시장 대응을 위한 기술 개발과 장비 내재화를 추진하고 있음.",
+  "at": "2026-12-18T09:59+09:00"
+ },
+ "049480.KQ": {
+  "sector": "코스닥 IT 서비스",
+  "industry": "컴퓨터와주변기기",
+  "summary": "동사는 1992년 컴퓨터 및 관련 기자재 제조/판매업, 통신장비 제조 및 소프트웨어 개발업 등을 영위할 목적으로 설립되고, 2001년 코스닥에 상장됨. 주요 종속회사로 데이타솔루션, 시큐웨이브, 오픈인텔렉스 등 7개를 보유하고 있음. 동사는 하이브리드 멀티클라우드, 네트워크 보안, ADC 및 네트워크 인프라, ITO 서비스를 4대 사업으로 하며, 글로벌 파트너들과 전략적 협력관계를 구축하고 있음.",
+  "at": "2026-12-18T09:59+09:00"
+ },
+ "056360.KQ": {
+  "sector": "코스닥 전기·전자",
+  "industry": "통신장비",
+  "summary": "동사는 2000년 유·무선 통신장비 개발 및 판매를 목적으로 설립되었으며, 2001년 코스닥시장에 상장됨. 100% 지분을 보유한 자회사 위버브릿지(주)는 무선이동 단말장비 개발 및 제조를 영위하고 있음. 동사는 광전송장비 및 양자암호 전문기업으로서 MSPP, PTN(POTN), CWDM, ROADM 등 광통신 장비를 개발·제조하여 KT, LG U+, SKT 등 기간 통신사업자에게 공급하고 있음.",
+  "at": "2026-12-18T09:59+09:00"
+ },
+ "072950.KQ": {
+  "sector": "코스닥 전기·전자",
+  "industry": "전자장비와기기",
+  "summary": "동사는 1998년 LED 표시모듈 제조 및 판매 목적으로 설립되었고, 2012년 코스닥에 상장함. 2024년 방산사업부 지분취득 후 2025년 흡수합병하여 방위산업으로 확장하고, 비엔에프머티리얼즈를 종속회사로 보유하고 있음. LED, 광통신, 네트워크, 방산사업부와 종속회사의 솔더사업부가 전광판 시스템, 광선로부품, 초고속전송망기기, 국방무기용 케이블, 솔더 등을 제조·판매하고 있음.",
+  "at": "2026-12-18T09:59+09:00"
  }
 }

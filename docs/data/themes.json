@@ -1,145 +1,284 @@
 {
- "updated": "2026-12-18T09:28+09:00",
+ "updated": "2026-12-18T09:55+09:00",
  "mode": "실전",
  "max": 1,
  "themes": [
   {
    "no": "586",
    "name": "광통신(광케이블/광섬유 등)",
-   "chg": 4.18,
-   "chg3": 4.08,
-   "up": 11,
+   "chg": 6.4,
+   "chg3": 5.95,
+   "up": 15,
    "flat": 0,
-   "down": 4,
+   "down": 0,
    "kind": "산업·기술",
-   "score": 6.22,
+   "score": 9.38,
    "desc": "광통신은 빛을 이용해 데이터를 전송하는 통신 기술. 광섬유와 광케이블을 통해 대용량 데이터를 고속·장거리로 전달할 수 있는 것이 특징. 기존 구리선 기반 통신 대비 전송 속도가 빠르고 전력 손실이 적어 데이터센터, 5G 통신망, AI 인프라, 해저케이블 등 네트워크 인프라 전반에 활용되고 있음. AI·클라우드 확산에 따른 데이터 트래픽 증가로 광통신 인프라",
    "focusHot": false,
    "hot": true,
+   "why": "한국첨단소재 22%↑ 주도, 오늘 공시·뉴스 미확인 — 근거 불확실(12/18)",
+   "whyDate": "2026-12-18",
    "top": [
     {
      "name": "한국첨단소재",
      "ticker": "062970.KQ",
      "market": "KOSDAQ",
-     "chg": 22.22
-    },
-    {
-     "name": "자람테크놀로지",
-     "ticker": "389020.KQ",
-     "market": "KOSDAQ",
-     "chg": 14.37
+     "chg": 23.75
     },
     {
      "name": "우리넷",
      "ticker": "115440.KQ",
      "market": "KOSDAQ",
-     "chg": 9.54
+     "chg": 20.51
+    },
+    {
+     "name": "자람테크놀로지",
+     "ticker": "389020.KQ",
+     "market": "KOSDAQ",
+     "chg": 11.5
     },
     {
      "name": "RF머트리얼즈",
      "ticker": "327260.KQ",
      "market": "KOSDAQ",
-     "chg": 4.14
+     "chg": 5.29
     },
     {
      "name": "라이콤",
      "ticker": "388790.KQ",
      "market": "KOSDAQ",
-     "chg": 2.72
+     "chg": 4.72
     },
     {
      "name": "머큐리",
      "ticker": "100590.KQ",
      "market": "KOSDAQ",
-     "chg": 2.71
+     "chg": 3.9
     }
    ],
    "count": 15,
    "leaders": [
     {
      "name": "한국첨단소재",
-     "chg": 22.22
+     "chg": 23.75
     },
     {
-     "name": "자람테크놀로지",
-     "chg": 14.37
+     "name": "우리넷",
+     "chg": 20.51
     }
+   ],
+   "picked": [
+    "빛샘전자"
    ]
   },
   {
    "no": "30",
    "name": "조선",
-   "chg": 4.0,
-   "chg3": 2.3,
+   "chg": 4.68,
+   "chg3": 3.17,
    "up": 6,
    "flat": 0,
    "down": 0,
    "kind": "산업·기술",
-   "score": 5.15,
+   "score": 6.26,
    "desc": "조선업은 해운업, 수산업, 군수산업, 관광산업 등에 사용되는 각종 선박 건조 및 에너지와 자원의 개발, 가공, 저장 등에 사용되는 장비와 설비 등을 개발/생산하는 산업임. 국내 조선업체들은 세계적 수준의 기술력, 생산력, 경영능력을 보유. 특히, 미국 조선업 재건 프로젝트인 '마스가(MASGA)'가 본격화됨에 따라 한국 조선업계의 수혜가 전망되고 있음.",
    "focusHot": false,
    "hot": true,
+   "why": "한화오션 LNG선 10척 3.2조 수주(12/9)·美 NDAA 함정예산에 마스가 기대, 기관 매수(매일신문 12/17)",
+   "whyDate": "2026-12-18",
    "top": [
     {
      "name": "HD현대중공업",
      "ticker": "329180.KS",
      "market": "KOSPI",
-     "chg": 4.21
+     "chg": 6.5
     },
     {
      "name": "HD한국조선해양",
      "ticker": "009540.KS",
      "market": "KOSPI",
-     "chg": 3.89
+     "chg": 4.7
     },
     {
      "name": "삼성중공업",
      "ticker": "010140.KS",
      "market": "KOSPI",
-     "chg": 3.63
+     "chg": 4.41
     },
     {
      "name": "HJ중공업",
      "ticker": "097230.KS",
      "market": "KOSPI",
-     "chg": 3.17
-    },
-    {
-     "name": "대한조선",
-     "ticker": "439260.KS",
-     "market": "KOSPI",
-     "chg": 2.41
+     "chg": 3.26
     },
     {
      "name": "한화오션",
      "ticker": "042660.KS",
      "market": "KOSPI",
-     "chg": 2.12
+     "chg": 3.08
+    },
+    {
+     "name": "대한조선",
+     "ticker": "439260.KS",
+     "market": "KOSPI",
+     "chg": 2.79
     }
    ],
    "count": 6,
    "leaders": [
     {
      "name": "HD현대중공업",
-     "chg": 4.21
+     "chg": 6.5
     },
     {
      "name": "HD한국조선해양",
-     "chg": 3.89
+     "chg": 4.7
+    }
+   ]
+  },
+  {
+   "no": "597",
+   "name": "오가노이드",
+   "chg": 4.37,
+   "chg3": -1.98,
+   "up": 8,
+   "flat": 0,
+   "down": 1,
+   "kind": "산업·기술",
+   "score": 3.38,
+   "desc": "오가노이드는 줄기세포를 배양해 인체 장기와 유사한 구조와 기능을 구현한 3차원(3D) 세포 모델을 의미. 실제 장기의 생리적 특성을 모사할 수 있어 신약 후보물질의 효능·독성 평가, 질병 모델 연구, 맞춤형 치료제 개발 등에 활용되고 있음. 기존 동물실험 대비 정확도와 재현성이 높다는 점에서 대체 시험법으로 주목받고 있으며, 제약·바이오 산업의 연구개발 효",
+   "focusHot": false,
+   "hot": true,
+   "top": [
+    {
+     "name": "엠비디",
+     "ticker": "498150.KQ",
+     "market": "KOSDAQ",
+     "chg": 27.4
+    },
+    {
+     "name": "토모큐브",
+     "ticker": "475960.KQ",
+     "market": "KOSDAQ",
+     "chg": 6.09
+    },
+    {
+     "name": "오가노이드사이언스",
+     "ticker": "476040.KQ",
+     "market": "KOSDAQ",
+     "chg": 2.57
+    },
+    {
+     "name": "일신바이오",
+     "ticker": "068330.KQ",
+     "market": "KOSDAQ",
+     "chg": 1.26
+    },
+    {
+     "name": "JW중외제약",
+     "ticker": "001060.KS",
+     "market": "KOSPI",
+     "chg": 0.82
+    },
+    {
+     "name": "티앤알바이오팹",
+     "ticker": "246710.KQ",
+     "market": "KOSDAQ",
+     "chg": 0.71
+    }
+   ],
+   "count": 9,
+   "leaders": [
+    {
+     "name": "엠비디",
+     "chg": 27.4
+    },
+    {
+     "name": "토모큐브",
+     "chg": 6.09
     }
    ]
   },
   {
    "no": "92",
    "name": "통신장비",
-   "chg": 2.16,
-   "chg3": 1.27,
-   "up": 38,
-   "flat": 2,
-   "down": 8,
+   "chg": 3.53,
+   "chg3": 2.16,
+   "up": 40,
+   "flat": 1,
+   "down": 7,
    "kind": "산업·기술",
-   "score": 2.79,
+   "score": 4.61,
    "desc": "통신용 시험 및 계측장비, 중계기, 기지국안테나, 각종 관련 부품 등의 유무선 통신장비 관련 업체군들. 통신장비산업의 업황은 관련 서비스 사업자들의 네트워크 투자 추이와 스마트폰 등 기술 진화에 큰 영향을 받음. 차세대 통신망에 대한 투자 및 스마트폰 활성화에 따른 관련투자 확대로 수혜가 예상됨.",
+   "focusHot": false,
+   "hot": true,
+   "why": "광통신주(한국첨단소재·자람테크) 동반 급등, 오늘 공시·뉴스 미확인 — 근거 불확실(12/18)",
+   "whyDate": "2026-12-18",
+   "top": [
+    {
+     "name": "한국첨단소재",
+     "ticker": "062970.KQ",
+     "market": "KOSDAQ",
+     "chg": 23.75
+    },
+    {
+     "name": "우리넷",
+     "ticker": "115440.KQ",
+     "market": "KOSDAQ",
+     "chg": 20.51
+    },
+    {
+     "name": "자람테크놀로지",
+     "ticker": "389020.KQ",
+     "market": "KOSDAQ",
+     "chg": 11.5
+    },
+    {
+     "name": "에치에프알",
+     "ticker": "230240.KQ",
+     "market": "KOSDAQ",
+     "chg": 9.92
+    },
+    {
+     "name": "쏘닉스",
+     "ticker": "088280.KQ",
+     "market": "KOSDAQ",
+     "chg": 6.92
+    },
+    {
+     "name": "우리로",
+     "ticker": "046970.KQ",
+     "market": "KOSDAQ",
+     "chg": 6.53
+    }
+   ],
+   "count": 47,
+   "leaders": [
+    {
+     "name": "한국첨단소재",
+     "chg": 23.75
+    },
+    {
+     "name": "우리넷",
+     "chg": 20.51
+    }
+   ],
+   "cand": {
+    "name": "우리로",
+    "chg": 6.5
+   }
+  },
+  {
+   "no": "426",
+   "name": "양자암호/양자컴퓨팅",
+   "chg": 3.45,
+   "chg3": 1.57,
+   "up": 19,
+   "flat": 1,
+   "down": 7,
+   "kind": "산업·기술",
+   "score": 4.24,
+   "desc": "양자암호는 양자 역학의 원리를 응용하여 만든 보안성이 우수한 암호 체계. 양자컴퓨팅, 양자통신, 양자센서, 양자보안 등이 양자 기술을 활용. 양자컴퓨팅은 양자역학의 기본 원리를 활용해 기존의 컴퓨터가 처리하기 어려운 복잡한 계산을 효율적으로 수행하는 컴퓨팅 기술이며, 양자통신은 양자의 특성·중첩성을 이용하여 송·수신자간 원거리통신 시 비밀키를 안전하게 전송",
    "focusHot": false,
    "hot": true,
    "top": [
@@ -147,61 +286,128 @@
      "name": "한국첨단소재",
      "ticker": "062970.KQ",
      "market": "KOSDAQ",
-     "chg": 22.22
-    },
-    {
-     "name": "자람테크놀로지",
-     "ticker": "389020.KQ",
-     "market": "KOSDAQ",
-     "chg": 14.37
+     "chg": 23.75
     },
     {
      "name": "우리넷",
      "ticker": "115440.KQ",
      "market": "KOSDAQ",
-     "chg": 9.54
+     "chg": 20.51
     },
     {
-     "name": "쏘닉스",
-     "ticker": "088280.KQ",
+     "name": "라닉스",
+     "ticker": "317120.KQ",
      "market": "KOSDAQ",
-     "chg": 7.25
+     "chg": 11.99
     },
     {
-     "name": "에치에프알",
-     "ticker": "230240.KQ",
+     "name": "한컴위드",
+     "ticker": "054920.KQ",
      "market": "KOSDAQ",
-     "chg": 5.47
+     "chg": 6.72
     },
     {
-     "name": "다산네트웍스",
-     "ticker": "039560.KQ",
+     "name": "우리로",
+     "ticker": "046970.KQ",
      "market": "KOSDAQ",
-     "chg": 5.05
+     "chg": 6.53
+    },
+    {
+     "name": "코위버",
+     "ticker": "056360.KQ",
+     "market": "KOSDAQ",
+     "chg": 5.21
     }
    ],
-   "count": 47,
+   "count": 27,
    "leaders": [
     {
      "name": "한국첨단소재",
-     "chg": 22.22
+     "chg": 23.75
     },
     {
-     "name": "자람테크놀로지",
-     "chg": 14.37
+     "name": "우리넷",
+     "chg": 20.51
+    }
+   ],
+   "cand": {
+    "name": "코위버",
+    "chg": 5.2
+   }
+  },
+  {
+   "no": "543",
+   "name": "의료AI",
+   "chg": 3.2,
+   "chg3": 0.36,
+   "up": 23,
+   "flat": 2,
+   "down": 3,
+   "kind": "산업·기술",
+   "score": 3.38,
+   "desc": "의료 진단/치료/결과, 신약 개발, 유전체 분석 등을 포함한 환자의 경험을 지원하고 개선할 목적으로 ML(머신 러닝), NLP(자연어 처리), DL(딥 러닝) 및 기타 AI 지원 툴 등을 사용하여 의료영역과 AI를 결합한 의료 서비스. 건강정보를 모아둔 빅데이터와 AI 기술을 통해 의료 서비스의 기능을 강화하고 편리하게 만든 서비스로 대량의 의료 데이터 분",
+   "focusHot": false,
+   "hot": true,
+   "top": [
+    {
+     "name": "코어라인소프트",
+     "ticker": "384470.KQ",
+     "market": "KOSDAQ",
+     "chg": 19.52
+    },
+    {
+     "name": "뷰노",
+     "ticker": "338220.KQ",
+     "market": "KOSDAQ",
+     "chg": 9.93
+    },
+    {
+     "name": "온코크로스",
+     "ticker": "382150.KQ",
+     "market": "KOSDAQ",
+     "chg": 8.42
+    },
+    {
+     "name": "쓰리빌리언",
+     "ticker": "394800.KQ",
+     "market": "KOSDAQ",
+     "chg": 7.57
+    },
+    {
+     "name": "루닛",
+     "ticker": "328130.KQ",
+     "market": "KOSDAQ",
+     "chg": 7.14
+    },
+    {
+     "name": "제이에스링크",
+     "ticker": "127120.KQ",
+     "market": "KOSDAQ",
+     "chg": 6.44
+    }
+   ],
+   "count": 27,
+   "leaders": [
+    {
+     "name": "코어라인소프트",
+     "chg": 19.52
+    },
+    {
+     "name": "뷰노",
+     "chg": 9.93
     }
    ]
   },
   {
    "no": "99",
    "name": "지능형로봇/인공지능(AI)",
-   "chg": 1.17,
-   "chg3": -2.35,
-   "up": 39,
-   "flat": 3,
-   "down": 30,
+   "chg": 1.97,
+   "chg3": -1.85,
+   "up": 43,
+   "flat": 4,
+   "down": 25,
    "kind": "산업·기술",
-   "score": -0.01,
+   "score": 1.04,
    "watch": {
     "why": "CES 2027(1월 초, 라스베이거스) 휴머노이드 대거 공개 기대 — 12/11 급락장에도 로봇주 강세(뉴스핌 12/11)",
     "until": "2027-01-10",
@@ -213,204 +419,352 @@
    "hot": false,
    "top": [
     {
+     "name": "씨이랩",
+     "ticker": "189330.KQ",
+     "market": "KOSDAQ",
+     "chg": 6.5
+    },
+    {
+     "name": "이노뎁",
+     "ticker": "303530.KQ",
+     "market": "KOSDAQ",
+     "chg": 5.52
+    },
+    {
+     "name": "고영",
+     "ticker": "098460.KQ",
+     "market": "KOSDAQ",
+     "chg": 3.47
+    },
+    {
      "name": "심플랫폼",
      "ticker": "444530.KQ",
      "market": "KOSDAQ",
-     "chg": 3.59
-    },
-    {
-     "name": "솔트룩스",
-     "ticker": "304100.KQ",
-     "market": "KOSDAQ",
-     "chg": 2.81
+     "chg": 3.44
     },
     {
      "name": "시선AI",
      "ticker": "340810.KQ",
      "market": "KOSDAQ",
-     "chg": 2.75
+     "chg": 3.1
     },
     {
-     "name": "마음AI",
-     "ticker": "377480.KQ",
+     "name": "엠로",
+     "ticker": "058970.KQ",
      "market": "KOSDAQ",
-     "chg": 2.41
-    },
-    {
-     "name": "데이타솔루션",
-     "ticker": "263800.KQ",
-     "market": "KOSDAQ",
-     "chg": 2.24
-    },
-    {
-     "name": "한라캐스트",
-     "ticker": "125490.KQ",
-     "market": "KOSDAQ",
-     "chg": 2.09
+     "chg": 3.08
     }
    ],
    "count": 67,
    "leaders": [
     {
-     "name": "심플랫폼",
-     "chg": 3.59
+     "name": "씨이랩",
+     "chg": 6.5
     },
     {
-     "name": "솔트룩스",
-     "chg": 2.81
+     "name": "이노뎁",
+     "chg": 5.52
     }
-   ]
+   ],
+   "cand": {
+    "name": "오픈베이스",
+    "chg": -1.7
+   }
+  },
+  {
+   "no": "55",
+   "name": "보안주(정보)",
+   "chg": 1.4,
+   "chg3": -0.93,
+   "up": 31,
+   "flat": 2,
+   "down": 20,
+   "kind": "산업·기술",
+   "score": 0.93,
+   "focus": "보안",
+   "focusHot": true,
+   "desc": "컴퓨터 또는 네트워크상 정보의 훼손, 변조, 유출 등을 방지하기 위한 보안제품 및 서비스를 제공하는 업체들. 안티바이러스, 안티스팸 등의 S/W업체와 방화벽(firewall), 침입탐지시스템(IDS), 가상사설망(VPN) 등의 H/W업체로 분류할 수 있음. 주로 IT경기와 밀접한 관련을 갖고 있지만, 디도스(DDoS) 공격 등과 같은 보안 사고에 의해서도 ",
+   "hot": false,
+   "why": "근거 불확실 — 12/17 새 해킹 사고·정책 미확인, 12/7 금융권 AI 해킹 공포 이후 반등(머니투데이 12/7)",
+   "whyDate": "2026-12-17",
+   "top": [
+    {
+     "name": "다우데이타",
+     "ticker": "032190.KQ",
+     "market": "KOSDAQ",
+     "chg": 22.73
+    },
+    {
+     "name": "벨로크",
+     "ticker": "424760.KQ",
+     "market": "KOSDAQ",
+     "chg": 12.1
+    },
+    {
+     "name": "라닉스",
+     "ticker": "317120.KQ",
+     "market": "KOSDAQ",
+     "chg": 11.99
+    },
+    {
+     "name": "소프트캠프",
+     "ticker": "258790.KQ",
+     "market": "KOSDAQ",
+     "chg": 8.96
+    },
+    {
+     "name": "한컴위드",
+     "ticker": "054920.KQ",
+     "market": "KOSDAQ",
+     "chg": 6.72
+    },
+    {
+     "name": "윈스테크넷",
+     "ticker": "136540.KQ",
+     "market": "KOSDAQ",
+     "chg": 5.35
+    }
+   ],
+   "count": 51,
+   "leaders": [
+    {
+     "name": "다우데이타",
+     "chg": 22.73
+    },
+    {
+     "name": "벨로크",
+     "chg": 12.1
+    }
+   ],
+   "cand": {
+    "name": "한컴위드",
+    "chg": 6.7
+   }
+  },
+  {
+   "no": "234",
+   "name": "보안주(물리)",
+   "chg": 1.07,
+   "chg3": 1.57,
+   "up": 14,
+   "flat": 0,
+   "down": 7,
+   "kind": "전쟁·지정학",
+   "score": 1.85,
+   "focus": "보안",
+   "focusHot": true,
+   "desc": "주요 시설의 안전한 운영과 재난, 재해, 범죄 등의 방지를 위한 보안제품 및 서비스를 공급하는 기업군. 대표 제품으로는 경비서비스, CCTV카메라, 바이오인식(생체인식), DVR 등이 있음.",
+   "hot": false,
+   "top": [
+    {
+     "name": "벨로크",
+     "ticker": "424760.KQ",
+     "market": "KOSDAQ",
+     "chg": 12.1
+    },
+    {
+     "name": "이노뎁",
+     "ticker": "303530.KQ",
+     "market": "KOSDAQ",
+     "chg": 5.52
+    },
+    {
+     "name": "시선AI",
+     "ticker": "340810.KQ",
+     "market": "KOSDAQ",
+     "chg": 3.1
+    },
+    {
+     "name": "인콘",
+     "ticker": "083640.KQ",
+     "market": "KOSDAQ",
+     "chg": 2.91
+    },
+    {
+     "name": "앤씨앤",
+     "ticker": "092600.KQ",
+     "market": "KOSDAQ",
+     "chg": 2.46
+    },
+    {
+     "name": "슈프리마",
+     "ticker": "236200.KQ",
+     "market": "KOSDAQ",
+     "chg": 2.22
+    }
+   ],
+   "count": 21,
+   "leaders": [
+    {
+     "name": "벨로크",
+     "chg": 12.1
+    },
+    {
+     "name": "이노뎁",
+     "chg": 5.52
+    }
+   ],
+   "cand": {
+    "name": "슈프리마",
+    "chg": 2.2
+   }
   },
   {
    "no": "587",
    "name": "피지컬 AI/휴머노이드 로봇",
-   "chg": 0.48,
-   "chg3": -1.75,
-   "up": 30,
-   "flat": 2,
-   "down": 16,
+   "chg": 1.09,
+   "chg3": -1.18,
+   "up": 36,
+   "flat": 0,
+   "down": 12,
    "kind": "산업·기술",
-   "score": -0.4,
+   "score": 0.5,
    "watch": {
     "why": "CES 2027(1월 초, 라스베이거스) 휴머노이드 대거 공개 기대 — 12/11 급락장에도 로봇주 강세(뉴스핌 12/11)",
     "until": "2027-01-10",
     "kind": "산업·기술"
    },
    "focus": "로봇",
+   "focusHot": true,
    "desc": "피지컬 AI는 인공지능(AI)이 실제 물리적 환경에서 인지·판단·행동까지 수행하는 차세대 AI 기술로, 휴머노이드 로봇 상용화의 핵심 기반으로 평가. 휴머노이드 로봇은 인간과 유사한 신체 구조를 바탕으로 보행·조작·작업 수행이 가능한 고도화된 지능형 로봇으로, AI 모델과 센서·액추에이터·구동계 등이 결합된 고부가가치 산업. 글로벌 빅테크 기업들의 대규모 ",
    "hot": false,
-   "why": "레인보우로보틱스 +7%, 지수 반등 동반 — 삼성 휴머노이드 기대 외 새 재료 미확인(아시아경제 12/10)",
-   "whyDate": "2026-12-10",
    "top": [
-    {
-     "name": "에스오에스랩",
-     "ticker": "464080.KQ",
-     "market": "KOSDAQ",
-     "chg": 5.79
-    },
-    {
-     "name": "삼현",
-     "ticker": "437730.KQ",
-     "market": "KOSDAQ",
-     "chg": 4.98
-    },
     {
      "name": "현대모비스",
      "ticker": "012330.KS",
      "market": "KOSPI",
-     "chg": 4.33
+     "chg": 6.87
     },
     {
      "name": "에이엘로봇",
      "ticker": "471800.KQ",
      "market": "KOSDAQ",
-     "chg": 4.08
+     "chg": 6.35
+    },
+    {
+     "name": "에스오에스랩",
+     "ticker": "464080.KQ",
+     "market": "KOSDAQ",
+     "chg": 5.26
     },
     {
      "name": "슈어소프트테크",
      "ticker": "298830.KQ",
      "market": "KOSDAQ",
-     "chg": 3.7
+     "chg": 4.02
     },
     {
-     "name": "마음AI",
-     "ticker": "377480.KQ",
+     "name": "현대오토에버",
+     "ticker": "307950.KS",
+     "market": "KOSPI",
+     "chg": 3.85
+    },
+    {
+     "name": "유비쿼스",
+     "ticker": "264450.KQ",
      "market": "KOSDAQ",
-     "chg": 2.41
+     "chg": 3.53
     }
    ],
    "count": 46,
    "leaders": [
     {
-     "name": "에스오에스랩",
-     "chg": 5.79
+     "name": "현대모비스",
+     "chg": 6.87
     },
     {
-     "name": "삼현",
-     "chg": 4.98
+     "name": "에이엘로봇",
+     "chg": 6.35
     }
-   ]
+   ],
+   "cand": {
+    "name": "현대글로비스",
+    "chg": 1.4
+   }
   },
   {
    "no": "505",
    "name": "로봇(산업용/협동로봇 등)",
-   "chg": 0.45,
-   "chg3": -1.5,
-   "up": 47,
+   "chg": 0.86,
+   "chg3": -1.25,
+   "up": 57,
    "flat": 4,
-   "down": 31,
+   "down": 21,
    "kind": "산업·기술",
-   "score": -0.3,
+   "score": 0.23,
    "watch": {
     "why": "CES 2027(1월 초, 라스베이거스) 휴머노이드 대거 공개 기대 — 12/11 급락장에도 로봇주 강세(뉴스핌 12/11)",
     "until": "2027-01-10",
     "kind": "산업·기술"
    },
    "focus": "로봇",
+   "focusHot": true,
    "desc": "지능형 로봇을 제외한 산업용 로봇, 제조용 로봇, 협동 로봇 등의 로봇(ROBOT) 관련 종목군. 산업용 로봇, 제조용 로봇, 협동 로봇 등을 제조하는 업체들과 로봇에 주로 사용되는 핵심부품인 감속기(하모닉 드라이브)와 모터, 제어기기, 센서 등의 사업을 영위하는 업체들이 부각. 삼성, LG 등 주요 대기업들이 미래 사업으로 로봇 사업을 채택하는 등 로봇 ",
    "hot": false,
-   "why": "레인보우로보틱스 +7%·로보티즈 +3%, 지수 반등 동반, 새 재료 미확인(아시아경제 12/10)",
-   "whyDate": "2026-12-10",
    "top": [
     {
      "name": "대성하이텍",
      "ticker": "129920.KQ",
      "market": "KOSDAQ",
-     "chg": 8.59
-    },
-    {
-     "name": "삼현",
-     "ticker": "437730.KQ",
-     "market": "KOSDAQ",
-     "chg": 4.98
-    },
-    {
-     "name": "모베이스전자",
-     "ticker": "012860.KQ",
-     "market": "KOSDAQ",
-     "chg": 4.97
-    },
-    {
-     "name": "링크솔루션",
-     "ticker": "474650.KQ",
-     "market": "KOSDAQ",
-     "chg": 4.59
+     "chg": 6.71
     },
     {
      "name": "에이엘로봇",
      "ticker": "471800.KQ",
      "market": "KOSDAQ",
-     "chg": 4.08
+     "chg": 6.35
     },
     {
-     "name": "KH바텍",
-     "ticker": "060720.KQ",
+     "name": "두산",
+     "ticker": "000150.KS",
+     "market": "KOSPI",
+     "chg": 4.94
+    },
+    {
+     "name": "모베이스전자",
+     "ticker": "012860.KQ",
      "market": "KOSDAQ",
-     "chg": 4.07
+     "chg": 4.37
+    },
+    {
+     "name": "HL만도",
+     "ticker": "204320.KS",
+     "market": "KOSPI",
+     "chg": 3.49
+    },
+    {
+     "name": "링크솔루션",
+     "ticker": "474650.KQ",
+     "market": "KOSDAQ",
+     "chg": 2.63
     }
    ],
    "count": 81,
    "leaders": [
     {
      "name": "대성하이텍",
-     "chg": 8.59
+     "chg": 6.71
     },
     {
-     "name": "삼현",
-     "chg": 4.98
+     "name": "에이엘로봇",
+     "chg": 6.35
     }
-   ]
+   ],
+   "cand": {
+    "name": "나무가",
+    "chg": 1.6
+   }
   },
   {
    "no": "108",
    "name": "백신/진단시약/방역(신종플루, AI 등)",
-   "chg": 0.17,
-   "chg3": -0.64,
-   "up": 23,
-   "flat": 2,
-   "down": 16,
+   "chg": 0.53,
+   "chg3": -0.34,
+   "up": 28,
+   "flat": 1,
+   "down": 12,
    "kind": "질병·보건",
-   "score": -0.15,
+   "score": 0.36,
    "watch": {
     "why": "질병청 2026-27절기 독감 유행주의보(9/11) 발령 중, 11/6 발생 재증가 발표 — 겨울 정점 대비",
     "until": "2027-01-31",
@@ -423,51 +777,112 @@
      "name": "아리바이오랩",
      "ticker": "261780.KQ",
      "market": "KOSDAQ",
-     "chg": 2.98
+     "chg": 2.66
     },
     {
      "name": "씨젠",
      "ticker": "096530.KQ",
      "market": "KOSDAQ",
-     "chg": 1.93
+     "chg": 2.51
+    },
+    {
+     "name": "프로티아",
+     "ticker": "303360.KQ",
+     "market": "KOSDAQ",
+     "chg": 2.15
     },
     {
      "name": "한미약품",
      "ticker": "128940.KS",
      "market": "KOSPI",
-     "chg": 1.52
+     "chg": 1.84
     },
     {
-     "name": "바이오니아",
-     "ticker": "064550.KQ",
-     "market": "KOSDAQ",
-     "chg": 1.02
+     "name": "에이프로젠바이오로직스",
+     "ticker": "003060.KS",
+     "market": "KOSPI",
+     "chg": 1.4
     },
     {
      "name": "신풍제약",
      "ticker": "019170.KS",
      "market": "KOSPI",
-     "chg": 0.99
-    },
-    {
-     "name": "큐라티스",
-     "ticker": "348080.KQ",
-     "market": "KOSDAQ",
-     "chg": 0.96
+     "chg": 1.36
     }
    ],
    "count": 41,
    "leaders": [
     {
      "name": "아리바이오랩",
-     "chg": 2.98
+     "chg": 2.66
     },
     {
      "name": "씨젠",
-     "chg": 1.93
+     "chg": 2.51
     }
    ]
   }
  ],
- "candidates": []
+ "candidates": [
+  {
+   "name": "RF머트리얼즈",
+   "theme": "광통신(광케이블/광섬유 등)",
+   "chg": 5.3,
+   "score": 34.5
+  },
+  {
+   "name": "빛샘전자",
+   "theme": "광통신(광케이블/광섬유 등)",
+   "chg": 3.0,
+   "score": 32.8
+  },
+  {
+   "name": "오픈베이스",
+   "theme": "지능형로봇/인공지능(AI)",
+   "chg": -1.7,
+   "score": 31.3
+  },
+  {
+   "name": "우리로",
+   "theme": "통신장비",
+   "chg": 6.5,
+   "score": 31.0
+  },
+  {
+   "name": "우리로",
+   "theme": "양자암호/양자컴퓨팅",
+   "chg": 6.5,
+   "score": 29.7
+  },
+  {
+   "name": "나무가",
+   "theme": "로봇(산업용/협동로봇 등)",
+   "chg": 1.6,
+   "score": 29.1
+  },
+  {
+   "name": "코위버",
+   "theme": "통신장비",
+   "chg": 5.2,
+   "score": 27.9
+  },
+  {
+   "name": "코위버",
+   "theme": "양자암호/양자컴퓨팅",
+   "chg": 5.2,
+   "score": 27.5
+  },
+  {
+   "name": "한컴위드",
+   "theme": "보안주(정보)",
+   "chg": 6.7,
+   "score": 26.8
+  },
+  {
+   "name": "오이솔루션",
+   "theme": "통신장비",
+   "chg": 3.3,
+   "score": 25.8
+  }
+ ]
 }
