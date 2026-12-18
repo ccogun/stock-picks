@@ -1,19 +1,19 @@
 {
  "listSample": [
   {
-   "no": 586,
-   "name": "광통신(광케이블/광섬유 등)",
-   "totalCount": 15,
-   "changeRate": "6.40",
-   "riseCount": 15,
-   "fallCount": 0,
+   "no": 597,
+   "name": "오가노이드",
+   "totalCount": 9,
+   "changeRate": "5.75",
+   "riseCount": 8,
+   "fallCount": 1,
    "steadyCount": 0
   },
   {
    "no": 30,
    "name": "조선",
    "totalCount": 6,
-   "changeRate": "4.68",
+   "changeRate": "4.67",
    "riseCount": 6,
    "fallCount": 0,
    "steadyCount": 0
@@ -40,18 +40,18 @@
     "reutersCode": "329180",
     "stockName": "HD현대중공업",
     "sosok": "0",
-    "closePrice": "278,500",
-    "compareToPreviousClosePrice": "19,500",
+    "closePrice": "277,000",
+    "compareToPreviousClosePrice": "18,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "7.53",
-    "accumulatedTradingVolume": "113,552",
-    "accumulatedTradingValue": "30,946",
-    "localTradedAt": "2026-12-18T09:57:04+09:00",
-    "marketValue": "292,317",
+    "fluctuationsRatio": "6.95",
+    "accumulatedTradingVolume": "166,971",
+    "accumulatedTradingValue": "45,865",
+    "localTradedAt": "2026-12-18T10:24:20+09:00",
+    "marketValue": "290,743",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/329180",
     "newPcUrl": "https://stock.naver.com/domestic/stock/329180",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/329180_interest.png",
-    "accumulatedTradingValueRaw": "30946000000",
-    "marketValueRaw": "29231701162500",
-    "compareToPreviousClosePriceRaw": "19500",
-    "closePriceRaw": "278500",
-    "accumulatedTradingVolumeRaw": "113552"
+    "closePriceRaw": "277000",
+    "compareToPreviousClosePriceRaw": "18000",
+    "accumulatedTradingVolumeRaw": "166971",
+    "accumulatedTradingValueRaw": "45865000000",
+    "marketValueRaw": "29074259325000"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "009540",
     "stockName": "HD한국조선해양",
     "sosok": "0",
-    "closePrice": "256,000",
-    "compareToPreviousClosePrice": "14,500",
+    "closePrice": "257,000",
+    "compareToPreviousClosePrice": "15,500",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "6.00",
-    "accumulatedTradingVolume": "47,866",
-    "accumulatedTradingValue": "12,045",
-    "localTradedAt": "2026-12-18T09:56:59+09:00",
-    "marketValue": "181,179",
+    "fluctuationsRatio": "6.42",
+    "accumulatedTradingVolume": "66,317",
+    "accumulatedTradingValue": "16,796",
+    "localTradedAt": "2026-12-18T10:24:18+09:00",
+    "marketValue": "181,887",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/009540",
     "newPcUrl": "https://stock.naver.com/domestic/stock/009540",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/009540_interest.png",
-    "accumulatedTradingValueRaw": "12045000000",
-    "marketValueRaw": "18117917696000",
-    "compareToPreviousClosePriceRaw": "14500",
-    "closePriceRaw": "256000",
-    "accumulatedTradingVolumeRaw": "47866"
+    "closePriceRaw": "257000",
+    "compareToPreviousClosePriceRaw": "15500",
+    "accumulatedTradingVolumeRaw": "66317",
+    "accumulatedTradingValueRaw": "16796000000",
+    "marketValueRaw": "18188690812000"
    }
   ]
  }
