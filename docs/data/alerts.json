@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.45,
-   "lastAt": "2026-12-21T02:45:37-05:00"
+   "last": 148.73,
+   "lastAt": "2026-12-21T02:51:37-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.45,
-   "lastAt": "2026-12-21T02:45:37-05:00"
+   "last": 148.73,
+   "lastAt": "2026-12-21T02:51:37-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.45,
-   "lastAt": "2026-12-21T02:45:37-05:00"
+   "last": 148.73,
+   "lastAt": "2026-12-21T02:51:37-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 45.12,
-   "lastAt": "2026-12-21T02:45:37-05:00"
+   "last": 45.37,
+   "lastAt": "2026-12-21T02:51:37-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 513.2,
-   "lastAt": "2026-12-21T02:45:04-05:00"
+   "last": 514.0,
+   "lastAt": "2026-12-21T02:50:32-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 513.2,
-   "lastAt": "2026-12-21T02:45:04-05:00"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12210902",
-   "kind": "holding",
-   "ticker": "059120.KQ",
-   "name": "아진엑스텍",
-   "msg": "아진엑스텍 — 보유 · 보유 기한(5거래일) 지남: 현재 8,100원(+0.8%) · 1차 익절 9,164원, 손절 7,476원",
-   "active": false,
-   "hitAt": "2026-12-21T09:02+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 514.0,
+   "lastAt": "2026-12-21T02:50:32-05:00"
   },
   {
    "id": "hold-2026-12-10-KOSDAQ-theme_cand-058610.KQ-12210902",
@@ -430,7 +419,18 @@
    "hitAt": "2026-12-21T16:45+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_lead-384470.KQ-12211651",
+   "kind": "holding",
+   "ticker": "384470.KQ",
+   "name": "코어라인소프트",
+   "msg": "코어라인소프트 — 절반 익절: 현재 2,640원(+14.4%) · 매도 절반 · 2,640원 부근(지정가) | 1차 목표 2,632원(+14.0%) 도달 — 나머지는 손절선을 매수가로 | 나머지 2차 목표 2,890원",
+   "active": false,
+   "hitAt": "2026-12-21T16:51+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-21T16:45+09:00"
+ "checkedAt": "2026-12-21T16:51+09:00"
 }
