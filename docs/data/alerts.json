@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.41,
-   "lastAt": "2026-12-21T03:30:42-05:00"
+   "last": 148.67,
+   "lastAt": "2026-12-21T03:41:36-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.41,
-   "lastAt": "2026-12-21T03:30:42-05:00"
+   "last": 148.67,
+   "lastAt": "2026-12-21T03:41:36-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.41,
-   "lastAt": "2026-12-21T03:30:42-05:00"
+   "last": 148.67,
+   "lastAt": "2026-12-21T03:41:36-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 45.07,
-   "lastAt": "2026-12-21T03:30:42-05:00"
+   "last": 45.32,
+   "lastAt": "2026-12-21T03:41:38-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 513.2,
-   "lastAt": "2026-12-21T03:30:29-05:00"
+   "last": 512.63,
+   "lastAt": "2026-12-21T03:39:42-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 513.2,
-   "lastAt": "2026-12-21T03:30:29-05:00"
+   "last": 512.63,
+   "lastAt": "2026-12-21T03:39:42-05:00"
   },
   {
    "id": "hold-kw-2026-12-02-KOSPI-theme_cand-267260.KS-12210902",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-21T16:57+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_lead-384470.KQ-12211741",
+   "kind": "holding",
+   "ticker": "384470.KQ",
+   "name": "코어라인소프트",
+   "msg": "코어라인소프트 — 남은 물량 정리: 현재 2,390원(+3.5%) · 매도 남은 물량 전부 · 2,390원 부근(지정가) | 최고 종가 2,770원에서 2ATR 넘게 하락(추적 손절선 2,423원)",
+   "active": false,
+   "hitAt": "2026-12-21T17:41+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-21T17:30+09:00"
+ "checkedAt": "2026-12-21T17:41+09:00"
 }
