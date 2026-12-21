@@ -1,21 +1,5 @@
 [
  {
-  "at": "2026-12-10T10:22+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "ETF_KR"
-  ],
-  "added": [
-   "KOSPI:NH투자증권(strategy)",
-   "KOSDAQ:마키나락스(테마)",
-   "KOSPI:LG이노텍(테마)",
-   "KOSDAQ:헥토파이낸셜(테마 후보)",
-   "KOSDAQ:고영(테마 후보)",
-   "KOSDAQ:에스피지(테마 후보)"
-  ]
- },
- {
   "at": "2026-12-10T11:20+09:00",
   "scanned": [
    "KOSPI",
@@ -2092,6 +2076,15 @@
  },
  {
   "at": "2026-12-22T00:20+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-22T01:22+09:00",
   "scanned": [
    "SP500",
    "NASDAQ",
