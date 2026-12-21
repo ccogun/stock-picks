@@ -91,50 +91,6 @@
    "lastAt": "2026-12-18T16:00:00-05:00"
   },
   {
-   "id": "hold-2026-12-11-KOSDAQ-theme_cand-388720.KQ-12170927",
-   "kind": "holding",
-   "ticker": "388720.KQ",
-   "name": "유일로보틱스",
-   "msg": "유일로보틱스 — 절반 부분 손절: 현재 61,100원(-3.8%) · 매도 절반 · 61,100원 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 59,055원",
-   "active": false,
-   "hitAt": "2026-12-17T09:27+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-11-KOSDAQ-theme_cand-388720.KQ-12170936",
-   "kind": "holding",
-   "ticker": "388720.KQ",
-   "name": "유일로보틱스",
-   "msg": "유일로보틱스 — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 61,100원(-3.8%) · 손절선 59,055원까지 3.5% 남음",
-   "active": false,
-   "hitAt": "2026-12-17T09:36+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12171219",
-   "kind": "holding",
-   "ticker": "059120.KQ",
-   "name": "아진엑스텍",
-   "msg": "아진엑스텍 — 보유 · 보유 기한(5거래일) 지남: 현재 8,080원(+0.5%) · 1차 익절 9,164원, 손절 7,476원",
-   "active": false,
-   "hitAt": "2026-12-17T12:19+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-10-KOSDAQ-theme_cand-058610.KQ-12171357",
-   "kind": "holding",
-   "ticker": "058610.KQ",
-   "name": "에스피지",
-   "msg": "에스피지 — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 107,600원(-3.8%) · 손절선 103,977원까지 3.5% 남음",
-   "active": false,
-   "hitAt": "2026-12-17T13:57+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
    "id": "hold-2026-12-02-KOSPI-theme_cand-267260.KS-12171937",
    "kind": "holding",
    "ticker": "267260.KS",
@@ -463,7 +419,29 @@
    "hitAt": "2026-12-21T09:14+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-18-KOSDAQ-theme_cand-056360.KQ-12210920",
+   "kind": "holding",
+   "ticker": "056360.KQ",
+   "name": "코위버",
+   "msg": "코위버 — 영웅문 감시가 변경(7,970원): 현재 9,880원(+26.6%) · 자동감시주문 손절가 7,680원 → 7,970원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-21T09:20+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_cand-056360.KQ-12210920",
+   "kind": "holding",
+   "ticker": "056360.KQ",
+   "name": "코위버",
+   "msg": "코위버 — 1/4 추가 익절, 나머지는 추적: 현재 9,880원(+26.6%) · 매도 1/4 · 9,880원 부근(지정가) | 2차 목표 9,774원(+25.2%) 도달, 추적 손절선 7,979원",
+   "active": false,
+   "hitAt": "2026-12-21T09:20+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-21T09:14+09:00"
+ "checkedAt": "2026-12-21T09:20+09:00"
 }
