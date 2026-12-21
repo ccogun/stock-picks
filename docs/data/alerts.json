@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.67,
-   "lastAt": "2026-12-21T03:41:36-05:00"
+   "last": 148.6,
+   "lastAt": "2026-12-21T03:46:31-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.67,
-   "lastAt": "2026-12-21T03:41:36-05:00"
+   "last": 148.6,
+   "lastAt": "2026-12-21T03:46:31-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.67,
-   "lastAt": "2026-12-21T03:41:36-05:00"
+   "last": 148.6,
+   "lastAt": "2026-12-21T03:46:31-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 45.32,
-   "lastAt": "2026-12-21T03:41:38-05:00"
+   "last": 45.3,
+   "lastAt": "2026-12-21T03:47:43-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 512.63,
-   "lastAt": "2026-12-21T03:39:42-05:00"
+   "last": 513.78,
+   "lastAt": "2026-12-21T03:47:06-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 512.63,
-   "lastAt": "2026-12-21T03:39:42-05:00"
-  },
-  {
-   "id": "hold-kw-2026-12-02-KOSPI-theme_cand-267260.KS-12210902",
-   "kind": "holding",
-   "ticker": "267260.KS",
-   "name": "HD현대일렉트릭",
-   "msg": "HD현대일렉트릭 — 영웅문 감시가 변경(488,000원): 현재 571,000원(+14.4%) · 자동감시주문 손절가 464,000원 → 488,000원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-21T09:02+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 513.78,
+   "lastAt": "2026-12-21T03:47:06-05:00"
   },
   {
    "id": "hold-2026-12-02-KOSPI-theme_cand-267260.KS-12210902",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-21T17:41+09:00"
+ "checkedAt": "2026-12-21T17:47+09:00"
 }
