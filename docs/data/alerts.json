@@ -91,94 +91,6 @@
    "lastAt": "2026-12-18T16:00:00-05:00"
   },
   {
-   "id": "hold-2026-12-08-SP500-chart-WM-12162331",
-   "kind": "holding",
-   "ticker": "WM",
-   "name": "Waste Management",
-   "msg": "Waste Management — 절반 부분 손절: 현재 $231.89(-4.9%) · 매도 절반 · $231.89 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 $226.74",
-   "active": false,
-   "hitAt": "2026-12-16T23:31+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-08-SP500-chart-WM-12162336",
-   "kind": "holding",
-   "ticker": "WM",
-   "name": "Waste Management",
-   "msg": "Waste Management — 경계 · 추가 매수 금지: 현재 $231.89(-4.9%) · 손절선 $226.74까지 2.3% 남음",
-   "active": false,
-   "hitAt": "2026-12-16T23:36+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-01-SP500-chart-LLY-12170553",
-   "kind": "holding",
-   "ticker": "LLY",
-   "name": "Lilly (Eli)",
-   "msg": "Lilly (Eli) — 전량 손절: 현재 $1,324.81(-5.4%) · 매도 전량 · $1,324.81 부근(지정가) | 손절선 $1,325.90(-5.3%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-17T05:53+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12170905",
-   "kind": "holding",
-   "ticker": "059120.KQ",
-   "name": "아진엑스텍",
-   "msg": "아진엑스텍 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 7,970원(-0.9%) · 손절 7,476원(-7.0%)",
-   "active": false,
-   "hitAt": "2026-12-17T09:05+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-10-KOSDAQ-theme_cand-058610.KQ-12170905",
-   "kind": "holding",
-   "ticker": "058610.KQ",
-   "name": "에스피지",
-   "msg": "에스피지 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 109,900원(-1.7%) · 손절 103,977원(-7.0%)",
-   "active": false,
-   "hitAt": "2026-12-17T09:05+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-11-KOSDAQ-theme_cand-388720.KQ-12170905",
-   "kind": "holding",
-   "ticker": "388720.KQ",
-   "name": "유일로보틱스",
-   "msg": "유일로보틱스 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 62,400원(-1.7%) · 손절 59,055원(-7.0%)",
-   "active": false,
-   "hitAt": "2026-12-17T09:05+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-15-KOSDAQ-theme-402030.KQ-12170905",
-   "kind": "holding",
-   "ticker": "402030.KQ",
-   "name": "코난테크놀로지",
-   "msg": "코난테크놀로지 — 경계 · 추가 매수 금지: 현재 16,480원(-5.5%) · 손절선 16,215원까지 1.6% 남음",
-   "active": false,
-   "hitAt": "2026-12-17T09:05+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-kw-2026-12-16-KOSPI-theme_lead-008970.KS-12170905",
-   "kind": "holding",
-   "ticker": "008970.KS",
-   "name": "KBI동양철관",
-   "msg": "KBI동양철관 — 영웅문 감시가 변경(1,407원): 현재 1,475원(+16.3%) · 자동감시주문 손절가 1,298원 → 1,407원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-17T09:05+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
    "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12170915",
    "kind": "holding",
    "ticker": "059120.KQ",
@@ -507,7 +419,18 @@
    "hitAt": "2026-12-21T09:02+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-16-KOSPI-theme_cand-012330.KS-12210908",
+   "kind": "holding",
+   "ticker": "012330.KS",
+   "name": "현대모비스",
+   "msg": "현대모비스 — 1차 익절 근접: 현재 434,500원(+12.8%) · 지정가 매도 준비 · 절반 439,000원 | 1차 목표 439,073원(+14.0%)까지 1.1% — 닿으면 절반 익절 준비",
+   "active": false,
+   "hitAt": "2026-12-21T09:08+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-21T09:02+09:00"
+ "checkedAt": "2026-12-21T09:08+09:00"
 }
