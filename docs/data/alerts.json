@@ -91,17 +91,6 @@
    "lastAt": "2026-12-18T16:00:00-05:00"
   },
   {
-   "id": "hold-kw-2026-12-14-KOSDAQ-theme_cand-294570.KQ-12180905",
-   "kind": "holding",
-   "ticker": "294570.KQ",
-   "name": "쿠콘",
-   "msg": "쿠콘 — 영웅문 감시가 변경(32,800원): 현재 35,600원(+21.0%) · 자동감시주문 손절가 32,300원 → 32,800원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-18T09:05+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
    "id": "hold-2026-12-14-KOSDAQ-theme_cand-096530.KQ-12180905",
    "kind": "holding",
    "ticker": "096530.KQ",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-21T09:46+09:00"
+ "checkedAt": "2026-12-21T09:52+09:00"
 }
