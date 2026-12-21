@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 147.06,
-   "lastAt": "2026-12-20T21:36:30-05:00"
+   "last": 146.98,
+   "lastAt": "2026-12-20T21:42:15-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 147.06,
-   "lastAt": "2026-12-20T21:36:30-05:00"
+   "last": 146.98,
+   "lastAt": "2026-12-20T21:42:15-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 147.06,
-   "lastAt": "2026-12-20T21:36:30-05:00"
+   "last": 146.98,
+   "lastAt": "2026-12-20T21:42:15-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 43.88,
-   "lastAt": "2026-12-20T21:36:36-05:00"
+   "last": 43.81,
+   "lastAt": "2026-12-20T21:42:15-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 508.63,
-   "lastAt": "2026-12-20T21:36:09-05:00"
+   "last": 508.33,
+   "lastAt": "2026-12-20T21:40:57-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 508.63,
-   "lastAt": "2026-12-20T21:36:09-05:00"
-  },
-  {
-   "id": "hold-2026-12-14-KOSDAQ-theme_cand-096530.KQ-12180909",
-   "kind": "holding",
-   "ticker": "096530.KQ",
-   "name": "씨젠",
-   "msg": "씨젠 — 보유 · 보유 기한(5거래일) 지남: 현재 26,150원(+0.2%) · 1차 익절 29,754원, 손절 24,273원",
-   "active": false,
-   "hitAt": "2026-12-18T09:09+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 508.33,
+   "lastAt": "2026-12-20T21:40:57-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12180921",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-21T11:36+09:00"
+ "checkedAt": "2026-12-21T11:42+09:00"
 }
