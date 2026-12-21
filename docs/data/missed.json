@@ -1230,7 +1230,326 @@
     "cls": "theme",
     "theme": "피지컬 AI/휴머노이드 로봇"
    }
+  ],
+  "2026-12-21": [
+   {
+    "code": "007575",
+    "name": "일양약품우",
+    "mk": "KOSPI",
+    "chg": 29.97,
+    "cls": "miss"
+   },
+   {
+    "code": "005320",
+    "name": "온타이드",
+    "mk": "KOSPI",
+    "chg": 29.95,
+    "cls": "miss"
+   },
+   {
+    "code": "002870",
+    "name": "신풍",
+    "mk": "KOSPI",
+    "chg": 29.83,
+    "cls": "miss"
+   },
+   {
+    "code": "007570",
+    "name": "일양약품",
+    "mk": "KOSPI",
+    "chg": 26.24,
+    "cls": "theme",
+    "theme": "백신/진단시약/방역(신종플루, AI 등)"
+   },
+   {
+    "code": "010640",
+    "name": "진양폴리",
+    "mk": "KOSPI",
+    "chg": 17.99,
+    "cls": "miss"
+   },
+   {
+    "code": "005380",
+    "name": "현대차",
+    "mk": "KOSPI",
+    "chg": 15.41,
+    "cls": "pick",
+    "pick": "2026-12-21-KOSPI-theme_cand-005380.KS",
+    "method": "theme_cand",
+    "recDate": "2026-12-21",
+    "theme": "피지컬 AI/휴머노이드 로봇"
+   },
+   {
+    "code": "009900",
+    "name": "명신산업",
+    "mk": "KOSPI",
+    "chg": 14.35,
+    "cls": "miss"
+   },
+   {
+    "code": "307950",
+    "name": "현대오토에버",
+    "mk": "KOSPI",
+    "chg": 14.17,
+    "cls": "pick",
+    "pick": "2026-12-21-KOSPI-theme_lead-307950.KS",
+    "method": "theme_lead",
+    "recDate": "2026-12-21",
+    "theme": "피지컬 AI/휴머노이드 로봇"
+   },
+   {
+    "code": "004770",
+    "name": "써니전자",
+    "mk": "KOSPI",
+    "chg": 14.01,
+    "cls": "miss"
+   },
+   {
+    "code": "092200",
+    "name": "디아이씨",
+    "mk": "KOSPI",
+    "chg": 13.97,
+    "cls": "theme",
+    "theme": "로봇(산업용/협동로봇 등)"
+   },
+   {
+    "code": "051630",
+    "name": "진양화학",
+    "mk": "KOSPI",
+    "chg": 13.59,
+    "cls": "miss"
+   },
+   {
+    "code": "0120G0",
+    "name": "삼양바이오팜",
+    "mk": "KOSPI",
+    "chg": 12.22,
+    "cls": "miss"
+   },
+   {
+    "code": "012450",
+    "name": "한화에어로스페이스",
+    "mk": "KOSPI",
+    "chg": 11.16,
+    "cls": "theme",
+    "theme": "지능형로봇/인공지능(AI)"
+   },
+   {
+    "code": "027410",
+    "name": "BGF",
+    "mk": "KOSPI",
+    "chg": 11.11,
+    "cls": "miss"
+   },
+   {
+    "code": "005870",
+    "name": "휴니드",
+    "mk": "KOSPI",
+    "chg": 10.92,
+    "cls": "miss"
+   },
+   {
+    "code": "025890",
+    "name": "한국주강",
+    "mk": "KOSPI",
+    "chg": 10.52,
+    "cls": "miss"
+   },
+   {
+    "code": "025620",
+    "name": "차AI헬스케어",
+    "mk": "KOSPI",
+    "chg": 9.59,
+    "cls": "miss"
+   },
+   {
+    "code": "005385",
+    "name": "현대차우",
+    "mk": "KOSPI",
+    "chg": 9.38,
+    "cls": "miss"
+   },
+   {
+    "code": "005387",
+    "name": "현대차2우B",
+    "mk": "KOSPI",
+    "chg": 8.96,
+    "cls": "miss"
+   },
+   {
+    "code": "003520",
+    "name": "영진약품",
+    "mk": "KOSPI",
+    "chg": 8.59,
+    "cls": "miss"
+   },
+   {
+    "code": "480200",
+    "name": "인터엑스",
+    "mk": "KOSDAQ",
+    "chg": 65.63,
+    "cls": "theme",
+    "theme": "스마트팩토리(스마트공장)"
+   },
+   {
+    "code": "475960",
+    "name": "토모큐브",
+    "mk": "KOSDAQ",
+    "chg": 30.0,
+    "cls": "theme",
+    "theme": "오가노이드"
+   },
+   {
+    "code": "097800",
+    "name": "윈팩",
+    "mk": "KOSDAQ",
+    "chg": 30.0,
+    "cls": "miss"
+   },
+   {
+    "code": "058970",
+    "name": "엠로",
+    "mk": "KOSDAQ",
+    "chg": 29.99,
+    "cls": "theme",
+    "theme": "클라우드 컴퓨팅"
+   },
+   {
+    "code": "038290",
+    "name": "마크로젠",
+    "mk": "KOSDAQ",
+    "chg": 29.98,
+    "cls": "pick",
+    "pick": "2026-12-21-KOSDAQ-theme_lead-038290.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-21",
+    "theme": "원격진료/비대면진료(U-Healthcare)"
+   },
+   {
+    "code": "340450",
+    "name": "지씨지놈",
+    "mk": "KOSDAQ",
+    "chg": 29.96,
+    "cls": "theme",
+    "theme": "유전자 치료제/분석"
+   },
+   {
+    "code": "494120",
+    "name": "큐리오시스",
+    "mk": "KOSDAQ",
+    "chg": 29.95,
+    "cls": "miss"
+   },
+   {
+    "code": "461030",
+    "name": "아이엠비디엑스",
+    "mk": "KOSDAQ",
+    "chg": 29.93,
+    "cls": "pick",
+    "pick": "2026-12-18-KOSDAQ-theme_lead-461030.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-18",
+    "theme": "유전자 치료제/분석"
+   },
+   {
+    "code": "389030",
+    "name": "지니너스",
+    "mk": "KOSDAQ",
+    "chg": 29.86,
+    "cls": "theme",
+    "theme": "유전자 치료제/분석"
+   },
+   {
+    "code": "950200",
+    "name": "소마젠",
+    "mk": "KOSDAQ",
+    "chg": 29.85,
+    "cls": "theme",
+    "theme": "유전자 치료제/분석"
+   },
+   {
+    "code": "498150",
+    "name": "엠비디",
+    "mk": "KOSDAQ",
+    "chg": 29.82,
+    "cls": "theme",
+    "theme": "오가노이드"
+   },
+   {
+    "code": "445680",
+    "name": "큐리옥스바이오시스템즈",
+    "mk": "KOSDAQ",
+    "chg": 29.69,
+    "cls": "miss"
+   },
+   {
+    "code": "382150",
+    "name": "온코크로스",
+    "mk": "KOSDAQ",
+    "chg": 29.0,
+    "cls": "pick",
+    "pick": "2026-12-21-KOSDAQ-theme_lead-382150.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-21",
+    "theme": "의료AI"
+   },
+   {
+    "code": "147760",
+    "name": "피엠티",
+    "mk": "KOSDAQ",
+    "chg": 28.03,
+    "cls": "miss"
+   },
+   {
+    "code": "033230",
+    "name": "인성정보",
+    "mk": "KOSDAQ",
+    "chg": 24.73,
+    "cls": "pick",
+    "pick": "2026-12-21-KOSDAQ-theme_lead-033230.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-21",
+    "theme": "NI(네트워크통합)"
+   },
+   {
+    "code": "223250",
+    "name": "드림씨아이에스",
+    "mk": "KOSDAQ",
+    "chg": 24.12,
+    "cls": "theme",
+    "theme": "오가노이드"
+   },
+   {
+    "code": "439580",
+    "name": "블루엠텍",
+    "mk": "KOSDAQ",
+    "chg": 22.61,
+    "cls": "theme",
+    "theme": "원격진료/비대면진료(U-Healthcare)"
+   },
+   {
+    "code": "238120",
+    "name": "얼라인드",
+    "mk": "KOSDAQ",
+    "chg": 21.85,
+    "cls": "miss"
+   },
+   {
+    "code": "376270",
+    "name": "HEM파마",
+    "mk": "KOSDAQ",
+    "chg": 21.47,
+    "cls": "miss"
+   },
+   {
+    "code": "394800",
+    "name": "쓰리빌리언",
+    "mk": "KOSDAQ",
+    "chg": 21.19,
+    "cls": "theme",
+    "theme": "의료AI"
+   }
   ]
  },
- "updated": "2026-12-18T23:21+09:00"
+ "updated": "2026-12-21T16:24+09:00"
 }
