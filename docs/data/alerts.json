@@ -91,17 +91,6 @@
    "lastAt": "2026-12-18T16:00:00-05:00"
   },
   {
-   "id": "hold-2026-12-15-KOSDAQ-theme-402030.KQ-12180905",
-   "kind": "holding",
-   "ticker": "402030.KQ",
-   "name": "코난테크놀로지",
-   "msg": "코난테크놀로지 — 경계 · 추가 매수 금지: 현재 16,410원(-5.9%) · 손절선 16,215원까지 1.2% 남음",
-   "active": false,
-   "hitAt": "2026-12-18T09:05+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
    "id": "hold-2026-12-10-KOSDAQ-theme_cand-058610.KQ-12180909",
    "kind": "holding",
    "ticker": "058610.KQ",
@@ -430,7 +419,18 @@
    "hitAt": "2026-12-21T10:04+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_cand-476830.KQ-12211010",
+   "kind": "holding",
+   "ticker": "476830.KQ",
+   "name": "알지노믹스",
+   "msg": "알지노믹스 — 전량 손절: 현재 31,850원(-8.8%) · 매도 전량 · 31,850원 부근(지정가) | 손절선 32,469원(-7.0%) 이탈",
+   "active": false,
+   "hitAt": "2026-12-21T10:10+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-21T10:04+09:00"
+ "checkedAt": "2026-12-21T10:10+09:00"
 }
