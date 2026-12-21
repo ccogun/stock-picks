@@ -1,22 +1,5 @@
 [
  {
-  "at": "2026-12-10T00:20+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": [
-   "SP500:Masco",
-   "SP500:Southwest Airlines(strategy)",
-   "SP500:American Express(strategy)",
-   "SP500:Everest Group(strategy)",
-   "SP500:Chipotle Mexican Grill(swing)",
-   "NASDAQ:Vertex Pharmaceuticals Incorporated(strategy)",
-   "NASDAQ:Roper Technologies, Inc.(strategy)"
-  ]
- },
- {
   "at": "2026-12-10T00:45+09:00",
   "scanned": [
    "SP500",
@@ -2111,5 +2094,16 @@
    "ETF_KR"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-21T14:24+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": [
+   "KOSDAQ:케이쓰리아이(대장주 후보)"
+  ]
  }
 ]
