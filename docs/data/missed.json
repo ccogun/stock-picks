@@ -1257,7 +1257,7 @@
     "code": "007570",
     "name": "일양약품",
     "mk": "KOSPI",
-    "chg": 24.32,
+    "chg": 24.0,
     "cls": "theme",
     "theme": "백신/진단시약/방역(신종플루, AI 등)"
    },
@@ -1265,12 +1265,20 @@
     "code": "005380",
     "name": "현대차",
     "mk": "KOSPI",
-    "chg": 17.25,
+    "chg": 17.43,
     "cls": "pick",
     "pick": "2026-12-21-KOSPI-theme_cand-005380.KS",
     "method": "theme_cand",
     "recDate": "2026-12-21",
     "theme": "피지컬 AI/휴머노이드 로봇"
+   },
+   {
+    "code": "092200",
+    "name": "디아이씨",
+    "mk": "KOSPI",
+    "chg": 17.07,
+    "cls": "theme",
+    "theme": "로봇(산업용/협동로봇 등)"
    },
    {
     "code": "010640",
@@ -1283,29 +1291,21 @@
     "code": "051630",
     "name": "진양화학",
     "mk": "KOSPI",
-    "chg": 16.62,
+    "chg": 16.75,
     "cls": "miss"
-   },
-   {
-    "code": "092200",
-    "name": "디아이씨",
-    "mk": "KOSPI",
-    "chg": 16.03,
-    "cls": "theme",
-    "theme": "로봇(산업용/협동로봇 등)"
    },
    {
     "code": "004770",
     "name": "써니전자",
     "mk": "KOSPI",
-    "chg": 14.86,
+    "chg": 15.86,
     "cls": "miss"
    },
    {
     "code": "307950",
     "name": "현대오토에버",
     "mk": "KOSPI",
-    "chg": 14.77,
+    "chg": 15.49,
     "cls": "pick",
     "pick": "2026-12-21-KOSPI-theme_lead-307950.KS",
     "method": "theme_lead",
@@ -1316,14 +1316,14 @@
     "code": "009900",
     "name": "명신산업",
     "mk": "KOSPI",
-    "chg": 13.47,
+    "chg": 13.91,
     "cls": "miss"
    },
    {
     "code": "0120G0",
     "name": "삼양바이오팜",
     "mk": "KOSPI",
-    "chg": 12.84,
+    "chg": 13.25,
     "cls": "miss"
    },
    {
@@ -1338,63 +1338,67 @@
     "code": "027410",
     "name": "BGF",
     "mk": "KOSPI",
-    "chg": 11.23,
-    "cls": "miss"
-   },
-   {
-    "code": "005385",
-    "name": "현대차우",
-    "mk": "KOSPI",
-    "chg": 9.96,
+    "chg": 10.76,
     "cls": "miss"
    },
    {
     "code": "005870",
     "name": "휴니드",
     "mk": "KOSPI",
-    "chg": 9.79,
+    "chg": 10.66,
+    "cls": "miss"
+   },
+   {
+    "code": "005385",
+    "name": "현대차우",
+    "mk": "KOSPI",
+    "chg": 10.03,
     "cls": "miss"
    },
    {
     "code": "005387",
     "name": "현대차2우B",
     "mk": "KOSPI",
-    "chg": 9.44,
-    "cls": "miss"
-   },
-   {
-    "code": "005389",
-    "name": "현대차3우B",
-    "mk": "KOSPI",
-    "chg": 9.2,
+    "chg": 9.72,
     "cls": "miss"
    },
    {
     "code": "181710",
     "name": "NHN",
     "mk": "KOSPI",
-    "chg": 9.17,
+    "chg": 9.63,
     "cls": "theme",
     "theme": "전자결제(전자화폐)"
    },
    {
-    "code": "204320",
-    "name": "HL만도",
+    "code": "005389",
+    "name": "현대차3우B",
     "mk": "KOSPI",
-    "chg": 8.95,
-    "cls": "pick",
-    "pick": "2026-12-09-KOSPI-combined-204320.KS",
-    "method": "combined",
-    "recDate": "2026-12-09",
-    "theme": "자동차 대표주"
+    "chg": 9.13,
+    "cls": "miss"
+   },
+   {
+    "code": "017370",
+    "name": "우신시스템",
+    "mk": "KOSPI",
+    "chg": 9.0,
+    "cls": "miss"
    },
    {
     "code": "480200",
     "name": "인터엑스",
     "mk": "KOSDAQ",
-    "chg": 52.75,
+    "chg": 48.13,
     "cls": "theme",
     "theme": "스마트팩토리(스마트공장)"
+   },
+   {
+    "code": "475960",
+    "name": "토모큐브",
+    "mk": "KOSDAQ",
+    "chg": 30.0,
+    "cls": "theme",
+    "theme": "오가노이드"
    },
    {
     "code": "097800",
@@ -1449,6 +1453,13 @@
     "theme": "의료AI"
    },
    {
+    "code": "147760",
+    "name": "피엠티",
+    "mk": "KOSDAQ",
+    "chg": 29.94,
+    "cls": "miss"
+   },
+   {
     "code": "461030",
     "name": "아이엠비디엑스",
     "mk": "KOSDAQ",
@@ -1483,14 +1494,6 @@
     "theme": "유전자 치료제/분석"
    },
    {
-    "code": "475960",
-    "name": "토모큐브",
-    "mk": "KOSDAQ",
-    "chg": 29.84,
-    "cls": "theme",
-    "theme": "오가노이드"
-   },
-   {
     "code": "498150",
     "name": "엠비디",
     "mk": "KOSDAQ",
@@ -1499,17 +1502,10 @@
     "theme": "오가노이드"
    },
    {
-    "code": "147760",
-    "name": "피엠티",
-    "mk": "KOSDAQ",
-    "chg": 29.72,
-    "cls": "miss"
-   },
-   {
     "code": "261780",
     "name": "아리바이오랩",
     "mk": "KOSDAQ",
-    "chg": 27.1,
+    "chg": 28.17,
     "cls": "pick",
     "pick": "2026-12-15-KOSDAQ-theme_lead-261780.KQ",
     "method": "theme_lead",
@@ -1517,21 +1513,17 @@
     "theme": "백신/진단시약/방역(신종플루, AI 등)"
    },
    {
-    "code": "208350",
-    "name": "지란지교시큐리티",
+    "code": "238120",
+    "name": "얼라인드",
     "mk": "KOSDAQ",
-    "chg": 25.42,
-    "cls": "pick",
-    "pick": "2026-12-21-KOSDAQ-theme_lead-208350.KQ",
-    "method": "theme_lead",
-    "recDate": "2026-12-21",
-    "theme": "보안주(정보)"
+    "chg": 26.66,
+    "cls": "miss"
    },
    {
     "code": "033230",
     "name": "인성정보",
     "mk": "KOSDAQ",
-    "chg": 25.05,
+    "chg": 25.49,
     "cls": "pick",
     "pick": "2026-12-21-KOSDAQ-theme_lead-033230.KQ",
     "method": "theme_lead",
@@ -1539,29 +1531,33 @@
     "theme": "NI(네트워크통합)"
    },
    {
-    "code": "376270",
-    "name": "HEM파마",
-    "mk": "KOSDAQ",
-    "chg": 24.76,
-    "cls": "theme",
-    "theme": "마이크로바이옴"
-   },
-   {
     "code": "439580",
     "name": "블루엠텍",
     "mk": "KOSDAQ",
-    "chg": 24.58,
+    "chg": 25.42,
     "cls": "theme",
     "theme": "원격진료/비대면진료(U-Healthcare)"
    },
    {
-    "code": "383930",
-    "name": "디티앤씨알오",
+    "code": "208350",
+    "name": "지란지교시큐리티",
     "mk": "KOSDAQ",
-    "chg": 23.66,
-    "cls": "miss"
+    "chg": 24.19,
+    "cls": "pick",
+    "pick": "2026-12-21-KOSDAQ-theme_lead-208350.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-21",
+    "theme": "보안주(정보)"
+   },
+   {
+    "code": "223250",
+    "name": "드림씨아이에스",
+    "mk": "KOSDAQ",
+    "chg": 23.84,
+    "cls": "theme",
+    "theme": "오가노이드"
    }
   ]
  },
- "updated": "2026-12-21T19:25+09:00"
+ "updated": "2026-12-21T20:07+09:00"
 }
