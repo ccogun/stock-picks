@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 147.79,
-   "lastAt": "2026-12-20T22:49:59-05:00"
+   "last": 147.98,
+   "lastAt": "2026-12-20T23:07:11-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 147.79,
-   "lastAt": "2026-12-20T22:49:59-05:00"
+   "last": 147.98,
+   "lastAt": "2026-12-20T23:07:11-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 147.79,
-   "lastAt": "2026-12-20T22:49:59-05:00"
+   "last": 147.98,
+   "lastAt": "2026-12-20T23:07:11-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 44.51,
-   "lastAt": "2026-12-20T22:50:16-05:00"
+   "last": 44.6,
+   "lastAt": "2026-12-20T23:08:18-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 512.49,
-   "lastAt": "2026-12-20T22:49:13-05:00"
+   "last": 513.25,
+   "lastAt": "2026-12-20T23:08:14-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 512.49,
-   "lastAt": "2026-12-20T22:49:13-05:00"
+   "last": 513.25,
+   "lastAt": "2026-12-20T23:08:14-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12180939",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-21T12:12+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-21-KOSDAQ-theme_cand-170790.KQ-12211308",
+   "kind": "holding",
+   "ticker": "170790.KQ",
+   "name": "파이오링크",
+   "msg": "파이오링크 — 경계 · 추가 매수 금지: 현재 22,600원(-4.1%) · 손절선 21,925원까지 3.1% 남음",
+   "active": false,
+   "hitAt": "2026-12-21T13:08+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-21T12:50+09:00"
+ "checkedAt": "2026-12-21T13:08+09:00"
 }
