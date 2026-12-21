@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.03,
-   "lastAt": "2026-12-20T23:20:04-05:00"
+   "last": 148.02,
+   "lastAt": "2026-12-20T23:32:37-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.03,
-   "lastAt": "2026-12-20T23:20:04-05:00"
+   "last": 148.02,
+   "lastAt": "2026-12-20T23:32:37-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.03,
-   "lastAt": "2026-12-20T23:20:04-05:00"
+   "last": 148.02,
+   "lastAt": "2026-12-20T23:32:37-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 44.8,
-   "lastAt": "2026-12-20T23:20:09-05:00"
+   "last": 44.71,
+   "lastAt": "2026-12-20T23:33:31-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 514.0,
-   "lastAt": "2026-12-20T23:18:41-05:00"
+   "last": 513.5,
+   "lastAt": "2026-12-20T23:33:17-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 514.0,
-   "lastAt": "2026-12-20T23:18:41-05:00"
+   "last": 513.5,
+   "lastAt": "2026-12-20T23:33:17-05:00"
   },
   {
    "id": "hold-2026-12-10-KOSDAQ-theme_cand-058610.KQ-12181003",
@@ -419,7 +419,29 @@
    "hitAt": "2026-12-21T13:08+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-16-KOSPI-theme_cand-012330.KS-12211333",
+   "kind": "holding",
+   "ticker": "012330.KS",
+   "name": "현대모비스",
+   "msg": "현대모비스 — 영웅문 감시가 변경(400,000원): 현재 444,000원(+15.3%) · 자동감시주문 손절가 394,000원 → 400,000원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-21T13:33+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-21-KOSDAQ-theme_cand-042500.KQ-12211333",
+   "kind": "holding",
+   "ticker": "042500.KQ",
+   "name": "링네트",
+   "msg": "링네트 — 경계 · 추가 매수 금지: 현재 5,400원(-4.4%) · 손절선 5,254원까지 2.8% 남음",
+   "active": false,
+   "hitAt": "2026-12-21T13:33+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-21T13:20+09:00"
+ "checkedAt": "2026-12-21T13:33+09:00"
 }
