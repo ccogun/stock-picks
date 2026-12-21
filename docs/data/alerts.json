@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.73,
-   "lastAt": "2026-12-21T02:51:37-05:00"
+   "last": 148.68,
+   "lastAt": "2026-12-21T02:57:33-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.73,
-   "lastAt": "2026-12-21T02:51:37-05:00"
+   "last": 148.68,
+   "lastAt": "2026-12-21T02:57:33-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.73,
-   "lastAt": "2026-12-21T02:51:37-05:00"
+   "last": 148.68,
+   "lastAt": "2026-12-21T02:57:33-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 45.37,
-   "lastAt": "2026-12-21T02:51:37-05:00"
+   "last": 45.36,
+   "lastAt": "2026-12-21T02:57:35-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 514.0,
-   "lastAt": "2026-12-21T02:50:32-05:00"
+   "last": 513.69,
+   "lastAt": "2026-12-21T02:57:33-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 514.0,
-   "lastAt": "2026-12-21T02:50:32-05:00"
-  },
-  {
-   "id": "hold-2026-12-10-KOSDAQ-theme_cand-058610.KQ-12210902",
-   "kind": "holding",
-   "ticker": "058610.KQ",
-   "name": "에스피지",
-   "msg": "에스피지 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 108,800원(-2.7%) · 손절 103,977원(-7.0%)",
-   "active": false,
-   "hitAt": "2026-12-21T09:02+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 513.69,
+   "lastAt": "2026-12-21T02:57:33-05:00"
   },
   {
    "id": "hold-2026-12-11-KOSDAQ-theme_cand-388720.KQ-12210902",
@@ -430,7 +419,18 @@
    "hitAt": "2026-12-21T16:51+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-18-KOSDAQ-theme_lead-384470.KQ-12211657",
+   "kind": "holding",
+   "ticker": "384470.KQ",
+   "name": "코어라인소프트",
+   "msg": "코어라인소프트 — 영웅문 감시가 변경(2,420원): 현재 2,690원(+16.5%) · 자동감시주문 손절가 2,365원 → 2,420원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-21T16:57+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-21T16:51+09:00"
+ "checkedAt": "2026-12-21T16:57+09:00"
 }
