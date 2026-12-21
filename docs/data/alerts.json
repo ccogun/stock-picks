@@ -419,7 +419,95 @@
    "hitAt": "2026-12-18T15:06+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12210902",
+   "kind": "holding",
+   "ticker": "059120.KQ",
+   "name": "아진엑스텍",
+   "msg": "아진엑스텍 — 보유 · 보유 기한(5거래일) 지남: 현재 8,100원(+0.8%) · 1차 익절 9,164원, 손절 7,476원",
+   "active": false,
+   "hitAt": "2026-12-21T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-10-KOSDAQ-theme_cand-058610.KQ-12210902",
+   "kind": "holding",
+   "ticker": "058610.KQ",
+   "name": "에스피지",
+   "msg": "에스피지 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 108,800원(-2.7%) · 손절 103,977원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-21T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-11-KOSDAQ-theme_cand-388720.KQ-12210902",
+   "kind": "holding",
+   "ticker": "388720.KQ",
+   "name": "유일로보틱스",
+   "msg": "유일로보틱스 — 보유 · 보유 기한(5거래일) 지남: 현재 63,900원(+0.6%) · 1차 익절 72,390원, 손절 59,055원",
+   "active": false,
+   "hitAt": "2026-12-21T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-02-KOSPI-theme_cand-267260.KS-12210902",
+   "kind": "holding",
+   "ticker": "267260.KS",
+   "name": "HD현대일렉트릭",
+   "msg": "HD현대일렉트릭 — 영웅문 감시가 변경(488,000원): 현재 571,000원(+14.4%) · 자동감시주문 손절가 464,000원 → 488,000원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-21T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-02-KOSPI-theme_cand-267260.KS-12210902",
+   "kind": "holding",
+   "ticker": "267260.KS",
+   "name": "HD현대일렉트릭",
+   "msg": "HD현대일렉트릭 — 절반 익절 · 보유 기한(5거래일) 지남: 현재 571,000원(+14.4%) · 1차 목표 569,216원(+14.0%) 도달 — 나머지는 손절선을 매수가로",
+   "active": false,
+   "hitAt": "2026-12-21T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-16-KOSPI-theme_cand-012330.KS-12210902",
+   "kind": "holding",
+   "ticker": "012330.KS",
+   "name": "현대모비스",
+   "msg": "현대모비스 — 1/3 부분 익절: 현재 427,000원(+10.9%) · 매도 1/3 · 427,000원 부근(지정가) | 단기 과열(RSI 75, 20일선 위 2.5ATR 이상) | 나머지: 1차 목표 439,073원, 손절선은 매수가 385,152원로",
+   "active": false,
+   "hitAt": "2026-12-21T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-16-KOSPI-theme_lead-008970.KS-12210902",
+   "kind": "holding",
+   "ticker": "008970.KS",
+   "name": "KBI동양철관",
+   "msg": "KBI동양철관 — 남은 물량 정리: 현재 1,310원(-6.0%) · 매도 남은 물량 전부 · 1,310원 부근(지정가) | 최고 종가 1,600원에서 2ATR 넘게 하락(추적 손절선 1,396원)",
+   "active": false,
+   "hitAt": "2026-12-21T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_lead-129920.KQ-12210902",
+   "kind": "holding",
+   "ticker": "129920.KQ",
+   "name": "대성하이텍",
+   "msg": "대성하이텍 — 경계 · 추가 매수 금지: 현재 12,690원(-4.8%) · 손절선 12,402원까지 2.3% 남음",
+   "active": false,
+   "hitAt": "2026-12-21T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-21T08:50+09:00"
+ "checkedAt": "2026-12-21T09:02+09:00"
 }
