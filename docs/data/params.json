@@ -2,7 +2,7 @@
  "values": {
   "swing_vol": 2.75,
   "weight": {
-   "breakout": 0,
+   "breakout": -5,
    "pullback": 0,
    "ext": 0,
    "value": 0,
@@ -17,7 +17,7 @@
   },
   "flow_bonus": 5,
   "theme_max": 1,
-  "breakout_vol": 2.0,
+  "breakout_vol": 2.25,
   "rs_min": 80,
   "investor_stop": 0.09
  },
@@ -154,6 +154,20 @@
    "old": -10,
    "new": -15,
    "reason": "swing 신호 최근 13건 적중 23.1%, 평균 -6.64%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-22T05:20+09:00",
+   "param": "breakout_vol",
+   "old": 2.0,
+   "new": 2.25,
+   "reason": "breakout 신호 최근 16건 적중 31.2%, 평균 -2.39%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-22T05:20+09:00",
+   "param": "weight.breakout",
+   "old": 0,
+   "new": -5,
+   "reason": "breakout 신호 최근 16건 적중 31.2%, 평균 -2.39%p → 기준 강화"
   }
  ],
  "lastChange": {
@@ -161,8 +175,8 @@
   "weight.swing": "2026-12-18T12:25+09:00",
   "flow_bonus": "2026-12-04T13:21+09:00",
   "theme_max": "2026-12-16T16:24+09:00",
-  "breakout_vol": "2026-12-15T04:21+09:00",
-  "weight.breakout": "2026-12-15T04:21+09:00",
+  "breakout_vol": "2026-12-22T05:20+09:00",
+  "weight.breakout": "2026-12-22T05:20+09:00",
   "rs_min": "2026-12-16T01:20+09:00",
   "weight.macd": "2026-12-17T09:32+09:00",
   "weight.bollinger": "2026-12-11T01:21+09:00",

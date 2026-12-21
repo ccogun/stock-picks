@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:20+09:00",
+ "updated": "2026-12-22T05:20+09:00",
  "metric": "10거래일 시점 지수 대비 초과수익(%p), 손절 종료는 종료 시점 값",
  "overall": {
   "combined": {
@@ -647,7 +647,7 @@
  "params": {
   "rs_min": 80,
   "rs_min_bear": 85,
-  "breakout_vol": 2.0,
+  "breakout_vol": 2.25,
   "pullback_vol": 1.0,
   "pullback_rsi_lo": 45,
   "pullback_rsi_hi": 62,
@@ -655,7 +655,7 @@
   "ext_gap_min": 0.02,
   "ext_gap_max": 0.15,
   "weight": {
-   "breakout": 0,
+   "breakout": -5,
    "pullback": 0,
    "ext": 0,
    "value": 0,
@@ -684,20 +684,6 @@
   "theme_max": 1
  },
  "recentChanges": [
-  {
-   "at": "2026-12-11T12:21+09:00",
-   "param": "swing_vol",
-   "old": 2.25,
-   "new": 2.5,
-   "reason": "swing 신호 최근 11건 적중 18.2%, 평균 -7.55%p → 기준 강화"
-  },
-  {
-   "at": "2026-12-11T12:21+09:00",
-   "param": "weight.swing",
-   "old": -5,
-   "new": -10,
-   "reason": "swing 신호 최근 11건 적중 18.2%, 평균 -7.55%p → 기준 강화"
-  },
   {
    "at": "2026-12-15T04:21+09:00",
    "param": "breakout_vol",
@@ -753,6 +739,20 @@
    "old": -10,
    "new": -15,
    "reason": "swing 신호 최근 13건 적중 23.1%, 평균 -6.64%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-22T05:20+09:00",
+   "param": "breakout_vol",
+   "old": 2.0,
+   "new": 2.25,
+   "reason": "breakout 신호 최근 16건 적중 31.2%, 평균 -2.39%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-22T05:20+09:00",
+   "param": "weight.breakout",
+   "old": 0,
+   "new": -5,
+   "reason": "breakout 신호 최근 16건 적중 31.2%, 평균 -2.39%p → 기준 강화"
   }
  ]
 }
