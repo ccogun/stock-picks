@@ -4,16 +4,16 @@
    "no": 597,
    "name": "오가노이드",
    "totalCount": 9,
-   "changeRate": "11.91",
-   "riseCount": 7,
+   "changeRate": "12.09",
+   "riseCount": 8,
    "fallCount": 1,
-   "steadyCount": 1
+   "steadyCount": 0
   },
   {
    "no": 149,
    "name": "원격진료/비대면진료(U-Healthcare)",
    "totalCount": 22,
-   "changeRate": "8.07",
+   "changeRate": "8.31",
    "riseCount": 18,
    "fallCount": 4,
    "steadyCount": 0
@@ -48,9 +48,9 @@
      "name": "UPPER_LIMIT"
     },
     "fluctuationsRatio": "29.85",
-    "accumulatedTradingVolume": "1,311,091",
-    "accumulatedTradingValue": "4,311",
-    "localTradedAt": "2026-12-21T14:25:18+09:00",
+    "accumulatedTradingVolume": "1,312,745",
+    "accumulatedTradingValue": "4,317",
+    "localTradedAt": "2026-12-21T15:20:26+09:00",
     "marketValue": "657",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/950200",
     "newPcUrl": "https://stock.naver.com/domestic/stock/950200",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/950200_interest.png",
-    "marketValueRaw": "65691120995",
-    "accumulatedTradingValueRaw": "4311000000",
-    "compareToPreviousClosePriceRaw": "785",
     "closePriceRaw": "3415",
-    "accumulatedTradingVolumeRaw": "1311091"
+    "marketValueRaw": "65691120995",
+    "compareToPreviousClosePriceRaw": "785",
+    "accumulatedTradingVolumeRaw": "1312745",
+    "accumulatedTradingValueRaw": "4317000000"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "227950",
     "stockName": "엔투텍",
     "sosok": "1",
-    "closePrice": "1,358",
-    "compareToPreviousClosePrice": "54",
+    "closePrice": "1,373",
+    "compareToPreviousClosePrice": "69",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "4.14",
-    "accumulatedTradingVolume": "107,559",
-    "accumulatedTradingValue": "146",
-    "localTradedAt": "2026-12-21T14:25:18+09:00",
-    "marketValue": "469",
+    "fluctuationsRatio": "5.29",
+    "accumulatedTradingVolume": "116,715",
+    "accumulatedTradingValue": "158",
+    "localTradedAt": "2026-12-21T15:20:24+09:00",
+    "marketValue": "474",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/227950",
     "newPcUrl": "https://stock.naver.com/domestic/stock/227950",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/227950_interest.png",
-    "marketValueRaw": "46862147822",
-    "accumulatedTradingValueRaw": "146000000",
-    "compareToPreviousClosePriceRaw": "54",
-    "closePriceRaw": "1358",
-    "accumulatedTradingVolumeRaw": "107559"
+    "closePriceRaw": "1373",
+    "marketValueRaw": "47379770957",
+    "compareToPreviousClosePriceRaw": "69",
+    "accumulatedTradingVolumeRaw": "116715",
+    "accumulatedTradingValueRaw": "158000000"
    }
   ]
  }
