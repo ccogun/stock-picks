@@ -91,17 +91,6 @@
    "lastAt": "2026-12-18T16:00:00-05:00"
   },
   {
-   "id": "hold-2026-12-11-KOSDAQ-theme_cand-388720.KQ-12180909",
-   "kind": "holding",
-   "ticker": "388720.KQ",
-   "name": "유일로보틱스",
-   "msg": "유일로보틱스 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 61,400원(-3.3%) · 손절 59,055원(-7.0%)",
-   "active": false,
-   "hitAt": "2026-12-18T09:09+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
    "id": "hold-2026-12-14-KOSDAQ-theme_cand-096530.KQ-12180909",
    "kind": "holding",
    "ticker": "096530.KQ",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-21T10:22+09:00"
+ "checkedAt": "2026-12-21T10:35+09:00"
 }
