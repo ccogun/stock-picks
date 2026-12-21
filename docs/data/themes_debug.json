@@ -4,7 +4,7 @@
    "no": 597,
    "name": "오가노이드",
    "totalCount": 9,
-   "changeRate": "12.93",
+   "changeRate": "13.62",
    "riseCount": 8,
    "fallCount": 1,
    "steadyCount": 0
@@ -13,7 +13,7 @@
    "no": 149,
    "name": "원격진료/비대면진료(U-Healthcare)",
    "totalCount": 22,
-   "changeRate": "7.83",
+   "changeRate": "8.76",
    "riseCount": 18,
    "fallCount": 4,
    "steadyCount": 0
@@ -40,18 +40,18 @@
     "reutersCode": "033230",
     "stockName": "인성정보",
     "sosok": "1",
-    "closePrice": "1,167",
-    "compareToPreviousClosePrice": "249",
+    "closePrice": "1,157",
+    "compareToPreviousClosePrice": "239",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "27.12",
-    "accumulatedTradingVolume": "6,294,611",
-    "accumulatedTradingValue": "7,052",
-    "localTradedAt": "2026-12-21T12:20:57+09:00",
-    "marketValue": "590",
+    "fluctuationsRatio": "26.03",
+    "accumulatedTradingVolume": "6,824,207",
+    "accumulatedTradingValue": "7,669",
+    "localTradedAt": "2026-12-21T13:22:57+09:00",
+    "marketValue": "584",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/033230",
     "newPcUrl": "https://stock.naver.com/domestic/stock/033230",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/033230_interest.png",
-    "closePriceRaw": "1167",
-    "compareToPreviousClosePriceRaw": "249",
-    "accumulatedTradingValueRaw": "7052000000",
-    "marketValueRaw": "58951448460",
-    "accumulatedTradingVolumeRaw": "6294611"
+    "compareToPreviousClosePriceRaw": "239",
+    "closePriceRaw": "1157",
+    "marketValueRaw": "58446294660",
+    "accumulatedTradingVolumeRaw": "6824207",
+    "accumulatedTradingValueRaw": "7669000000"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "031820",
     "stockName": "아이티센씨티에스",
     "sosok": "0",
-    "closePrice": "6,220",
-    "compareToPreviousClosePrice": "380",
+    "closePrice": "6,200",
+    "compareToPreviousClosePrice": "360",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "6.51",
-    "accumulatedTradingVolume": "180,457",
-    "accumulatedTradingValue": "1,137",
-    "localTradedAt": "2026-12-21T12:20:22+09:00",
-    "marketValue": "753",
+    "fluctuationsRatio": "6.16",
+    "accumulatedTradingVolume": "190,793",
+    "accumulatedTradingValue": "1,201",
+    "localTradedAt": "2026-12-21T13:22:22+09:00",
+    "marketValue": "751",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/031820",
     "newPcUrl": "https://stock.naver.com/domestic/stock/031820",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/031820_interest.png",
-    "closePriceRaw": "6220",
-    "compareToPreviousClosePriceRaw": "380",
-    "accumulatedTradingValueRaw": "1137000000",
-    "marketValueRaw": "75294008120",
-    "accumulatedTradingVolumeRaw": "180457"
+    "compareToPreviousClosePriceRaw": "360",
+    "closePriceRaw": "6200",
+    "marketValueRaw": "75051905200",
+    "accumulatedTradingVolumeRaw": "190793",
+    "accumulatedTradingValueRaw": "1201000000"
    }
   ]
  }

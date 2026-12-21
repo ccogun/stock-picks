@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-21T12:22+09:00",
+ "updated": "2026-12-21T13:24+09:00",
  "amt": 10000000,
  "all": {
   "n": 386,
-  "pnl": 10474808,
-  "pnlNet": 3819808,
-  "avg": 0.27,
+  "pnl": 9391228,
+  "pnlNet": 2736228,
+  "avg": 0.24,
   "win": 37,
   "open": 175,
-  "bench": 1.71
+  "bench": 2.16
  },
  "byMethod": {
   "chart": {
@@ -18,16 +18,16 @@
    "avg": -1.69,
    "win": 21,
    "open": 16,
-   "bench": 0.36
+   "bench": 0.43
   },
   "combined": {
    "n": 21,
-   "pnl": 7444858,
-   "pnlNet": 6987858,
-   "avg": 3.55,
+   "pnl": 7490066,
+   "pnlNet": 7033066,
+   "avg": 3.57,
    "win": 43,
    "open": 10,
-   "bench": 3.54
+   "bench": 4.7
   },
   "investor": {
    "n": 14,
@@ -40,12 +40,12 @@
   },
   "strategy": {
    "n": 165,
-   "pnl": -6325617,
-   "pnlNet": -8729617,
-   "avg": -0.38,
+   "pnl": -6664436,
+   "pnlNet": -9068436,
+   "avg": -0.4,
    "win": 35,
    "open": 68,
-   "bench": 1.95
+   "bench": 2.35
   },
   "swing": {
    "n": 13,
@@ -58,41 +58,41 @@
   },
   "theme": {
    "n": 31,
-   "pnl": 5126499,
-   "pnlNet": 4413499,
-   "avg": 1.65,
-   "win": 39,
+   "pnl": 4836086,
+   "pnlNet": 4123086,
+   "avg": 1.56,
+   "win": 35,
    "open": 13,
-   "bench": 1.73
+   "bench": 1.97
   },
   "theme_cand": {
    "n": 66,
-   "pnl": 13879206,
-   "pnlNet": 12361206,
-   "avg": 2.1,
-   "win": 45,
+   "pnl": 14016443,
+   "pnlNet": 12498443,
+   "avg": 2.12,
+   "win": 47,
    "open": 32,
-   "bench": 1.4
+   "bench": 1.94
   },
   "theme_lead": {
    "n": 28,
-   "pnl": 4664442,
-   "pnlNet": 4020442,
-   "avg": 1.67,
-   "win": 54,
+   "pnl": 4027649,
+   "pnlNet": 3383649,
+   "avg": 1.44,
+   "win": 57,
    "open": 24,
-   "bench": 0.67
+   "bench": 1.96
   }
  },
  "byRegion": {
   "KR": {
    "n": 215,
-   "pnl": 30315921,
-   "pnlNet": 25370921,
-   "avg": 1.41,
+   "pnl": 29232341,
+   "pnlNet": 24287341,
+   "avg": 1.36,
    "win": 41,
    "open": 106,
-   "bench": 2.46
+   "bench": 3.27
   },
   "US": {
    "n": 171,
@@ -301,8 +301,8 @@
    ],
    [
     "2026-12-21",
-    16959334,
-    108885420,
+    16208530,
+    139165459,
     357
    ]
   ],
@@ -429,8 +429,8 @@
    ],
    [
     "2026-12-21",
-    36800447,
-    66431860,
+    36049644,
+    96711899,
     186
    ]
   ],
@@ -566,22 +566,22 @@
  "v2": {
   "all": {
    "n": 386,
-   "old": 0.26,
-   "new": 0.44,
+   "old": 0.23,
+   "new": 0.41,
    "oldWin": 37,
    "newWin": 41
   },
   "good": {
-   "n": 64,
-   "old": -1.25,
-   "new": -0.02,
-   "oldWin": 34,
-   "newWin": 41
+   "n": 63,
+   "old": -1.42,
+   "new": -0.18,
+   "oldWin": 33,
+   "newWin": 40
   },
   "weak": {
-   "n": 322,
-   "old": 0.56,
-   "new": 0.54,
+   "n": 323,
+   "old": 0.55,
+   "new": 0.53,
    "oldWin": 37,
    "newWin": 41
   },
@@ -961,7 +961,7 @@
   "2026-12-21-KOSDAQ-theme_cand-170790.KQ": false,
   "2026-12-21-KOSPI-theme_cand-018260.KS": false,
   "2026-12-21-KOSDAQ-theme_cand-319400.KQ": false,
-  "2026-12-21-KOSPI-theme_cand-005380.KS": true,
+  "2026-12-21-KOSPI-theme_cand-005380.KS": false,
   "2026-12-21-KOSDAQ-theme_cand-388720.KQ": false,
   "2026-12-21-KOSDAQ-theme_lead-033230.KQ": false,
   "2026-12-21-KOSDAQ-theme_lead-038290.KQ": false,
