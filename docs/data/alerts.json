@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.49,
-   "lastAt": "2026-12-20T23:52:05-05:00"
+   "last": 148.8,
+   "lastAt": "2026-12-20T23:57:59-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.49,
-   "lastAt": "2026-12-20T23:52:05-05:00"
+   "last": 148.8,
+   "lastAt": "2026-12-20T23:57:59-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 148.49,
-   "lastAt": "2026-12-20T23:52:05-05:00"
+   "last": 148.8,
+   "lastAt": "2026-12-20T23:57:59-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 45.19,
-   "lastAt": "2026-12-20T23:52:17-05:00"
+   "last": 45.48,
+   "lastAt": "2026-12-20T23:58:17-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 515.26,
-   "lastAt": "2026-12-20T23:51:58-05:00"
+   "last": 516.53,
+   "lastAt": "2026-12-20T23:58:13-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 515.26,
-   "lastAt": "2026-12-20T23:51:58-05:00"
+   "last": 516.53,
+   "lastAt": "2026-12-20T23:58:13-05:00"
   },
   {
    "id": "hold-kw-2026-12-18-KOSDAQ-theme_cand-056360.KQ-12181428",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-21T13:40+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_lead-032190.KQ-12211358",
+   "kind": "holding",
+   "ticker": "032190.KQ",
+   "name": "다우데이타",
+   "msg": "다우데이타 — 전량 손절: 현재 24,100원(-7.8%) · 매도 전량 · 24,100원 부근(지정가) | 손절선 24,320원(-7.0%) 이탈",
+   "active": false,
+   "hitAt": "2026-12-21T13:58+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-21T13:52+09:00"
+ "checkedAt": "2026-12-21T13:58+09:00"
 }
