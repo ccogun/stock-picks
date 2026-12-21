@@ -91,17 +91,6 @@
    "lastAt": "2026-12-18T16:00:00-05:00"
   },
   {
-   "id": "hold-2026-12-14-KOSDAQ-theme_cand-096530.KQ-12180905",
-   "kind": "holding",
-   "ticker": "096530.KQ",
-   "name": "씨젠",
-   "msg": "씨젠 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 26,000원(-0.4%) · 손절 24,273원(-7.0%)",
-   "active": false,
-   "hitAt": "2026-12-18T09:05+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
    "id": "hold-2026-12-15-KOSDAQ-theme-402030.KQ-12180905",
    "kind": "holding",
    "ticker": "402030.KQ",
@@ -430,7 +419,18 @@
    "hitAt": "2026-12-21T09:58+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-11-KOSDAQ-theme_cand-388720.KQ-12211004",
+   "kind": "holding",
+   "ticker": "388720.KQ",
+   "name": "유일로보틱스",
+   "msg": "유일로보틱스 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 63,400원(-0.2%) · 손절 59,055원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-21T10:04+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-21T09:58+09:00"
+ "checkedAt": "2026-12-21T10:04+09:00"
 }
