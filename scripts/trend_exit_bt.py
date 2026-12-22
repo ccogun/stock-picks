@@ -14,10 +14,23 @@ from replay import yf_download  # noqa: E402
 from us_themes import THEMES  # noqa: E402
 from theme_timing_bt import us_events  # noqa: E402
 
-EXITS = [("hold", 20), ("hold", 60), ("hold", 120), ("ma", 20), ("ma", 60), ("ma2060", 0)]
-NAME = {("hold", 20): "20일 보유", ("hold", 60): "60일 보유", ("hold", 120): "120일 보유",
-        ("ma", 20): "20일선 아래 마감 시 매도(손절 -10%, 최대 120일)", ("ma", 60): "60일선 아래 마감 시 매도(손절 -10%, 최대 120일)",
-        ("ma2060", 0): "20일선 아래 2일 연속 마감 시 매도(손절 -10%, 최대 120일)"}
+import os
+SWEEP = os.environ.get("SWEEP") == "1"   # 12/23: 보유 기간별 효율 + 분할 매도 비교 모드
+if SWEEP:
+    EXITS = [("hold", n) for n in (1, 2, 3, 5, 7, 10, 15, 20, 30, 40, 60)] + [("hold_s", n) for n in (5, 10, 20, 40)] + [
+        ("ma", 20), ("p_t10_ma", 0), ("p_t20_ma", 0), ("p_t10_t20_ma", 0), ("p_d5_d20_ma", 0), ("p_d10_ma", 0), ("p_t10_d20", 0)]
+else:
+    EXITS = [("hold", 20), ("hold", 60), ("hold", 120), ("ma", 20), ("ma", 60), ("ma2060", 0)]
+NAME = {("ma", 20): "20일선 이탈 매도", ("ma", 60): "60일선 이탈 매도", ("ma2060", 0): "20일선 2일 연속 이탈 매도",
+        ("p_t10_ma", 0): "분할A: +10%에 절반, 나머지 20일선 이탈",
+        ("p_t20_ma", 0): "분할B: +20%에 절반, 나머지 20일선 이탈",
+        ("p_t10_t20_ma", 0): "분할C: +10%·+20%에 1/3씩, 나머지 20일선 이탈",
+        ("p_d5_d20_ma", 0): "분할D: 5일째·20일째 1/3씩, 나머지 20일선 이탈",
+        ("p_d10_ma", 0): "분할E: 10일째 절반, 나머지 20일선 이탈",
+        ("p_t10_d20", 0): "분할F: +10%에 절반, 나머지 20일째"}
+for _n in (1, 2, 3, 5, 7, 10, 15, 20, 30, 40, 60, 120):
+    NAME[("hold", _n)] = f"{_n}일 보유"
+    NAME[("hold_s", _n)] = f"{_n}일 보유(손절 -10%)"
 CACHE = {}
 
 
@@ -29,28 +42,40 @@ def arrays(tk, df):
 
 
 def run_exit(tk, df, i0, e):
+    """[(비중, 수익률, 매도 인덱스), ...] — 손절 -10%는 남은 물량 전부에 적용(hold 제외)."""
     L, C, m20, m60, _ = arrays(tk, df)
+    H, O = df["High"].values, df["Open"].values
     b = C[i0]
     k, n = e
     if k == "hold":
         last = min(len(C) - 1, i0 + n)
-        return (C[last] / b - 1, last, last - i0) if last > i0 else None
-    last = min(len(C) - 1, i0 + 120)
+        return [(1.0, C[last] / b - 1, last)] if last > i0 else None
+    cap = n if k == "hold_s" else (20 if k == "p_t10_d20" else 120)
+    last = min(len(C) - 1, i0 + cap)
     if last <= i0:
         return None
-    below = 0
+    tg = {"p_t10_ma": [(0.10, .5)], "p_t20_ma": [(0.20, .5)], "p_t10_t20_ma": [(0.10, 1/3), (0.20, 1/3)], "p_t10_d20": [(0.10, .5)]}.get(k, [])
+    dy = {"p_d5_d20_ma": [(5, 1/3), (20, 1/3)], "p_d10_ma": [(10, .5)]}.get(k, [])
+    use_ma = k not in ("hold_s", "p_t10_d20")
+    m = m60 if (k == "ma" and n == 60) else m20
+    left, out, below = 1.0, [], 0
     for i in range(i0 + 1, last + 1):
         if L[i] <= b * 0.90:
-            return (min(df["Open"].values[i], b * 0.90) / b - 1, i, i - i0)
-        if k == "ma":
-            m = m20[i] if n == 20 else m60[i]
-            if m == m and C[i] < m:
-                return (C[i] / b - 1, i, i - i0)
-        else:
-            below = below + 1 if (m20[i] == m20[i] and C[i] < m20[i]) else 0
-            if below >= 2:
-                return (C[i] / b - 1, i, i - i0)
-    return (C[last] / b - 1, last, last - i0)
+            out.append((left, min(O[i], b * 0.90) / b - 1, i)); return out
+        for t, w in list(tg):
+            if H[i] >= b * (1 + t):
+                out.append((w, max(O[i], b * (1 + t)) / b - 1, i)); left -= w; tg.remove((t, w))
+        for d, w in list(dy):
+            if i - i0 == d:
+                out.append((w, C[i] / b - 1, i)); left -= w; dy.remove((d, w))
+        if use_ma and m[i] == m[i]:
+            below = below + 1 if C[i] < m[i] else 0
+            if below >= (2 if k == "ma2060" else 1):
+                out.append((left, C[i] / b - 1, i)); return out
+        if left <= 1e-9:
+            return out
+    out.append((left, C[last] / b - 1, last))
+    return out
 
 
 def main():
@@ -85,9 +110,11 @@ def main():
                 r = run_exit(tk, df, j0, e)
                 if not r:
                     continue
-                ret, xi, hd = r
-                bx = np.searchsorted(ii, df.index.values[xi], side="right") - 1
-                ex = (ret - cost - (ic[bx] / ic[a] - 1)) * 100
+                ex, hd = 0.0, 0.0
+                for w, ret, xi in r:
+                    bx = np.searchsorted(ii, df.index.values[xi], side="right") - 1
+                    ex += w * (ret - cost - (ic[bx] / ic[a] - 1)) * 100
+                    hd += w * (xi - j0)
                 g = res.setdefault(grp, {}).setdefault(NAME[e], {}).setdefault(kind, {"ex": [], "hd": [], "y": []})
                 g["ex"].append(ex); g["hd"].append(hd); g["y"].append(int(df.index[j0].year))
     out = {"updated": now_kst().isoformat(timespec="minutes"),
@@ -105,13 +132,14 @@ def main():
                    "edge": round(float(S.mean() - R.mean()), 2),
                    "edge_moe": round(float(1.96 * np.sqrt(S.var(ddof=1) / len(S) + R.var(ddof=1) / len(R))), 2),
                    "hold": round(float(np.mean(s["hd"])), 1)}
+            row["edge_per_10d"] = round(row["edge"] / max(row["hold"], 0.5) * 10, 2)   # 10거래일 투자당 신호 효과
             Y = np.array(s["y"]); YR = np.array(r["y"])
             row["edge_old"] = round(float(S[Y < 2024].mean() - R[YR < 2024].mean()), 2) if (Y < 2024).any() and (YR < 2024).any() else None
             row["edge_new"] = round(float(S[Y >= 2024].mean() - R[YR >= 2024].mean()), 2) if (Y >= 2024).any() and (YR >= 2024).any() else None
             out["groups"][grp].append(row)
             print(f"  {nm:42s} 신호 {row['sig']:+6.2f}(중간 {row['sig_med']:+.2f}, 승 {row['sig_win']}%) 무작위 {row['rand']:+6.2f}(중간 {row['rand_med']:+.2f}) "
-                  f"→ 신호 효과 {row['edge']:+.2f}±{row['edge_moe']} (옛 {row['edge_old']} 최근 {row['edge_new']}) 평균 보유 {row['hold']}일")
-    json.dump(out, open(DATA / "trend_exit_bt.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+                  f"→ 신호 효과 {row['edge']:+.2f}±{row['edge_moe']} (옛 {row['edge_old']} 최근 {row['edge_new']}) 평균 보유 {row['hold']}일 10일당 {row['edge_per_10d']:+.2f}")
+    json.dump(out, open(DATA / ("sell_timing_bt.json" if SWEEP else "trend_exit_bt.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 if __name__ == "__main__":
