@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:22+09:00",
+ "updated": "2026-12-22T22:24+09:00",
  "picks": [
   {
    "id": "2026-11-20-KOSPI-investor-015760.KS",
@@ -1887,9 +1887,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 175.37,
-    "at": "2026-12-22T06:40:00-05:00",
-    "ret": 3.49
+    "price": 175.0,
+    "at": "2026-12-22T08:18:44-05:00",
+    "ret": 3.27
    }
   },
   {
@@ -1936,9 +1936,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 270.0,
-    "at": "2026-12-21T18:55:00-05:00",
-    "ret": -1.34
+    "price": 271.32,
+    "at": "2026-12-22T07:30:00-05:00",
+    "ret": -0.86
    }
   },
   {
@@ -1985,9 +1985,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 158.42,
-    "at": "2026-12-22T05:05:00-05:00",
-    "ret": 2.71
+    "price": 158.53,
+    "at": "2026-12-22T07:00:00-05:00",
+    "ret": 2.78
    }
   },
   {
@@ -2085,9 +2085,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 1029.86,
-    "at": "2026-12-21T16:40:00-05:00",
-    "ret": 9.99
+    "price": 1034.19,
+    "at": "2026-12-22T07:50:00-05:00",
+    "ret": 10.46
    }
   },
   {
@@ -2185,9 +2185,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 202.6,
-    "at": "2026-12-22T07:20:00-05:00",
-    "ret": 26.21
+    "price": 201.0,
+    "at": "2026-12-22T08:20:00-05:00",
+    "ret": 25.22
    }
   },
   {
@@ -2234,9 +2234,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 87.32,
-    "at": "2026-12-22T07:20:46-05:00",
-    "ret": 1.46
+    "price": 87.29,
+    "at": "2026-12-22T08:10:00-05:00",
+    "ret": 1.43
    }
   },
   {
@@ -2689,9 +2689,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 188.29,
-    "at": "2026-12-21T16:45:00-05:00",
-    "ret": 2.79
+    "price": 187.54,
+    "at": "2026-12-22T07:50:00-05:00",
+    "ret": 2.38
    }
   },
   {
@@ -2740,9 +2740,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 67.91,
-    "at": "2026-12-22T07:00:00-05:00",
-    "ret": -2.3
+    "price": 68.78,
+    "at": "2026-12-22T07:55:05-05:00",
+    "ret": -1.05
    }
   },
   {
@@ -3038,9 +3038,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 251.68,
-    "at": "2026-12-22T07:15:40-05:00",
-    "ret": 20.38
+    "price": 253.0,
+    "at": "2026-12-22T08:20:00-05:00",
+    "ret": 21.01
    }
   },
   {
@@ -3126,8 +3126,8 @@
    "lastPrice": 88700.0,
    "lastDate": "2026-12-22",
    "ret": 10.87,
-   "benchRet": 3.27,
-   "excess": 7.6,
+   "benchRet": 3.34,
+   "excess": 7.53,
    "daysHeld": 19,
    "maxRet": 22.75,
    "minRet": -11.25,
@@ -3172,8 +3172,8 @@
    "lastPrice": 95400.0,
    "lastDate": "2026-12-22",
    "ret": -4.98,
-   "benchRet": 3.27,
-   "excess": -8.25,
+   "benchRet": 3.34,
+   "excess": -8.32,
    "daysHeld": 19,
    "maxRet": 8.07,
    "minRet": -6.77,
@@ -3218,8 +3218,8 @@
    "lastPrice": 446500.0,
    "lastDate": "2026-12-22",
    "ret": -4.9,
-   "benchRet": 3.27,
-   "excess": -8.17,
+   "benchRet": 3.34,
+   "excess": -8.24,
    "daysHeld": 19,
    "maxRet": 11.4,
    "minRet": -7.99,
@@ -3265,8 +3265,8 @@
    "lastPrice": 46650.0,
    "lastDate": "2026-12-22",
    "ret": -1.69,
-   "benchRet": 11.71,
-   "excess": -13.4,
+   "benchRet": 11.77,
+   "excess": -13.46,
    "daysHeld": 19,
    "maxRet": 10.12,
    "minRet": -5.27,
@@ -3312,8 +3312,8 @@
    "lastPrice": 113600.0,
    "lastDate": "2026-12-22",
    "ret": -5.33,
-   "benchRet": 11.71,
-   "excess": -17.04,
+   "benchRet": 11.77,
+   "excess": -17.1,
    "daysHeld": 19,
    "maxRet": 12.92,
    "minRet": -8.25,
@@ -3361,8 +3361,8 @@
    "ret": 173.75,
    "maxRet": 207.63,
    "minRet": -4.05,
-   "benchRet": 11.71,
-   "excess": 162.04,
+   "benchRet": 11.77,
+   "excess": 161.98,
    "daysHeld": 19,
    "snap": {
     "5": 29.68,
@@ -3453,8 +3453,8 @@
    "ret": 9.75,
    "maxRet": 15.72,
    "minRet": -10.69,
-   "benchRet": 3.27,
-   "excess": 6.48,
+   "benchRet": 3.34,
+   "excess": 6.41,
    "daysHeld": 19,
    "snap": {
     "5": -2.89,
@@ -3647,9 +3647,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 77.0,
-    "at": "2026-12-22T07:07:59-05:00",
-    "ret": 1.93
+    "price": 76.7226,
+    "at": "2026-12-22T08:10:47-05:00",
+    "ret": 1.57
    }
   },
   {
@@ -3842,8 +3842,8 @@
    "ret": 6.77,
    "maxRet": 13.32,
    "minRet": -2.26,
-   "benchRet": 10.06,
-   "excess": -3.29,
+   "benchRet": 10.13,
+   "excess": -3.36,
    "snap": {
     "5": -9.35,
     "10": 0.65
@@ -3940,8 +3940,8 @@
    "ret": -8.14,
    "maxRet": 2.43,
    "minRet": -9.6,
-   "benchRet": 10.06,
-   "excess": -18.2,
+   "benchRet": 10.13,
+   "excess": -18.27,
    "snap": {
     "5": -17.88,
     "10": -16.12
@@ -4042,8 +4042,8 @@
    "ret": -0.49,
    "maxRet": 7.32,
    "minRet": -3.66,
-   "benchRet": 14.33,
-   "excess": -14.82,
+   "benchRet": 14.39,
+   "excess": -14.88,
    "snap": {
     "5": -10.58,
     "10": -11.13
@@ -4085,8 +4085,8 @@
    "ret": 4.46,
    "maxRet": 17.45,
    "minRet": -17.0,
-   "benchRet": 14.33,
-   "excess": -9.87,
+   "benchRet": 14.39,
+   "excess": -9.93,
    "daysHeld": 18,
    "snap": {
     "5": -13.72,
@@ -4332,8 +4332,8 @@
    "ret": 0.0,
    "maxRet": 13.9,
    "minRet": -6.56,
-   "benchRet": 14.33,
-   "excess": -14.33,
+   "benchRet": 14.39,
+   "excess": -14.39,
    "daysHeld": 18,
    "snap": {
     "5": -7.32,
@@ -4386,9 +4386,9 @@
    "minRet": -1.6,
    "ext": {
     "phase": "pre",
-    "price": 131.7,
-    "at": "2026-12-22T07:15:00-05:00",
-    "ret": 4.86
+    "price": 131.35,
+    "at": "2026-12-22T08:16:32-05:00",
+    "ret": 4.58
    }
   },
   {
@@ -4748,9 +4748,9 @@
    "minRet": -0.25,
    "ext": {
     "phase": "pre",
-    "price": 496.45,
-    "at": "2026-12-22T07:20:12-05:00",
-    "ret": 31.01
+    "price": 493.78,
+    "at": "2026-12-22T08:15:00-05:00",
+    "ret": 30.3
    }
   },
   {
@@ -4797,9 +4797,9 @@
    "minRet": -4.24,
    "ext": {
     "phase": "pre",
-    "price": 288.45,
-    "at": "2026-12-22T07:15:00-05:00",
-    "ret": 6.76
+    "price": 285.9599,
+    "at": "2026-12-22T08:16:40-05:00",
+    "ret": 5.84
    }
   },
   {
@@ -4945,8 +4945,8 @@
    "ret": -0.35,
    "maxRet": 11.24,
    "minRet": -5.82,
-   "benchRet": 9.74,
-   "excess": -10.09,
+   "benchRet": 9.81,
+   "excess": -10.16,
    "daysHeld": 17,
    "snap": {
     "5": -9.29,
@@ -4989,8 +4989,8 @@
    "ret": -0.67,
    "maxRet": 13.57,
    "minRet": -2.35,
-   "benchRet": 9.74,
-   "excess": -10.41,
+   "benchRet": 9.81,
+   "excess": -10.48,
    "daysHeld": 17,
    "snap": {
     "5": -11.52,
@@ -5037,8 +5037,8 @@
    "ret": -0.67,
    "maxRet": 13.57,
    "minRet": -2.35,
-   "benchRet": 9.74,
-   "excess": -10.41,
+   "benchRet": 9.81,
+   "excess": -10.48,
    "daysHeld": 17,
    "snap": {
     "5": -11.52,
@@ -5085,8 +5085,8 @@
    "ret": -0.35,
    "maxRet": 11.24,
    "minRet": -5.82,
-   "benchRet": 9.74,
-   "excess": -10.09,
+   "benchRet": 9.81,
+   "excess": -10.16,
    "daysHeld": 17,
    "snap": {
     "5": -9.29,
@@ -5133,8 +5133,8 @@
    "ret": -1.49,
    "maxRet": 30.36,
    "minRet": -4.76,
-   "benchRet": 9.74,
-   "excess": -11.23,
+   "benchRet": 9.81,
+   "excess": -11.3,
    "daysHeld": 17,
    "snap": {
     "5": -11.62,
@@ -5177,8 +5177,8 @@
    "ret": 14.95,
    "maxRet": 27.32,
    "minRet": -9.54,
-   "benchRet": 13.45,
-   "excess": 1.5,
+   "benchRet": 13.51,
+   "excess": 1.44,
    "daysHeld": 17,
    "snap": {
     "5": 6.46,
@@ -5272,8 +5272,8 @@
    "ret": 2.34,
    "maxRet": 3.04,
    "minRet": -0.18,
-   "benchRet": 13.45,
-   "excess": -11.11,
+   "benchRet": 13.51,
+   "excess": -11.17,
    "daysHeld": 17,
    "snap": {
     "5": -12.8,
@@ -5320,8 +5320,8 @@
    "ret": 3.7,
    "maxRet": 19.09,
    "minRet": -7.83,
-   "benchRet": 13.45,
-   "excess": -9.75,
+   "benchRet": 13.51,
+   "excess": -9.81,
    "daysHeld": 17,
    "snap": {
     "5": -8.84,
@@ -5634,9 +5634,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 73.8,
-    "at": "2026-12-22T07:05:00-05:00",
-    "ret": 9.38
+    "price": 73.91,
+    "at": "2026-12-22T07:30:00-05:00",
+    "ret": 9.54
    }
   },
   {
@@ -5733,9 +5733,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 625.01,
-    "at": "2026-12-22T06:00:00-05:00",
-    "ret": -4.47
+    "price": 628.0,
+    "at": "2026-12-22T07:20:00-05:00",
+    "ret": -4.01
    }
   },
   {
@@ -5882,9 +5882,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 263.19,
-    "at": "2026-12-22T07:13:37-05:00",
-    "ret": 3.95
+    "price": 259.6345,
+    "at": "2026-12-22T08:06:42-05:00",
+    "ret": 2.55
    }
   },
   {
@@ -6079,8 +6079,8 @@
    "ret": 1.21,
    "maxRet": 10.99,
    "minRet": -7.0,
-   "benchRet": 4.92,
-   "excess": -3.71,
+   "benchRet": 4.98,
+   "excess": -3.77,
    "snap": {
     "5": -0.1,
     "10": -1.66
@@ -6122,8 +6122,8 @@
    "ret": 6.7,
    "maxRet": 10.93,
    "minRet": -1.04,
-   "benchRet": 5.17,
-   "excess": 1.53,
+   "benchRet": 5.24,
+   "excess": 1.46,
    "daysHeld": 16,
    "snap": {
     "5": -1.69,
@@ -6166,8 +6166,8 @@
    "ret": 1.68,
    "maxRet": 12.5,
    "minRet": -6.01,
-   "benchRet": 4.92,
-   "excess": -3.24,
+   "benchRet": 4.98,
+   "excess": -3.3,
    "daysHeld": 16,
    "snap": {
     "5": -4.43,
@@ -6471,9 +6471,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 247.2,
-    "at": "2026-12-22T07:20:00-05:00",
-    "ret": 1.28
+    "price": 246.98,
+    "at": "2026-12-22T08:20:00-05:00",
+    "ret": 1.19
    }
   },
   {
@@ -6522,9 +6522,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 317.85,
-    "at": "2026-12-22T07:00:00-05:00",
-    "ret": -2.4
+    "price": 314.12,
+    "at": "2026-12-22T08:10:53-05:00",
+    "ret": -3.55
    }
   },
   {
@@ -6985,9 +6985,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 1455.27,
-    "at": "2026-12-22T07:20:00-05:00",
-    "ret": 6.32
+    "price": 1443.42,
+    "at": "2026-12-22T08:20:00-05:00",
+    "ret": 5.45
    }
   },
   {
@@ -7030,8 +7030,8 @@
    "ret": 37.36,
    "maxRet": 37.36,
    "minRet": -9.34,
-   "benchRet": 1.66,
-   "excess": 35.7,
+   "benchRet": 1.72,
+   "excess": 35.64,
    "snap": {
     "5": -1.43,
     "10": 2.45
@@ -7073,8 +7073,8 @@
    "ret": 28.44,
    "maxRet": 36.24,
    "minRet": -1.85,
-   "benchRet": -2.17,
-   "excess": 30.61,
+   "benchRet": -2.1,
+   "excess": 30.54,
    "daysHeld": 14,
    "snap": {
     "5": 20.6,
@@ -7121,8 +7121,8 @@
    "ret": 28.44,
    "maxRet": 36.24,
    "minRet": -1.85,
-   "benchRet": -2.17,
-   "excess": 30.61,
+   "benchRet": -2.1,
+   "excess": 30.54,
    "daysHeld": 14,
    "snap": {
     "5": 20.6,
@@ -7165,8 +7165,8 @@
    "ret": -3.52,
    "maxRet": 7.45,
    "minRet": -4.55,
-   "benchRet": -2.17,
-   "excess": -1.35,
+   "benchRet": -2.1,
+   "excess": -1.42,
    "daysHeld": 14,
    "snap": {
     "5": 2.69,
@@ -7362,8 +7362,8 @@
    "ret": 6.84,
    "maxRet": 9.81,
    "minRet": -0.91,
-   "benchRet": -2.17,
-   "excess": 9.01,
+   "benchRet": -2.1,
+   "excess": 8.94,
    "daysHeld": 14,
    "snap": {
     "5": 3.85,
@@ -8028,9 +8028,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 221.5,
-    "at": "2026-12-21T19:05:00-05:00",
-    "ret": -1.95
+    "price": 222.2,
+    "at": "2026-12-22T07:35:00-05:00",
+    "ret": -1.64
    }
   },
   {
@@ -8073,8 +8073,8 @@
    "ret": 3.5,
    "maxRet": 9.13,
    "minRet": -1.9,
-   "benchRet": -3.35,
-   "excess": 6.85,
+   "benchRet": -3.28,
+   "excess": 6.78,
    "snap": {
     "5": 2.79,
     "10": 13.23
@@ -8421,8 +8421,8 @@
    "ret": 8.14,
    "maxRet": 16.13,
    "minRet": -10.91,
-   "benchRet": -3.35,
-   "excess": 11.49,
+   "benchRet": -3.28,
+   "excess": 11.42,
    "daysHeld": 13,
    "snap": {
     "5": 5.18,
@@ -8971,9 +8971,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 490.23,
-    "at": "2026-12-22T07:10:00-05:00",
-    "ret": 9.87
+    "price": 490.5332,
+    "at": "2026-12-22T08:20:00-05:00",
+    "ret": 9.93
    }
   },
   {
@@ -9181,9 +9181,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 278.06,
-    "at": "2026-12-22T07:16:07-05:00",
-    "ret": 5.07
+    "price": 279.06,
+    "at": "2026-12-22T08:15:15-05:00",
+    "ret": 5.45
    }
   },
   {
@@ -9428,9 +9428,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 194.0,
-    "at": "2026-12-22T07:19:25-05:00",
-    "ret": 15.35
+    "price": 193.0,
+    "at": "2026-12-22T08:22:53-05:00",
+    "ret": 14.76
    }
   },
   {
@@ -9729,9 +9729,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 206.69,
-    "at": "2026-12-21T16:00:00-05:00",
-    "ret": 0.42
+    "price": 210.49,
+    "at": "2026-12-22T07:35:00-05:00",
+    "ret": 2.26
    }
   },
   {
@@ -11058,9 +11058,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 208.5,
-    "at": "2026-12-22T07:20:00-05:00",
-    "ret": 12.83
+    "price": 204.7829,
+    "at": "2026-12-22T08:20:00-05:00",
+    "ret": 10.82
    }
   },
   {
@@ -11107,9 +11107,9 @@
    },
    "ext": {
     "phase": "pre",
-    "price": 185.5,
-    "at": "2026-12-22T07:20:00-05:00",
-    "ret": 20.12
+    "price": 184.25,
+    "at": "2026-12-22T08:20:00-05:00",
+    "ret": 19.31
    }
   },
   {
@@ -11281,8 +11281,8 @@
    "ret": 2.93,
    "maxRet": 7.8,
    "minRet": -3.44,
-   "benchRet": -1.04,
-   "excess": 3.97,
+   "benchRet": -0.97,
+   "excess": 3.9,
    "daysHeld": 10,
    "snap": {
     "5": 5.73,
@@ -11351,9 +11351,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 190.85,
-    "at": "2026-12-21T18:40:00-05:00",
-    "ret": -0.04
+    "price": 191.8,
+    "at": "2026-12-22T08:00:00-05:00",
+    "ret": 0.46
    }
   },
   {
@@ -11714,9 +11714,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 152.0,
-    "at": "2026-12-22T04:45:00-05:00",
-    "ret": -0.28
+    "price": 152.3422,
+    "at": "2026-12-22T07:50:00-05:00",
+    "ret": -0.05
    }
   },
   {
@@ -11949,8 +11949,8 @@
    "ret": 13.3,
    "maxRet": 15.43,
    "minRet": -5.02,
-   "benchRet": -2.98,
-   "excess": 16.28,
+   "benchRet": -2.91,
+   "excess": 16.21,
    "daysHeld": 9,
    "snap": {
     "5": 4.22
@@ -12070,8 +12070,8 @@
    "ret": 13.3,
    "maxRet": 15.43,
    "minRet": -5.02,
-   "benchRet": -2.98,
-   "excess": 16.28,
+   "benchRet": -2.91,
+   "excess": 16.21,
    "daysHeld": 9,
    "snap": {
     "5": 4.22
@@ -12574,8 +12574,8 @@
    "ret": -5.75,
    "maxRet": 0.65,
    "minRet": -6.16,
-   "benchRet": -1.91,
-   "excess": -3.84,
+   "benchRet": -1.85,
+   "excess": -3.9,
    "daysHeld": 9,
    "snap": {
     "5": 1.21
@@ -12936,9 +12936,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 526.64,
-    "at": "2026-12-22T06:50:00-05:00",
-    "ret": -3.3
+    "price": 527.6,
+    "at": "2026-12-22T08:06:33-05:00",
+    "ret": -3.12
    }
   },
   {
@@ -13177,9 +13177,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 463.0,
-    "at": "2026-12-22T07:20:04-05:00",
-    "ret": 1.95
+    "price": 458.0,
+    "at": "2026-12-22T07:55:00-05:00",
+    "ret": 0.85
    }
   },
   {
@@ -13226,8 +13226,8 @@
    "ret": 17.51,
    "maxRet": 24.42,
    "minRet": -8.06,
-   "benchRet": 2.66,
-   "excess": 14.85,
+   "benchRet": 2.71,
+   "excess": 14.8,
    "daysHeld": 8,
    "snap": {
     "5": 0.87
@@ -13725,8 +13725,8 @@
    "ret": 21.61,
    "maxRet": 36.43,
    "minRet": -6.25,
-   "benchRet": 2.66,
-   "excess": 18.95,
+   "benchRet": 2.71,
+   "excess": 18.9,
    "daysHeld": 8,
    "snap": {
     "5": 21.23
@@ -13783,8 +13783,8 @@
    "ret": 21.61,
    "maxRet": 36.43,
    "minRet": -6.25,
-   "benchRet": 2.66,
-   "excess": 18.95,
+   "benchRet": 2.71,
+   "excess": 18.9,
    "daysHeld": 8,
    "snap": {
     "5": 21.23
@@ -13845,8 +13845,8 @@
    "ret": 27.82,
    "maxRet": 35.34,
    "minRet": 0.0,
-   "benchRet": 1.38,
-   "excess": 26.44,
+   "benchRet": 1.43,
+   "excess": 26.39,
    "snap": {
     "5": 18.98
    },
@@ -14089,9 +14089,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 388.0,
-    "at": "2026-12-22T07:20:00-05:00",
-    "ret": 9.22
+    "price": 386.4188,
+    "at": "2026-12-22T08:20:00-05:00",
+    "ret": 8.77
    }
   },
   {
@@ -14325,8 +14325,8 @@
    "ret": -6.5,
    "maxRet": 1.84,
    "minRet": -6.92,
-   "benchRet": -3.39,
-   "excess": -3.11,
+   "benchRet": -3.32,
+   "excess": -3.18,
    "daysHeld": 7,
    "snap": {
     "5": -0.12
@@ -14501,8 +14501,8 @@
    "ret": 19.79,
    "maxRet": 29.39,
    "minRet": -5.4,
-   "benchRet": 1.38,
-   "excess": 18.41,
+   "benchRet": 1.43,
+   "excess": 18.36,
    "daysHeld": 7,
    "snap": {
     "5": 19.97
@@ -14555,8 +14555,8 @@
    "ret": 11.75,
    "maxRet": 23.78,
    "minRet": -2.52,
-   "benchRet": 1.38,
-   "excess": 10.37,
+   "benchRet": 1.43,
+   "excess": 10.32,
    "daysHeld": 7,
    "snap": {
     "5": 13.79
@@ -14613,8 +14613,8 @@
    "ret": -6.89,
    "maxRet": 3.14,
    "minRet": -7.01,
-   "benchRet": 1.38,
-   "excess": -8.27,
+   "benchRet": 1.43,
+   "excess": -8.32,
    "daysHeld": 7,
    "snap": {
     "5": -3.62
@@ -14667,8 +14667,8 @@
    "ret": 4.73,
    "maxRet": 19.27,
    "minRet": -10.17,
-   "benchRet": 1.38,
-   "excess": 3.35,
+   "benchRet": 1.43,
+   "excess": 3.3,
    "daysHeld": 7,
    "snap": {
     "5": 17.0
@@ -14919,8 +14919,8 @@
    "ret": 5.05,
    "maxRet": 10.02,
    "minRet": -8.2,
-   "benchRet": -3.39,
-   "excess": 8.44,
+   "benchRet": -3.32,
+   "excess": 8.37,
    "daysHeld": 7,
    "snap": {
     "5": 5.74
@@ -14981,8 +14981,8 @@
    "ret": 0.07,
    "maxRet": 5.51,
    "minRet": -3.38,
-   "benchRet": 2.08,
-   "excess": -2.01,
+   "benchRet": 2.15,
+   "excess": -2.08,
    "snap": {
     "5": -2.58
    },
@@ -15221,9 +15221,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 95.75,
-    "at": "2026-12-22T07:20:00-05:00",
-    "ret": 12.92
+    "price": 94.71,
+    "at": "2026-12-22T08:20:00-05:00",
+    "ret": 11.69
    }
   },
   {
@@ -15280,9 +15280,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 33.6486,
-    "at": "2026-12-22T07:16:30-05:00",
-    "ret": 4.5
+    "price": 33.81,
+    "at": "2026-12-22T08:00:00-05:00",
+    "ret": 5.0
    }
   },
   {
@@ -15453,8 +15453,8 @@
    "ret": 0.34,
    "maxRet": 3.41,
    "minRet": -4.21,
-   "benchRet": 2.08,
-   "excess": -1.74,
+   "benchRet": 2.15,
+   "excess": -1.81,
    "snap": {
     "5": -3.41
    },
@@ -15510,8 +15510,8 @@
    "ret": -6.36,
    "maxRet": 8.9,
    "minRet": -6.71,
-   "benchRet": 2.08,
-   "excess": -8.44,
+   "benchRet": 2.15,
+   "excess": -8.51,
    "snap": {
     "5": -5.52
    },
@@ -15567,8 +15567,8 @@
    "ret": -3.98,
    "maxRet": 6.59,
    "minRet": -5.22,
-   "benchRet": 5.09,
-   "excess": -9.07,
+   "benchRet": 5.14,
+   "excess": -9.12,
    "snap": {
     "5": -5.52
    },
@@ -15628,8 +15628,8 @@
    "ret": 4.72,
    "maxRet": 15.99,
    "minRet": -4.33,
-   "benchRet": 5.09,
-   "excess": -0.37,
+   "benchRet": 5.14,
+   "excess": -0.42,
    "snap": {
     "5": 4.71
    },
@@ -15681,8 +15681,8 @@
    "ret": 7.18,
    "maxRet": 13.45,
    "minRet": -3.18,
-   "benchRet": 5.09,
-   "excess": 2.09,
+   "benchRet": 5.14,
+   "excess": 2.04,
    "daysHeld": 6,
    "snap": {
     "5": 4.3
@@ -15735,8 +15735,8 @@
    "ret": -4.27,
    "maxRet": 4.05,
    "minRet": -5.48,
-   "benchRet": 5.09,
-   "excess": -9.36,
+   "benchRet": 5.14,
+   "excess": -9.41,
    "daysHeld": 6,
    "snap": {
     "5": -4.97
@@ -16303,8 +16303,8 @@
    "ret": -4.33,
    "maxRet": 2.84,
    "minRet": -7.03,
-   "benchRet": 2.08,
-   "excess": -6.41,
+   "benchRet": 2.15,
+   "excess": -6.48,
    "daysHeld": 6,
    "snap": {
     "5": -3.5
@@ -16497,9 +16497,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 130.4,
-    "at": "2026-12-22T07:15:00-05:00",
-    "ret": 5.49
+    "price": 130.18,
+    "at": "2026-12-22T08:20:49-05:00",
+    "ret": 5.31
    }
   },
   {
@@ -16558,9 +16558,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 437.6075,
-    "at": "2026-12-22T07:10:00-05:00",
-    "ret": 1.39
+    "price": 436.21,
+    "at": "2026-12-22T08:24:37-05:00",
+    "ret": 1.06
    }
   },
   {
@@ -16735,9 +16735,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 207.96,
-    "at": "2026-12-22T07:18:53-05:00",
-    "ret": 4.67
+    "price": 208.2,
+    "at": "2026-12-22T08:20:11-05:00",
+    "ret": 4.79
    }
   },
   {
@@ -16796,9 +16796,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 173.0,
-    "at": "2026-12-22T07:16:15-05:00",
-    "ret": 3.28
+    "price": 171.5,
+    "at": "2026-12-22T08:24:12-05:00",
+    "ret": 2.39
    }
   },
   {
@@ -16914,9 +16914,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 503.2,
-    "at": "2026-12-22T06:15:00-05:00",
-    "ret": -0.7
+    "price": 502.5956,
+    "at": "2026-12-22T08:21:14-05:00",
+    "ret": -0.82
    }
   },
   {
@@ -16974,7 +16974,7 @@
    "ext": {
     "phase": "pre",
     "price": 104.39,
-    "at": "2026-12-22T07:09:33-05:00",
+    "at": "2026-12-22T07:05:00-05:00",
     "ret": 0.64
    }
   },
@@ -17408,8 +17408,8 @@
    "ret": -6.73,
    "maxRet": 4.81,
    "minRet": -7.12,
-   "benchRet": 0.75,
-   "excess": -7.48,
+   "benchRet": 0.82,
+   "excess": -7.55,
    "daysHeld": 5,
    "snap": {
     "5": -6.47
@@ -17470,8 +17470,8 @@
    "ret": -5.73,
    "maxRet": 5.93,
    "minRet": -6.12,
-   "benchRet": 3.19,
-   "excess": -8.92,
+   "benchRet": 3.26,
+   "excess": -8.99,
    "snap": {},
    "chartStop": 9532.5644,
    "chartTarget": 11804.8613,
@@ -17525,8 +17525,8 @@
    "ret": 6.43,
    "maxRet": 8.1,
    "minRet": -4.05,
-   "benchRet": 3.19,
-   "excess": 3.24,
+   "benchRet": 3.26,
+   "excess": 3.17,
    "snap": {},
    "chartStop": 1953.0,
    "chartTarget": 2394.0,
@@ -17876,9 +17876,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 160.1,
-    "at": "2026-12-22T07:15:00-05:00",
-    "ret": 7.86
+    "price": 159.66,
+    "at": "2026-12-22T08:10:00-05:00",
+    "ret": 7.56
    }
   },
   {
@@ -17933,9 +17933,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 44.0166,
-    "at": "2026-12-22T05:25:00-05:00",
-    "ret": 1.64
+    "price": 44.15,
+    "at": "2026-12-22T08:24:02-05:00",
+    "ret": 1.95
    }
   },
   {
@@ -17990,9 +17990,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 765.4953,
-    "at": "2026-12-22T07:20:00-05:00",
-    "ret": 0.02
+    "price": 754.25,
+    "at": "2026-12-22T08:20:00-05:00",
+    "ret": -1.45
    }
   },
   {
@@ -18039,8 +18039,8 @@
    "ret": -2.11,
    "maxRet": 4.35,
    "minRet": -2.49,
-   "benchRet": 3.19,
-   "excess": -5.3,
+   "benchRet": 3.26,
+   "excess": -5.37,
    "daysHeld": 4,
    "snap": {},
    "chartStop": 38987.81,
@@ -18091,8 +18091,8 @@
    "ret": 2.22,
    "maxRet": 10.44,
    "minRet": -1.35,
-   "benchRet": 0.45,
-   "excess": 1.77,
+   "benchRet": 0.51,
+   "excess": 1.71,
    "daysHeld": 4,
    "snap": {},
    "chartStop": 9982.61,
@@ -18149,8 +18149,8 @@
    "ret": 9.68,
    "maxRet": 19.92,
    "minRet": -1.9,
-   "benchRet": 0.45,
-   "excess": 9.23,
+   "benchRet": 0.51,
+   "excess": 9.17,
    "daysHeld": 4,
    "snap": {},
    "chartStop": 9802.2,
@@ -18207,8 +18207,8 @@
    "ret": 12.46,
    "maxRet": 21.46,
    "minRet": -1.56,
-   "benchRet": 3.19,
-   "excess": 9.27,
+   "benchRet": 3.26,
+   "excess": 9.2,
    "daysHeld": 4,
    "snap": {},
    "chartStop": 137361.0,
@@ -18264,8 +18264,8 @@
    "ret": 14.16,
    "maxRet": 17.12,
    "minRet": -4.5,
-   "benchRet": 3.19,
-   "excess": 10.97,
+   "benchRet": 3.26,
+   "excess": 10.9,
    "daysHeld": 4,
    "snap": {},
    "chartStop": 361305.0,
@@ -18385,8 +18385,8 @@
    "ret": 2.32,
    "maxRet": 4.83,
    "minRet": -4.63,
-   "benchRet": 3.19,
-   "excess": -0.87,
+   "benchRet": 3.26,
+   "excess": -0.94,
    "daysHeld": 4,
    "snap": {},
    "chartStop": 48174.0,
@@ -18442,8 +18442,8 @@
    "ret": -2.86,
    "maxRet": 20.3,
    "minRet": -15.04,
-   "benchRet": 3.19,
-   "excess": -6.05,
+   "benchRet": 3.26,
+   "excess": -6.12,
    "daysHeld": 4,
    "snap": {},
    "chartStop": 1236.9,
@@ -18499,8 +18499,8 @@
    "ret": -3.28,
    "maxRet": 0.53,
    "minRet": -6.35,
-   "benchRet": 3.19,
-   "excess": -6.47,
+   "benchRet": 3.26,
+   "excess": -6.54,
    "daysHeld": 4,
    "snap": {},
    "chartStop": 43942.5,
@@ -18555,8 +18555,8 @@
    "ret": -0.43,
    "maxRet": 3.46,
    "minRet": -1.73,
-   "benchRet": 2.58,
-   "excess": -3.01,
+   "benchRet": 2.65,
+   "excess": -3.08,
    "snap": {},
    "chartStop": 6688.5847,
    "chartTarget": 7412.8204,
@@ -18848,9 +18848,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 434.0,
-    "at": "2026-12-22T06:15:00-05:00",
-    "ret": 7.21
+    "price": 433.0,
+    "at": "2026-12-22T08:13:21-05:00",
+    "ret": 6.96
    }
   },
   {
@@ -18962,9 +18962,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 138.5369,
-    "at": "2026-12-22T07:22:17-05:00",
-    "ret": 2.62
+    "price": 138.5825,
+    "at": "2026-12-22T07:55:00-05:00",
+    "ret": 2.65
    }
   },
   {
@@ -19021,9 +19021,9 @@
    "rule": "v2",
    "ext": {
     "phase": "pre",
-    "price": 434.5208,
-    "at": "2026-12-21T18:10:00-05:00",
-    "ret": 2.82
+    "price": 441.05,
+    "at": "2026-12-22T07:00:00-05:00",
+    "ret": 4.36
    }
   },
   {
@@ -19076,8 +19076,8 @@
    "ret": -3.73,
    "maxRet": 5.38,
    "minRet": -4.72,
-   "benchRet": 0.06,
-   "excess": -3.79,
+   "benchRet": 0.11,
+   "excess": -3.84,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 11234.4,
@@ -19133,8 +19133,8 @@
    "ret": 1.67,
    "maxRet": 17.97,
    "minRet": -6.41,
-   "benchRet": 0.06,
-   "excess": 1.61,
+   "benchRet": 0.11,
+   "excess": 1.56,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 6677.4,
@@ -19190,8 +19190,8 @@
    "ret": 23.35,
    "maxRet": 32.87,
    "minRet": -7.61,
-   "benchRet": 0.06,
-   "excess": 23.29,
+   "benchRet": 0.11,
+   "excess": 23.24,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 7328.4,
@@ -19247,8 +19247,8 @@
    "ret": 5.19,
    "maxRet": 24.23,
    "minRet": -2.5,
-   "benchRet": 0.06,
-   "excess": 5.13,
+   "benchRet": 0.11,
+   "excess": 5.08,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 2418.0,
@@ -19368,8 +19368,8 @@
    "ret": -0.43,
    "maxRet": 4.64,
    "minRet": -3.48,
-   "benchRet": 0.06,
-   "excess": -0.49,
+   "benchRet": 0.11,
+   "excess": -0.54,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 64170.0,
@@ -19425,8 +19425,8 @@
    "ret": 2.5,
    "maxRet": 5.45,
    "minRet": -2.27,
-   "benchRet": 0.31,
-   "excess": 2.19,
+   "benchRet": 0.38,
+   "excess": 2.12,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 207390.08,
@@ -19482,8 +19482,8 @@
    "ret": -2.68,
    "maxRet": 4.6,
    "minRet": -3.18,
-   "benchRet": 0.06,
-   "excess": -2.74,
+   "benchRet": 0.11,
+   "excess": -2.79,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 18404.7,
@@ -19603,8 +19603,8 @@
    "ret": 0.18,
    "maxRet": 2.69,
    "minRet": -6.46,
-   "benchRet": 0.31,
-   "excess": -0.13,
+   "benchRet": 0.38,
+   "excess": -0.2,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 259005.0,
@@ -19724,8 +19724,8 @@
    "ret": -3.31,
    "maxRet": 6.23,
    "minRet": -7.38,
-   "benchRet": 0.06,
-   "excess": -3.37,
+   "benchRet": 0.11,
+   "excess": -3.42,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 7309.8,
@@ -19781,8 +19781,8 @@
    "ret": 5.92,
    "maxRet": 13.53,
    "minRet": -9.94,
-   "benchRet": 0.06,
-   "excess": 5.86,
+   "benchRet": 0.11,
+   "excess": 5.81,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 21994.5,
@@ -20030,8 +20030,8 @@
    "ret": -0.5,
    "maxRet": 6.84,
    "minRet": -9.6,
-   "benchRet": 0.06,
-   "excess": -0.56,
+   "benchRet": 0.11,
+   "excess": -0.61,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 16851.6,
@@ -20087,8 +20087,8 @@
    "ret": 54.93,
    "maxRet": 67.88,
    "minRet": -18.61,
-   "benchRet": 0.06,
-   "excess": 54.87,
+   "benchRet": 0.11,
+   "excess": 54.82,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 2548.2,
@@ -20144,8 +20144,8 @@
    "ret": 3.81,
    "maxRet": 5.71,
    "minRet": -3.38,
-   "benchRet": 0.06,
-   "excess": 3.75,
+   "benchRet": 0.11,
+   "excess": 3.7,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 21994.5,
@@ -20201,8 +20201,8 @@
    "ret": 17.96,
    "maxRet": 29.15,
    "minRet": -6.05,
-   "benchRet": 0.06,
-   "excess": 17.9,
+   "benchRet": 0.11,
+   "excess": 17.85,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 14294.1,
@@ -20258,8 +20258,8 @@
    "ret": 1.76,
    "maxRet": 5.66,
    "minRet": -3.52,
-   "benchRet": 0.31,
-   "excess": 1.45,
+   "benchRet": 0.38,
+   "excess": 1.38,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 47616.0,
@@ -20315,8 +20315,8 @@
    "ret": 4.92,
    "maxRet": 19.09,
    "minRet": -11.64,
-   "benchRet": 0.06,
-   "excess": 4.86,
+   "benchRet": 0.11,
+   "excess": 4.81,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 3873.45,
@@ -20372,8 +20372,8 @@
    "ret": -1.9,
    "maxRet": 4.15,
    "minRet": -6.64,
-   "benchRet": -1.03,
-   "excess": -0.87,
+   "benchRet": -0.98,
+   "excess": -0.92,
    "daysHeld": 2,
    "snap": {},
    "chartStop": 7839.9,
@@ -20558,8 +20558,8 @@
    "ret": -1.98,
    "maxRet": 5.71,
    "minRet": -7.25,
-   "benchRet": -0.41,
-   "excess": -1.57,
+   "benchRet": -0.35,
+   "excess": -1.63,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 21157.5,
@@ -20615,8 +20615,8 @@
    "ret": -6.12,
    "maxRet": 2.9,
    "minRet": -7.16,
-   "benchRet": -0.41,
-   "excess": -5.71,
+   "benchRet": -0.35,
+   "excess": -5.77,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 4482.6,
@@ -20672,8 +20672,8 @@
    "ret": -5.18,
    "maxRet": 0.35,
    "minRet": -7.89,
-   "benchRet": -0.41,
-   "excess": -4.77,
+   "benchRet": -0.35,
+   "excess": -4.83,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 10602.0,
@@ -20857,8 +20857,8 @@
    "ret": -2.96,
    "maxRet": 3.63,
    "minRet": -6.69,
-   "benchRet": -0.41,
-   "excess": -2.55,
+   "benchRet": -0.35,
+   "excess": -2.61,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 17930.4,
@@ -20914,8 +20914,8 @@
    "ret": 6.12,
    "maxRet": 11.39,
    "minRet": -6.97,
-   "benchRet": 0.38,
-   "excess": 5.74,
+   "benchRet": 0.45,
+   "excess": 5.67,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 273420.0,
@@ -20971,8 +20971,8 @@
    "ret": -4.59,
    "maxRet": 3.16,
    "minRet": -5.06,
-   "benchRet": -0.41,
-   "excess": -4.18,
+   "benchRet": -0.35,
+   "excess": -4.24,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 58776.0,
@@ -21092,8 +21092,8 @@
    "ret": 14.02,
    "maxRet": 23.81,
    "minRet": -20.05,
-   "benchRet": -0.41,
-   "excess": 14.43,
+   "benchRet": -0.35,
+   "excess": 14.37,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 17577.0,
@@ -21341,8 +21341,8 @@
    "ret": -4.62,
    "maxRet": 2.89,
    "minRet": -7.22,
-   "benchRet": -0.41,
-   "excess": -4.21,
+   "benchRet": -0.35,
+   "excess": -4.27,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 3222.45,
@@ -21398,8 +21398,8 @@
    "ret": -3.26,
    "maxRet": 4.1,
    "minRet": -10.52,
-   "benchRet": 0.38,
-   "excess": -3.64,
+   "benchRet": 0.45,
+   "excess": -3.71,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 442215.0,
@@ -21455,8 +21455,8 @@
    "ret": 6.02,
    "maxRet": 9.24,
    "minRet": -3.61,
-   "benchRet": -0.41,
-   "excess": 6.43,
+   "benchRet": -0.35,
+   "excess": 6.37,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 6947.1,
@@ -21512,8 +21512,8 @@
    "ret": -4.58,
    "maxRet": 6.01,
    "minRet": -5.36,
-   "benchRet": -0.41,
-   "excess": -4.17,
+   "benchRet": -0.35,
+   "excess": -4.23,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 35572.5,
@@ -21569,8 +21569,8 @@
    "ret": 0.19,
    "maxRet": 5.65,
    "minRet": -2.07,
-   "benchRet": -0.41,
-   "excess": 0.6,
+   "benchRet": -0.35,
+   "excess": 0.54,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 24803.42,
@@ -21626,8 +21626,8 @@
    "ret": 15.11,
    "maxRet": 27.56,
    "minRet": -18.0,
-   "benchRet": -0.41,
-   "excess": 15.52,
+   "benchRet": -0.35,
+   "excess": 15.46,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 4185.0,
@@ -21683,8 +21683,8 @@
    "ret": -1.11,
    "maxRet": 1.48,
    "minRet": -4.26,
-   "benchRet": 0.38,
-   "excess": -1.49,
+   "benchRet": 0.45,
+   "excess": -1.56,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 51411.09,
@@ -21740,8 +21740,8 @@
    "ret": -2.7,
    "maxRet": 4.05,
    "minRet": -15.03,
-   "benchRet": -1.79,
-   "excess": -0.91,
+   "benchRet": -1.73,
+   "excess": -0.97,
    "daysHeld": 1,
    "snap": {},
    "chartStop": 2413.35,
@@ -21798,8 +21798,8 @@
    "ret": -0.7,
    "maxRet": 8.84,
    "minRet": -17.06,
-   "benchRet": -2.02,
-   "excess": 1.32,
+   "benchRet": -1.97,
+   "excess": 1.27,
    "daysHeld": 0,
    "snap": {},
    "chartStop": 11885.4,
@@ -21855,8 +21855,8 @@
    "ret": -1.1,
    "maxRet": 2.04,
    "minRet": -1.73,
-   "benchRet": -2.02,
-   "excess": 0.92,
+   "benchRet": -1.97,
+   "excess": 0.87,
    "daysHeld": 0,
    "snap": {},
    "chartStop": 5924.1,
@@ -21912,8 +21912,8 @@
    "ret": -2.25,
    "maxRet": 2.48,
    "minRet": -3.6,
-   "benchRet": -2.02,
-   "excess": -0.23,
+   "benchRet": -1.97,
+   "excess": -0.28,
    "daysHeld": 0,
    "snap": {},
    "chartStop": 20646.0,
@@ -21969,8 +21969,8 @@
    "ret": -1.74,
    "maxRet": 2.91,
    "minRet": -2.13,
-   "benchRet": -2.02,
-   "excess": 0.28,
+   "benchRet": -1.97,
+   "excess": 0.23,
    "daysHeld": 0,
    "snap": {},
    "chartStop": 23994.0,
@@ -22026,8 +22026,8 @@
    "ret": 1.25,
    "maxRet": 11.21,
    "minRet": -12.46,
-   "benchRet": -2.28,
-   "excess": 3.53,
+   "benchRet": -2.21,
+   "excess": 3.46,
    "daysHeld": 0,
    "snap": {},
    "chartStop": 2985.3,
@@ -22083,8 +22083,8 @@
    "ret": -1.98,
    "maxRet": 5.95,
    "minRet": -5.75,
-   "benchRet": -2.02,
-   "excess": 0.04,
+   "benchRet": -1.97,
+   "excess": -0.01,
    "daysHeld": 0,
    "snap": {},
    "chartStop": 9374.4,
@@ -22140,8 +22140,8 @@
    "ret": 0.26,
    "maxRet": 0.79,
    "minRet": -7.37,
-   "benchRet": -2.28,
-   "excess": 2.54,
+   "benchRet": -2.21,
+   "excess": 2.47,
    "daysHeld": 0,
    "snap": {},
    "chartStop": 35340.0,
@@ -22197,8 +22197,8 @@
    "ret": 0.0,
    "maxRet": 1.43,
    "minRet": -4.28,
-   "benchRet": -2.28,
-   "excess": 2.28,
+   "benchRet": -2.21,
+   "excess": 2.21,
    "daysHeld": 0,
    "snap": {},
    "chartStop": 260865.0,
@@ -22254,8 +22254,8 @@
    "ret": 3.4,
    "maxRet": 4.28,
    "minRet": -21.03,
-   "benchRet": -2.02,
-   "excess": 5.42,
+   "benchRet": -1.97,
+   "excess": 5.37,
    "daysHeld": 0,
    "snap": {},
    "chartStop": 7384.2,
@@ -22311,8 +22311,8 @@
    "ret": -0.17,
    "maxRet": 0.25,
    "minRet": -3.22,
-   "benchRet": -2.02,
-   "excess": 1.85,
+   "benchRet": -1.97,
+   "excess": 1.8,
    "daysHeld": 0,
    "snap": {},
    "chartStop": 10974.0,
@@ -22368,8 +22368,8 @@
    "ret": 1.86,
    "maxRet": 5.85,
    "minRet": -3.16,
-   "benchRet": -2.02,
-   "excess": 3.88,
+   "benchRet": -1.97,
+   "excess": 3.83,
    "daysHeld": 0,
    "snap": {},
    "chartStop": 10016.1,
@@ -22425,8 +22425,8 @@
    "ret": 2.13,
    "maxRet": 5.57,
    "minRet": -9.18,
-   "benchRet": -2.02,
-   "excess": 4.15,
+   "benchRet": -1.97,
+   "excess": 4.1,
    "daysHeld": 0,
    "snap": {},
    "chartStop": 28365.0,
@@ -22482,8 +22482,8 @@
    "ret": 0.11,
    "maxRet": 2.38,
    "minRet": -1.25,
-   "benchRet": -2.02,
-   "excess": 2.13,
+   "benchRet": -1.97,
+   "excess": 2.08,
    "daysHeld": 0,
    "snap": {},
    "chartStop": 8193.3,
@@ -22539,8 +22539,8 @@
    "ret": 0.56,
    "maxRet": 1.12,
    "minRet": -7.28,
-   "benchRet": -2.28,
-   "excess": 2.84,
+   "benchRet": -2.21,
+   "excess": 2.77,
    "daysHeld": 0,
    "snap": {},
    "chartStop": 24924.0,
