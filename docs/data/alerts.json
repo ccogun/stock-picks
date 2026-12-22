@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.51,
-   "lastAt": "2026-12-21T21:03:16-05:00"
+   "last": 146.55,
+   "lastAt": "2026-12-21T21:06:49-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.51,
-   "lastAt": "2026-12-21T21:03:16-05:00"
+   "last": 146.55,
+   "lastAt": "2026-12-21T21:06:49-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.51,
-   "lastAt": "2026-12-21T21:03:16-05:00"
+   "last": 146.55,
+   "lastAt": "2026-12-21T21:06:49-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 43.34,
-   "lastAt": "2026-12-21T21:03:17-05:00"
+   "last": 43.33,
+   "lastAt": "2026-12-21T21:07:27-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 499.03,
-   "lastAt": "2026-12-21T21:00:09-05:00"
+   "last": 502.09,
+   "lastAt": "2026-12-21T21:07:22-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 499.03,
-   "lastAt": "2026-12-21T21:00:09-05:00"
-  },
-  {
-   "id": "hold-2026-12-18-KOSDAQ-theme_cand-056360.KQ-12210920",
-   "kind": "holding",
-   "ticker": "056360.KQ",
-   "name": "코위버",
-   "msg": "코위버 — 1/4 추가 익절, 나머지는 추적: 현재 9,880원(+26.6%) · 매도 1/4 · 9,880원 부근(지정가) | 2차 목표 9,774원(+25.2%) 도달, 추적 손절선 7,979원",
-   "active": false,
-   "hitAt": "2026-12-21T09:20+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 502.09,
+   "lastAt": "2026-12-21T21:07:22-05:00"
   },
   {
    "id": "hold-kw-2026-12-18-KOSDAQ-theme_cand-056360.KQ-12210935",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-22T11:03+09:00"
+ "checkedAt": "2026-12-22T11:07+09:00"
 }
