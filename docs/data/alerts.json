@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.85,
-   "lastAt": "2026-12-21T18:48:48-05:00"
+   "last": 146.93,
+   "lastAt": "2026-12-21T19:00:18-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.85,
-   "lastAt": "2026-12-21T18:48:48-05:00"
+   "last": 146.93,
+   "lastAt": "2026-12-21T19:00:18-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.85,
-   "lastAt": "2026-12-21T18:48:48-05:00"
+   "last": 146.93,
+   "lastAt": "2026-12-21T19:00:18-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 43.67,
-   "lastAt": "2026-12-21T18:49:24-05:00"
+   "last": 43.7,
+   "lastAt": "2026-12-21T19:05:14-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 501.5,
-   "lastAt": "2026-12-21T18:48:00-05:00"
+   "last": 502.42,
+   "lastAt": "2026-12-21T19:05:01-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 501.5,
-   "lastAt": "2026-12-21T18:48:00-05:00"
+   "last": 502.42,
+   "lastAt": "2026-12-21T19:05:01-05:00"
   },
   {
    "id": "hold-2026-12-16-KOSPI-theme_cand-012330.KS-12210902",
@@ -419,7 +419,51 @@
    "hitAt": "2026-12-21T23:36+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12220905",
+   "kind": "holding",
+   "ticker": "059120.KQ",
+   "name": "아진엑스텍",
+   "msg": "아진엑스텍 — 보유 · 보유 기한(5거래일) 지남: 현재 8,070원(+0.4%) · 1차 익절 9,164원, 손절 7,476원",
+   "active": false,
+   "hitAt": "2026-12-22T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-11-KOSDAQ-theme_cand-388720.KQ-12220905",
+   "kind": "holding",
+   "ticker": "388720.KQ",
+   "name": "유일로보틱스",
+   "msg": "유일로보틱스 — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 60,700원(-4.4%) · 손절선 59,055원까지 2.8% 남음",
+   "active": false,
+   "hitAt": "2026-12-22T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-16-KOSPI-theme_cand-012330.KS-12220905",
+   "kind": "holding",
+   "ticker": "012330.KS",
+   "name": "현대모비스",
+   "msg": "현대모비스 — 영웅문 감시가 변경(408,000원): 현재 448,000원(+16.3%) · 자동감시주문 손절가 400,000원 → 408,000원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-22T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-16-KOSPI-theme_lead-005850.KS-12220905",
+   "kind": "holding",
+   "ticker": "005850.KS",
+   "name": "에스엘",
+   "msg": "에스엘 — 보유 · 보유 기한(5거래일) 지남: 현재 52,600원(+1.0%) · 1차 익절 59,341원, 손절 48,410원",
+   "active": false,
+   "hitAt": "2026-12-22T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-22T08:49+09:00"
+ "checkedAt": "2026-12-22T09:05+09:00"
 }
