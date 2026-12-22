@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.15,
-   "lastAt": "2026-12-21T23:42:34-05:00"
+   "last": 144.46,
+   "lastAt": "2026-12-22T00:10:41-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.15,
-   "lastAt": "2026-12-21T23:42:34-05:00"
+   "last": 144.46,
+   "lastAt": "2026-12-22T00:10:41-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.15,
-   "lastAt": "2026-12-21T23:42:34-05:00"
+   "last": 144.46,
+   "lastAt": "2026-12-22T00:10:41-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 41.23,
-   "lastAt": "2026-12-21T23:42:33-05:00"
+   "last": 41.54,
+   "lastAt": "2026-12-22T00:12:32-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 490.61,
-   "lastAt": "2026-12-21T23:41:57-05:00"
+   "last": 492.7,
+   "lastAt": "2026-12-22T00:12:20-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 490.61,
-   "lastAt": "2026-12-21T23:41:57-05:00"
+   "last": 492.7,
+   "lastAt": "2026-12-22T00:12:20-05:00"
   },
   {
    "id": "hold-2026-12-18-KOSDAQ-theme_cand-476830.KQ-12210946",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-22T11:39+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-21-KOSDAQ-theme_cand-458870.KQ-12221412",
+   "kind": "holding",
+   "ticker": "458870.KQ",
+   "name": "씨어스",
+   "msg": "씨어스 — 경계 · 추가 매수 금지: 현재 21,800원(-3.8%) · 손절선 21,064원까지 3.5% 남음",
+   "active": false,
+   "hitAt": "2026-12-22T14:12+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-22T13:42+09:00"
+ "checkedAt": "2026-12-22T14:12+09:00"
 }
