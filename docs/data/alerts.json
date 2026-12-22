@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.65,
-   "lastAt": "2026-12-21T19:09:02-05:00"
+   "last": 146.29,
+   "lastAt": "2026-12-21T19:15:12-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.65,
-   "lastAt": "2026-12-21T19:09:02-05:00"
+   "last": 146.29,
+   "lastAt": "2026-12-21T19:15:12-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.65,
-   "lastAt": "2026-12-21T19:09:02-05:00"
+   "last": 146.29,
+   "lastAt": "2026-12-21T19:15:12-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 43.54,
-   "lastAt": "2026-12-21T19:09:26-05:00"
+   "last": 43.23,
+   "lastAt": "2026-12-21T19:15:12-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 501.11,
-   "lastAt": "2026-12-21T19:09:09-05:00"
+   "last": 500.5,
+   "lastAt": "2026-12-21T19:14:32-05:00"
   },
   {
    "id": "amd-265",
@@ -87,41 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 501.11,
-   "lastAt": "2026-12-21T19:09:09-05:00"
-  },
-  {
-   "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12210914",
-   "kind": "holding",
-   "ticker": "059120.KQ",
-   "name": "아진엑스텍",
-   "msg": "아진엑스텍 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 8,010원(-0.4%) · 손절 7,476원(-7.0%)",
-   "active": false,
-   "hitAt": "2026-12-21T09:14+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-kw-2026-12-16-KOSPI-theme_cand-012330.KS-12210914",
-   "kind": "holding",
-   "ticker": "012330.KS",
-   "name": "현대모비스",
-   "msg": "현대모비스 — 영웅문 감시가 변경(394,000원): 현재 441,000원(+14.5%) · 자동감시주문 손절가 358,000원 → 394,000원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-21T09:14+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-16-KOSPI-theme_cand-012330.KS-12210914",
-   "kind": "holding",
-   "ticker": "012330.KS",
-   "name": "현대모비스",
-   "msg": "현대모비스 — 절반 익절: 현재 441,000원(+14.5%) · 매도 절반 · 441,000원 부근(지정가) | 1차 목표 439,073원(+14.0%) 도달 — 나머지는 손절선을 매수가로 | 나머지 2차 목표 482,211원",
-   "active": false,
-   "hitAt": "2026-12-21T09:14+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 500.5,
+   "lastAt": "2026-12-21T19:14:32-05:00"
   },
   {
    "id": "hold-kw-2026-12-18-KOSDAQ-theme_cand-056360.KQ-12210914",
@@ -454,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-22T09:09+09:00"
+ "checkedAt": "2026-12-22T09:15+09:00"
 }
