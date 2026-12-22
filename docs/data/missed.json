@@ -1557,7 +1557,323 @@
     "cls": "theme",
     "theme": "오가노이드"
    }
+  ],
+  "2026-12-22": [
+   {
+    "code": "047400",
+    "name": "유니온머티리얼",
+    "mk": "KOSPI",
+    "chg": 17.75,
+    "cls": "pick",
+    "pick": "2026-12-22-KOSPI-theme_lead-047400.KS",
+    "method": "theme_lead",
+    "recDate": "2026-12-22",
+    "theme": "요소수"
+   },
+   {
+    "code": "0126Z0",
+    "name": "삼성에피스홀딩스",
+    "mk": "KOSPI",
+    "chg": 13.88,
+    "cls": "miss"
+   },
+   {
+    "code": "000910",
+    "name": "유니온",
+    "mk": "KOSPI",
+    "chg": 12.7,
+    "cls": "theme",
+    "theme": "요소수"
+   },
+   {
+    "code": "001080",
+    "name": "MH머트리얼즈",
+    "mk": "KOSPI",
+    "chg": 9.96,
+    "cls": "miss"
+   },
+   {
+    "code": "012160",
+    "name": "영흥",
+    "mk": "KOSPI",
+    "chg": 9.78,
+    "cls": "miss"
+   },
+   {
+    "code": "092220",
+    "name": "KEC",
+    "mk": "KOSPI",
+    "chg": 9.55,
+    "cls": "miss"
+   },
+   {
+    "code": "072710",
+    "name": "농심홀딩스",
+    "mk": "KOSPI",
+    "chg": 8.98,
+    "cls": "miss"
+   },
+   {
+    "code": "027410",
+    "name": "BGF",
+    "mk": "KOSPI",
+    "chg": 8.46,
+    "cls": "miss"
+   },
+   {
+    "code": "007700",
+    "name": "F&F홀딩스",
+    "mk": "KOSPI",
+    "chg": 8.4,
+    "cls": "miss"
+   },
+   {
+    "code": "003030",
+    "name": "세아제강지주",
+    "mk": "KOSPI",
+    "chg": 8.03,
+    "cls": "miss"
+   },
+   {
+    "code": "006040",
+    "name": "동원산업",
+    "mk": "KOSPI",
+    "chg": 7.81,
+    "cls": "pick",
+    "pick": "2026-12-22-KOSPI-theme_lead-006040.KS",
+    "method": "theme_lead",
+    "recDate": "2026-12-22",
+    "theme": "서울고속버스터미널 재개발 수혜"
+   },
+   {
+    "code": "002020",
+    "name": "코오롱",
+    "mk": "KOSPI",
+    "chg": 7.39,
+    "cls": "miss"
+   },
+   {
+    "code": "004985",
+    "name": "성신양회우",
+    "mk": "KOSPI",
+    "chg": 7.27,
+    "cls": "miss"
+   },
+   {
+    "code": "487570",
+    "name": "HS효성",
+    "mk": "KOSPI",
+    "chg": 7.09,
+    "cls": "miss"
+   },
+   {
+    "code": "060980",
+    "name": "HL홀딩스",
+    "mk": "KOSPI",
+    "chg": 6.98,
+    "cls": "miss"
+   },
+   {
+    "code": "004990",
+    "name": "롯데지주",
+    "mk": "KOSPI",
+    "chg": 6.77,
+    "cls": "pick",
+    "pick": "2026-12-22-KOSPI-theme_lead-004990.KS",
+    "method": "theme_lead",
+    "recDate": "2026-12-22",
+    "theme": "편의점"
+   },
+   {
+    "code": "011170",
+    "name": "롯데케미칼",
+    "mk": "KOSPI",
+    "chg": 6.7,
+    "cls": "miss"
+   },
+   {
+    "code": "00088K",
+    "name": "한화3우B",
+    "mk": "KOSPI",
+    "chg": 6.59,
+    "cls": "miss"
+   },
+   {
+    "code": "004170",
+    "name": "신세계",
+    "mk": "KOSPI",
+    "chg": 6.54,
+    "cls": "theme",
+    "theme": "서울고속버스터미널 재개발 수혜"
+   },
+   {
+    "code": "109070",
+    "name": "주성코퍼레이션",
+    "mk": "KOSPI",
+    "chg": 6.49,
+    "cls": "miss"
+   },
+   {
+    "code": "273940",
+    "name": "데스틴파워",
+    "mk": "KOSDAQ",
+    "chg": 39.0,
+    "cls": "miss"
+   },
+   {
+    "code": "377030",
+    "name": "비트맥스",
+    "mk": "KOSDAQ",
+    "chg": 29.98,
+    "cls": "theme",
+    "theme": "메타버스(Metaverse)"
+   },
+   {
+    "code": "211270",
+    "name": "AP위성",
+    "mk": "KOSDAQ",
+    "chg": 29.97,
+    "cls": "miss"
+   },
+   {
+    "code": "040350",
+    "name": "크레오에스지",
+    "mk": "KOSDAQ",
+    "chg": 29.95,
+    "cls": "miss"
+   },
+   {
+    "code": "109740",
+    "name": "디에스케이",
+    "mk": "KOSDAQ",
+    "chg": 29.87,
+    "cls": "miss"
+   },
+   {
+    "code": "070300",
+    "name": "퀀텀레일",
+    "mk": "KOSDAQ",
+    "chg": 29.85,
+    "cls": "miss"
+   },
+   {
+    "code": "054920",
+    "name": "한컴위드",
+    "mk": "KOSDAQ",
+    "chg": 26.32,
+    "cls": "pick",
+    "pick": "2026-12-22-KOSDAQ-theme_lead-054920.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-22",
+    "theme": "보안주(정보)"
+   },
+   {
+    "code": "271160",
+    "name": "하나에어로",
+    "mk": "KOSDAQ",
+    "chg": 24.01,
+    "cls": "miss"
+   },
+   {
+    "code": "474170",
+    "name": "루미르",
+    "mk": "KOSDAQ",
+    "chg": 19.47,
+    "cls": "miss"
+   },
+   {
+    "code": "461030",
+    "name": "아이엠비디엑스",
+    "mk": "KOSDAQ",
+    "chg": 18.12,
+    "cls": "pick",
+    "pick": "2026-12-18-KOSDAQ-theme_lead-461030.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-18",
+    "theme": "유전자 치료제/분석"
+   },
+   {
+    "code": "950200",
+    "name": "소마젠",
+    "mk": "KOSDAQ",
+    "chg": 17.28,
+    "cls": "theme",
+    "theme": "모더나(MODERNA)"
+   },
+   {
+    "code": "241520",
+    "name": "DSC인베스트먼트",
+    "mk": "KOSDAQ",
+    "chg": 17.23,
+    "cls": "miss"
+   },
+   {
+    "code": "251370",
+    "name": "와이엠티",
+    "mk": "KOSDAQ",
+    "chg": 15.51,
+    "cls": "miss"
+   },
+   {
+    "code": "493410",
+    "name": "넥스아이",
+    "mk": "KOSDAQ",
+    "chg": 14.85,
+    "cls": "theme",
+    "theme": "면역항암제"
+   },
+   {
+    "code": "051780",
+    "name": "큐로홀딩스",
+    "mk": "KOSDAQ",
+    "chg": 14.65,
+    "cls": "miss"
+   },
+   {
+    "code": "452430",
+    "name": "사피엔반도체",
+    "mk": "KOSDAQ",
+    "chg": 14.36,
+    "cls": "miss"
+   },
+   {
+    "code": "317870",
+    "name": "엔바이오니아",
+    "mk": "KOSDAQ",
+    "chg": 13.85,
+    "cls": "miss"
+   },
+   {
+    "code": "498150",
+    "name": "엠비디",
+    "mk": "KOSDAQ",
+    "chg": 12.34,
+    "cls": "theme",
+    "theme": "오가노이드"
+   },
+   {
+    "code": "038290",
+    "name": "마크로젠",
+    "mk": "KOSDAQ",
+    "chg": 11.9,
+    "cls": "pick",
+    "pick": "2026-12-21-KOSDAQ-theme_lead-038290.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-21",
+    "theme": "원격진료/비대면진료(U-Healthcare)"
+   },
+   {
+    "code": "160190",
+    "name": "하이젠알앤엠",
+    "mk": "KOSDAQ",
+    "chg": 11.55,
+    "cls": "pick",
+    "pick": "2026-12-22-KOSDAQ-theme_lead-160190.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-22",
+    "theme": "로봇(산업용/협동로봇 등)"
+   }
   ]
  },
- "updated": "2026-12-21T23:25+09:00"
+ "updated": "2026-12-22T16:25+09:00"
 }
