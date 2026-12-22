@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.37,
-   "lastAt": "2026-12-22T00:18:08-05:00"
+   "last": 143.61,
+   "lastAt": "2026-12-22T00:40:01-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.37,
-   "lastAt": "2026-12-22T00:18:08-05:00"
+   "last": 143.61,
+   "lastAt": "2026-12-22T00:40:01-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 144.37,
-   "lastAt": "2026-12-22T00:18:08-05:00"
+   "last": 143.61,
+   "lastAt": "2026-12-22T00:40:01-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 41.44,
-   "lastAt": "2026-12-22T00:18:08-05:00"
+   "last": 40.8,
+   "lastAt": "2026-12-22T00:40:33-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 492.4,
-   "lastAt": "2026-12-22T00:18:00-05:00"
+   "last": 489.34,
+   "lastAt": "2026-12-22T00:40:20-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 492.4,
-   "lastAt": "2026-12-22T00:18:00-05:00"
+   "last": 489.34,
+   "lastAt": "2026-12-22T00:40:20-05:00"
   },
   {
    "id": "hold-2026-12-10-KOSDAQ-theme_cand-058610.KQ-12210958",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-22T14:12+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-02-KOSDAQ-strategy-211270.KQ-12221440",
+   "kind": "holding",
+   "ticker": "211270.KQ",
+   "name": "AP위성",
+   "msg": "AP위성 — 1/3 부분 익절: 현재 13,170원(+8.2%) · 매도 1/3 · 13,170원 부근(지정가) | 단기 과열(RSI 75, 20일선 위 2.5ATR 이상) | 나머지: 1차 목표 13,874원, 손절선은 매수가 12,170원로",
+   "active": false,
+   "hitAt": "2026-12-22T14:40+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-22T14:18+09:00"
+ "checkedAt": "2026-12-22T14:40+09:00"
 }
