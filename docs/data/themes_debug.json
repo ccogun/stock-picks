@@ -1,20 +1,20 @@
 {
  "listSample": [
   {
-   "no": 8,
-   "name": "화폐/금융자동화기기(디지털화폐 등)",
-   "totalCount": 0,
-   "changeRate": "0.00",
-   "riseCount": 0,
-   "fallCount": 0,
+   "no": 559,
+   "name": "고체산화물 연료전지(SOFC)",
+   "totalCount": 17,
+   "changeRate": "8.17",
+   "riseCount": 4,
+   "fallCount": 13,
    "steadyCount": 0
   },
   {
-   "no": 9,
-   "name": "OLED(유기 발광 다이오드)",
-   "totalCount": 0,
-   "changeRate": "0.00",
-   "riseCount": 0,
+   "no": 504,
+   "name": "요소수",
+   "totalCount": 5,
+   "changeRate": "4.86",
+   "riseCount": 5,
    "fallCount": 0,
    "steadyCount": 0
   }
@@ -36,25 +36,25 @@
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "099750",
-    "reutersCode": "099750",
-    "stockName": "이지케어텍",
+    "itemCode": "070300",
+    "reutersCode": "070300",
+    "stockName": "퀀텀레일",
     "sosok": "1",
-    "closePrice": "7,320",
-    "compareToPreviousClosePrice": "0",
+    "closePrice": "298",
+    "compareToPreviousClosePrice": "30",
     "compareToPreviousPrice": {
-     "code": "3",
-     "text": "보합",
-     "name": "UNCHANGED"
+     "code": "2",
+     "text": "상승",
+     "name": "RISING"
     },
-    "fluctuationsRatio": "0.00",
-    "accumulatedTradingVolume": "-",
-    "accumulatedTradingValue": "-",
-    "localTradedAt": "2026-12-22T00:00:00+09:00",
-    "marketValue": "1,000",
+    "fluctuationsRatio": "11.19",
+    "accumulatedTradingVolume": "3,623,928",
+    "accumulatedTradingValue": "1,108",
+    "localTradedAt": "2026-12-22T09:22:22+09:00",
+    "marketValue": "106",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
-    "marketStatus": "PREOPEN",
+    "marketStatus": "OPEN",
     "tradeStopType": {
      "code": "1",
      "text": "운영.Trading",
@@ -62,7 +62,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-22T08:02:33.576+09:00",
+    "tradableStatusUpdatedAt": "2026-12-22T08:02:26.795+09:00",
     "stockExchangeType": {
      "code": "KQ",
      "zoneId": "Asia/Seoul",
@@ -78,37 +78,37 @@
      "nationName": "대한민국",
      "name": "KOSDAQ"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/099750",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/099750",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/099750_interest_preopen.png",
-    "accumulatedTradingVolumeRaw": "0",
-    "accumulatedTradingValueRaw": "0",
-    "marketValueRaw": "99985146360",
-    "compareToPreviousClosePriceRaw": "0",
-    "closePriceRaw": "7320"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/070300",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/070300",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/070300_interest.png",
+    "accumulatedTradingVolumeRaw": "3623928",
+    "accumulatedTradingValueRaw": "1108000000",
+    "marketValueRaw": "10586369242",
+    "closePriceRaw": "298",
+    "compareToPreviousClosePriceRaw": "30"
    },
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "458870",
-    "reutersCode": "458870",
-    "stockName": "씨어스",
+    "itemCode": "057540",
+    "reutersCode": "057540",
+    "stockName": "옴니시스템",
     "sosok": "1",
-    "closePrice": "23,050",
-    "compareToPreviousClosePrice": "0",
+    "closePrice": "2,940",
+    "compareToPreviousClosePrice": "90",
     "compareToPreviousPrice": {
-     "code": "3",
-     "text": "보합",
-     "name": "UNCHANGED"
+     "code": "2",
+     "text": "상승",
+     "name": "RISING"
     },
-    "fluctuationsRatio": "0.00",
-    "accumulatedTradingVolume": "-",
-    "accumulatedTradingValue": "-",
-    "localTradedAt": "2026-12-22T00:00:00+09:00",
-    "marketValue": "8,839",
+    "fluctuationsRatio": "3.16",
+    "accumulatedTradingVolume": "3,090",
+    "accumulatedTradingValue": "9",
+    "localTradedAt": "2026-12-22T09:22:07+09:00",
+    "marketValue": "349",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
-    "marketStatus": "PREOPEN",
+    "marketStatus": "OPEN",
     "tradeStopType": {
      "code": "1",
      "text": "운영.Trading",
@@ -116,7 +116,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-22T08:03:23.842+09:00",
+    "tradableStatusUpdatedAt": "2026-12-22T08:02:23.048+09:00",
     "stockExchangeType": {
      "code": "KQ",
      "zoneId": "Asia/Seoul",
@@ -132,14 +132,14 @@
      "nationName": "대한민국",
      "name": "KOSDAQ"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/458870",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/458870",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/458870_interest_preopen.png",
-    "accumulatedTradingVolumeRaw": "0",
-    "accumulatedTradingValueRaw": "0",
-    "marketValueRaw": "883860594100",
-    "compareToPreviousClosePriceRaw": "0",
-    "closePriceRaw": "23050"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/057540",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/057540",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/057540_interest.png",
+    "accumulatedTradingVolumeRaw": "3090",
+    "accumulatedTradingValueRaw": "9000000",
+    "marketValueRaw": "34923827820",
+    "closePriceRaw": "2940",
+    "compareToPreviousClosePriceRaw": "90"
    }
   ]
  }
