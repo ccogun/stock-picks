@@ -17,7 +17,7 @@ MK = "SP500"   # 미국 테마 후보는 모두 S&P500 지수와 비교
 THEMES = {
     "반도체": ("SMH", ["NVDA", "TSM", "AVGO", "AMD", "ASML", "QCOM", "MU", "AMAT", "LRCX", "KLAC", "INTC", "TXN", "MRVL", "ARM"]),
     "소프트웨어": ("IGV", ["MSFT", "ORCL", "CRM", "ADBE", "NOW", "INTU", "PLTR", "SNOW", "WDAY", "ADSK", "DDOG", "TEAM", "APP"]),
-    "사이버보안": ("CIBR", ["CRWD", "PANW", "FTNT", "ZS", "OKTA", "NET", "CHKP", "CYBR", "S", "QLYS", "TENB", "RBRK"]),
+    "사이버보안": ("CIBR", ["CRWD", "PANW", "FTNT", "ZS", "OKTA", "NET", "CHKP", "S", "QLYS", "TENB", "RBRK"]),
     "로봇·자동화": ("BOTZ", ["NVDA", "ISRG", "TER", "ROK", "SYM", "PATH", "CGNX", "ZBRA", "TSLA", "SERV"]),
     "클라우드": ("SKYY", ["AMZN", "GOOGL", "MSFT", "ORCL", "NET", "DDOG", "SNOW", "MDB", "TWLO", "NTNX"]),
     "양자컴퓨터": ("QTUM", ["IONQ", "RGTI", "QBTS", "QUBT", "IBM", "HON"]),
