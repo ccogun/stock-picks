@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.93,
-   "lastAt": "2026-12-21T19:00:18-05:00"
+   "last": 146.65,
+   "lastAt": "2026-12-21T19:09:02-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.93,
-   "lastAt": "2026-12-21T19:00:18-05:00"
+   "last": 146.65,
+   "lastAt": "2026-12-21T19:09:02-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.93,
-   "lastAt": "2026-12-21T19:00:18-05:00"
+   "last": 146.65,
+   "lastAt": "2026-12-21T19:09:02-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 43.7,
-   "lastAt": "2026-12-21T19:05:14-05:00"
+   "last": 43.54,
+   "lastAt": "2026-12-21T19:09:26-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 502.42,
-   "lastAt": "2026-12-21T19:05:01-05:00"
+   "last": 501.11,
+   "lastAt": "2026-12-21T19:09:09-05:00"
   },
   {
    "id": "amd-265",
@@ -87,52 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 502.42,
-   "lastAt": "2026-12-21T19:05:01-05:00"
-  },
-  {
-   "id": "hold-2026-12-16-KOSPI-theme_cand-012330.KS-12210902",
-   "kind": "holding",
-   "ticker": "012330.KS",
-   "name": "현대모비스",
-   "msg": "현대모비스 — 1/3 부분 익절: 현재 427,000원(+10.9%) · 매도 1/3 · 427,000원 부근(지정가) | 단기 과열(RSI 75, 20일선 위 2.5ATR 이상) | 나머지: 1차 목표 439,073원, 손절선은 매수가 385,152원로",
-   "active": false,
-   "hitAt": "2026-12-21T09:02+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-16-KOSPI-theme_lead-008970.KS-12210902",
-   "kind": "holding",
-   "ticker": "008970.KS",
-   "name": "KBI동양철관",
-   "msg": "KBI동양철관 — 남은 물량 정리: 현재 1,310원(-6.0%) · 매도 남은 물량 전부 · 1,310원 부근(지정가) | 최고 종가 1,600원에서 2ATR 넘게 하락(추적 손절선 1,396원)",
-   "active": false,
-   "hitAt": "2026-12-21T09:02+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-18-KOSDAQ-theme_lead-129920.KQ-12210902",
-   "kind": "holding",
-   "ticker": "129920.KQ",
-   "name": "대성하이텍",
-   "msg": "대성하이텍 — 경계 · 추가 매수 금지: 현재 12,690원(-4.8%) · 손절선 12,402원까지 2.3% 남음",
-   "active": false,
-   "hitAt": "2026-12-21T09:02+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-16-KOSPI-theme_cand-012330.KS-12210908",
-   "kind": "holding",
-   "ticker": "012330.KS",
-   "name": "현대모비스",
-   "msg": "현대모비스 — 1차 익절 근접: 현재 434,500원(+12.8%) · 지정가 매도 준비 · 절반 439,000원 | 1차 목표 439,073원(+14.0%)까지 1.1% — 닿으면 절반 익절 준비",
-   "active": false,
-   "hitAt": "2026-12-21T09:08+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 501.11,
+   "lastAt": "2026-12-21T19:09:09-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12210914",
@@ -463,7 +419,40 @@
    "hitAt": "2026-12-22T09:05+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12220909",
+   "kind": "holding",
+   "ticker": "059120.KQ",
+   "name": "아진엑스텍",
+   "msg": "아진엑스텍 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 8,030원(-0.1%) · 손절 7,476원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-22T09:09+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_lead-062970.KQ-12220909",
+   "kind": "holding",
+   "ticker": "062970.KQ",
+   "name": "한국첨단소재",
+   "msg": "한국첨단소재 — 경계 · 추가 매수 금지: 현재 2,605원(-6.1%) · 손절선 2,579원까지 1.0% 남음",
+   "active": false,
+   "hitAt": "2026-12-22T09:09+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-21-KOSDAQ-theme_cand-170790.KQ-12220909",
+   "kind": "holding",
+   "ticker": "170790.KQ",
+   "name": "파이오링크",
+   "msg": "파이오링크 — 경계 · 추가 매수 금지: 현재 21,200원(-5.9%) · 손절선 20,958원까지 1.2% 남음",
+   "active": false,
+   "hitAt": "2026-12-22T09:09+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-22T09:05+09:00"
+ "checkedAt": "2026-12-22T09:09+09:00"
 }
