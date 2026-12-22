@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:20+09:00",
+ "updated": "2026-12-23T00:44+09:00",
  "markets": {
   "KOSPI": {
    "phase": "after",
@@ -13,38 +13,22 @@
    "phase": "regular",
    "items": [
     {
-     "ticker": "CBOE",
-     "name": "Cboe Global Markets",
-     "price": 370.075,
-     "signals": [
-      "pullback"
-     ],
-     "why": [
-      "20일선 눌림 반등"
-     ],
-     "rs_pct": 98.6,
-     "flow": null,
-     "stop": 348.73,
-     "target": 412.76,
-     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 0,
-     "score": 19.9
-    },
-    {
      "ticker": "MRNA",
      "name": "Moderna",
-     "price": 250.3,
+     "price": 246.31,
      "signals": [
       "pullback"
      ],
      "why": [
       "20일선 눌림 반등"
      ],
-     "rs_pct": 98.4,
+     "rs_pct": 98.2,
+     "catalysts": [
+      "임상(중) 머크 키트루다 병용 개인맞춤 mRNA 암백신(인티스메란) 방광암 2상 INTerpath-005 중간분석서 무병생존 기준 충족(수치 미"
+     ],
      "flow": null,
-     "stop": 225.94,
-     "target": 299.02,
+     "stop": 225.86,
+     "target": 287.2,
      "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
