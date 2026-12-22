@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.12,
-   "lastAt": "2026-12-21T21:17:31-05:00"
+   "last": 146.01,
+   "lastAt": "2026-12-21T21:37:18-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.12,
-   "lastAt": "2026-12-21T21:17:31-05:00"
+   "last": 146.01,
+   "lastAt": "2026-12-21T21:37:18-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.12,
-   "lastAt": "2026-12-21T21:17:31-05:00"
+   "last": 146.01,
+   "lastAt": "2026-12-21T21:37:18-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 43.0,
-   "lastAt": "2026-12-21T21:17:32-05:00"
+   "last": 42.87,
+   "lastAt": "2026-12-21T21:39:14-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 500.43,
-   "lastAt": "2026-12-21T21:17:09-05:00"
+   "last": 500.0,
+   "lastAt": "2026-12-21T21:38:45-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 500.43,
-   "lastAt": "2026-12-21T21:17:09-05:00"
+   "last": 500.0,
+   "lastAt": "2026-12-21T21:38:45-05:00"
   },
   {
    "id": "hold-kw-2026-12-18-KOSDAQ-theme_cand-056360.KQ-12210935",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-22T11:03+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_lead-062970.KQ-12221139",
+   "kind": "holding",
+   "ticker": "062970.KQ",
+   "name": "한국첨단소재",
+   "msg": "한국첨단소재 — 전량 손절: 현재 2,575원(-7.1%) · 매도 전량 · 2,575원 부근(지정가) | 손절선 2,579원(-7.0%) 이탈",
+   "active": false,
+   "hitAt": "2026-12-22T11:39+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-22T11:17+09:00"
+ "checkedAt": "2026-12-22T11:39+09:00"
 }
