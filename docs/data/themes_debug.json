@@ -1,21 +1,21 @@
 {
  "listSample": [
   {
-   "no": 504,
-   "name": "요소수",
-   "totalCount": 5,
-   "changeRate": "5.88",
-   "riseCount": 4,
-   "fallCount": 1,
-   "steadyCount": 0
-  },
-  {
    "no": 580,
    "name": "유심(USIM)",
    "totalCount": 5,
-   "changeRate": "5.52",
-   "riseCount": 3,
+   "changeRate": "5.11",
+   "riseCount": 2,
    "fallCount": 2,
+   "steadyCount": 1
+  },
+  {
+   "no": 504,
+   "name": "요소수",
+   "totalCount": 5,
+   "changeRate": "4.26",
+   "riseCount": 4,
+   "fallCount": 1,
    "steadyCount": 0
   }
  ],
@@ -36,22 +36,22 @@
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "006040",
-    "reutersCode": "006040",
-    "stockName": "동원산업",
+    "itemCode": "004990",
+    "reutersCode": "004990",
+    "stockName": "롯데지주",
     "sosok": "0",
-    "closePrice": "38,150",
-    "compareToPreviousClosePrice": "2,950",
+    "closePrice": "26,850",
+    "compareToPreviousClosePrice": "1,750",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "8.38",
-    "accumulatedTradingVolume": "116,425",
-    "accumulatedTradingValue": "4,332",
-    "localTradedAt": "2026-12-22T13:17:23+09:00",
-    "marketValue": "16,840",
+    "fluctuationsRatio": "6.97",
+    "accumulatedTradingVolume": "394,430",
+    "accumulatedTradingValue": "10,421",
+    "localTradedAt": "2026-12-22T14:20:57+09:00",
+    "marketValue": "26,760",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -62,7 +62,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-22T08:01:54.005+09:00",
+    "tradableStatusUpdatedAt": "2026-12-22T08:01:52.492+09:00",
     "stockExchangeType": {
      "code": "KS",
      "zoneId": "Asia/Seoul",
@@ -78,34 +78,34 @@
      "nationCode": "KOR",
      "nationName": "대한민국"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/006040",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/006040",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/006040_interest.png",
-    "marketValueRaw": "1683972244850",
-    "accumulatedTradingVolumeRaw": "116425",
-    "accumulatedTradingValueRaw": "4332000000",
-    "closePriceRaw": "38150",
-    "compareToPreviousClosePriceRaw": "2950"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/004990",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/004990",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/004990_interest.png",
+    "marketValueRaw": "2675972385600",
+    "accumulatedTradingVolumeRaw": "394430",
+    "accumulatedTradingValueRaw": "10421000000",
+    "closePriceRaw": "26850",
+    "compareToPreviousClosePriceRaw": "1750"
    },
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "004170",
-    "reutersCode": "004170",
-    "stockName": "신세계",
+    "itemCode": "282330",
+    "reutersCode": "282330",
+    "stockName": "BGF리테일",
     "sosok": "0",
-    "closePrice": "277,500",
-    "compareToPreviousClosePrice": "17,500",
+    "closePrice": "136,500",
+    "compareToPreviousClosePrice": "3,900",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "6.73",
-    "accumulatedTradingVolume": "83,485",
-    "accumulatedTradingValue": "22,880",
-    "localTradedAt": "2026-12-22T13:17:24+09:00",
-    "marketValue": "26,210",
+    "fluctuationsRatio": "2.94",
+    "accumulatedTradingVolume": "22,235",
+    "accumulatedTradingValue": "2,990",
+    "localTradedAt": "2026-12-22T14:20:24+09:00",
+    "marketValue": "23,580",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -116,7 +116,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-22T08:01:51.099+09:00",
+    "tradableStatusUpdatedAt": "2026-12-22T08:02:58.749+09:00",
     "stockExchangeType": {
      "code": "KS",
      "zoneId": "Asia/Seoul",
@@ -132,14 +132,14 @@
      "nationCode": "KOR",
      "nationName": "대한민국"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/004170",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/004170",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/004170_interest.png",
-    "marketValueRaw": "2621037727500",
-    "accumulatedTradingVolumeRaw": "83485",
-    "accumulatedTradingValueRaw": "22880000000",
-    "closePriceRaw": "277500",
-    "compareToPreviousClosePriceRaw": "17500"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/282330",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/282330",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/282330_interest.png",
+    "marketValueRaw": "2358039547500",
+    "accumulatedTradingVolumeRaw": "22235",
+    "accumulatedTradingValueRaw": "2990000000",
+    "closePriceRaw": "136500",
+    "compareToPreviousClosePriceRaw": "3900"
    }
   ]
  }
