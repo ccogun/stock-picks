@@ -1574,14 +1574,14 @@
     "code": "0126Z0",
     "name": "삼성에피스홀딩스",
     "mk": "KOSPI",
-    "chg": 15.58,
+    "chg": 14.73,
     "cls": "miss"
    },
    {
     "code": "000910",
     "name": "유니온",
     "mk": "KOSPI",
-    "chg": 13.91,
+    "chg": 13.71,
     "cls": "theme",
     "theme": "요소수"
    },
@@ -1589,14 +1589,7 @@
     "code": "001080",
     "name": "MH머트리얼즈",
     "mk": "KOSPI",
-    "chg": 10.76,
-    "cls": "miss"
-   },
-   {
-    "code": "012160",
-    "name": "영흥",
-    "mk": "KOSPI",
-    "chg": 9.43,
+    "chg": 10.36,
     "cls": "miss"
    },
    {
@@ -1607,31 +1600,31 @@
     "cls": "miss"
    },
    {
-    "code": "003030",
-    "name": "세아제강지주",
-    "mk": "KOSPI",
-    "chg": 9.0,
-    "cls": "miss"
-   },
-   {
     "code": "092220",
     "name": "KEC",
     "mk": "KOSPI",
-    "chg": 8.54,
+    "chg": 8.94,
+    "cls": "miss"
+   },
+   {
+    "code": "003030",
+    "name": "세아제강지주",
+    "mk": "KOSPI",
+    "chg": 8.91,
     "cls": "miss"
    },
    {
     "code": "027410",
     "name": "BGF",
     "mk": "KOSPI",
-    "chg": 8.46,
+    "chg": 8.67,
     "cls": "miss"
    },
    {
     "code": "006040",
     "name": "동원산업",
     "mk": "KOSPI",
-    "chg": 8.1,
+    "chg": 8.24,
     "cls": "pick",
     "pick": "2026-12-22-KOSPI-theme_lead-006040.KS",
     "method": "theme_lead",
@@ -1642,21 +1635,21 @@
     "code": "007700",
     "name": "F&F홀딩스",
     "mk": "KOSPI",
-    "chg": 7.64,
-    "cls": "miss"
-   },
-   {
-    "code": "060980",
-    "name": "HL홀딩스",
-    "mk": "KOSPI",
-    "chg": 7.54,
+    "chg": 7.91,
     "cls": "miss"
    },
    {
     "code": "011170",
     "name": "롯데케미칼",
     "mk": "KOSPI",
-    "chg": 7.28,
+    "chg": 7.47,
+    "cls": "miss"
+   },
+   {
+    "code": "003570",
+    "name": "SNT다이내믹스",
+    "mk": "KOSPI",
+    "chg": 7.45,
     "cls": "miss"
    },
    {
@@ -1667,24 +1660,24 @@
     "cls": "miss"
    },
    {
-    "code": "002020",
-    "name": "코오롱",
+    "code": "012160",
+    "name": "영흥",
     "mk": "KOSPI",
-    "chg": 7.14,
+    "chg": 7.23,
     "cls": "miss"
    },
    {
-    "code": "003570",
-    "name": "SNT다이내믹스",
+    "code": "060980",
+    "name": "HL홀딩스",
     "mk": "KOSPI",
-    "chg": 7.11,
+    "chg": 6.84,
     "cls": "miss"
    },
    {
     "code": "004990",
     "name": "롯데지주",
     "mk": "KOSPI",
-    "chg": 6.97,
+    "chg": 6.77,
     "cls": "pick",
     "pick": "2026-12-22-KOSPI-theme_lead-004990.KS",
     "method": "theme_lead",
@@ -1695,28 +1688,36 @@
     "code": "004170",
     "name": "신세계",
     "mk": "KOSPI",
-    "chg": 6.92,
-    "cls": "miss"
-   },
-   {
-    "code": "00088K",
-    "name": "한화3우B",
-    "mk": "KOSPI",
-    "chg": 6.59,
-    "cls": "miss"
+    "chg": 6.73,
+    "cls": "theme",
+    "theme": "서울고속버스터미널 재개발 수혜"
    },
    {
     "code": "047810",
     "name": "한국항공우주",
     "mk": "KOSPI",
-    "chg": 6.53,
+    "chg": 6.63,
+    "cls": "miss"
+   },
+   {
+    "code": "002020",
+    "name": "코오롱",
+    "mk": "KOSPI",
+    "chg": 6.4,
+    "cls": "miss"
+   },
+   {
+    "code": "487570",
+    "name": "HS효성",
+    "mk": "KOSPI",
+    "chg": 6.32,
     "cls": "miss"
    },
    {
     "code": "273940",
     "name": "데스틴파워",
     "mk": "KOSDAQ",
-    "chg": 33.67,
+    "chg": 32.0,
     "cls": "miss"
    },
    {
@@ -1770,7 +1771,7 @@
     "code": "271160",
     "name": "하나에어로",
     "mk": "KOSDAQ",
-    "chg": 23.72,
+    "chg": 26.28,
     "cls": "miss"
    },
    {
@@ -1784,7 +1785,7 @@
     "code": "461030",
     "name": "아이엠비디엑스",
     "mk": "KOSDAQ",
-    "chg": 16.85,
+    "chg": 17.56,
     "cls": "pick",
     "pick": "2026-12-18-KOSDAQ-theme_lead-461030.KQ",
     "method": "theme_lead",
@@ -1792,45 +1793,45 @@
     "theme": "유전자 치료제/분석"
    },
    {
-    "code": "950200",
-    "name": "소마젠",
-    "mk": "KOSDAQ",
-    "chg": 15.67,
-    "cls": "theme",
-    "theme": "유전자 치료제/분석"
-   },
-   {
     "code": "452430",
     "name": "사피엔반도체",
     "mk": "KOSDAQ",
-    "chg": 14.19,
+    "chg": 14.7,
     "cls": "miss"
+   },
+   {
+    "code": "950200",
+    "name": "소마젠",
+    "mk": "KOSDAQ",
+    "chg": 13.91,
+    "cls": "theme",
+    "theme": "모더나(MODERNA)"
    },
    {
     "code": "251370",
     "name": "와이엠티",
     "mk": "KOSDAQ",
-    "chg": 14.19,
+    "chg": 13.86,
     "cls": "miss"
-   },
-   {
-    "code": "038290",
-    "name": "마크로젠",
-    "mk": "KOSDAQ",
-    "chg": 12.95,
-    "cls": "pick",
-    "pick": "2026-12-21-KOSDAQ-theme_lead-038290.KQ",
-    "method": "theme_lead",
-    "recDate": "2026-12-21",
-    "theme": "원격진료/비대면진료(U-Healthcare)"
    },
    {
     "code": "493410",
     "name": "넥스아이",
     "mk": "KOSDAQ",
-    "chg": 12.41,
+    "chg": 12.97,
     "cls": "theme",
     "theme": "면역항암제"
+   },
+   {
+    "code": "038290",
+    "name": "마크로젠",
+    "mk": "KOSDAQ",
+    "chg": 12.43,
+    "cls": "pick",
+    "pick": "2026-12-21-KOSDAQ-theme_lead-038290.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-21",
+    "theme": "원격진료/비대면진료(U-Healthcare)"
    },
    {
     "code": "498150",
@@ -1841,40 +1842,38 @@
     "theme": "오가노이드"
    },
    {
-    "code": "051780",
-    "name": "큐로홀딩스",
-    "mk": "KOSDAQ",
-    "chg": 11.91,
-    "cls": "miss"
-   },
-   {
     "code": "241520",
     "name": "DSC인베스트먼트",
     "mk": "KOSDAQ",
-    "chg": 11.72,
-    "cls": "theme",
-    "theme": "일자리(취업)"
+    "chg": 11.86,
+    "cls": "miss"
    },
    {
-    "code": "098070",
-    "name": "한텍",
+    "code": "051780",
+    "name": "큐로홀딩스",
     "mk": "KOSDAQ",
-    "chg": 10.95,
-    "cls": "theme",
-    "theme": "원자력발전소 해체"
+    "chg": 11.13,
+    "cls": "miss"
    },
    {
-    "code": "056360",
-    "name": "코위버",
+    "code": "160190",
+    "name": "하이젠알앤엠",
     "mk": "KOSDAQ",
-    "chg": 10.67,
+    "chg": 11.01,
     "cls": "pick",
-    "pick": "2026-12-18-KOSDAQ-theme_cand-056360.KQ",
-    "method": "theme_cand",
-    "recDate": "2026-12-18",
-    "theme": "양자암호/양자컴퓨팅"
+    "pick": "2026-12-22-KOSDAQ-theme_lead-160190.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-22",
+    "theme": "로봇(산업용/협동로봇 등)"
+   },
+   {
+    "code": "087010",
+    "name": "펩트론",
+    "mk": "KOSDAQ",
+    "chg": 10.93,
+    "cls": "miss"
    }
   ]
  },
- "updated": "2026-12-22T18:26+09:00"
+ "updated": "2026-12-22T19:02+09:00"
 }
