@@ -1,0 +1,22 @@
+name: probe-us
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -q -r requirements.txt
+      - run: |
+          cd scripts && python - <<'PY'
+          import json, notify, us_themes
+          from common import now_kst, DATA
+          notify.post=lambda *a, **k: (print("POST", a[2], "|", a[3].replace("\n"," / ")), True)[1]
+          from run import download
+          idx={"^GSPC": download(["^GSPC"],period="1mo").get("^GSPC")}
+          picks=[]
+          print(us_themes.run(picks, now_kst(), idx, 1.0))
+          for p in picks: print(p["method"], p["ticker"], p["theme"], p["recPrice"], p["reasons"][2])
+          j=json.load(open(DATA/"us_themes.json")); print([(t["name"],t["chg"],t["rel"]) for t in j["themes"][:6]])
+          PY
