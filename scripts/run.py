@@ -729,6 +729,15 @@ def main() -> None:
         log["added"] += run_themes(picks, now, idx_data, mkt_info,
                                    session_phase("KR", now) == "regular", frac_kr if open_kr else 1.0)
 
+    # 미국 테마(섹터·테마 ETF 기준, 학습용 + 관심 섹터 알림): 미국 정규장 중 스캔에서만
+    if any(MARKETS[m]["region"] == "US" for m in scan) and session_phase("US", now) == "regular":
+        try:
+            from us_themes import run as run_us_themes
+            open_us, frac_us = session_state("US", now)
+            log["added"] += run_us_themes(picks, now, idx_data, frac_us if open_us else 1.0)
+        except Exception as e:  # noqa: BLE001
+            print("[us_themes] 실패:", e)
+
     # 추적: 진행 중 + 최근 종료 종목
     need = [p["ticker"] for p in picks if p["status"] == "active" or not p.get("lastPrice")]
     pdata = download(need, period="1y") if need else {}

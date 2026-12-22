@@ -779,8 +779,26 @@ async function drawPolicy(box){
     box.append(c); });
   box.append(el("div","note","정책은 새로 나왔을 때 몇 주~몇 달만 주가에 힘을 주고 흔해지면 효과가 사라져요(밸류업 공시 백테스트). 일정 3일 전·당일에 알림이 와요. 종목을 누르면 추천 기록이 있으면 분석창, 없으면 네이버 증권이 열려요."));
 }
+// 🇺🇸 미국 테마: 섹터·테마 ETF의 S&P500 대비 강도 순위 + 오늘 뜬 테마의 대장주·후발주(학습용)
+async function drawUsThemes(box){
+  const j=await fetch("data/us_themes.json?t="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
+  if(!j||!j.themes) return;
+  box.append(el("h2",null,"🇺🇸 미국 테마 (섹터 ETF 기준)"));
+  const c=el("div","card"); box.append(c);
+  c.append(el("div","meta",j.date+" · "+(j.updated||"").slice(11,16)+" 기준 · S&P500(SPY) "+(j.spy>0?"+":"")+j.spy.toFixed(1)+"% · 뜬 테마 "+(j.hot.length?j.hot.join(", "):"없음")));
+  const t=el("table"); t.style.fontSize="13px"; const h=el("tr"); ["테마(ETF)","오늘","S&P 대비","5일","대장"].forEach((x,i)=>h.append(el("th",i?"r":"",x))); t.append(h);
+  j.themes.slice(0,10).forEach(r=>{ const tr=el("tr"); const hot=j.hot.includes(r.name);
+    const n=el("td",null,(r.focus?"🎯 ":"")+(hot?"🔥 ":"")+r.name+" ("+r.etf+")"); if(hot) n.style.fontWeight="700";
+    tr.append(n, el("td","r "+cls(r.chg),pct(r.chg)), el("td","r "+cls(r.rel),(r.rel>0?"+":"")+r.rel.toFixed(1)+"%p"), el("td","r "+cls(r.chg5||0),r.chg5!=null?pct(r.chg5):"–"),
+      el("td","r meta",(r.top[0]||{}).ticker||"")); t.append(tr); });
+  c.append(t);
+  const us=state.picks.filter(p=>p.status==="active"&&(p.features||{}).us&&(p.method==="theme_lead"||p.method==="theme_cand")).sort((a,b)=>b.recAt.localeCompare(a.recAt));
+  if(us.length){ const d=el("details","cands"); d.append(el("summary",null,"미국 테마 대장주·후발주 (학습용 · "+us.length+"종목)")); us.forEach(p=>d.append(card(p))); box.append(d); }
+  box.append(el("div","note","🔥 = 오늘 S&P500보다 +1%p 넘게 강한 테마(관심 섹터 알림). 구성 종목은 각 ETF의 대표 종목이에요. 미국 개별종목은 지금까지 지수를 못 이겨서 학습용으로만 기록해요."));
+}
 async function drawThemes(box){
   await drawPolicy(box);
+  await drawUsThemes(box);
   const j=await fetch("data/themes.json?t="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
   box.append(el("h2",null,"테마 추천 (고위험 · 단기)"));
   box.append(el("div","note","강한 이슈 테마(정치·선거·전쟁·계절·문화·질병·정책·산업 모두 포함) 안에서 대장주보다 덜 오른 후발주만 고릅니다. 정식 추천은 이틀 이상 이어진 테마(또는 예정 이슈 테마)에서 테마당 1종목, 하루 최대 "+(j?j.max:3)+"종목. 상한가·급등주는 뒤따라 사지 않고, 최대 5거래일 보유·손절 짧게."

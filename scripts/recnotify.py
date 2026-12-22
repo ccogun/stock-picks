@@ -37,6 +37,12 @@ def leader_of(theme):
     """테마 대장주 한 줄: 오늘 그 테마에서 가장 많이 오른 종목(themes.json)"""
     if not theme:
         return ""
+    if theme.startswith("🇺🇸 "):   # 미국 테마
+        for t in load_json(DATA / "us_themes.json", {}).get("themes", []):
+            if t.get("name") == theme[3:] and t.get("top"):
+                x = t["top"][0]
+                return f"대장주: {x['ticker']} ({x['chg']:+.1f}%) · {t['etf']} {t['chg']:+.1f}%"
+        return ""
     for t in load_json(DATA / "themes.json", {}).get("themes", []):
         if t.get("name") == theme and t.get("top"):
             x = t["top"][0]
