@@ -18,9 +18,11 @@ from common import DATA, now_kst  # noqa: E402
 from replay import sim as sim_v2, yf_download  # noqa: E402
 from us_themes import THEMES, FOCUS  # noqa: E402
 
-ENTRIES = ("C0", "O1", "C1")
-EXITS = [("hold", n, None, None, None) for n in (1, 2, 3, 5, 10, 20)]
-for md in (5, 10, 20):
+import os
+LONG = os.environ.get("LONG") == "1"   # 보유 기간만 길게 늘려 보는 모드(1~120일, 신호 날 종가 매수)
+ENTRIES = ("C0",) if LONG else ("C0", "O1", "C1")
+EXITS = [("hold", n, None, None, None) for n in ((1, 3, 5, 10, 20, 30, 40, 60, 90, 120) if LONG else (1, 2, 3, 5, 10, 20))]
+for md in (() if LONG else (5, 10, 20)):
     for s in (None, 0.05, 0.07, 0.10):
         for t in (None, 0.10, 0.14, 0.20, 0.30):
             if s is None and t is None:
@@ -192,7 +194,14 @@ def main():
                    "미국 구성 종목은 현재 대표 종목 기준이라 생존 편향이 있음.",
            "events": {g: sum(1 for e in ev_us + ev_kr if e[3] == g) for g in {e[3] for e in ev_us + ev_kr}},
            "groups": summarize(res)}
-    json.dump(out, open(DATA / "theme_timing_bt.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(out, open(DATA / ("theme_hold_bt.json" if LONG else "theme_timing_bt.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if LONG:
+        for g, d in res.items():
+            print("##", g)
+            for key, v in sorted(d.items(), key=lambda kv: int(kv[0].split("|")[1].split("일")[0])):
+                a = np.array(v["all"]); o = np.array(v["old"]); nw = np.array(v["new"])
+                print(f"  {key.split('|')[1]:8s} 평균 {a.mean():+6.2f} 중간 {np.median(a):+6.2f} 승 {(a > 0).mean()*100:4.0f}% ±{1.96*a.std(ddof=1)/np.sqrt(len(a)):.2f} n{len(a)} | 옛 {o.mean():+.2f} 최근 {nw.mean() if len(nw) else float('nan'):+.2f}")
+        return
     print("이벤트", out["events"])
     for g, d in out["groups"].items():
         print("=====", g, "(조합", d["count"], ")")
