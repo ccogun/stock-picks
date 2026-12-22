@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:37",
+ "updated": "2026-12-22T17:53",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -242,15 +242,6 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 2772.8,
-   "at": "2026-12-18"
-  },
-  {
-   "id": "2026-12-18-KOSDAQ-theme_lead-189330.KQ",
-   "ticker": "189330.KQ",
-   "name": "씨이랩",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 7504.17,
    "at": "2026-12-18"
   },
   {
@@ -1080,10 +1071,14 @@
   "2026-12-18-KOSDAQ-theme_lead-189330.KQ": {
    "price": 7504.17,
    "at": "2026-12-18",
-   "u": 1797561157588,
+   "u": 1797929608468,
    "by": "체결 수집기",
    "ticker": "189330.KQ",
-   "name": "씨이랩"
+   "name": "씨이랩",
+   "sold": {
+    "price": 7670,
+    "at": "2026-12-22"
+   }
   },
   "2026-12-18-KOSDAQ-theme_lead-384470.KQ": {
    "price": 2308.55,
