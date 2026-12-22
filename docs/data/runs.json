@@ -1,16 +1,5 @@
 [
  {
-  "at": "2026-12-11T13:20+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "ETF_KR"
-  ],
-  "added": [
-   "KOSDAQ:SFA반도체(strategy)"
-  ]
- },
- {
   "at": "2026-12-11T13:42+09:00",
   "scanned": [
    "KOSPI",
@@ -2073,6 +2062,15 @@
  },
  {
   "at": "2026-12-23T03:20+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-23T04:22+09:00",
   "scanned": [
    "SP500",
    "NASDAQ",
