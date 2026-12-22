@@ -407,6 +407,22 @@ def track(p: dict, df: pd.DataFrame | None, idx: pd.DataFrame | None) -> None:
     if p.get("status") != "active":
         return
     exc = p.get("excess", p["ret"]) / 100
+    if p.get("rule") == "v3" and len(after):   # 12/23 테마 규칙 v3: +3% 절반·본전 / -7%·-10% 분할 손절 / 20거래일
+        from quality import v3_sim
+        r = v3_sim(after, rp)
+        p["ruleRet"], p["ruleState"] = r["ret"], r["state"]
+        if r["closed"]:
+            p["status"], p["closeReason"] = "closed", r["reason"]
+            p["verdict"] = "잘한 추천" if r["ret"] > 0 else "아쉬운 추천"   # 잃지 않기 기준: 규칙대로 했을 때 수익이면 잘한 추천
+            if r["state"] == "half":
+                p["stopHitAt"] = datetime.now(KST).isoformat(timespec="minutes")
+                p["stopHitPrice"] = round(last, 4)
+            p["closedAt"] = after.index[min(r["days"], len(after) - 1)].strftime("%Y-%m-%d")
+            p["outcome"] = p.get("excess")
+        else:
+            p["verdict"] = ("잘한 추천 (1차 익절)" if r["state"] == "t1" else
+                            "아쉬운 추천 (1차 손절)" if r["state"] == "half" else "판단 중")
+        return
     hold = 5 if p["method"] in ("swing", "theme", "theme_cand", "theme_lead") else HOLD_DAYS
     stop_hit = p.get("stop") and last < float(p["stop"])
     target_hit = p.get("target") and len(after) and float(after["High"].max()) >= float(p["target"])
@@ -776,10 +792,17 @@ def main() -> None:
             p.pop("ext", None)
 
     # 12/8 이후 추천: 손절 -7%·1차 +14%(규칙 v2) + 신호 품질(좋음/보통) 기록 — scripts/quality.py
-    from quality import V2_STOP, V2_T1, is_v2, quality, why
+    from quality import V2_STOP, V2_T1, V3_S2, V3_T1, V3_TEXT, is_v2, is_v3, quality, why
     from rule_sim import bars
+    for p in picks:   # 12/23 이후 테마 추천: 규칙 v3 (stop = 마지막 손절선 -10%, target = 1차 익절 +3%)
+        if p.get("rule") or not is_v3(p) or not p.get("recPrice") or p.get("entry") == "pending":
+            continue
+        rp = float(p["recPrice"])
+        p["chartStop"], p["chartTarget"] = p.get("stop"), p.get("target")
+        p["stop"], p["target"], p["rule"] = round(rp * (1 - V3_S2), 4), round(rp * (1 + V3_T1), 4), "v3"
+        p["reasons"] = [r for r in (p.get("reasons") or []) if not str(r).startswith("리스크:")] + [V3_TEXT]
     for p in picks:
-        if p.get("rule") == "v2" or not is_v2(p.get("recDate")) or not p.get("recPrice") or p.get("entry") == "pending":
+        if p.get("rule") in ("v2", "v3") or not is_v2(p.get("recDate")) or not p.get("recPrice") or p.get("entry") == "pending":
             continue
         rp = float(p["recPrice"])
         p["chartStop"], p["chartTarget"] = p.get("stop"), p.get("target")

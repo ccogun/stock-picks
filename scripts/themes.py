@@ -364,7 +364,7 @@ def run(picks: list[dict], now, idx_data: dict, mkt_info: dict, regular: bool, f
                  "status": "active", "verdict": "판단 중", "stop": round(x["stop"], 2),
                  "target": round(x["target"], 2),
                  "chartNote": "이슈 테마 안에서 대장주보다 덜 오른 종목을 20일선(주황) 위 추세일 때 잡은 자리(▲)입니다. "
-                              "테마주는 변동이 커서 손절선(빨간 점선)을 -7%로 잡았고 5거래일이 지나면 종료합니다."}
+                              "규칙(12/23~): +3%에 절반 익절 후 나머지는 손절선을 매수가로, 손절은 -7%에 절반·-10%(빨간 점선)에 나머지, 최대 20거래일."}
             if method == "theme":
                 p["paper"] = paper
             if (ef := entry_from(m, now)):

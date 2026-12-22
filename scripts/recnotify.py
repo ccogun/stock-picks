@@ -18,6 +18,15 @@ from notify import TOPIC, link, name_button, post
 
 STATE = DATA / "rec_notified.json"
 MAIN = {"combined": "종합", "theme": "이슈 테마", "investor": "투자자"}
+def rule_line(p, px, pc):
+    """알림 손익 규칙 한 줄 — 12/23 테마 규칙 v3면 분할 익절·손절"""
+    cur, rp = p.get("currency"), p.get("recPrice")
+    if p.get("rule") == "v3" and rp:
+        return (f"1차 익절 +3% {px(rp * 1.03, cur)}(절반 → 나머지 손절선 매수가) · "
+                f"손절 -7% {px(rp * 0.93, cur)}(절반) / -10% {px(rp * 0.90, cur)}(나머지) · 최대 20거래일")
+    return f"손절 {px(p.get('stop'), cur)}{pc(p.get('stop'))} · 목표 {px(p.get('target'), cur)}{pc(p.get('target'))} · 최대 5거래일"
+
+
 LEARN = {"chart": "차트", "strategy": "전략", "theme_cand": "테마 후보", "theme_lead": "대장주 후보"}   # 단기 스윙은 숨김 모의 기록이라 알리지 않음
 URL = "https://ccogun.github.io/stock-picks/"
 
@@ -85,7 +94,7 @@ def main(init=False) -> None:
                 pc = lambda v: f" ({(v / rp - 1) * 100:+.1f}%)" if v and rp else ""   # noqa: E731
                 lines = [f"기록가 {px(rp, cur)} · 테마 {p.get('theme') or ''}",
                          (p.get("reasons") or ["", "", ""])[2][:90],
-                         f"손절 {px(p.get('stop'), cur)}{pc(p.get('stop'))} · 목표 {px(p.get('target'), cur)}{pc(p.get('target'))} · 최대 5거래일",
+                         rule_line(p, px, pc),
                          "대장주 후보(학습용, 정식 추천 아님) — 이미 많이 오른 뒤라 추격 매수는 위험"]
                 if send(f"[테마 대장주/{p.get('theme') or ''}] {p['name']}", "\n".join(lines), ["crown"], 3,
                         ticker=p["ticker"], name=p["name"]):
@@ -96,7 +105,7 @@ def main(init=False) -> None:
                 cur, rp = p.get("currency"), p.get("recPrice")
                 pc = lambda v: f" ({(v / rp - 1) * 100:+.1f}%)" if v and rp else ""   # noqa: E731
                 lines = [f"추천가 {px(rp, cur)} · 테마 {p.get('theme') or ''}",
-                         f"손절 {px(p.get('stop'), cur)}{pc(p.get('stop'))} · 목표 {px(p.get('target'), cur)}{pc(p.get('target'))} · 최대 5거래일",
+                         rule_line(p, px, pc),
                          (p.get("reasons") or ["", ""])[1][:90]]
                 if g["r"] == "warn" and g.get("why"):
                     lines.append("주의: " + g["why"][0])
@@ -147,7 +156,7 @@ def main(init=False) -> None:
             wt = min(1.5, max(0.5, round(wt * (GOOD_W if q["good"] else WEAK_W), 1)))
         lines = [f"추천가 {px(rp, cur)}" + (f" · 권장 비중 {wt:.1f}배" if wt else "")
                  + ((" · 좋은 신호" if q["good"] else " · 보통 신호") if q else ""),
-                 f"손절 {px(sp, cur)}{pct(sp)} · 1차 목표 {px(tp, cur)}{pct(tp)}"]
+                 (rule_line(p, px, pct) if p.get("rule") == "v3" else f"손절 {px(sp, cur)}{pct(sp)} · 1차 목표 {px(tp, cur)}{pct(tp)}")]
         if g["r"] == "warn" and g["why"]:
             lines.append("주의: " + g["why"][0])
         if p["method"] == "theme" and (ld := leader_of(p.get("theme"))):

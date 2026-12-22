@@ -667,7 +667,7 @@ async function drawMissed(box){
   const t=el("table"); t.style.fontSize="13px"; const h=el("tr"); ["방식","건수","평균 지수 대비","지수 상회"].forEach((x,i)=>h.append(el("th",i?"r":"",x))); t.append(h);
   [["대장주 후보",a,"theme_lead"],["후발주(테마·후보)",b,"f"]].forEach(([nm,v])=>{ const tr=el("tr"); tr.append(el("td",null,nm), el("td","r",v?String(v.n):"0"), el("td","r "+(v?cls(v.av):""),v?pct(v.av):"–"), el("td","r",v?v.win+"%":"–")); t.append(tr); });
   c.append(el("b",null,"대장주 vs 후발주 (같은 기간)")); c.append(t);
-  c.append(el("div","note","대장주 후보는 뜬 테마에서 그날 가장 많이 오른 종목(학습용, 알림 없음)이에요. 손절 −7%·목표 +14%·5거래일로 똑같이 평가해요."+(a&&a.n>=20&&b?(a.av>b.av+1?" 지금까지는 대장주 쪽이 나아요.":b.av>a.av+1?" 지금까지는 후발주 쪽이 나아요.":" 아직 차이가 크지 않아요."):" 20건 이상 쌓이면 비교해요.")));
+  c.append(el("div","note","대장주 후보는 뜬 테마에서 그날 가장 많이 오른 종목(학습용, 알림 없음)이에요. 12/23부터는 테마 규칙 v3(+3% 절반·본전, −7%/−10% 분할 손절, 최대 20거래일)로 똑같이 평가해요."+(a&&a.n>=20&&b?(a.av>b.av+1?" 지금까지는 대장주 쪽이 나아요.":b.av>a.av+1?" 지금까지는 후발주 쪽이 나아요.":" 아직 차이가 크지 않아요."):" 20건 이상 쌓이면 비교해요.")));
   // ② 이번 주 상승률 상위
   const days=mj&&mj.days?Object.keys(mj.days).sort():[];
   if(!days.length){ c.append(el("div","meta","상승률 상위 점검은 장 마감 뒤(15:40~)부터 쌓여요.")); return; }
@@ -801,7 +801,7 @@ async function drawThemes(box){
   await drawUsThemes(box);
   const j=await fetch("data/themes.json?t="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
   box.append(el("h2",null,"테마 추천 (고위험 · 단기)"));
-  box.append(el("div","note","강한 이슈 테마(정치·선거·전쟁·계절·문화·질병·정책·산업 모두 포함) 안에서 대장주보다 덜 오른 후발주만 고릅니다. 정식 추천은 이틀 이상 이어진 테마(또는 예정 이슈 테마)에서 테마당 1종목, 하루 최대 "+(j?j.max:3)+"종목. 상한가·급등주는 뒤따라 사지 않고, 최대 5거래일 보유·손절 짧게."
+  box.append(el("div","note","강한 이슈 테마(정치·선거·전쟁·계절·문화·질병·정책·산업 모두 포함) 안에서 대장주보다 덜 오른 후발주만 고릅니다. 정식 추천은 이틀 이상 이어진 테마(또는 예정 이슈 테마)에서 테마당 1종목, 하루 최대 "+(j?j.max:3)+"종목. 상한가·급등주는 뒤따라 사지 않아요. 12/23부터 규칙 v3: +3%에 절반 익절 후 나머지 손절선을 매수가로, 손절 −7%에 절반·−10%에 나머지, 최대 20거래일."
     +(j&&j.mode==="모의"?" ※ 최근 성적 부진으로 실전 추천을 멈추고 모의 기록만 하는 중입니다.":"")));
   const act=state.picks.filter(p=>p.method==="theme"&&p.status==="active").sort((a,b)=>b.recAt.localeCompare(a.recAt));
   if(!act.length) box.append(el("div","empty","지금은 조건에 맞는 테마 종목이 없습니다."));
@@ -1085,9 +1085,27 @@ function kv(box,k,v,c){ const r=el("div","row"); r.style.padding="5px 0"; r.styl
 
 // 대응 방향: 추천 손절·목표가와 지금 가격으로 판단 (참고용 규칙)
 // 내가 산 종목: 부분 손절·부분 익절·추적 손절 안내
+// 12/23 테마 규칙 v3(+3% 절반·본전 / -7%·-10% 분할 손절 / 20거래일) — 서버 판단(holdings.py plan_v3)이 없을 때 대신 보여주는 안내
+function isV3(p,hd){ return p.rule==="v3"||(["theme","theme_cand","theme_lead"].includes(p.method)&&((hd&&hd.at)||p.recDate||"")>="2026-12-23"); }
+function holdingPlanV3(p,hd,rows){
+  const cu=p.currency, b=+hd.price, cur=p.livePrice||p.lastPrice||rows[rows.length-1][4], P=v=>price(v,cu);
+  const since=hd.at||p.recDate, after=rows.filter(r=>r[0]>=since), days=Math.max(after.length-1,0), left=Math.max(0,20-days);
+  const t1=b*1.03, s1=b*0.93, s2=b*0.90, hi=Math.max(b,cur,...after.slice(1).map(r=>r[2])), hit=hi>=t1, half=after.slice(1).some(r=>r[3]<=s1)&&!hit;
+  const o={why:[]};
+  if(hit&&cur<=b){ o.action="본전 정리"; o.tone="down"; o.why.push("매도 남은 물량 전부 · +3%에서 절반 익절한 뒤 매수가 "+P(b)+" 아래로 왔어요."); }
+  else if(!hit&&cur<=s2){ o.action="전량 손절"; o.tone="down"; o.why.push("매도 "+(half?"남은 절반":"전량")+" · -10% "+P(s2)+" 이탈."); }
+  else if(!hit&&half){ o.action="보유 · 남은 절반은 -10% 손절"; o.tone="down"; o.why.push("-7% "+P(s1)+"에 닿았어요 — 절반은 매도(아직이면 지금). 나머지는 -10% "+P(s2)+"에서 정리."); }
+  else if(hit){ o.action=cur>=t1?"1차 익절 (절반)":"보유 (본전 손절)"; o.tone="up"; o.why.push("+3% "+P(t1)+"에 닿았어요 — 절반 매도(지정가를 걸어뒀으면 체결). 나머지 손절선은 매수가 "+P(b)+"."); }
+  else if(days>=20){ o.action="기간 만료 정리"; o.why.push("보유 기한 20거래일이 지났어요 — 결과와 관계없이 정리."); }
+  else { o.action=cur>=t1*0.99?"1차 익절 근접":"보유"; o.why.push("1차 익절 +3% "+P(t1)+"(절반) · 손절 -7% "+P(s1)+"(절반), -10% "+P(s2)+"(나머지)."); }
+  if(days<20&&!/정리|손절$/.test(o.action)) o.why.push("기한 "+left+"거래일 남음 (최대 20거래일).");
+  o.why.push("규칙 v3: 승률을 높이고 연속 손실을 줄이는 쪽(백테스트 승률 약 68%, 최장 연패 6번). 손절은 꼭 지켜야 구조가 유지돼요.");
+  return o;
+}
 async function holdingPlan(p, hd){
   let rows; try{ rows=(await fetch("data/prices/"+p.ticker.replace("^","IDX_")+".json?t="+Date.now()).then(r=>r.json())).d; }catch(e){ return null; }
   if(!rows||rows.length<25) return null;
+  if(isV3(p,hd)) return holdingPlanV3(p,hd,rows);
   const C=rows.map(r=>r[4]), H=rows.map(r=>r[2]), L=rows.map(r=>r[3]), n=C.length, cu=p.currency;
   const cur=p.livePrice||p.lastPrice||C[n-1], b=+hd.price, rp=+p.recPrice||b, k=b/rp;
   const tr=[]; for(let i=n-14;i<n;i++) tr.push(Math.max(H[i]-L[i],Math.abs(H[i]-C[i-1]),Math.abs(L[i]-C[i-1])));
@@ -1260,7 +1278,7 @@ function openDetail(p){
   if(p.entryNote) info.append(el("div","note",p.entryNote));
   const MEANING={combined:"종합 추천 — 투자자 근거와 차트 근거가 함께 있는 종목(주 추천)",investor:"투자자 방식 — 내부자·기관 등 투자자 근거 추천",
     chart:"방식별 후보(차트) — 학습용, 매수 추천 아님",strategy:"방식별 후보(전통 전략) — 학습용, 매수 추천 아님",swing:"방식별 후보(단기 스윙 1~5일, 모의 검증) — 학습용",
-    theme:"이슈 테마 추천 — 고위험·단기(최대 5거래일)",theme_cand:"테마별 후보 — 학습용, 매수 추천 아님",theme_lead:"테마 대장주 후보 — 학습용, 후발주 방식과 비교(매수 추천 아님)"};
+    theme:"이슈 테마 추천 — 고위험·단기(규칙 v3, 최대 20거래일)",theme_cand:"테마별 후보 — 학습용, 매수 추천 아님",theme_lead:"테마 대장주 후보 — 학습용, 후발주 방식과 비교(매수 추천 아님)"};
   if(MEANING[p.method]) info.append(el("div","note","구분: "+MEANING[p.method]));
   { const m=state.market[p.market]; if(m) info.append(el("div","note","시장: "+(MK[p.market]||p.market)+" "+m.regime+" — "+m.note)); }
   sh.append(info);
@@ -1427,6 +1445,13 @@ function openDetail(p){
             Object.assign(b.style,{padding:"5px 10px",borderRadius:"8px",border:"1px solid var(--line)",background:"transparent",color:"var(--text)",fontSize:"13px"});
             b.addEventListener("click",()=>{ copyText(String(val)); kwToast(lab+" "+price(val,p.currency)+" 복사됨"); });
             r.append(t,v,b); box.append(r); };
+          if(kw.v3){
+            if(kw.be) row("손실제한 · 남은 물량 전부", kw.stop, "1차 익절 완료 → 매수가(본전)");
+            else { if(!kw.half) row("손실제한 1 · 절반", kw.s1, "-7% (1차 손절)"); row("손실제한 2 · "+(kw.half?"남은 물량 전부":"나머지 절반"), kw.s2, "-10% (2차 손절)");
+                   row("이익실현 · 절반", kw.t1, "+3% (1차 익절) — 닿으면 손절선을 매수가로"); }
+            box.append(el("div","note","테마 규칙 v3 · 보유 기한 "+(kw.left!=null?kw.left+"거래일 남음":"20거래일")+". 손절은 시장가 권장. 1차 익절 후 손절가가 매수가로 바뀌면 '영웅문 감시가 변경' 알림이 와요."));
+            adv.append(box); }
+          else {
           row("손실제한(스탑로스) · 전량", kw.stop, kw.reached?"1차 목표 도달 후 추적 손절선":kw.be?"매수가 바로 아래(본전 지키기)":"추천 손절가(매수가 기준)");
           if(!kw.reached){ row("이익실현 1 · 절반", kw.t1, "1차 목표"); }
           row("이익실현 2 · 1/4", kw.t2, "2차 목표");
@@ -1434,7 +1459,7 @@ function openDetail(p){
           tr.textContent="트레일링 스탑을 쓰면: 고점 대비 "+price(kw.trailGap,p.currency)+"(약 "+kw.trailPct+"%) 하락 시 매도 — 1차 목표 도달 뒤에 거세요.";
           box.append(tr);
           box.append(el("div","note","손절은 시장가 권장. 손절가가 올라가면 '영웅문 감시가 변경' 알림이 와요 — 그때 영웅문에서 고쳐주세요."));
-          adv.append(box); }
+          adv.append(box); } }
 
         adv.append(el("div","note","규칙에 따른 참고용 안내이며 투자 권유가 아닙니다.")); return; }
       const plan=await holdingPlan(p,hd);

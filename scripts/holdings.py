@@ -11,7 +11,7 @@ from datetime import timedelta
 
 import pandas as pd
 
-from quality import V2_STOP, V2_T1, is_v2
+from quality import V2_STOP, V2_T1, V3_HOLD, V3_S1, V3_S2, V3_T1, is_v2, is_v3
 
 from common import DATA, load_json, now_kst, save_json
 
@@ -19,8 +19,8 @@ HOLD = DATA / "holdings.json"
 STATE = DATA / "holdings_state.json"
 ALERTS = DATA / "alerts.json"
 SHORT = {"swing", "theme", "theme_cand", "theme_lead"}
-QUIET = {"보유", "보유 · 추가 매수 금지", "보유 (추적 손절)", "경계 · 손절선 이탈 확인 중"}   # 이 상태로 바뀔 때는 알리지 않음
-EXIT = {"전량 손절", "본전 정리", "남은 물량 정리", "절반 부분 손절"}
+QUIET = {"보유", "보유 · 추가 매수 금지", "보유 (추적 손절)", "경계 · 손절선 이탈 확인 중", "보유 (본전 손절)", "보유 · 남은 절반은 -10% 손절"}   # 이 상태로 바뀔 때는 알리지 않음
+EXIT = {"전량 손절", "본전 정리", "남은 물량 정리", "절반 부분 손절", "기간 만료 정리"}
 
 
 def fmt(v: float, cur: str) -> str:
@@ -37,7 +37,80 @@ def tick(v: float, cur: str) -> float:
     return v // 1000 * 1000
 
 
+def plan_v3(df: pd.DataFrame, cur: float, h: dict, pick: dict | None, mem: dict, session: str = "regular") -> tuple[str, str]:
+    """12/23 테마 규칙 v3: +3%에 절반 익절 → 나머지 손절선 매수가 / -7%에 절반, -10%에 나머지 손절 / 최대 20거래일."""
+    b = float(h["price"])
+    cu = h.get("currency", "KRW")
+    P = lambda v: fmt(v, cu)                                         # noqa: E731
+    since = h.get("at") or (pick or {}).get("recDate") or str(df.index[-1].date())
+    after = df[df.index >= pd.Timestamp(since)]
+    days = max(len(after) - 1, 0)
+    t1, s1, s2 = b * (1 + V3_T1), b * (1 - V3_S1), b * (1 - V3_S2)
+    hi = max([b, cur, float(mem.get("peak") or 0), *after["High"].iloc[1:].tolist()])
+    mem["peak"] = hi
+    done = set(mem.get("done") or [])
+    hit = "t1" in done or hi >= t1
+    left = max(0, V3_HOLD - days)
+    now_s = f"현재 {P(cur)}({(cur / b - 1) * 100:+.1f}%)"
+    ev = mem.setdefault("ev", [])
+
+    def mark(k, label, px):
+        if not any(e.get("k") == k for e in ev):
+            ev.append({"k": k, "t": label, "at": now_kst().strftime("%m/%d %H:%M"), "px": P(px)})
+
+    line = b if hit else (s2 if "halfstop" in done else s1)
+    mem["kw"] = {"v3": True, "stop": float(tick(line, cu)), "t1": float(tick(t1, cu)), "t2": float(tick(t1, cu)),
+                 "s1": float(tick(s1, cu)), "s2": float(tick(s2, cu)), "trailGap": 0.0, "trailPct": 0.0,
+                 "reached": False, "be": bool(hit), "half": "halfstop" in done, "left": left}
+    ex = mem.get("exit")
+    if ex:
+        return ex["a"], f"{now_s} · {ex['at']} {ex.get('px', '')} 정리 안내 — 반등해도 번복하지 않아요. 매도했으면 앱에 매도 기록을 남겨주세요"
+    # 판단(우선순위: 손절 → 본전 → 익절 → 기한)
+    if hit and "t1" in done and cur <= b:
+        a, why, q = "본전 정리", f"1차 익절 뒤 손절선(매수가 {P(b)}) 이탈 — 남은 절반 정리", "남은 물량 전부"
+    elif not hit and cur <= s2:
+        a, why, q = "전량 손절", f"-10% {P(s2)} 이탈 — {'남은 절반' if 'halfstop' in done else '전량'} 정리", ("남은 물량 전부" if "halfstop" in done else "전량")
+    elif not hit and cur <= s1 and "halfstop" not in done:
+        a, why, q = "절반 부분 손절", f"1차 손절 -7% {P(s1)} 도달 — 절반 매도, 나머지는 -10% {P(s2)}에서", "절반"
+    elif cur >= t1 and "t1" not in done:
+        a, why, q = "1차 익절 (절반)", f"+3% {P(t1)} 도달 — 절반 매도, 나머지 손절선은 매수가({P(b)})", "절반"
+    elif hit and "t1" not in done:   # 장중에 +3%를 찍고 내려온 경우(지정가를 걸어뒀다면 체결)
+        a, why, q = "1차 익절 (절반)", f"오늘 +3% {P(t1)}에 닿았어요 — 지정가를 걸어뒀으면 체결, 아니면 지금 절반 매도 · 나머지 손절선은 매수가 {P(b)}", "절반"
+    elif days >= V3_HOLD:
+        a, why, q = "기간 만료 정리", f"보유 기한 {V3_HOLD}거래일이 지났어요 — 결과와 관계없이 남은 물량 정리", "남은 물량 전부"
+    elif hit:
+        a, why, q = "보유 (본전 손절)", f"절반 익절 완료 · 나머지 손절선 {P(b)}(매수가) · 기한 {left}거래일 남음", None
+    elif "halfstop" in done:
+        a, why, q = "보유 · 남은 절반은 -10% 손절", f"손절 {P(s2)} · 1차 익절 {P(t1)}(+3%, 남은 물량의 절반) · 기한 {left}거래일 남음", None
+    elif cur >= t1 * 0.99:
+        a, why, q = "1차 익절 근접", f"+3% {P(t1)}까지 {(t1 / cur - 1) * 100:.1f}% — 지정가 절반 {P(tick(t1, cu))}", None
+    else:
+        a, why, q = "보유", f"1차 익절 +3% {P(t1)}(절반) · 손절 -7% {P(s1)}(절반), -10% {P(s2)}(나머지) · 기한 {left}거래일 남음", None
+    if a in EXIT and session != "regular":
+        return "경계 · 손절선 이탈 확인 중", f"{now_s} · 시간외 가격(거래 적음) — 정규장에서 확인 후 안내"
+    if a in ("전량 손절", "본전 정리"):   # 잔흔들림 거르기: 2번 연속 이탈하거나 0.5% 넘게 깨질 때만 확정
+        ln = b if a == "본전 정리" else s2
+        mem["below"] = int(mem.get("below") or 0) + 1
+        if mem["below"] < 2 and cur > ln * 0.995:
+            return "경계 · 손절선 이탈 확인 중", f"{now_s} · {P(ln)} 살짝 아래 — 2분 뒤에도 아래면 정리 안내(잔흔들림 거르기)"
+    else:
+        mem["below"] = 0
+    if a in ("전량 손절", "본전 정리", "기간 만료 정리"):
+        mem["exit"] = {"a": a, "at": now_kst().strftime("%m/%d %H:%M"), "px": P(cur)}
+        mark("exit", {"전량 손절": "손절(-10%)", "본전 정리": "본전 손절선 이탈", "기간 만료 정리": f"{V3_HOLD}거래일 종료"}[a], cur)
+    if a == "절반 부분 손절":
+        mem["done"] = sorted(done | {"halfstop"}); mark("halfstop", "1차 손절(-7%) 도달", cur)
+    if a == "1차 익절 (절반)":
+        mem["done"] = sorted(done | {"t1"}); mem["be"] = True; mark("t1", "1차 익절(+3%) 도달", max(cur, t1))
+    if q:
+        px = max(cur, t1) if a.startswith("1차 익절") and cur >= t1 else cur
+        why = f"매도 {q} · {P(tick(px, cu))} 부근(지정가) | " + why
+    return a, f"{now_s} · {why}"
+
+
 def plan(df: pd.DataFrame, cur: float, h: dict, pick: dict | None, mem: dict | None = None, session: str = "regular") -> tuple[str, str]:
+    if is_v3(pick, h.get("at")) and (str(h.get("at") or "")[:10] >= "2026-12-23" or (pick or {}).get("rule") == "v3"):
+        return plan_v3(df, cur, h, pick, mem if mem is not None else {}, session)
     C, H, L = df["Close"].to_numpy(), df["High"].to_numpy(), df["Low"].to_numpy()
     n = len(C)
     b = float(h["price"])
@@ -214,7 +287,7 @@ def main() -> None:
                 m = al.get("msg", "")
                 if "손절선을 매수가로" in m or "익절" in m:
                     mem["be"] = True
-                for k2, tag in (("1/3 부분 익절", "hot"), ("절반 익절:", "t1"), ("1/4 추가 익절", "t2")):
+                for k2, tag in (("1/3 부분 익절", "hot"), ("절반 익절:", "t1"), ("1/4 추가 익절", "t2"), ("1차 익절 (절반)", "t1"), ("절반 부분 손절", "halfstop")):
                     if k2 in m:
                         mem["done"] = sorted(set(mem.get("done", [])) | {tag})
         if "ev" not in mem:   # 시점 기록이 처음이면 이미 보낸 알림에서 되살림
