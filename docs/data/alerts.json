@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.01,
-   "lastAt": "2026-12-21T21:37:18-05:00"
+   "last": 146.03,
+   "lastAt": "2026-12-21T21:43:21-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.01,
-   "lastAt": "2026-12-21T21:37:18-05:00"
+   "last": 146.03,
+   "lastAt": "2026-12-21T21:43:21-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 146.01,
-   "lastAt": "2026-12-21T21:37:18-05:00"
+   "last": 146.03,
+   "lastAt": "2026-12-21T21:43:21-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 42.87,
-   "lastAt": "2026-12-21T21:39:14-05:00"
+   "last": 42.91,
+   "lastAt": "2026-12-21T21:43:26-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 500.0,
-   "lastAt": "2026-12-21T21:38:45-05:00"
+   "last": 499.78,
+   "lastAt": "2026-12-21T21:43:18-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 500.0,
-   "lastAt": "2026-12-21T21:38:45-05:00"
-  },
-  {
-   "id": "hold-kw-2026-12-18-KOSDAQ-theme_cand-056360.KQ-12210935",
-   "kind": "holding",
-   "ticker": "056360.KQ",
-   "name": "코위버",
-   "msg": "코위버 — 영웅문 감시가 변경(8,220원): 현재 10,320원(+32.2%) · 자동감시주문 손절가 7,970원 → 8,220원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-21T09:35+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 499.78,
+   "lastAt": "2026-12-21T21:43:18-05:00"
   },
   {
    "id": "hold-2026-12-18-KOSDAQ-theme_cand-476830.KQ-12210946",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-22T11:39+09:00"
+ "checkedAt": "2026-12-22T11:43+09:00"
 }
