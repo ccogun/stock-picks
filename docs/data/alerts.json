@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.73,
-   "lastAt": "2026-12-23T01:09:15-05:00"
+   "last": 138.61,
+   "lastAt": "2026-12-23T01:19:39-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.73,
-   "lastAt": "2026-12-23T01:09:15-05:00"
+   "last": 138.61,
+   "lastAt": "2026-12-23T01:19:39-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.73,
-   "lastAt": "2026-12-23T01:09:15-05:00"
+   "last": 138.61,
+   "lastAt": "2026-12-23T01:19:39-05:00"
   },
   {
    "id": "soxl-11",
@@ -58,7 +58,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 36.51,
-   "lastAt": "2026-12-23T01:10:44-05:00"
+   "lastAt": "2026-12-23T01:22:39-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 468.88,
-   "lastAt": "2026-12-23T01:04:23-05:00"
+   "last": 468.25,
+   "lastAt": "2026-12-23T01:19:02-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 468.88,
-   "lastAt": "2026-12-23T01:04:23-05:00"
+   "last": 468.25,
+   "lastAt": "2026-12-23T01:19:02-05:00"
   },
   {
    "id": "hold-2026-12-21-KOSDAQ-theme_cand-170790.KQ-12220909",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-23T13:48+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-10-KOSDAQ-theme_cand-058610.KQ-12231522",
+   "kind": "holding",
+   "ticker": "058610.KQ",
+   "name": "에스피지",
+   "msg": "에스피지 — 전량 손절: 현재 103,800원(-7.2%) · 매도 전량 · 103,800원 부근(지정가) | 손절선 103,977원(-7.0%) 이탈",
+   "active": false,
+   "hitAt": "2026-12-23T15:22+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T15:10+09:00"
+ "checkedAt": "2026-12-23T15:22+09:00"
 }
