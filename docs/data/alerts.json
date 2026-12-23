@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.43,
-   "lastAt": "2026-12-22T23:17:20-05:00"
+   "last": 138.39,
+   "lastAt": "2026-12-22T23:24:16-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.43,
-   "lastAt": "2026-12-22T23:17:20-05:00"
+   "last": 138.39,
+   "lastAt": "2026-12-22T23:24:16-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.43,
-   "lastAt": "2026-12-22T23:17:20-05:00"
+   "last": 138.39,
+   "lastAt": "2026-12-22T23:24:16-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 36.29,
-   "lastAt": "2026-12-22T23:17:55-05:00"
+   "last": 36.26,
+   "lastAt": "2026-12-22T23:24:42-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 467.95,
-   "lastAt": "2026-12-22T23:14:39-05:00"
+   "last": 468.0,
+   "lastAt": "2026-12-22T23:24:00-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 467.95,
-   "lastAt": "2026-12-22T23:14:39-05:00"
+   "last": 468.0,
+   "lastAt": "2026-12-22T23:24:00-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12220909",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-23T12:27+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_cand-388050.KQ-12231324",
+   "kind": "holding",
+   "ticker": "388050.KQ",
+   "name": "지투파워",
+   "msg": "지투파워 — 남은 물량 정리: 현재 8,770원(+4.7%) · 매도 남은 물량 전부 · 8,770원 부근(지정가) | 최고 종가 9,940원에서 2ATR 넘게 하락(추적 손절선 8,781원)",
+   "active": false,
+   "hitAt": "2026-12-23T13:24+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T13:18+09:00"
+ "checkedAt": "2026-12-23T13:24+09:00"
 }
