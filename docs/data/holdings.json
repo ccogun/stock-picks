@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:24",
+ "updated": "2026-12-23T14:30",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -80,15 +80,6 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 15530,
-   "at": "2026-12-10"
-  },
-  {
-   "id": "2026-12-10-KOSPI-strategy-005940.KS",
-   "ticker": "005940.KS",
-   "name": "NH투자증권",
-   "market": "KOSPI",
-   "currency": "KRW",
-   "price": 25261.11,
    "at": "2026-12-10"
   },
   {
@@ -790,10 +781,14 @@
   "2026-12-10-KOSPI-strategy-005940.KS": {
    "price": 25261.11,
    "at": "2026-12-10",
-   "u": 1796866553689,
+   "u": 1798003815700,
    "by": "체결 수집기",
    "ticker": "005940.KS",
-   "name": "NH투자증권"
+   "name": "NH투자증권",
+   "sold": {
+    "price": 25350,
+    "at": "2026-12-23"
+   }
   },
   "2026-12-10-KOSDAQ-theme_cand-434480.KQ": {
    "price": 3631.59,
