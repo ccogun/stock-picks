@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.59,
-   "lastAt": "2026-12-23T03:34:17-05:00"
+   "last": 139.09,
+   "lastAt": "2026-12-23T03:40:14-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.59,
-   "lastAt": "2026-12-23T03:34:17-05:00"
+   "last": 139.09,
+   "lastAt": "2026-12-23T03:40:14-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.59,
-   "lastAt": "2026-12-23T03:34:17-05:00"
+   "last": 139.09,
+   "lastAt": "2026-12-23T03:40:14-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.25,
-   "lastAt": "2026-12-23T03:34:41-05:00"
+   "last": 36.92,
+   "lastAt": "2026-12-23T03:40:38-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 472.47,
-   "lastAt": "2026-12-23T03:32:06-05:00"
+   "last": 469.8,
+   "lastAt": "2026-12-23T03:40:20-05:00"
   },
   {
    "id": "amd-265",
@@ -87,30 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 472.47,
-   "lastAt": "2026-12-23T03:32:06-05:00"
-  },
-  {
-   "id": "hold-2026-12-16-KOSDAQ-strategy-024840.KQ-12220919",
-   "kind": "holding",
-   "ticker": "024840.KQ",
-   "name": "KBI메탈",
-   "msg": "KBI메탈 — 경계 · 추가 매수 금지: 현재 4,390원(-3.9%) · 손절선 4,250원까지 3.3% 남음",
-   "active": false,
-   "hitAt": "2026-12-22T09:19+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-10-KOSDAQ-theme_cand-058610.KQ-12221053",
-   "kind": "holding",
-   "ticker": "058610.KQ",
-   "name": "에스피지",
-   "msg": "에스피지 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 108,500원(-3.0%) · 손절 103,977원(-7.0%)",
-   "active": false,
-   "hitAt": "2026-12-22T10:53+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 469.8,
+   "lastAt": "2026-12-23T03:40:20-05:00"
   },
   {
    "id": "hold-2026-12-10-KOSDAQ-theme_cand-058610.KQ-12221103",
@@ -441,7 +419,40 @@
    "hitAt": "2026-12-23T17:34+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-23-KOSDAQ-theme_cand-083650.KQ-12231740",
+   "kind": "holding",
+   "ticker": "083650.KQ",
+   "name": "비에이치아이",
+   "msg": "비에이치아이 — 1차 익절 (절반): 현재 47,550원(+0.2%) · 매도 절반 · 47,550원 부근(지정가) | 오늘 +3% 48,874원에 닿았어요 — 지정가를 걸어뒀으면 체결, 아니면 지금 절반 매도 · 나머지 손절선은 매수가 47,450원",
+   "active": false,
+   "hitAt": "2026-12-23T17:40+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-23-KOSDAQ-theme_lead-038500.KQ-12231740",
+   "kind": "holding",
+   "ticker": "038500.KQ",
+   "name": "삼표시멘트",
+   "msg": "삼표시멘트 — 1차 익절 (절반): 현재 7,340원(+0.3%) · 매도 절반 · 7,340원 부근(지정가) | 오늘 +3% 7,540원에 닿았어요 — 지정가를 걸어뒀으면 체결, 아니면 지금 절반 매도 · 나머지 손절선은 매수가 7,320원",
+   "active": false,
+   "hitAt": "2026-12-23T17:40+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-23-KOSPI-theme_lead-011230.KS-12231740",
+   "kind": "holding",
+   "ticker": "011230.KS",
+   "name": "삼화전자",
+   "msg": "삼화전자 — 1차 익절 (절반): 현재 2,185원(+0.0%) · 매도 절반 · 2,185원 부근(지정가) | 오늘 +3% 2,251원에 닿았어요 — 지정가를 걸어뒀으면 체결, 아니면 지금 절반 매도 · 나머지 손절선은 매수가 2,185원",
+   "active": false,
+   "hitAt": "2026-12-23T17:40+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T17:34+09:00"
+ "checkedAt": "2026-12-23T17:40+09:00"
 }
