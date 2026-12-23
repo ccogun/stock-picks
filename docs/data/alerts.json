@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.79,
-   "lastAt": "2026-12-23T05:00:03-05:00"
+   "last": 139.72,
+   "lastAt": "2026-12-23T05:05:50-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.79,
-   "lastAt": "2026-12-23T05:00:03-05:00"
+   "last": 139.72,
+   "lastAt": "2026-12-23T05:05:50-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.79,
-   "lastAt": "2026-12-23T05:00:03-05:00"
+   "last": 139.72,
+   "lastAt": "2026-12-23T05:05:50-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.31,
-   "lastAt": "2026-12-23T05:00:44-05:00"
+   "last": 37.35,
+   "lastAt": "2026-12-23T05:06:25-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 472.18,
-   "lastAt": "2026-12-23T04:54:17-05:00"
+   "last": 472.66,
+   "lastAt": "2026-12-23T05:04:51-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 472.18,
-   "lastAt": "2026-12-23T04:54:17-05:00"
+   "last": 472.66,
+   "lastAt": "2026-12-23T05:04:51-05:00"
   },
   {
    "id": "hold-2026-12-02-KOSDAQ-strategy-211270.KQ-12230905",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-23T18:16+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-23-KOSPI-theme_lead-047050.KS-12231906",
+   "kind": "holding",
+   "ticker": "047050.KS",
+   "name": "포스코인터내셔널",
+   "msg": "포스코인터내셔널 — 1차 익절 근접: 현재 55,400원(+2.0%) · +3% 55,929원까지 1.0% — 지정가 절반 55,900원",
+   "active": false,
+   "hitAt": "2026-12-23T19:06+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T19:00+09:00"
+ "checkedAt": "2026-12-23T19:06+09:00"
 }
