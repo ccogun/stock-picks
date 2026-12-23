@@ -4,7 +4,7 @@
    "no": 504,
    "name": "요소수",
    "totalCount": 5,
-   "changeRate": "12.57",
+   "changeRate": "13.35",
    "riseCount": 5,
    "fallCount": 0,
    "steadyCount": 0
@@ -13,7 +13,7 @@
    "no": 298,
    "name": "희귀금속(희토류 등)",
    "totalCount": 17,
-   "changeRate": "10.67",
+   "changeRate": "11.74",
    "riseCount": 15,
    "fallCount": 2,
    "steadyCount": 0
@@ -50,7 +50,7 @@
     "fluctuationsRatio": "30.00",
     "accumulatedTradingVolume": "327,839",
     "accumulatedTradingValue": "1,377",
-    "localTradedAt": "2026-12-23T17:21:22+09:00",
+    "localTradedAt": "2026-12-23T18:25:24+09:00",
     "marketValue": "355",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,10 +81,10 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/047400",
     "newPcUrl": "https://stock.naver.com/domestic/stock/047400",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/047400_interest.png",
-    "accumulatedTradingVolumeRaw": "327839",
-    "accumulatedTradingValueRaw": "1377000000",
-    "marketValueRaw": "35490000000",
     "compareToPreviousClosePriceRaw": "975",
+    "accumulatedTradingValueRaw": "1377000000",
+    "accumulatedTradingVolumeRaw": "327839",
+    "marketValueRaw": "35490000000",
     "closePriceRaw": "4225"
    },
    {
@@ -94,18 +94,18 @@
     "reutersCode": "000910",
     "stockName": "유니온",
     "sosok": "0",
-    "closePrice": "3,450",
-    "compareToPreviousClosePrice": "655",
+    "closePrice": "3,525",
+    "compareToPreviousClosePrice": "730",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "23.43",
-    "accumulatedTradingVolume": "5,412,574",
-    "accumulatedTradingValue": "18,568",
-    "localTradedAt": "2026-12-23T17:21:25+09:00",
-    "marketValue": "539",
+    "fluctuationsRatio": "26.12",
+    "accumulatedTradingVolume": "5,552,041",
+    "accumulatedTradingValue": "19,058",
+    "localTradedAt": "2026-12-23T18:25:26+09:00",
+    "marketValue": "550",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/000910",
     "newPcUrl": "https://stock.naver.com/domestic/stock/000910",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/000910_interest.png",
-    "accumulatedTradingVolumeRaw": "5412574",
-    "accumulatedTradingValueRaw": "18568000000",
-    "marketValueRaw": "53860085550",
-    "compareToPreviousClosePriceRaw": "655",
-    "closePriceRaw": "3450"
+    "compareToPreviousClosePriceRaw": "730",
+    "accumulatedTradingValueRaw": "19058000000",
+    "accumulatedTradingVolumeRaw": "5552041",
+    "marketValueRaw": "55030956975",
+    "closePriceRaw": "3525"
    }
   ]
  }
