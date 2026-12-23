@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.55,
-   "lastAt": "2026-12-23T04:10:33-05:00"
+   "last": 139.92,
+   "lastAt": "2026-12-23T04:16:25-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.55,
-   "lastAt": "2026-12-23T04:10:33-05:00"
+   "last": 139.92,
+   "lastAt": "2026-12-23T04:16:25-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.55,
-   "lastAt": "2026-12-23T04:10:33-05:00"
+   "last": 139.92,
+   "lastAt": "2026-12-23T04:16:25-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.21,
-   "lastAt": "2026-12-23T04:10:39-05:00"
+   "last": 37.55,
+   "lastAt": "2026-12-23T04:16:41-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 471.31,
-   "lastAt": "2026-12-23T04:10:05-05:00"
+   "last": 473.79,
+   "lastAt": "2026-12-23T04:14:30-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 471.31,
-   "lastAt": "2026-12-23T04:10:05-05:00"
-  },
-  {
-   "id": "hold-2026-12-16-KOSDAQ-strategy-024840.KQ-12230905",
-   "kind": "holding",
-   "ticker": "024840.KQ",
-   "name": "KBI메탈",
-   "msg": "KBI메탈 — 절반 부분 손절: 현재 4,330원(-5.3%) · 매도 절반 · 4,330원 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 4,250원",
-   "active": false,
-   "hitAt": "2026-12-23T09:05+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 473.79,
+   "lastAt": "2026-12-23T04:14:30-05:00"
   },
   {
    "id": "hold-kw-2026-12-02-KOSDAQ-strategy-211270.KQ-12230905",
@@ -430,7 +419,18 @@
    "hitAt": "2026-12-23T18:10+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-23-KOSDAQ-theme_lead-038500.KQ-12231816",
+   "kind": "holding",
+   "ticker": "038500.KQ",
+   "name": "삼표시멘트",
+   "msg": "삼표시멘트 — 본전 정리: 현재 7,310원(-0.1%) · 매도 남은 물량 전부 · 7,310원 부근(지정가) | 1차 익절 뒤 손절선(매수가 7,320원) 이탈 — 남은 절반 정리",
+   "active": false,
+   "hitAt": "2026-12-23T18:16+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T18:10+09:00"
+ "checkedAt": "2026-12-23T18:16+09:00"
 }
