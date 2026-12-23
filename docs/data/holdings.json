@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:15",
+ "updated": "2026-12-23T11:39",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -134,15 +134,6 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 69300,
-   "at": "2026-12-14"
-  },
-  {
-   "id": "2026-12-14-KOSDAQ-theme_cand-096530.KQ",
-   "ticker": "096530.KQ",
-   "name": "씨젠",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 26100,
    "at": "2026-12-14"
   },
   {
@@ -895,10 +886,14 @@
   "2026-12-14-KOSDAQ-theme_cand-096530.KQ": {
    "price": 26100,
    "at": "2026-12-14",
-   "u": 1797228698916,
+   "u": 1797993588595,
    "by": "체결 수집기",
    "ticker": "096530.KQ",
-   "name": "씨젠"
+   "name": "씨젠",
+   "sold": {
+    "price": 26550,
+    "at": "2026-12-23"
+   }
   },
   "2026-12-15-KOSDAQ-theme-402030.KQ": {
    "price": 17435,
