@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:09",
+ "updated": "2026-12-23T15:13",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -243,15 +243,6 @@
    "currency": "KRW",
    "price": 13335,
    "at": "2026-12-18"
-  },
-  {
-   "id": "2026-12-21-KOSDAQ-theme_cand-042500.KQ",
-   "ticker": "042500.KQ",
-   "name": "링네트",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 5494.09,
-   "at": "2026-12-21"
   },
   {
    "id": "2026-12-21-KOSDAQ-theme_lead-208350.KQ",
@@ -1072,10 +1063,14 @@
   "2026-12-21-KOSDAQ-theme_cand-042500.KQ": {
    "price": 5494.09,
    "at": "2026-12-21",
-   "u": 1797845058858,
+   "u": 1798006386246,
    "by": "체결 수집기",
    "ticker": "042500.KQ",
-   "name": "링네트"
+   "name": "링네트",
+   "sold": {
+    "price": 5570,
+    "at": "2026-12-23"
+   }
   },
   "2026-12-21-KOSDAQ-theme_lead-208350.KQ": {
    "price": 3936.67,
