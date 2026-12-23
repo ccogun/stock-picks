@@ -419,7 +419,29 @@
    "hitAt": "2026-12-23T09:41+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme-072950.KQ-12231047",
+   "kind": "holding",
+   "ticker": "072950.KQ",
+   "name": "빛샘전자",
+   "msg": "빛샘전자 — 절반 부분 손절: 현재 11,300원(-3.5%) · 매도 절반 · 11,300원 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 10,893원",
+   "active": false,
+   "hitAt": "2026-12-23T10:47+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_lead-397030.KQ-12231047",
+   "kind": "holding",
+   "ticker": "397030.KQ",
+   "name": "에이프릴바이오",
+   "msg": "에이프릴바이오 — 경계 · 추가 매수 금지: 현재 17,340원(-4.3%) · 손절선 16,853원까지 2.9% 남음",
+   "active": false,
+   "hitAt": "2026-12-23T10:47+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T10:31+09:00"
+ "checkedAt": "2026-12-23T10:47+09:00"
 }
