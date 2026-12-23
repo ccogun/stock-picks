@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.92,
-   "lastAt": "2026-12-23T04:16:25-05:00"
+   "last": 140.05,
+   "lastAt": "2026-12-23T04:21:57-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.92,
-   "lastAt": "2026-12-23T04:16:25-05:00"
+   "last": 140.05,
+   "lastAt": "2026-12-23T04:21:57-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.92,
-   "lastAt": "2026-12-23T04:16:25-05:00"
+   "last": 140.05,
+   "lastAt": "2026-12-23T04:21:57-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.55,
-   "lastAt": "2026-12-23T04:16:41-05:00"
+   "last": 37.59,
+   "lastAt": "2026-12-23T04:22:35-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 473.79,
-   "lastAt": "2026-12-23T04:14:30-05:00"
+   "last": 473.59,
+   "lastAt": "2026-12-23T04:21:23-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 473.79,
-   "lastAt": "2026-12-23T04:14:30-05:00"
-  },
-  {
-   "id": "hold-kw-2026-12-02-KOSDAQ-strategy-211270.KQ-12230905",
-   "kind": "holding",
-   "ticker": "211270.KQ",
-   "name": "AP위성",
-   "msg": "AP위성 — 영웅문 감시가 변경(12,990원): 현재 14,880원(+22.3%) · 자동감시주문 손절가 11,310원 → 12,990원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-23T09:05+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 473.59,
+   "lastAt": "2026-12-23T04:21:23-05:00"
   },
   {
    "id": "hold-2026-12-02-KOSDAQ-strategy-211270.KQ-12230905",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T18:16+09:00"
+ "checkedAt": "2026-12-23T18:22+09:00"
 }
