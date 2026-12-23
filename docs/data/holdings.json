@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:09",
+ "updated": "2026-12-23T10:12",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -62,15 +62,6 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 20053.52,
-   "at": "2026-12-09"
-  },
-  {
-   "id": "2026-12-09-KOSDAQ-theme_cand-048770.KQ",
-   "ticker": "048770.KQ",
-   "name": "TPC로보틱스",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 4219.94,
    "at": "2026-12-09"
   },
   {
@@ -797,10 +788,14 @@
   "2026-12-09-KOSDAQ-theme_cand-048770.KQ": {
    "price": 4219.94,
    "at": "2026-12-09",
-   "u": 1796964635606,
+   "u": 1797988323429,
    "by": "체결 수집기",
    "ticker": "048770.KQ",
-   "name": "TPC로보틱스"
+   "name": "TPC로보틱스",
+   "sold": {
+    "price": 3825,
+    "at": "2026-12-23"
+   }
   },
   "2026-12-09-KOSDAQ-theme-059120.KQ": {
    "price": 8038.48,
