@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.72,
-   "lastAt": "2026-12-23T05:05:50-05:00"
+   "last": 140.29,
+   "lastAt": "2026-12-23T05:12:20-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.72,
-   "lastAt": "2026-12-23T05:05:50-05:00"
+   "last": 140.29,
+   "lastAt": "2026-12-23T05:12:20-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.72,
-   "lastAt": "2026-12-23T05:05:50-05:00"
+   "last": 140.29,
+   "lastAt": "2026-12-23T05:12:20-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.35,
-   "lastAt": "2026-12-23T05:06:25-05:00"
+   "last": 37.83,
+   "lastAt": "2026-12-23T05:12:32-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 472.66,
-   "lastAt": "2026-12-23T05:04:51-05:00"
+   "last": 473.5,
+   "lastAt": "2026-12-23T05:12:04-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 472.66,
-   "lastAt": "2026-12-23T05:04:51-05:00"
-  },
-  {
-   "id": "hold-2026-12-02-KOSDAQ-strategy-211270.KQ-12230905",
-   "kind": "holding",
-   "ticker": "211270.KQ",
-   "name": "AP위성",
-   "msg": "AP위성 — 절반 익절: 현재 14,880원(+22.3%) · 매도 절반 · 14,880원 부근(지정가) | 1차 목표 13,874원(+14.0%) 도달 — 나머지는 손절선을 매수가로 | 나머지 2차 목표 15,237원",
-   "active": false,
-   "hitAt": "2026-12-23T09:05+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 473.5,
+   "lastAt": "2026-12-23T05:12:04-05:00"
   },
   {
    "id": "hold-2026-12-22-KOSDAQ-theme-150900.KQ-12230905",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T19:06+09:00"
+ "checkedAt": "2026-12-23T19:12+09:00"
 }
