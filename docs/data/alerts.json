@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.32,
-   "lastAt": "2026-12-23T11:22:39-05:00"
+   "last": 140.34,
+   "lastAt": "2026-12-23T11:32:04-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.32,
-   "lastAt": "2026-12-23T11:22:39-05:00"
+   "last": 140.34,
+   "lastAt": "2026-12-23T11:32:04-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.32,
-   "lastAt": "2026-12-23T11:22:39-05:00"
+   "last": 140.34,
+   "lastAt": "2026-12-23T11:32:04-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.82,
-   "lastAt": "2026-12-23T11:22:38-05:00"
+   "last": 37.81,
+   "lastAt": "2026-12-23T11:32:04-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 475.83,
-   "lastAt": "2026-12-23T11:22:36-05:00"
+   "last": 475.94,
+   "lastAt": "2026-12-23T11:32:03-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 475.83,
-   "lastAt": "2026-12-23T11:22:36-05:00"
+   "last": 475.94,
+   "lastAt": "2026-12-23T11:32:03-05:00"
   },
   {
    "id": "hold-2026-12-22-KOSDAQ-theme-150900.KQ-12230905",
@@ -419,7 +419,29 @@
    "hitAt": "2026-12-23T19:06+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-03-SP500-chart-FTNT-12240132",
+   "kind": "holding",
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "msg": "Fortinet — 영웅문 감시가 변경($177.25): 현재 $200.80(+20.4%) · 자동감시주문 손절가 $164.65 → $177.25로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-24T01:32+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-03-SP500-chart-FTNT-12240132",
+   "kind": "holding",
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "msg": "Fortinet — 절반 익절: 현재 $200.80(+20.4%) · 매도 절반 · $200.80 부근(지정가) | 1차 목표 $200.63(+20.3%) 도달 — 나머지는 손절선을 매수가로 | 나머지 2차 목표 $227.74",
+   "active": false,
+   "hitAt": "2026-12-24T01:32+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-24T01:22+09:00"
+ "checkedAt": "2026-12-24T01:32+09:00"
 }
