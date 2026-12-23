@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.11,
-   "lastAt": "2026-12-22T23:48:35-05:00"
+   "last": 139.25,
+   "lastAt": "2026-12-22T23:54:03-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.11,
-   "lastAt": "2026-12-22T23:48:35-05:00"
+   "last": 139.25,
+   "lastAt": "2026-12-22T23:54:03-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.11,
-   "lastAt": "2026-12-22T23:48:35-05:00"
+   "last": 139.25,
+   "lastAt": "2026-12-22T23:54:03-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 36.84,
-   "lastAt": "2026-12-22T23:48:39-05:00"
+   "last": 37.0,
+   "lastAt": "2026-12-22T23:54:45-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 470.82,
-   "lastAt": "2026-12-22T23:48:39-05:00"
+   "last": 471.74,
+   "lastAt": "2026-12-22T23:53:35-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 470.82,
-   "lastAt": "2026-12-22T23:48:39-05:00"
-  },
-  {
-   "id": "hold-2026-12-18-KOSDAQ-theme_lead-062970.KQ-12220909",
-   "kind": "holding",
-   "ticker": "062970.KQ",
-   "name": "한국첨단소재",
-   "msg": "한국첨단소재 — 경계 · 추가 매수 금지: 현재 2,605원(-6.1%) · 손절선 2,579원까지 1.0% 남음",
-   "active": false,
-   "hitAt": "2026-12-22T09:09+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 471.74,
+   "lastAt": "2026-12-22T23:53:35-05:00"
   },
   {
    "id": "hold-2026-12-21-KOSDAQ-theme_cand-170790.KQ-12220909",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T13:48+09:00"
+ "checkedAt": "2026-12-23T13:54+09:00"
 }
