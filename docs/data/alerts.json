@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.36,
-   "lastAt": "2026-12-23T03:46:31-05:00"
+   "last": 139.53,
+   "lastAt": "2026-12-23T03:52:39-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.36,
-   "lastAt": "2026-12-23T03:46:31-05:00"
+   "last": 139.53,
+   "lastAt": "2026-12-23T03:52:39-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.36,
-   "lastAt": "2026-12-23T03:46:31-05:00"
+   "last": 139.53,
+   "lastAt": "2026-12-23T03:52:39-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.03,
-   "lastAt": "2026-12-23T03:46:37-05:00"
+   "last": 37.16,
+   "lastAt": "2026-12-23T03:52:42-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 470.95,
-   "lastAt": "2026-12-23T03:46:04-05:00"
+   "last": 471.73,
+   "lastAt": "2026-12-23T03:49:09-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 470.95,
-   "lastAt": "2026-12-23T03:46:04-05:00"
-  },
-  {
-   "id": "hold-2026-12-02-KOSDAQ-strategy-211270.KQ-12221440",
-   "kind": "holding",
-   "ticker": "211270.KQ",
-   "name": "AP위성",
-   "msg": "AP위성 — 1/3 부분 익절: 현재 13,170원(+8.2%) · 매도 1/3 · 13,170원 부근(지정가) | 단기 과열(RSI 75, 20일선 위 2.5ATR 이상) | 나머지: 1차 목표 13,874원, 손절선은 매수가 12,170원로",
-   "active": false,
-   "hitAt": "2026-12-22T14:40+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 471.73,
+   "lastAt": "2026-12-23T03:49:09-05:00"
   },
   {
    "id": "hold-2026-12-03-SP500-chart-FTNT-12230542",
@@ -430,7 +419,18 @@
    "hitAt": "2026-12-23T17:46+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-23-KOSPI-theme_lead-011230.KS-12231752",
+   "kind": "holding",
+   "ticker": "011230.KS",
+   "name": "삼화전자",
+   "msg": "삼화전자 — 본전 정리: 현재 2,185원(+0.0%) · 매도 남은 물량 전부 · 2,185원 부근(지정가) | 1차 익절 뒤 손절선(매수가 2,185원) 이탈 — 남은 절반 정리",
+   "active": false,
+   "hitAt": "2026-12-23T17:52+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T17:46+09:00"
+ "checkedAt": "2026-12-23T17:52+09:00"
 }
