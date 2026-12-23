@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:21",
+ "updated": "2026-12-23T14:24",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -296,15 +296,6 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 96685.19,
-   "at": "2026-12-22"
-  },
-  {
-   "id": "2026-12-22-KOSDAQ-theme_lead-282880.KQ",
-   "ticker": "282880.KQ",
-   "name": "코윈로보틱스",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 10725,
    "at": "2026-12-22"
   },
   {
@@ -1159,10 +1150,14 @@
   "2026-12-22-KOSDAQ-theme_lead-282880.KQ": {
    "price": 10725,
    "at": "2026-12-22",
-   "u": 1797917326572,
+   "u": 1798003454985,
    "by": "체결 수집기",
    "ticker": "282880.KQ",
-   "name": "코윈로보틱스"
+   "name": "코윈로보틱스",
+   "sold": {
+    "price": 11070,
+    "at": "2026-12-23"
+   }
   },
   "2026-12-22-KOSDAQ-theme_cand-264850.KQ": {
    "price": 6350,
