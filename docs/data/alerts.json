@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.36,
-   "lastAt": "2026-12-22T22:07:16-05:00"
+   "last": 138.6,
+   "lastAt": "2026-12-22T22:12:15-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.36,
-   "lastAt": "2026-12-22T22:07:16-05:00"
+   "last": 138.6,
+   "lastAt": "2026-12-22T22:12:15-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.36,
-   "lastAt": "2026-12-22T22:07:16-05:00"
+   "last": 138.6,
+   "lastAt": "2026-12-22T22:12:15-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 36.24,
-   "lastAt": "2026-12-22T22:07:27-05:00"
+   "last": 36.39,
+   "lastAt": "2026-12-22T22:13:11-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 467.5,
-   "lastAt": "2026-12-22T22:06:58-05:00"
+   "last": 468.18,
+   "lastAt": "2026-12-22T22:12:54-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 467.5,
-   "lastAt": "2026-12-22T22:06:58-05:00"
-  },
-  {
-   "id": "hold-kw-2026-12-16-KOSPI-theme_cand-012330.KS-12220905",
-   "kind": "holding",
-   "ticker": "012330.KS",
-   "name": "현대모비스",
-   "msg": "현대모비스 — 영웅문 감시가 변경(408,000원): 현재 448,000원(+16.3%) · 자동감시주문 손절가 400,000원 → 408,000원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-22T09:05+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 468.18,
+   "lastAt": "2026-12-22T22:12:54-05:00"
   },
   {
    "id": "hold-2026-12-16-KOSPI-theme_lead-005850.KS-12220905",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T12:07+09:00"
+ "checkedAt": "2026-12-23T12:13+09:00"
 }
