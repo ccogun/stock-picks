@@ -1902,15 +1902,22 @@
     "code": "000910",
     "name": "유니온",
     "mk": "KOSPI",
-    "chg": 23.97,
+    "chg": 23.61,
     "cls": "theme",
     "theme": "요소수"
+   },
+   {
+    "code": "002780",
+    "name": "진흥기업",
+    "mk": "KOSPI",
+    "chg": 18.15,
+    "cls": "miss"
    },
    {
     "code": "004560",
     "name": "현대비앤지스틸",
     "mk": "KOSPI",
-    "chg": 16.83,
+    "chg": 16.56,
     "cls": "theme",
     "theme": "희귀금속(희토류 등)"
    },
@@ -1918,7 +1925,7 @@
     "code": "011230",
     "name": "삼화전자",
     "mk": "KOSPI",
-    "chg": 15.83,
+    "chg": 14.78,
     "cls": "pick",
     "pick": "2026-12-23-KOSPI-theme_lead-011230.KS",
     "method": "theme_lead",
@@ -1929,14 +1936,14 @@
     "code": "109070",
     "name": "주성코퍼레이션",
     "mk": "KOSPI",
-    "chg": 15.77,
+    "chg": 13.62,
     "cls": "miss"
    },
    {
     "code": "052690",
     "name": "한전기술",
     "mk": "KOSPI",
-    "chg": 11.94,
+    "chg": 12.6,
     "cls": "pick",
     "pick": "2026-12-23-KOSPI-theme_cand-052690.KS",
     "method": "theme_cand",
@@ -1944,17 +1951,24 @@
     "theme": "원자력발전소 해체"
    },
    {
-    "code": "001080",
-    "name": "MH머트리얼즈",
+    "code": "044820",
+    "name": "코스맥스비티아이",
     "mk": "KOSPI",
-    "chg": 11.23,
+    "chg": 11.27,
+    "cls": "miss"
+   },
+   {
+    "code": "088790",
+    "name": "진도",
+    "mk": "KOSPI",
+    "chg": 10.19,
     "cls": "miss"
    },
    {
     "code": "047050",
     "name": "포스코인터내셔널",
     "mk": "KOSPI",
-    "chg": 10.46,
+    "chg": 9.85,
     "cls": "pick",
     "pick": "2026-12-23-KOSPI-theme_lead-047050.KS",
     "method": "theme_lead",
@@ -1962,24 +1976,10 @@
     "theme": "셰일가스(Shale Gas)"
    },
    {
-    "code": "013580",
-    "name": "계룡건설",
-    "mk": "KOSPI",
-    "chg": 9.87,
-    "cls": "miss"
-   },
-   {
-    "code": "005960",
-    "name": "동부건설",
-    "mk": "KOSPI",
-    "chg": 9.69,
-    "cls": "miss"
-   },
-   {
     "code": "010130",
     "name": "고려아연",
     "mk": "KOSPI",
-    "chg": 9.49,
+    "chg": 9.69,
     "cls": "pick",
     "pick": "2026-12-23-KOSPI-theme-010130.KS",
     "method": "theme",
@@ -1987,17 +1987,17 @@
     "theme": "희귀금속(희토류 등)"
    },
    {
-    "code": "044820",
-    "name": "코스맥스비티아이",
+    "code": "001080",
+    "name": "MH머트리얼즈",
     "mk": "KOSPI",
-    "chg": 9.19,
+    "chg": 9.6,
     "cls": "miss"
    },
    {
     "code": "034020",
     "name": "두산에너빌리티",
     "mk": "KOSPI",
-    "chg": 9.06,
+    "chg": 9.25,
     "cls": "pick",
     "pick": "2026-12-18-KOSPI-theme_cand-034020.KS",
     "method": "theme_cand",
@@ -2005,10 +2005,31 @@
     "theme": "원자력발전소 해체"
    },
    {
+    "code": "005960",
+    "name": "동부건설",
+    "mk": "KOSPI",
+    "chg": 9.23,
+    "cls": "miss"
+   },
+   {
+    "code": "001230",
+    "name": "동국홀딩스",
+    "mk": "KOSPI",
+    "chg": 8.65,
+    "cls": "miss"
+   },
+   {
+    "code": "013580",
+    "name": "계룡건설",
+    "mk": "KOSPI",
+    "chg": 8.57,
+    "cls": "miss"
+   },
+   {
     "code": "000720",
     "name": "현대건설",
     "mk": "KOSPI",
-    "chg": 8.31,
+    "chg": 8.55,
     "cls": "pick",
     "pick": "2026-12-23-KOSPI-theme_lead-000720.KS",
     "method": "theme_lead",
@@ -2019,7 +2040,7 @@
     "code": "012030",
     "name": "DB",
     "mk": "KOSPI",
-    "chg": 8.24,
+    "chg": 8.02,
     "cls": "pick",
     "pick": "2026-12-15-KOSPI-strategy-012030.KS",
     "method": "strategy",
@@ -2027,31 +2048,10 @@
     "theme": "클라우드 컴퓨팅"
    },
    {
-    "code": "001230",
-    "name": "동국홀딩스",
-    "mk": "KOSPI",
-    "chg": 7.93,
-    "cls": "miss"
-   },
-   {
-    "code": "081660",
-    "name": "미스토홀딩스",
-    "mk": "KOSPI",
-    "chg": 6.97,
-    "cls": "miss"
-   },
-   {
-    "code": "009970",
-    "name": "영원무역홀딩스",
-    "mk": "KOSPI",
-    "chg": 6.89,
-    "cls": "miss"
-   },
-   {
     "code": "487570",
     "name": "HS효성",
     "mk": "KOSPI",
-    "chg": 6.62,
+    "chg": 7.33,
     "cls": "miss"
    },
    {
@@ -2085,17 +2085,18 @@
     "cls": "miss"
    },
    {
-    "code": "0159M0",
-    "name": "엠디에스코리아",
+    "code": "127120",
+    "name": "제이에스링크",
     "mk": "KOSDAQ",
-    "chg": 26.17,
-    "cls": "miss"
+    "chg": 24.94,
+    "cls": "theme",
+    "theme": "희귀금속(희토류 등)"
    },
    {
     "code": "038500",
     "name": "삼표시멘트",
     "mk": "KOSDAQ",
-    "chg": 25.38,
+    "chg": 24.36,
     "cls": "pick",
     "pick": "2026-12-23-KOSDAQ-theme_lead-038500.KQ",
     "method": "theme_lead",
@@ -2103,18 +2104,17 @@
     "theme": "시멘트/레미콘"
    },
    {
-    "code": "127120",
-    "name": "제이에스링크",
+    "code": "0159M0",
+    "name": "엠디에스코리아",
     "mk": "KOSDAQ",
-    "chg": 24.72,
-    "cls": "theme",
-    "theme": "희귀금속(희토류 등)"
+    "chg": 24.09,
+    "cls": "miss"
    },
    {
     "code": "460470",
     "name": "아이빔테크놀로지",
     "mk": "KOSDAQ",
-    "chg": 22.22,
+    "chg": 22.01,
     "cls": "miss"
    },
    {
@@ -2133,29 +2133,29 @@
     "cls": "miss"
    },
    {
-    "code": "0015G0",
-    "name": "그린광학",
-    "mk": "KOSDAQ",
-    "chg": 15.52,
-    "cls": "miss"
-   },
-   {
-    "code": "0091L0",
-    "name": "엔키화이트햇",
-    "mk": "KOSDAQ",
-    "chg": 14.29,
-    "cls": "miss"
-   },
-   {
     "code": "046120",
     "name": "오르비텍",
     "mk": "KOSDAQ",
-    "chg": 13.99,
+    "chg": 14.1,
     "cls": "pick",
     "pick": "2026-12-18-KOSDAQ-theme_lead-046120.KQ",
     "method": "theme_lead",
     "recDate": "2026-12-18",
     "theme": "원자력발전소 해체"
+   },
+   {
+    "code": "0091L0",
+    "name": "엔키화이트햇",
+    "mk": "KOSDAQ",
+    "chg": 14.05,
+    "cls": "miss"
+   },
+   {
+    "code": "0015G0",
+    "name": "그린광학",
+    "mk": "KOSDAQ",
+    "chg": 13.81,
+    "cls": "miss"
    },
    {
     "code": "079950",
@@ -2165,10 +2165,18 @@
     "cls": "miss"
    },
    {
-    "code": "114190",
-    "name": "강원에너지",
+    "code": "357580",
+    "name": "아모센스",
     "mk": "KOSDAQ",
-    "chg": 13.21,
+    "chg": 13.14,
+    "cls": "theme",
+    "theme": "페라이트"
+   },
+   {
+    "code": "086040",
+    "name": "바이오톡스텍",
+    "mk": "KOSDAQ",
+    "chg": 12.98,
     "cls": "miss"
    },
    {
@@ -2179,35 +2187,27 @@
     "cls": "miss"
    },
    {
-    "code": "357580",
-    "name": "아모센스",
+    "code": "048430",
+    "name": "유라테크",
     "mk": "KOSDAQ",
-    "chg": 12.23,
-    "cls": "theme",
-    "theme": "페라이트"
+    "chg": 12.04,
+    "cls": "miss"
    },
    {
-    "code": "238120",
-    "name": "얼라인드",
+    "code": "273640",
+    "name": "와이엠텍",
     "mk": "KOSDAQ",
-    "chg": 11.39,
+    "chg": 11.8,
     "cls": "miss"
    },
    {
     "code": "088280",
     "name": "쏘닉스",
     "mk": "KOSDAQ",
-    "chg": 11.32,
-    "cls": "miss"
-   },
-   {
-    "code": "048430",
-    "name": "유라테크",
-    "mk": "KOSDAQ",
-    "chg": 11.07,
+    "chg": 11.79,
     "cls": "miss"
    }
   ]
  },
- "updated": "2026-12-23T16:25+09:00"
+ "updated": "2026-12-23T17:23+09:00"
 }
