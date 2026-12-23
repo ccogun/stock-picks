@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:45",
+ "updated": "2026-12-23T11:15",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -18,15 +18,6 @@
    "currency": "USD",
    "price": 471.6,
    "at": "2026-12-01"
-  },
-  {
-   "id": "2026-12-03-KOSDAQ-theme_cand-201490.KQ",
-   "ticker": "201490.KQ",
-   "name": "미투온",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 2691,
-   "at": "2026-12-04"
   },
   {
    "id": "2026-12-03-SP500-chart-FTNT",
@@ -62,15 +53,6 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 20053.52,
-   "at": "2026-12-09"
-  },
-  {
-   "id": "2026-12-09-KOSDAQ-theme_cand-048770.KQ",
-   "ticker": "048770.KQ",
-   "name": "TPC로보틱스",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 4219.94,
    "at": "2026-12-09"
   },
   {
@@ -288,15 +270,6 @@
    "currency": "KRW",
    "price": 13335,
    "at": "2026-12-18"
-  },
-  {
-   "id": "2026-12-18-KOSDAQ-theme_lead-032190.KQ",
-   "ticker": "032190.KQ",
-   "name": "다우데이타",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 26150,
-   "at": "2026-12-21"
   },
   {
    "id": "2026-12-21-KOSDAQ-theme_cand-170790.KQ",
@@ -633,9 +606,14 @@
   "2026-12-03-KOSDAQ-theme_cand-201490.KQ": {
    "price": 2691,
    "at": "2026-12-04",
-   "u": 1796352208375,
+   "u": 1797992121741,
    "ticker": "201490.KQ",
-   "name": "미투온"
+   "name": "미투온",
+   "sold": {
+    "price": 2375,
+    "at": "2026-12-23"
+   },
+   "by": "체결 수집기"
   },
   "2026-12-04-KOSPI-strategy-097950.KS": {
    "price": 186429,
@@ -797,10 +775,14 @@
   "2026-12-09-KOSDAQ-theme_cand-048770.KQ": {
    "price": 4219.94,
    "at": "2026-12-09",
-   "u": 1796964635606,
+   "u": 1797992121741,
    "by": "체결 수집기",
    "ticker": "048770.KQ",
-   "name": "TPC로보틱스"
+   "name": "TPC로보틱스",
+   "sold": {
+    "price": 3825,
+    "at": "2026-12-23"
+   }
   },
   "2026-12-09-KOSDAQ-theme-059120.KQ": {
    "price": 8038.48,
@@ -1105,10 +1087,14 @@
   "2026-12-18-KOSDAQ-theme_lead-032190.KQ": {
    "price": 26150,
    "at": "2026-12-21",
-   "u": 1797815170981,
+   "u": 1797992121741,
    "by": "체결 수집기",
    "ticker": "032190.KQ",
-   "name": "다우데이타"
+   "name": "다우데이타",
+   "sold": {
+    "price": 24000,
+    "at": "2026-12-23"
+   }
   },
   "2026-12-21-KOSDAQ-theme_cand-170790.KQ": {
    "price": 22535.29,
