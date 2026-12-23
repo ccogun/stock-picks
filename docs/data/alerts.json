@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.67,
-   "lastAt": "2026-12-22T18:51:02-05:00"
+   "last": 141.73,
+   "lastAt": "2026-12-22T19:05:01-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.67,
-   "lastAt": "2026-12-22T18:51:02-05:00"
+   "last": 141.73,
+   "lastAt": "2026-12-22T19:05:01-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.67,
-   "lastAt": "2026-12-22T18:51:02-05:00"
+   "last": 141.73,
+   "lastAt": "2026-12-22T19:05:01-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 38.78,
-   "lastAt": "2026-12-22T18:53:10-05:00"
+   "last": 38.82,
+   "lastAt": "2026-12-22T19:05:22-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 478.44,
-   "lastAt": "2026-12-22T18:52:57-05:00"
+   "last": 479.5,
+   "lastAt": "2026-12-22T19:05:02-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 478.44,
-   "lastAt": "2026-12-22T18:52:57-05:00"
+   "last": 479.5,
+   "lastAt": "2026-12-22T19:05:02-05:00"
   },
   {
    "id": "hold-2026-12-18-KOSDAQ-theme_cand-476830.KQ-12211010",
@@ -419,7 +419,62 @@
    "hitAt": "2026-12-23T05:42+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12230905",
+   "kind": "holding",
+   "ticker": "059120.KQ",
+   "name": "아진엑스텍",
+   "msg": "아진엑스텍 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 7,980원(-0.7%) · 손절 7,476원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-23T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-16-KOSDAQ-strategy-024840.KQ-12230905",
+   "kind": "holding",
+   "ticker": "024840.KQ",
+   "name": "KBI메탈",
+   "msg": "KBI메탈 — 절반 부분 손절: 현재 4,330원(-5.3%) · 매도 절반 · 4,330원 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 4,250원",
+   "active": false,
+   "hitAt": "2026-12-23T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-02-KOSDAQ-strategy-211270.KQ-12230905",
+   "kind": "holding",
+   "ticker": "211270.KQ",
+   "name": "AP위성",
+   "msg": "AP위성 — 영웅문 감시가 변경(12,990원): 현재 14,880원(+22.3%) · 자동감시주문 손절가 11,310원 → 12,990원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-23T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-02-KOSDAQ-strategy-211270.KQ-12230905",
+   "kind": "holding",
+   "ticker": "211270.KQ",
+   "name": "AP위성",
+   "msg": "AP위성 — 절반 익절: 현재 14,880원(+22.3%) · 매도 절반 · 14,880원 부근(지정가) | 1차 목표 13,874원(+14.0%) 도달 — 나머지는 손절선을 매수가로 | 나머지 2차 목표 15,237원",
+   "active": false,
+   "hitAt": "2026-12-23T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-22-KOSDAQ-theme-150900.KQ-12230905",
+   "kind": "holding",
+   "ticker": "150900.KQ",
+   "name": "파수AI",
+   "msg": "파수AI — 경계 · 추가 매수 금지: 현재 11,900원(-6.0%) · 손절선 11,779원까지 1.0% 남음",
+   "active": false,
+   "hitAt": "2026-12-23T09:05+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T08:53+09:00"
+ "checkedAt": "2026-12-23T09:05+09:00"
 }
