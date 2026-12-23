@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.24,
-   "lastAt": "2026-12-22T22:26:41-05:00"
+   "last": 138.07,
+   "lastAt": "2026-12-22T22:32:51-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.24,
-   "lastAt": "2026-12-22T22:26:41-05:00"
+   "last": 138.07,
+   "lastAt": "2026-12-22T22:32:51-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.24,
-   "lastAt": "2026-12-22T22:26:41-05:00"
+   "last": 138.07,
+   "lastAt": "2026-12-22T22:32:51-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 36.15,
-   "lastAt": "2026-12-22T22:27:23-05:00"
+   "last": 36.02,
+   "lastAt": "2026-12-22T22:33:26-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 466.51,
-   "lastAt": "2026-12-22T22:26:32-05:00"
+   "last": 466.13,
+   "lastAt": "2026-12-22T22:33:05-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 466.51,
-   "lastAt": "2026-12-22T22:26:32-05:00"
-  },
-  {
-   "id": "hold-2026-12-16-KOSPI-theme_lead-005850.KS-12220905",
-   "kind": "holding",
-   "ticker": "005850.KS",
-   "name": "에스엘",
-   "msg": "에스엘 — 보유 · 보유 기한(5거래일) 지남: 현재 52,600원(+1.0%) · 1차 익절 59,341원, 손절 48,410원",
-   "active": false,
-   "hitAt": "2026-12-22T09:05+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 466.13,
+   "lastAt": "2026-12-22T22:33:05-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12220909",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T12:27+09:00"
+ "checkedAt": "2026-12-23T12:33+09:00"
 }
