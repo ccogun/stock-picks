@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.34,
-   "lastAt": "2026-12-23T11:32:04-05:00"
+   "last": 140.45,
+   "lastAt": "2026-12-23T11:38:41-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.34,
-   "lastAt": "2026-12-23T11:32:04-05:00"
+   "last": 140.45,
+   "lastAt": "2026-12-23T11:38:41-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.34,
-   "lastAt": "2026-12-23T11:32:04-05:00"
+   "last": 140.45,
+   "lastAt": "2026-12-23T11:38:41-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.81,
-   "lastAt": "2026-12-23T11:32:04-05:00"
+   "last": 37.91,
+   "lastAt": "2026-12-23T11:38:40-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 475.94,
-   "lastAt": "2026-12-23T11:32:03-05:00"
+   "last": 475.48,
+   "lastAt": "2026-12-23T11:38:40-05:00"
   },
   {
    "id": "amd-265",
@@ -87,30 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 475.94,
-   "lastAt": "2026-12-23T11:32:03-05:00"
-  },
-  {
-   "id": "hold-2026-12-22-KOSDAQ-theme-150900.KQ-12230905",
-   "kind": "holding",
-   "ticker": "150900.KQ",
-   "name": "파수AI",
-   "msg": "파수AI — 경계 · 추가 매수 금지: 현재 11,900원(-6.0%) · 손절선 11,779원까지 1.0% 남음",
-   "active": false,
-   "hitAt": "2026-12-23T09:05+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-16-KOSDAQ-strategy-024840.KQ-12230911",
-   "kind": "holding",
-   "ticker": "024840.KQ",
-   "name": "KBI메탈",
-   "msg": "KBI메탈 — 경계 · 추가 매수 금지: 현재 4,375원(-4.3%) · 손절선 4,250원까지 2.9% 남음",
-   "active": false,
-   "hitAt": "2026-12-23T09:11+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 475.48,
+   "lastAt": "2026-12-23T11:38:40-05:00"
   },
   {
    "id": "hold-2026-12-18-KOSDAQ-theme_lead-424760.KQ-12230911",
@@ -443,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-24T01:32+09:00"
+ "checkedAt": "2026-12-24T01:38+09:00"
 }
