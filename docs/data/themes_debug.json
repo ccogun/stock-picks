@@ -4,7 +4,7 @@
    "no": 504,
    "name": "요소수",
    "totalCount": 5,
-   "changeRate": "10.33",
+   "changeRate": "10.94",
    "riseCount": 5,
    "fallCount": 0,
    "steadyCount": 0
@@ -13,10 +13,10 @@
    "no": 298,
    "name": "희귀금속(희토류 등)",
    "totalCount": 17,
-   "changeRate": "9.06",
-   "riseCount": 15,
+   "changeRate": "9.69",
+   "riseCount": 16,
    "fallCount": 1,
-   "steadyCount": 1
+   "steadyCount": 0
   }
  ],
  "detailSample": {
@@ -36,22 +36,22 @@
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "000720",
-    "reutersCode": "000720",
-    "stockName": "현대건설",
+    "itemCode": "047400",
+    "reutersCode": "047400",
+    "stockName": "유니온머티리얼",
     "sosok": "0",
-    "closePrice": "91,200",
-    "compareToPreviousClosePrice": "7,000",
+    "closePrice": "4,225",
+    "compareToPreviousClosePrice": "975",
     "compareToPreviousPrice": {
-     "code": "2",
-     "text": "상승",
-     "name": "RISING"
+     "code": "1",
+     "text": "상한",
+     "name": "UPPER_LIMIT"
     },
-    "fluctuationsRatio": "8.31",
-    "accumulatedTradingVolume": "399,056",
-    "accumulatedTradingValue": "35,898",
-    "localTradedAt": "2026-12-23T10:20:19+09:00",
-    "marketValue": "101,556",
+    "fluctuationsRatio": "30.00",
+    "accumulatedTradingVolume": "323,638",
+    "accumulatedTradingValue": "1,360",
+    "localTradedAt": "2026-12-23T11:20:21+09:00",
+    "marketValue": "355",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -62,7 +62,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-23T08:01:39.209+09:00",
+    "tradableStatusUpdatedAt": "2026-12-23T08:02:13.509+09:00",
     "stockExchangeType": {
      "code": "KS",
      "zoneId": "Asia/Seoul",
@@ -78,34 +78,34 @@
      "nationName": "대한민국",
      "name": "KOSPI"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/000720",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/000720",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/000720_interest.png",
-    "compareToPreviousClosePriceRaw": "7000",
-    "closePriceRaw": "91200",
-    "accumulatedTradingValueRaw": "35898000000",
-    "marketValueRaw": "10155645768000",
-    "accumulatedTradingVolumeRaw": "399056"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/047400",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/047400",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/047400_interest.png",
+    "closePriceRaw": "4225",
+    "accumulatedTradingVolumeRaw": "323638",
+    "accumulatedTradingValueRaw": "1360000000",
+    "marketValueRaw": "35490000000",
+    "compareToPreviousClosePriceRaw": "975"
    },
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "047040",
-    "reutersCode": "047040",
-    "stockName": "대우건설",
+    "itemCode": "000910",
+    "reutersCode": "000910",
+    "stockName": "유니온",
     "sosok": "0",
-    "closePrice": "11,850",
-    "compareToPreviousClosePrice": "520",
+    "closePrice": "3,320",
+    "compareToPreviousClosePrice": "525",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "4.59",
-    "accumulatedTradingVolume": "2,277,003",
-    "accumulatedTradingValue": "26,995",
-    "localTradedAt": "2026-12-23T10:20:24+09:00",
-    "marketValue": "48,690",
+    "fluctuationsRatio": "18.78",
+    "accumulatedTradingVolume": "2,747,746",
+    "accumulatedTradingValue": "9,285",
+    "localTradedAt": "2026-12-23T11:20:23+09:00",
+    "marketValue": "518",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -116,7 +116,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-23T08:02:13.399+09:00",
+    "tradableStatusUpdatedAt": "2026-12-23T08:01:39.746+09:00",
     "stockExchangeType": {
      "code": "KS",
      "zoneId": "Asia/Seoul",
@@ -132,14 +132,14 @@
      "nationName": "대한민국",
      "name": "KOSPI"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/047040",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/047040",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/047040_interest.png",
-    "compareToPreviousClosePriceRaw": "520",
-    "closePriceRaw": "11850",
-    "accumulatedTradingValueRaw": "26995000000",
-    "marketValueRaw": "4868995782000",
-    "accumulatedTradingVolumeRaw": "2277003"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/000910",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/000910",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/000910_interest.png",
+    "closePriceRaw": "3320",
+    "accumulatedTradingVolumeRaw": "2747746",
+    "accumulatedTradingValueRaw": "9285000000",
+    "marketValueRaw": "51830575080",
+    "compareToPreviousClosePriceRaw": "525"
    }
   ]
  }
