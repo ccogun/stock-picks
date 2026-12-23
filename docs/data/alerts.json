@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.31,
-   "lastAt": "2026-12-22T19:24:08-05:00"
+   "last": 141.29,
+   "lastAt": "2026-12-22T19:28:30-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.31,
-   "lastAt": "2026-12-22T19:24:08-05:00"
+   "last": 141.29,
+   "lastAt": "2026-12-22T19:28:30-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.31,
-   "lastAt": "2026-12-22T19:24:08-05:00"
+   "last": 141.29,
+   "lastAt": "2026-12-22T19:28:30-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 38.68,
-   "lastAt": "2026-12-22T19:25:08-05:00"
+   "last": 38.92,
+   "lastAt": "2026-12-22T19:29:34-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 477.73,
-   "lastAt": "2026-12-22T19:24:44-05:00"
+   "last": 479.0,
+   "lastAt": "2026-12-22T19:29:33-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 477.73,
-   "lastAt": "2026-12-22T19:24:44-05:00"
+   "last": 479.0,
+   "lastAt": "2026-12-22T19:29:33-05:00"
   },
   {
    "id": "hold-2026-12-18-KOSDAQ-theme_lead-384470.KQ-12211639",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-23T09:11+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-11-26-KOSDAQ-theme_cand-099320.KQ-12230929",
+   "kind": "holding",
+   "ticker": "099320.KQ",
+   "name": "쎄트렉아이",
+   "msg": "쎄트렉아이 — 경계 · 추가 매수 금지: 현재 92,400원(-4.4%) · 손절선 89,917원까지 2.8% 남음",
+   "active": false,
+   "hitAt": "2026-12-23T09:29+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T09:25+09:00"
+ "checkedAt": "2026-12-23T09:29+09:00"
 }
