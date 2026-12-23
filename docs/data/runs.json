@@ -1,21 +1,5 @@
 [
  {
-  "at": "2026-12-12T00:20+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": [
-   "SP500:Dollar Tree(strategy)",
-   "SP500:Principal Financial Group(strategy)",
-   "SP500:DoorDash(strategy)",
-   "NASDAQ:Nebius Group N.V.(strategy)",
-   "NASDAQ:Copart, Inc.(strategy)",
-   "NASDAQ:Fastenal Company(strategy)"
-  ]
- },
- {
   "at": "2026-12-12T01:10+09:00",
   "scanned": [
    "SP500",
@@ -2056,6 +2040,18 @@
  },
  {
   "at": "2026-12-23T08:24+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "SP500",
+   "NASDAQ",
+   "ETF_KR",
+   "ETF_US"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-23T09:20+09:00",
   "scanned": [
    "KOSPI",
    "KOSDAQ",
