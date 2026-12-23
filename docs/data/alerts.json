@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.09,
-   "lastAt": "2026-12-23T03:40:14-05:00"
+   "last": 139.36,
+   "lastAt": "2026-12-23T03:46:31-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.09,
-   "lastAt": "2026-12-23T03:40:14-05:00"
+   "last": 139.36,
+   "lastAt": "2026-12-23T03:46:31-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.09,
-   "lastAt": "2026-12-23T03:40:14-05:00"
+   "last": 139.36,
+   "lastAt": "2026-12-23T03:46:31-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 36.92,
-   "lastAt": "2026-12-23T03:40:38-05:00"
+   "last": 37.03,
+   "lastAt": "2026-12-23T03:46:37-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 469.8,
-   "lastAt": "2026-12-23T03:40:20-05:00"
+   "last": 470.95,
+   "lastAt": "2026-12-23T03:46:04-05:00"
   },
   {
    "id": "amd-265",
@@ -87,41 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 469.8,
-   "lastAt": "2026-12-23T03:40:20-05:00"
-  },
-  {
-   "id": "hold-2026-12-10-KOSDAQ-theme_cand-058610.KQ-12221103",
-   "kind": "holding",
-   "ticker": "058610.KQ",
-   "name": "에스피지",
-   "msg": "에스피지 — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 107,600원(-3.8%) · 손절선 103,977원까지 3.5% 남음",
-   "active": false,
-   "hitAt": "2026-12-22T11:03+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-18-KOSDAQ-theme_lead-062970.KQ-12221139",
-   "kind": "holding",
-   "ticker": "062970.KQ",
-   "name": "한국첨단소재",
-   "msg": "한국첨단소재 — 전량 손절: 현재 2,575원(-7.1%) · 매도 전량 · 2,575원 부근(지정가) | 손절선 2,579원(-7.0%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-22T11:39+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-21-KOSDAQ-theme_cand-458870.KQ-12221412",
-   "kind": "holding",
-   "ticker": "458870.KQ",
-   "name": "씨어스",
-   "msg": "씨어스 — 경계 · 추가 매수 금지: 현재 21,800원(-3.8%) · 손절선 21,064원까지 3.5% 남음",
-   "active": false,
-   "hitAt": "2026-12-22T14:12+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 470.95,
+   "lastAt": "2026-12-23T03:46:04-05:00"
   },
   {
    "id": "hold-2026-12-02-KOSDAQ-strategy-211270.KQ-12221440",
@@ -452,7 +419,18 @@
    "hitAt": "2026-12-23T17:40+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-23-KOSPI-theme_lead-000150.KS-12231746",
+   "kind": "holding",
+   "ticker": "000150.KS",
+   "name": "두산",
+   "msg": "두산 — 본전 정리: 현재 667,000원(+0.0%) · 매도 남은 물량 전부 · 667,000원 부근(지정가) | 1차 익절 뒤 손절선(매수가 667,000원) 이탈 — 남은 절반 정리",
+   "active": false,
+   "hitAt": "2026-12-23T17:46+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T17:40+09:00"
+ "checkedAt": "2026-12-23T17:46+09:00"
 }
