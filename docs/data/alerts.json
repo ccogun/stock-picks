@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.5,
-   "lastAt": "2026-12-23T03:27:57-05:00"
+   "last": 139.59,
+   "lastAt": "2026-12-23T03:34:17-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.5,
-   "lastAt": "2026-12-23T03:27:57-05:00"
+   "last": 139.59,
+   "lastAt": "2026-12-23T03:34:17-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.5,
-   "lastAt": "2026-12-23T03:27:57-05:00"
+   "last": 139.59,
+   "lastAt": "2026-12-23T03:34:17-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.15,
-   "lastAt": "2026-12-23T03:27:59-05:00"
+   "last": 37.25,
+   "lastAt": "2026-12-23T03:34:41-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 471.89,
-   "lastAt": "2026-12-23T03:27:45-05:00"
+   "last": 472.47,
+   "lastAt": "2026-12-23T03:32:06-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 471.89,
-   "lastAt": "2026-12-23T03:27:45-05:00"
+   "last": 472.47,
+   "lastAt": "2026-12-23T03:32:06-05:00"
   },
   {
    "id": "hold-2026-12-16-KOSDAQ-strategy-024840.KQ-12220919",
@@ -419,7 +419,29 @@
    "hitAt": "2026-12-23T15:22+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-23-KOSPI-theme_lead-000150.KS-12231734",
+   "kind": "holding",
+   "ticker": "000150.KS",
+   "name": "두산",
+   "msg": "두산 — 1차 익절 (절반): 현재 667,000원(+0.0%) · 매도 절반 · 667,000원 부근(지정가) | 오늘 +3% 687,010원에 닿았어요 — 지정가를 걸어뒀으면 체결, 아니면 지금 절반 매도 · 나머지 손절선은 매수가 667,000원",
+   "active": false,
+   "hitAt": "2026-12-23T17:34+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-23-KOSDAQ-theme_lead-267320.KQ-12231734",
+   "kind": "holding",
+   "ticker": "267320.KQ",
+   "name": "나인테크",
+   "msg": "나인테크 — 1차 익절 (절반): 현재 2,175원(+0.2%) · 매도 절반 · 2,175원 부근(지정가) | 오늘 +3% 2,235원에 닿았어요 — 지정가를 걸어뒀으면 체결, 아니면 지금 절반 매도 · 나머지 손절선은 매수가 2,170원",
+   "active": false,
+   "hitAt": "2026-12-23T17:34+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T17:28+09:00"
+ "checkedAt": "2026-12-23T17:34+09:00"
 }
