@@ -1,16 +1,5 @@
 [
  {
-  "at": "2026-12-12T01:10+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": [
-   "SP500:Ralph Lauren Corporation"
-  ]
- },
- {
   "at": "2026-12-12T02:22+09:00",
   "scanned": [
    "SP500",
@@ -2061,5 +2050,26 @@
    "ETF_US"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-23T10:20+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": [
+   "KOSPI:고려아연(테마)",
+   "KOSPI:한전기술(테마 후보)",
+   "KOSPI:LS(테마 후보)",
+   "KOSDAQ:비에이치아이(테마 후보)",
+   "KOSDAQ:아진엑스텍(테마 후보)",
+   "KOSDAQ:제우스(테마 후보)",
+   "KOSDAQ:코난테크놀로지(테마 후보)",
+   "KOSPI:현대건설(대장주 후보)",
+   "KOSDAQ:나인테크(대장주 후보)",
+   "KOSPI:두산(대장주 후보)",
+   "KOSDAQ:알트(대장주 후보)"
+  ]
  }
 ]
