@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.53,
-   "lastAt": "2026-12-23T03:52:39-05:00"
+   "last": 139.65,
+   "lastAt": "2026-12-23T03:57:12-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.53,
-   "lastAt": "2026-12-23T03:52:39-05:00"
+   "last": 139.65,
+   "lastAt": "2026-12-23T03:57:12-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.53,
-   "lastAt": "2026-12-23T03:52:39-05:00"
+   "last": 139.65,
+   "lastAt": "2026-12-23T03:57:12-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.16,
-   "lastAt": "2026-12-23T03:52:42-05:00"
+   "last": 37.24,
+   "lastAt": "2026-12-23T03:58:40-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 471.73,
-   "lastAt": "2026-12-23T03:49:09-05:00"
+   "last": 471.48,
+   "lastAt": "2026-12-23T03:56:03-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 471.73,
-   "lastAt": "2026-12-23T03:49:09-05:00"
-  },
-  {
-   "id": "hold-2026-12-03-SP500-chart-FTNT-12230542",
-   "kind": "holding",
-   "ticker": "FTNT",
-   "name": "Fortinet",
-   "msg": "Fortinet — 1차 익절 근접: 현재 $196.70(+18.0%) · 지정가 매도 준비 · 절반 $200.63 | 1차 목표 $200.63(+20.3%)까지 2.0% — 닿으면 절반 익절 준비",
-   "active": false,
-   "hitAt": "2026-12-23T05:42+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 471.48,
+   "lastAt": "2026-12-23T03:56:03-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12230905",
@@ -430,7 +419,18 @@
    "hitAt": "2026-12-23T17:52+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-23-KOSDAQ-theme_lead-459550.KQ-12231758",
+   "kind": "holding",
+   "ticker": "459550.KQ",
+   "name": "알트",
+   "msg": "알트 — 1차 익절 (절반): 현재 1,288원(-0.3%) · 매도 절반 · 1,288원 부근(지정가) | 오늘 +3% 1,331원에 닿았어요 — 지정가를 걸어뒀으면 체결, 아니면 지금 절반 매도 · 나머지 손절선은 매수가 1,292원",
+   "active": false,
+   "hitAt": "2026-12-23T17:58+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T17:52+09:00"
+ "checkedAt": "2026-12-23T17:58+09:00"
 }
