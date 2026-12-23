@@ -13,7 +13,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 141.51,
-   "lastAt": "2026-12-22T19:11:21-05:00"
+   "lastAt": "2026-12-22T19:16:22-05:00"
   },
   {
    "id": "soxx-103",
@@ -28,7 +28,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 141.51,
-   "lastAt": "2026-12-22T19:11:21-05:00"
+   "lastAt": "2026-12-22T19:16:22-05:00"
   },
   {
    "id": "soxx-87",
@@ -43,7 +43,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 141.51,
-   "lastAt": "2026-12-22T19:11:21-05:00"
+   "lastAt": "2026-12-22T19:16:22-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 38.83,
-   "lastAt": "2026-12-22T19:11:23-05:00"
+   "last": 38.76,
+   "lastAt": "2026-12-22T19:17:21-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 479.11,
-   "lastAt": "2026-12-22T19:11:00-05:00"
+   "last": 478.5,
+   "lastAt": "2026-12-22T19:16:01-05:00"
   },
   {
    "id": "amd-265",
@@ -87,63 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 479.11,
-   "lastAt": "2026-12-22T19:11:00-05:00"
-  },
-  {
-   "id": "hold-kw-2026-12-16-KOSPI-theme_cand-012330.KS-12211333",
-   "kind": "holding",
-   "ticker": "012330.KS",
-   "name": "현대모비스",
-   "msg": "현대모비스 — 영웅문 감시가 변경(400,000원): 현재 444,000원(+15.3%) · 자동감시주문 손절가 394,000원 → 400,000원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-21T13:33+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-21-KOSDAQ-theme_cand-042500.KQ-12211333",
-   "kind": "holding",
-   "ticker": "042500.KQ",
-   "name": "링네트",
-   "msg": "링네트 — 경계 · 추가 매수 금지: 현재 5,400원(-4.4%) · 손절선 5,254원까지 2.8% 남음",
-   "active": false,
-   "hitAt": "2026-12-21T13:33+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-21-KOSDAQ-theme_cand-170790.KQ-12211340",
-   "kind": "holding",
-   "ticker": "170790.KQ",
-   "name": "파이오링크",
-   "msg": "파이오링크 — 전량 손절: 현재 20,700원(-12.2%) · 매도 전량 · 20,700원 부근(지정가) | 손절선 21,925원(-7.0%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-21T13:40+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-18-KOSDAQ-theme_lead-032190.KQ-12211358",
-   "kind": "holding",
-   "ticker": "032190.KQ",
-   "name": "다우데이타",
-   "msg": "다우데이타 — 전량 손절: 현재 24,100원(-7.8%) · 매도 전량 · 24,100원 부근(지정가) | 손절선 24,320원(-7.0%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-21T13:58+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-21-KOSDAQ-theme_lead-208350.KQ-12211453",
-   "kind": "holding",
-   "ticker": "208350.KQ",
-   "name": "지란지교시큐리티",
-   "msg": "지란지교시큐리티 — 경계 · 추가 매수 금지: 현재 3,725원(-5.2%) · 손절선 3,655원까지 1.9% 남음",
-   "active": false,
-   "hitAt": "2026-12-21T14:53+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 478.5,
+   "lastAt": "2026-12-22T19:16:01-05:00"
   },
   {
    "id": "hold-2026-12-18-KOSDAQ-theme_lead-384470.KQ-12211639",
@@ -476,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-23T09:11+09:00"
+ "checkedAt": "2026-12-23T09:17+09:00"
 }
