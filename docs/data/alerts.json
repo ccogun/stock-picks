@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.67,
-   "lastAt": "2026-12-24T00:24:51-05:00"
+   "last": 142.54,
+   "lastAt": "2026-12-24T00:32:00-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.67,
-   "lastAt": "2026-12-24T00:24:51-05:00"
+   "last": 142.54,
+   "lastAt": "2026-12-24T00:32:00-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.67,
-   "lastAt": "2026-12-24T00:24:51-05:00"
+   "last": 142.54,
+   "lastAt": "2026-12-24T00:32:00-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 39.63,
-   "lastAt": "2026-12-24T00:26:04-05:00"
+   "last": 39.52,
+   "lastAt": "2026-12-24T00:32:00-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 486.58,
-   "lastAt": "2026-12-24T00:23:50-05:00"
+   "last": 486.67,
+   "lastAt": "2026-12-24T00:29:04-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 486.58,
-   "lastAt": "2026-12-24T00:23:50-05:00"
-  },
-  {
-   "id": "hold-2026-12-23-KOSDAQ-theme_lead-038500.KQ-12231740",
-   "kind": "holding",
-   "ticker": "038500.KQ",
-   "name": "삼표시멘트",
-   "msg": "삼표시멘트 — 1차 익절 (절반): 현재 7,340원(+0.3%) · 매도 절반 · 7,340원 부근(지정가) | 오늘 +3% 7,540원에 닿았어요 — 지정가를 걸어뒀으면 체결, 아니면 지금 절반 매도 · 나머지 손절선은 매수가 7,320원",
-   "active": false,
-   "hitAt": "2026-12-23T17:40+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 486.67,
+   "lastAt": "2026-12-24T00:29:04-05:00"
   },
   {
    "id": "hold-2026-12-23-KOSPI-theme_lead-011230.KS-12231740",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-24T14:26+09:00"
+ "checkedAt": "2026-12-24T14:32+09:00"
 }
