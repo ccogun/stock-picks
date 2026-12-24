@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.16,
-   "lastAt": "2026-12-23T19:08:34-05:00"
+   "last": 142.72,
+   "lastAt": "2026-12-23T19:14:44-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.16,
-   "lastAt": "2026-12-23T19:08:34-05:00"
+   "last": 142.72,
+   "lastAt": "2026-12-23T19:14:44-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.16,
-   "lastAt": "2026-12-23T19:08:34-05:00"
+   "last": 142.72,
+   "lastAt": "2026-12-23T19:14:44-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 40.07,
-   "lastAt": "2026-12-23T19:08:42-05:00"
+   "last": 39.75,
+   "lastAt": "2026-12-23T19:14:44-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 487.33,
-   "lastAt": "2026-12-23T19:07:06-05:00"
+   "last": 486.2,
+   "lastAt": "2026-12-23T19:14:42-05:00"
   },
   {
    "id": "amd-265",
@@ -87,30 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 487.33,
-   "lastAt": "2026-12-23T19:07:06-05:00"
-  },
-  {
-   "id": "hold-2026-12-18-KOSDAQ-theme-072950.KQ-12231047",
-   "kind": "holding",
-   "ticker": "072950.KQ",
-   "name": "빛샘전자",
-   "msg": "빛샘전자 — 절반 부분 손절: 현재 11,300원(-3.5%) · 매도 절반 · 11,300원 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 10,893원",
-   "active": false,
-   "hitAt": "2026-12-23T10:47+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-18-KOSDAQ-theme_lead-397030.KQ-12231047",
-   "kind": "holding",
-   "ticker": "397030.KQ",
-   "name": "에이프릴바이오",
-   "msg": "에이프릴바이오 — 경계 · 추가 매수 금지: 현재 17,340원(-4.3%) · 손절선 16,853원까지 2.9% 남음",
-   "active": false,
-   "hitAt": "2026-12-23T10:47+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 486.2,
+   "lastAt": "2026-12-23T19:14:42-05:00"
   },
   {
    "id": "hold-2026-12-18-KOSDAQ-theme-072950.KQ-12231053",
@@ -441,7 +419,18 @@
    "hitAt": "2026-12-24T09:08+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-23-KOSPI-theme-010130.KS-12240914",
+   "kind": "holding",
+   "ticker": "010130.KS",
+   "name": "고려아연",
+   "msg": "고려아연 — 절반 부분 손절: 현재 994,000원(-7.4%) · 매도 절반 · 994,000원 부근(지정가) | 1차 손절 -7% 997,890원 도달 — 절반 매도, 나머지는 -10% 965,700원에서",
+   "active": false,
+   "hitAt": "2026-12-24T09:14+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-24T09:08+09:00"
+ "checkedAt": "2026-12-24T09:14+09:00"
 }
