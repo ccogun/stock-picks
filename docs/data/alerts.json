@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.73,
-   "lastAt": "2026-12-24T09:34:33-05:00"
+   "last": 143.22,
+   "lastAt": "2026-12-24T09:40:22-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.73,
-   "lastAt": "2026-12-24T09:34:33-05:00"
+   "last": 143.22,
+   "lastAt": "2026-12-24T09:40:22-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.73,
-   "lastAt": "2026-12-24T09:34:33-05:00"
+   "last": 143.22,
+   "lastAt": "2026-12-24T09:40:22-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 39.71,
-   "lastAt": "2026-12-24T09:34:32-05:00"
+   "last": 40.06,
+   "lastAt": "2026-12-24T09:40:22-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 485.82,
-   "lastAt": "2026-12-24T09:34:30-05:00"
+   "last": 487.53,
+   "lastAt": "2026-12-24T09:40:21-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 485.82,
-   "lastAt": "2026-12-24T09:34:30-05:00"
-  },
-  {
-   "id": "hold-2026-12-23-KOSPI-theme_lead-011230.KS-12231740",
-   "kind": "holding",
-   "ticker": "011230.KS",
-   "name": "삼화전자",
-   "msg": "삼화전자 — 1차 익절 (절반): 현재 2,185원(+0.0%) · 매도 절반 · 2,185원 부근(지정가) | 오늘 +3% 2,251원에 닿았어요 — 지정가를 걸어뒀으면 체결, 아니면 지금 절반 매도 · 나머지 손절선은 매수가 2,185원",
-   "active": false,
-   "hitAt": "2026-12-23T17:40+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 487.53,
+   "lastAt": "2026-12-24T09:40:21-05:00"
   },
   {
    "id": "hold-2026-12-23-KOSPI-theme_lead-000150.KS-12231746",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-24T23:34+09:00"
+ "checkedAt": "2026-12-24T23:40+09:00"
 }
