@@ -1,24 +1,5 @@
 [
  {
-  "at": "2026-12-15T00:22+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": [
-   "SP500:Cisco",
-   "SP500:Visa Inc.",
-   "SP500:Edwards Lifesciences(strategy)",
-   "SP500:Otis Worldwide(strategy)",
-   "SP500:Chevron Corporation(strategy)",
-   "NASDAQ:Shopify Inc.",
-   "NASDAQ:GE HealthCare Technologies Inc.(strategy)",
-   "NASDAQ:Linde plc(strategy)",
-   "NASDAQ:Starbucks Corporation(strategy)"
-  ]
- },
- {
   "at": "2026-12-15T01:20+09:00",
   "scanned": [
    "SP500",
@@ -2082,5 +2063,14 @@
    "KOSDAQ:한라캐스트(대장주 후보)",
    "KOSDAQ:아리바이오랩(대장주 후보)"
   ]
+ },
+ {
+  "at": "2026-12-24T11:22+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": []
  }
 ]
