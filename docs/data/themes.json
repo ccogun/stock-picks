@@ -1,62 +1,64 @@
 {
- "updated": "2026-12-24T10:20+09:00",
+ "updated": "2026-12-24T12:02+09:00",
  "mode": "실전",
  "max": 1,
  "themes": [
   {
    "no": "483",
    "name": "야놀자(Yanolja)",
-   "chg": 5.3,
-   "chg3": 6.34,
+   "chg": 5.37,
+   "chg3": 6.33,
    "up": 4,
    "flat": 0,
    "down": 1,
    "kind": "산업·기술",
-   "score": 8.47,
+   "score": 8.54,
    "desc": "국내 대표 숙박·레저 종합 플랫폼 야놀자가 상장을 추진하면서 부각되는 종목군. 야놀자는 데이터베이스 정보제공업, 프로그램 및 시스템개발구축업, 온라인 및 모바일광고, 마케팅대행업 등을 주요 사업으로 영위하고 있으며, 국내 숙소 예약을 비롯해 교통·항공, 해외숙소, 맛집·즐길거리 등의 서비스를 함께 제공중.",
    "focusHot": false,
    "hot": true,
+   "why": "근거 불확실 — 신규 재료 미확인, 아주IB투자 +18% 주도(스페이스X 지분주 순환매), 야놀자 나스닥 상장은 2028년 목표(에너지경제 11",
+   "whyDate": "2026-12-24",
    "top": [
     {
      "name": "아주IB투자",
      "ticker": "027360.KQ",
      "market": "KOSDAQ",
-     "chg": 17.78
+     "chg": 18.26
     },
     {
      "name": "한화생명",
      "ticker": "088350.KS",
      "market": "KOSPI",
-     "chg": 4.25
+     "chg": 3.12
     },
     {
      "name": "SBI인베스트먼트",
      "ticker": "019550.KQ",
      "market": "KOSDAQ",
-     "chg": 1.55
+     "chg": 2.33
     },
     {
      "name": "한화투자증권",
      "ticker": "003530.KS",
      "market": "KOSPI",
-     "chg": 0.93
+     "chg": 1.47
     },
     {
      "name": "그래디언트",
      "ticker": "035080.KQ",
      "market": "KOSDAQ",
-     "chg": -1.41
+     "chg": -2.08
     }
    ],
    "count": 5,
    "leaders": [
     {
      "name": "아주IB투자",
-     "chg": 17.78
+     "chg": 18.26
     },
     {
      "name": "한화생명",
-     "chg": 4.25
+     "chg": 3.12
     }
    ],
    "picked": [
@@ -64,84 +66,15 @@
    ]
   },
   {
-   "no": "584",
-   "name": "스페이스X(SpaceX)",
-   "chg": 3.21,
-   "chg3": 3.23,
-   "up": 10,
-   "flat": 1,
-   "down": 3,
-   "kind": "산업·기술",
-   "score": 4.83,
-   "desc": "일론 머스크가 화성 진출을 목표로 2002년 설립한 미국의 우주 발사체·인프라·수송 기업. 스페이스X(SpaceX)의 사업 구조는 크게 재사용 로켓 발사, 위성 인터넷 서비스 두 축으로 구성되어 있음. 스페이스X가 기업공개(IPO)를 추진함에 따라 우주 발사·위성·통신·소재·지분 보유 등으로 부각된 종목군. 스페이스X(SPCX)는 2026년6월 나스닥시장에",
-   "focusHot": false,
-   "hot": true,
-   "why": "근거 불확실 — 신규 재료 미확인, 아주IB투자 +10% 지분보유주 순환매(12/24 검색)",
-   "whyDate": "2026-12-24",
-   "top": [
-    {
-     "name": "아주IB투자",
-     "ticker": "027360.KQ",
-     "market": "KOSDAQ",
-     "chg": 17.78
-    },
-    {
-     "name": "세아베스틸지주",
-     "ticker": "001430.KS",
-     "market": "KOSPI",
-     "chg": 6.04
-    },
-    {
-     "name": "미래에셋벤처투자",
-     "ticker": "100790.KQ",
-     "market": "KOSDAQ",
-     "chg": 5.09
-    },
-    {
-     "name": "켄코아에어로스페이스",
-     "ticker": "274090.KQ",
-     "market": "KOSDAQ",
-     "chg": 3.08
-    },
-    {
-     "name": "이녹스첨단소재",
-     "ticker": "272290.KQ",
-     "market": "KOSDAQ",
-     "chg": 2.81
-    },
-    {
-     "name": "미래에셋증권",
-     "ticker": "006800.KS",
-     "market": "KOSPI",
-     "chg": 2.33
-    }
-   ],
-   "count": 14,
-   "leaders": [
-    {
-     "name": "아주IB투자",
-     "chg": 17.78
-    },
-    {
-     "name": "세아베스틸지주",
-     "chg": 6.04
-    }
-   ],
-   "cand": {
-    "name": "미래에셋벤처투자",
-    "chg": 5.1
-   }
-  },
-  {
    "no": "159",
    "name": "자동차 대표주",
-   "chg": 2.43,
-   "chg3": 4.01,
+   "chg": 2.34,
+   "chg3": 3.94,
    "up": 6,
    "flat": 0,
    "down": 1,
    "kind": "산업·기술",
-   "score": 4.44,
+   "score": 4.31,
    "desc": "자동차 종합생산 메이커 및 대형 모듈 부품업체. 국제 자동차산업 동향, 경기활성화 여부, 환율 동향, 유가 동향 등에 민감한 종목군임. 일반적으로 경기가 호황기를 보일 경우, 원/달러 환율이 상승할 경우, 유가가 하락할 경우에 실적개선 기대감이 커지는 경향이 있음. 고용효과와 국민경제 파급효과가 큰 산업임.",
    "focusHot": false,
    "hot": true,
@@ -152,240 +85,320 @@
      "name": "현대차",
      "ticker": "005380.KS",
      "market": "KOSPI",
-     "chg": 3.15
+     "chg": 4.1
     },
     {
      "name": "현대모비스",
      "ticker": "012330.KS",
      "market": "KOSPI",
-     "chg": 2.92
+     "chg": 3.93
     },
     {
      "name": "기아",
      "ticker": "000270.KS",
      "market": "KOSPI",
-     "chg": 2.73
+     "chg": 3.18
     },
     {
      "name": "HL만도",
      "ticker": "204320.KS",
      "market": "KOSPI",
-     "chg": 2.3
+     "chg": 2.08
     },
     {
      "name": "현대위아",
      "ticker": "011210.KS",
      "market": "KOSPI",
-     "chg": 2.01
+     "chg": 1.83
     },
     {
      "name": "KG모빌리티",
      "ticker": "003620.KS",
      "market": "KOSPI",
-     "chg": 0.23
+     "chg": -1.14
     }
    ],
    "count": 7,
    "leaders": [
     {
      "name": "현대차",
-     "chg": 3.15
+     "chg": 4.1
     },
     {
      "name": "현대모비스",
-     "chg": 2.92
+     "chg": 3.93
     }
    ]
   },
   {
-   "no": "126",
-   "name": "통신",
-   "chg": 2.33,
-   "chg3": 3.63,
-   "up": 3,
-   "flat": 0,
-   "down": 0,
+   "no": "388",
+   "name": "아이폰",
+   "chg": 2.2,
+   "chg3": 0.68,
+   "up": 15,
+   "flat": 1,
+   "down": 4,
    "kind": "산업·기술",
-   "score": 4.14,
-   "desc": "유/무선 통신서비스 제공회사.",
+   "score": 2.54,
+   "desc": "미국 애플사의 휴대 전화 시리즈로 2007년 첫 출시됐으며, 1년 주기로 신제품을 공개. 디지털 미디어 플레이어인 아이팟(iPod), 휴대폰, 인터넷 및 이메일 송수신 등이 가능하며, OS로 iOS라는 독자적인 플랫폼을 사용. 카메라, OLED/LCD 디스플레이, 배터리, 칩셋 및 프로세서(AP), D램, 낸드플래시, 기판과 적층세라믹콘덴서(MLCC) 등 ",
    "focusHot": false,
    "hot": true,
-   "why": "근거 불확실 — 오늘 개별 공시·뉴스 미확인, SK텔레콤 +4.8% 주도(12/24 검색)",
+   "why": "근거 불확실 — 비에이치 +13.8% 주도, 오늘 공시·뉴스 미확인(12/24 검색)",
    "whyDate": "2026-12-24",
    "top": [
     {
-     "name": "SK텔레콤",
-     "ticker": "017670.KS",
+     "name": "비에이치",
+     "ticker": "090460.KS",
      "market": "KOSPI",
-     "chg": 4.22
+     "chg": 18.2
     },
     {
-     "name": "KT",
-     "ticker": "030200.KS",
+     "name": "LG이노텍",
+     "ticker": "011070.KS",
      "market": "KOSPI",
-     "chg": 1.69
+     "chg": 5.32
     },
     {
-     "name": "LG유플러스",
-     "ticker": "032640.KS",
-     "market": "KOSPI",
-     "chg": 1.14
-    }
-   ],
-   "count": 3,
-   "leaders": [
-    {
-     "name": "SK텔레콤",
-     "chg": 4.22
-    },
-    {
-     "name": "KT",
-     "chg": 1.69
-    }
-   ]
-  },
-  {
-   "no": "566",
-   "name": "딥페이크(deepfake)",
-   "chg": 2.23,
-   "chg3": -0.42,
-   "up": 9,
-   "flat": 0,
-   "down": 4,
-   "kind": "산업·기술",
-   "score": 2.02,
-   "desc": "딥페이크(deepfake)는 딥러닝(deep learning)과 페이크(fake)의 합성어로 인공지능(AI)을 기반으로 한 인간 이미지 합성 기술. 얼굴 인식 알고리즘과 변분 오토인코더(VAE), 생성적 적대 신경망(GAN) 등의 인경신경망 기술과 같은 기계 학습과 인공지능 기술을 활용해 기존의 사진이나 영상을 원본이 되는 사진이나 영상에 겹쳐서 만들어 냄",
-   "focusHot": false,
-   "hot": true,
-   "why": "근거 불확실 — 보안·인증주(라온시큐어 등) 동반 반등, 개별 재료 미확인(12/17)",
-   "whyDate": "2026-12-17",
-   "top": [
-    {
-     "name": "알체라",
-     "ticker": "347860.KQ",
+     "name": "와이엠티",
+     "ticker": "251370.KQ",
      "market": "KOSDAQ",
-     "chg": 7.3
+     "chg": 5.09
     },
     {
-     "name": "파수AI",
-     "ticker": "150900.KQ",
+     "name": "이녹스첨단소재",
+     "ticker": "272290.KQ",
      "market": "KOSDAQ",
-     "chg": 7.21
+     "chg": 3.46
     },
     {
-     "name": "라온시큐어",
-     "ticker": "042510.KQ",
-     "market": "KOSDAQ",
-     "chg": 4.44
-    },
-    {
-     "name": "샌즈랩",
-     "ticker": "411080.KQ",
-     "market": "KOSDAQ",
-     "chg": 3.88
-    },
-    {
-     "name": "이스트소프트",
-     "ticker": "047560.KQ",
+     "name": "인터플렉스",
+     "ticker": "051370.KQ",
      "market": "KOSDAQ",
      "chg": 2.8
     },
     {
-     "name": "M83",
-     "ticker": "476080.KQ",
-     "market": "KOSDAQ",
-     "chg": 1.45
+     "name": "LG디스플레이",
+     "ticker": "034220.KS",
+     "market": "KOSPI",
+     "chg": 1.28
     }
    ],
-   "count": 13,
+   "count": 20,
    "leaders": [
     {
-     "name": "알체라",
-     "chg": 7.3
+     "name": "비에이치",
+     "chg": 18.2
     },
     {
-     "name": "파수AI",
-     "chg": 7.21
+     "name": "LG이노텍",
+     "chg": 5.32
+    }
+   ]
+  },
+  {
+   "no": "173",
+   "name": "IT 대표주",
+   "chg": 2.15,
+   "chg3": -1.16,
+   "up": 5,
+   "flat": 1,
+   "down": 0,
+   "kind": "산업·기술",
+   "score": 1.57,
+   "desc": "반도체, 디스플레이(OLED 등), 가전 등 국내 대표 IT 기업군.",
+   "focusHot": false,
+   "hot": true,
+   "top": [
+    {
+     "name": "LG전자",
+     "ticker": "066570.KS",
+     "market": "KOSPI",
+     "chg": 5.12
+    },
+    {
+     "name": "삼성에스디에스",
+     "ticker": "018260.KS",
+     "market": "KOSPI",
+     "chg": 3.45
+    },
+    {
+     "name": "LG디스플레이",
+     "ticker": "034220.KS",
+     "market": "KOSPI",
+     "chg": 1.28
+    },
+    {
+     "name": "삼성전자",
+     "ticker": "005930.KS",
+     "market": "KOSPI",
+     "chg": 0.44
+    },
+    {
+     "name": "삼성SDI",
+     "ticker": "006400.KS",
+     "market": "KOSPI",
+     "chg": -0.8
+    },
+    {
+     "name": "SK하이닉스",
+     "ticker": "000660.KS",
+     "market": "KOSPI",
+     "chg": -0.93
+    }
+   ],
+   "count": 6,
+   "leaders": [
+    {
+     "name": "LG전자",
+     "chg": 5.12
+    },
+    {
+     "name": "삼성에스디에스",
+     "chg": 3.45
     }
    ]
   },
   {
    "no": "119",
    "name": "창투사",
-   "chg": 2.18,
-   "chg3": 3.22,
+   "chg": 2.13,
+   "chg3": 3.18,
    "up": 16,
-   "flat": 1,
-   "down": 3,
+   "flat": 0,
+   "down": 4,
    "kind": "산업·기술",
-   "score": 3.79,
+   "score": 3.72,
    "desc": "창의성과 사업성은 있으나 자금력이 부족한 창업자에게 투자 형태로 지원하는 벤처캐피탈 회사. 창투사는 코스닥 지수에 선행적인 성격이 강하며, 정부정책과 투자기업의 상장이나 실적호전 모멘텀에 강한 시세를 분출하는 경향이 있음. 또한 벤처캐피탈은 초기 벤처기업에 투자한 주식을 자본시장에서 매각해 자본이득을 남기는 것을 주요 영업으로 하는 바, 전반적인 주식시장의",
    "focusHot": false,
    "hot": true,
+   "why": "근거 불확실 — 개별 공시 없음, 아주IB투자 +18% 주도로 VC주 동반 강세(12/24 검색)",
+   "whyDate": "2026-12-24",
    "top": [
     {
      "name": "아주IB투자",
      "ticker": "027360.KQ",
      "market": "KOSDAQ",
-     "chg": 17.78
-    },
-    {
-     "name": "DSC인베스트먼트",
-     "ticker": "241520.KQ",
-     "market": "KOSDAQ",
-     "chg": 5.13
+     "chg": 18.26
     },
     {
      "name": "미래에셋벤처투자",
      "ticker": "100790.KQ",
      "market": "KOSDAQ",
-     "chg": 5.09
+     "chg": 3.94
     },
     {
      "name": "SV인베스트먼트",
      "ticker": "289080.KQ",
      "market": "KOSDAQ",
-     "chg": 3.3
+     "chg": 3.85
     },
     {
-     "name": "스틱인베스트먼트",
-     "ticker": "026890.KS",
-     "market": "KOSPI",
-     "chg": 2.78
-    },
-    {
-     "name": "HB인베스트먼트",
-     "ticker": "440290.KQ",
+     "name": "DSC인베스트먼트",
+     "ticker": "241520.KQ",
      "market": "KOSDAQ",
-     "chg": 2.55
+     "chg": 3.24
+    },
+    {
+     "name": "대성창투",
+     "ticker": "027830.KQ",
+     "market": "KOSDAQ",
+     "chg": 2.64
+    },
+    {
+     "name": "SBI인베스트먼트",
+     "ticker": "019550.KQ",
+     "market": "KOSDAQ",
+     "chg": 2.33
     }
    ],
    "count": 20,
    "leaders": [
     {
      "name": "아주IB투자",
-     "chg": 17.78
+     "chg": 18.26
     },
     {
-     "name": "DSC인베스트먼트",
-     "chg": 5.13
+     "name": "미래에셋벤처투자",
+     "chg": 3.94
     }
    ],
    "cand": {
-    "name": "DSC인베스트먼트",
-    "chg": 5.1
+    "name": "DSC인베스트먼트"
    }
+  },
+  {
+   "no": "482",
+   "name": "두나무(Dunamu)",
+   "chg": 2.01,
+   "chg3": 3.61,
+   "up": 9,
+   "flat": 0,
+   "down": 2,
+   "kind": "산업·기술",
+   "score": 3.81,
+   "desc": "가상화폐(암호화폐) 거래소 업비트를 운영하는 두나무가 美 나스닥 상장을 검토중이라는 소식이 전해지면서 시장에서 부각된 종목군. 다만, 두나무는 미국 뉴욕증권거래소 상장에 대해 “아직 구체적인 상장 계획을 수립하지 않고 있다”라고 부인한 바 있음.",
+   "focusHot": false,
+   "hot": true,
+   "top": [
+    {
+     "name": "코오롱",
+     "ticker": "002020.KS",
+     "market": "KOSPI",
+     "chg": 5.63
+    },
+    {
+     "name": "DSC인베스트먼트",
+     "ticker": "241520.KQ",
+     "market": "KOSDAQ",
+     "chg": 3.24
+    },
+    {
+     "name": "대성창투",
+     "ticker": "027830.KQ",
+     "market": "KOSDAQ",
+     "chg": 2.64
+    },
+    {
+     "name": "에이티넘인베스트",
+     "ticker": "021080.KQ",
+     "market": "KOSDAQ",
+     "chg": 2.09
+    },
+    {
+     "name": "카카오",
+     "ticker": "035720.KS",
+     "market": "KOSPI",
+     "chg": 1.79
+    },
+    {
+     "name": "코오롱인더",
+     "ticker": "120110.KS",
+     "market": "KOSPI",
+     "chg": 1.75
+    }
+   ],
+   "count": 11,
+   "leaders": [
+    {
+     "name": "코오롱",
+     "chg": 5.63
+    },
+    {
+     "name": "DSC인베스트먼트",
+     "chg": 3.24
+    }
+   ]
   },
   {
    "no": "99",
    "name": "지능형로봇/인공지능(AI)",
-   "chg": 2.7,
-   "chg3": -2.81,
-   "up": 43,
-   "flat": 3,
-   "down": 27,
+   "chg": 2.82,
+   "chg3": -2.79,
+   "up": 35,
+   "flat": 6,
+   "down": 32,
    "kind": "산업·기술",
-   "score": 1.3,
+   "score": 1.42,
    "watch": {
     "why": "CES 2027(1월 초, 라스베이거스) 휴머노이드 대거 공개 기대 — 12/11 급락장에도 로봇주 강세(뉴스핌 12/11)",
     "until": "2027-01-10",
@@ -400,65 +413,64 @@
      "name": "알체라",
      "ticker": "347860.KQ",
      "market": "KOSDAQ",
-     "chg": 7.3
+     "chg": 18.61
+    },
+    {
+     "name": "아티스트컴퍼니",
+     "ticker": "321820.KQ",
+     "market": "KOSDAQ",
+     "chg": 12.02
     },
     {
      "name": "한라캐스트",
      "ticker": "125490.KQ",
      "market": "KOSDAQ",
-     "chg": 5.67
-    },
-    {
-     "name": "씨메스로보틱스",
-     "ticker": "475400.KQ",
-     "market": "KOSDAQ",
-     "chg": 5.39
-    },
-    {
-     "name": "트윔",
-     "ticker": "290090.KQ",
-     "market": "KOSDAQ",
-     "chg": 4.71
-    },
-    {
-     "name": "에스투더블유",
-     "ticker": "488280.KQ",
-     "market": "KOSDAQ",
-     "chg": 3.5
+     "chg": 5.53
     },
     {
      "name": "LG전자",
      "ticker": "066570.KS",
      "market": "KOSPI",
-     "chg": 3.24
+     "chg": 5.12
+    },
+    {
+     "name": "씨메스로보틱스",
+     "ticker": "475400.KQ",
+     "market": "KOSDAQ",
+     "chg": 4.98
+    },
+    {
+     "name": "삼성에스디에스",
+     "ticker": "018260.KS",
+     "market": "KOSPI",
+     "chg": 3.45
     }
    ],
    "count": 67,
    "leaders": [
     {
      "name": "알체라",
-     "chg": 7.3
+     "chg": 18.61
     },
     {
-     "name": "한라캐스트",
-     "chg": 5.67
+     "name": "아티스트컴퍼니",
+     "chg": 12.02
     }
    ],
    "cand": {
-    "name": "마키나락스",
-    "chg": 1.6
+    "name": "마키나락스"
    }
   },
   {
    "no": "480",
    "name": "메타버스(Metaverse)",
    "chg": 1.1,
-   "chg3": 0.75,
-   "up": 28,
-   "flat": 3,
-   "down": 15,
+   "chg3": 0.62,
+   "up": 27,
+   "flat": 2,
+   "down": 17,
    "kind": "산업·기술",
-   "score": 1.48,
+   "score": 1.41,
    "focus": "소프트웨어",
    "focusHot": true,
    "desc": "메타버스(Metaverse)는 가상공간과 현실세계를 각각 의미하는 메타(Meta)와 유니버스(Universe)의 합성어로 아바타 등을 활용해 소통할 수 있는 가상 세계를 의미. 가상현실(VR)보다 진보된 개념으로 웹과 인터넷 등의 가상세계가 현실세계에 흡수된 형태. 3차원의 가상세계를 구축하고 활용하는 서비스로 정치, 경제, 사회, 문화 등 전방위적으로 현",
@@ -468,61 +480,61 @@
      "name": "비트맥스",
      "ticker": "377030.KQ",
      "market": "KOSDAQ",
-     "chg": 24.52
+     "chg": 20.22
     },
     {
      "name": "알체라",
      "ticker": "347860.KQ",
      "market": "KOSDAQ",
-     "chg": 7.3
+     "chg": 18.61
     },
     {
-     "name": "선익시스템",
-     "ticker": "171090.KQ",
-     "market": "KOSDAQ",
-     "chg": 3.68
+     "name": "LG이노텍",
+     "ticker": "011070.KS",
+     "market": "KOSPI",
+     "chg": 5.32
     },
     {
      "name": "현대차",
      "ticker": "005380.KS",
      "market": "KOSPI",
-     "chg": 3.15
+     "chg": 4.1
     },
     {
-     "name": "아진엑스텍",
-     "ticker": "059120.KQ",
+     "name": "자이언트스텝",
+     "ticker": "289220.KQ",
      "market": "KOSDAQ",
-     "chg": 2.8
+     "chg": 2.97
     },
     {
-     "name": "이랜텍",
-     "ticker": "054210.KQ",
+     "name": "대성창투",
+     "ticker": "027830.KQ",
      "market": "KOSDAQ",
-     "chg": 2.32
+     "chg": 2.64
     }
    ],
    "count": 46,
    "leaders": [
     {
      "name": "비트맥스",
-     "chg": 24.52
+     "chg": 20.22
     },
     {
      "name": "알체라",
-     "chg": 7.3
+     "chg": 18.61
     }
    ]
   },
   {
    "no": "55",
    "name": "보안주(정보)",
-   "chg": 1.34,
-   "chg3": -0.02,
-   "up": 34,
-   "flat": 2,
-   "down": 17,
+   "chg": 0.92,
+   "chg3": -0.55,
+   "up": 30,
+   "flat": 1,
+   "down": 22,
    "kind": "정책·제도",
-   "score": 1.33,
+   "score": 0.65,
    "focus": "보안",
    "focusHot": true,
    "desc": "컴퓨터 또는 네트워크상 정보의 훼손, 변조, 유출 등을 방지하기 위한 보안제품 및 서비스를 제공하는 업체들. 안티바이러스, 안티스팸 등의 S/W업체와 방화벽(firewall), 침입탐지시스템(IDS), 가상사설망(VPN) 등의 H/W업체로 분류할 수 있음. 주로 IT경기와 밀접한 관련을 갖고 있지만, 디도스(DDoS) 공격 등과 같은 보안 사고에 의해서도 ",
@@ -534,65 +546,64 @@
      "name": "이글루",
      "ticker": "067920.KQ",
      "market": "KOSDAQ",
-     "chg": 17.09
+     "chg": 14.65
     },
     {
      "name": "지니언스",
      "ticker": "263860.KQ",
      "market": "KOSDAQ",
-     "chg": 9.42
-    },
-    {
-     "name": "인스피언",
-     "ticker": "465480.KQ",
-     "market": "KOSDAQ",
-     "chg": 7.68
+     "chg": 11.55
     },
     {
      "name": "파수AI",
      "ticker": "150900.KQ",
      "market": "KOSDAQ",
-     "chg": 7.21
+     "chg": 9.41
     },
     {
-     "name": "라온시큐어",
-     "ticker": "042510.KQ",
+     "name": "인스피언",
+     "ticker": "465480.KQ",
      "market": "KOSDAQ",
-     "chg": 4.44
+     "chg": 5.71
+    },
+    {
+     "name": "파이오링크",
+     "ticker": "170790.KQ",
+     "market": "KOSDAQ",
+     "chg": 5.6
     },
     {
      "name": "샌즈랩",
      "ticker": "411080.KQ",
      "market": "KOSDAQ",
-     "chg": 3.88
+     "chg": 4.88
     }
    ],
    "count": 51,
    "leaders": [
     {
      "name": "이글루",
-     "chg": 17.09
+     "chg": 14.65
     },
     {
      "name": "지니언스",
-     "chg": 9.42
+     "chg": 11.55
     }
    ],
    "cand": {
-    "name": "인스피언",
-    "chg": 7.7
+    "name": "인스피언"
    }
   },
   {
    "no": "587",
    "name": "피지컬 AI/휴머노이드 로봇",
-   "chg": 1.12,
-   "chg3": -1.08,
-   "up": 33,
-   "flat": 1,
-   "down": 14,
+   "chg": 1.42,
+   "chg3": -0.78,
+   "up": 29,
+   "flat": 3,
+   "down": 16,
    "kind": "산업·기술",
-   "score": 0.58,
+   "score": 1.03,
    "watch": {
     "why": "CES 2027(1월 초, 라스베이거스) 휴머노이드 대거 공개 기대 — 12/11 급락장에도 로봇주 강세(뉴스핌 12/11)",
     "until": "2027-01-10",
@@ -607,65 +618,64 @@
      "name": "현대오토에버",
      "ticker": "307950.KS",
      "market": "KOSPI",
-     "chg": 7.63
-    },
-    {
-     "name": "한라캐스트",
-     "ticker": "125490.KQ",
-     "market": "KOSDAQ",
-     "chg": 5.67
-    },
-    {
-     "name": "씨메스로보틱스",
-     "ticker": "475400.KQ",
-     "market": "KOSDAQ",
-     "chg": 5.39
+     "chg": 10.14
     },
     {
      "name": "디케이티",
      "ticker": "290550.KQ",
      "market": "KOSDAQ",
-     "chg": 4.39
+     "chg": 6.58
+    },
+    {
+     "name": "한라캐스트",
+     "ticker": "125490.KQ",
+     "market": "KOSDAQ",
+     "chg": 5.53
+    },
+    {
+     "name": "LG이노텍",
+     "ticker": "011070.KS",
+     "market": "KOSPI",
+     "chg": 5.32
+    },
+    {
+     "name": "한국피아이엠",
+     "ticker": "448900.KQ",
+     "market": "KOSDAQ",
+     "chg": 5.31
     },
     {
      "name": "LG전자",
      "ticker": "066570.KS",
      "market": "KOSPI",
-     "chg": 3.24
-    },
-    {
-     "name": "현대차",
-     "ticker": "005380.KS",
-     "market": "KOSPI",
-     "chg": 3.15
+     "chg": 5.12
     }
    ],
    "count": 46,
    "leaders": [
     {
      "name": "현대오토에버",
-     "chg": 7.63
+     "chg": 10.14
     },
     {
-     "name": "한라캐스트",
-     "chg": 5.67
+     "name": "디케이티",
+     "chg": 6.58
     }
    ],
    "cand": {
-    "name": "우림피티에스",
-    "chg": 0.2
+    "name": "우림피티에스"
    }
   },
   {
    "no": "505",
    "name": "로봇(산업용/협동로봇 등)",
-   "chg": 0.12,
-   "chg3": -2.68,
+   "chg": 0.16,
+   "chg3": -2.69,
    "up": 40,
-   "flat": 4,
-   "down": 37,
+   "flat": 5,
+   "down": 36,
    "kind": "산업·기술",
-   "score": -1.22,
+   "score": -1.19,
    "watch": {
     "why": "CES 2027(1월 초, 라스베이거스) 휴머노이드 대거 공개 기대 — 12/11 급락장에도 로봇주 강세(뉴스핌 12/11)",
     "until": "2027-01-10",
@@ -676,68 +686,67 @@
    "hot": false,
    "top": [
     {
-     "name": "한라캐스트",
-     "ticker": "125490.KQ",
-     "market": "KOSDAQ",
-     "chg": 5.67
-    },
-    {
      "name": "디케이티",
      "ticker": "290550.KQ",
      "market": "KOSDAQ",
-     "chg": 4.39
+     "chg": 6.58
     },
     {
-     "name": "브릴스",
-     "ticker": "468670.KQ",
+     "name": "한라캐스트",
+     "ticker": "125490.KQ",
      "market": "KOSDAQ",
-     "chg": 4.24
-    },
-    {
-     "name": "액트로",
-     "ticker": "290740.KQ",
-     "market": "KOSDAQ",
-     "chg": 3.5
+     "chg": 5.53
     },
     {
      "name": "한국피아이엠",
      "ticker": "448900.KQ",
      "market": "KOSDAQ",
-     "chg": 2.84
+     "chg": 5.31
     },
     {
-     "name": "아진엑스텍",
-     "ticker": "059120.KQ",
+     "name": "나무가",
+     "ticker": "190510.KQ",
      "market": "KOSDAQ",
-     "chg": 2.8
+     "chg": 2.6
+    },
+    {
+     "name": "디아이씨",
+     "ticker": "092200.KS",
+     "market": "KOSPI",
+     "chg": 2.2
+    },
+    {
+     "name": "HL만도",
+     "ticker": "204320.KS",
+     "market": "KOSPI",
+     "chg": 2.08
     }
    ],
    "count": 80,
    "leaders": [
     {
-     "name": "한라캐스트",
-     "chg": 5.67
+     "name": "디케이티",
+     "chg": 6.58
     },
     {
-     "name": "디케이티",
-     "chg": 4.39
+     "name": "한라캐스트",
+     "chg": 5.53
     }
    ],
    "cand": {
-    "name": "LIG디펜스앤에어로스페이스",
-    "chg": 0.6
+    "name": "LIG디펜스앤에어로스페이스"
    }
   },
   {
    "no": "108",
    "name": "백신/진단시약/방역(신종플루, AI 등)",
-   "chg": -0.02,
-   "chg3": -1.8,
-   "up": 16,
-   "flat": 4,
-   "down": 21,
+   "chg": -0.53,
+   "chg3": -2.3,
+   "up": 10,
+   "flat": 5,
+   "down": 26,
    "kind": "질병·보건",
-   "score": -0.92,
+   "score": -1.68,
    "watch": {
     "why": "질병청 2026-27절기 독감 유행주의보(9/11) 발령 중, 11/6 발생 재증가 발표 — 겨울 정점 대비",
     "until": "2027-01-31",
@@ -747,64 +756,64 @@
    "hot": false,
    "top": [
     {
-     "name": "아리바이오랩",
-     "ticker": "261780.KQ",
-     "market": "KOSDAQ",
-     "chg": 3.72
-    },
-    {
      "name": "옵티팜",
      "ticker": "153710.KQ",
      "market": "KOSDAQ",
-     "chg": 3.09
-    },
-    {
-     "name": "화일약품",
-     "ticker": "061250.KQ",
-     "market": "KOSDAQ",
-     "chg": 1.84
-    },
-    {
-     "name": "대한뉴팜",
-     "ticker": "054670.KQ",
-     "market": "KOSDAQ",
-     "chg": 1.66
+     "chg": 2.72
     },
     {
      "name": "에이프로젠바이오로직스",
      "ticker": "003060.KS",
      "market": "KOSPI",
-     "chg": 1.59
+     "chg": 2.58
     },
     {
-     "name": "SK케미칼",
-     "ticker": "285130.KS",
+     "name": "아이진",
+     "ticker": "185490.KQ",
+     "market": "KOSDAQ",
+     "chg": 1.69
+    },
+    {
+     "name": "화일약품",
+     "ticker": "061250.KQ",
+     "market": "KOSDAQ",
+     "chg": 1.67
+    },
+    {
+     "name": "일성아이에스",
+     "ticker": "003120.KS",
      "market": "KOSPI",
-     "chg": 1.2
+     "chg": 0.95
+    },
+    {
+     "name": "아리바이오랩",
+     "ticker": "261780.KQ",
+     "market": "KOSDAQ",
+     "chg": 0.58
     }
    ],
    "count": 41,
    "leaders": [
     {
-     "name": "아리바이오랩",
-     "chg": 3.72
+     "name": "옵티팜",
+     "chg": 2.72
     },
     {
-     "name": "옵티팜",
-     "chg": 3.09
+     "name": "에이프로젠바이오로직스",
+     "chg": 2.58
     }
    ]
   },
   {
    "no": "149",
    "name": "원격진료/비대면진료(U-Healthcare)",
-   "chg": -1.83,
-   "chg3": -5.52,
-   "up": 4,
-   "flat": 0,
+   "chg": -2.66,
+   "chg3": -6.3,
+   "up": 3,
+   "flat": 1,
    "down": 18,
    "kind": "정책·제도",
-   "score": -4.59,
+   "score": -5.81,
    "watch": {
     "why": "개정 의료법 12/24 시행 — 비대면진료 정식 제도화(파이낸셜뉴스 12/21)",
     "until": "2026-12-24",
@@ -816,115 +825,115 @@
    "whyDate": "2026-12-21",
    "top": [
     {
-     "name": "나노엔텍",
-     "ticker": "039860.KQ",
-     "market": "KOSDAQ",
-     "chg": 1.33
-    },
-    {
      "name": "뷰웍스",
      "ticker": "100120.KQ",
      "market": "KOSDAQ",
-     "chg": 1.23
-    },
-    {
-     "name": "메디포스트",
-     "ticker": "078160.KQ",
-     "market": "KOSDAQ",
-     "chg": 0.3
-    },
-    {
-     "name": "녹십자홀딩스",
-     "ticker": "005250.KS",
-     "market": "KOSPI",
-     "chg": 0.19
-    },
-    {
-     "name": "알서포트",
-     "ticker": "131370.KQ",
-     "market": "KOSDAQ",
-     "chg": 0.0
+     "chg": 1.06
     },
     {
      "name": "GC메디아이",
      "ticker": "032620.KQ",
      "market": "KOSDAQ",
-     "chg": -0.35
+     "chg": 0.82
+    },
+    {
+     "name": "메디포스트",
+     "ticker": "078160.KQ",
+     "market": "KOSDAQ",
+     "chg": -0.1
+    },
+    {
+     "name": "알서포트",
+     "ticker": "131370.KQ",
+     "market": "KOSDAQ",
+     "chg": -0.5
+    },
+    {
+     "name": "나노엔텍",
+     "ticker": "039860.KQ",
+     "market": "KOSDAQ",
+     "chg": -0.72
+    },
+    {
+     "name": "녹십자홀딩스",
+     "ticker": "005250.KS",
+     "market": "KOSPI",
+     "chg": -0.97
     }
    ],
    "count": 22,
    "leaders": [
     {
-     "name": "나노엔텍",
-     "chg": 1.33
+     "name": "뷰웍스",
+     "chg": 1.06
     },
     {
-     "name": "뷰웍스",
-     "chg": 1.23
+     "name": "GC메디아이",
+     "chg": 0.82
     }
    ]
   }
  ],
  "candidates": [
   {
-   "name": "인스피언",
-   "theme": "보안주(정보)",
-   "chg": 7.7,
-   "score": 32.5
+   "name": "현대차",
+   "theme": "피지컬 AI/휴머노이드 로봇",
+   "chg": 4.1,
+   "score": 34.1
   },
   {
    "name": "한화생명",
    "theme": "야놀자(Yanolja)",
-   "chg": 4.2,
-   "score": 32.4
+   "chg": 3.1,
+   "score": 28.6
+  },
+  {
+   "name": "삼성에스디에스",
+   "theme": "지능형로봇/인공지능(AI)",
+   "chg": 3.5,
+   "score": 28.5
   },
   {
    "name": "현대차",
    "theme": "메타버스(Metaverse)",
-   "chg": 3.2,
-   "score": 31.1
+   "chg": 4.1,
+   "score": 28.3
   },
   {
    "name": "마키나락스",
    "theme": "지능형로봇/인공지능(AI)",
-   "chg": 1.6,
-   "score": 27.8
+   "chg": -0.8,
+   "score": 27.4
+  },
+  {
+   "name": "아진엑스텍",
+   "theme": "피지컬 AI/휴머노이드 로봇",
+   "chg": 1.4,
+   "score": 27.2
   },
   {
    "name": "마키나락스",
    "theme": "피지컬 AI/휴머노이드 로봇",
-   "chg": 1.6,
+   "chg": -0.8,
+   "score": 26.7
+  },
+  {
+   "name": "LG전자",
+   "theme": "지능형로봇/인공지능(AI)",
+   "chg": 5.1,
    "score": 26.4
   },
   {
    "name": "이랜시스",
    "theme": "피지컬 AI/휴머노이드 로봇",
-   "chg": 0.8,
-   "score": 26.0
+   "chg": 1.3,
+   "score": 26.2
   },
   {
-   "name": "현대글로비스",
+   "name": "LG전자",
    "theme": "피지컬 AI/휴머노이드 로봇",
-   "chg": 1.7,
-   "score": 25.0
-  },
-  {
-   "name": "네패스",
-   "theme": "지능형로봇/인공지능(AI)",
-   "chg": 1.0,
-   "score": 24.6
-  },
-  {
-   "name": "미래에셋벤처투자",
-   "theme": "스페이스X(SpaceX)",
    "chg": 5.1,
-   "score": 23.9
-  },
-  {
-   "name": "LG이노텍",
-   "theme": "피지컬 AI/휴머노이드 로봇",
-   "chg": 1.9,
-   "score": 23.3
+   "score": 26.1
   }
  ]
 }

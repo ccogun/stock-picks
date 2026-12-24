@@ -1,4 +1,24 @@
 {
+ "listSample": [
+  {
+   "no": 483,
+   "name": "야놀자(Yanolja)",
+   "totalCount": 5,
+   "changeRate": "5.37",
+   "riseCount": 4,
+   "fallCount": 1,
+   "steadyCount": 0
+  },
+  {
+   "no": 529,
+   "name": "AI 챗봇(챗GPT 등)",
+   "totalCount": 32,
+   "changeRate": "5.12",
+   "riseCount": 15,
+   "fallCount": 16,
+   "steadyCount": 1
+  }
+ ],
  "detailSample": {
   "keys": [
    "stockListSortType",
@@ -16,22 +36,22 @@
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "005380",
-    "reutersCode": "005380",
-    "stockName": "현대차",
+    "itemCode": "066570",
+    "reutersCode": "066570",
+    "stockName": "LG전자",
     "sosok": "0",
-    "closePrice": "331,250",
-    "compareToPreviousClosePrice": "14,750",
+    "closePrice": "178,500",
+    "compareToPreviousClosePrice": "10,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "4.66",
-    "accumulatedTradingVolume": "866,449",
-    "accumulatedTradingValue": "286,094",
-    "localTradedAt": "2026-12-24T11:22:59+09:00",
-    "marketValue": "673,983",
+    "fluctuationsRatio": "5.93",
+    "accumulatedTradingVolume": "661,047",
+    "accumulatedTradingValue": "116,845",
+    "localTradedAt": "2026-12-24T12:03:23+09:00",
+    "marketValue": "289,698",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -42,7 +62,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-24T08:01:49.104+09:00",
+    "tradableStatusUpdatedAt": "2026-12-24T08:02:21.145+09:00",
     "stockExchangeType": {
      "code": "KS",
      "zoneId": "Asia/Seoul",
@@ -58,34 +78,34 @@
      "nationCode": "KOR",
      "nationName": "대한민국"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/005380",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/005380",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/005380_interest.png",
-    "closePriceRaw": "331250",
-    "compareToPreviousClosePriceRaw": "14750",
-    "accumulatedTradingValueRaw": "286094000000",
-    "marketValueRaw": "67398275475000",
-    "accumulatedTradingVolumeRaw": "866449"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/066570",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/066570",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/066570_interest.png",
+    "accumulatedTradingVolumeRaw": "661047",
+    "accumulatedTradingValueRaw": "116845000000",
+    "marketValueRaw": "28969844746500",
+    "closePriceRaw": "178500",
+    "compareToPreviousClosePriceRaw": "10000"
    },
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "012330",
-    "reutersCode": "012330",
-    "stockName": "현대모비스",
+    "itemCode": "018260",
+    "reutersCode": "018260",
+    "stockName": "삼성에스디에스",
     "sosok": "0",
-    "closePrice": "464,500",
-    "compareToPreviousClosePrice": "20,000",
+    "closePrice": "299,500",
+    "compareToPreviousClosePrice": "9,500",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "4.50",
-    "accumulatedTradingVolume": "210,712",
-    "accumulatedTradingValue": "96,881",
-    "localTradedAt": "2026-12-24T11:23:00+09:00",
-    "marketValue": "417,217",
+    "fluctuationsRatio": "3.28",
+    "accumulatedTradingVolume": "395,723",
+    "accumulatedTradingValue": "117,737",
+    "localTradedAt": "2026-12-24T12:03:22+09:00",
+    "marketValue": "231,664",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -96,7 +116,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-24T08:01:57.547+09:00",
+    "tradableStatusUpdatedAt": "2026-12-24T08:02:02.619+09:00",
     "stockExchangeType": {
      "code": "KS",
      "zoneId": "Asia/Seoul",
@@ -112,14 +132,14 @@
      "nationCode": "KOR",
      "nationName": "대한민국"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/012330",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/012330",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/012330_interest.png",
-    "closePriceRaw": "464500",
-    "compareToPreviousClosePriceRaw": "20000",
-    "accumulatedTradingValueRaw": "96881000000",
-    "marketValueRaw": "41721661732500",
-    "accumulatedTradingVolumeRaw": "210712"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/018260",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/018260",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/018260_interest.png",
+    "accumulatedTradingVolumeRaw": "395723",
+    "accumulatedTradingValueRaw": "117737000000",
+    "marketValueRaw": "23166380707000",
+    "closePriceRaw": "299500",
+    "compareToPreviousClosePriceRaw": "9500"
    }
   ]
  }
