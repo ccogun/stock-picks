@@ -1,22 +1,22 @@
 {
  "listSample": [
   {
+   "no": 483,
+   "name": "야놀자(Yanolja)",
+   "totalCount": 5,
+   "changeRate": "5.30",
+   "riseCount": 4,
+   "fallCount": 1,
+   "steadyCount": 0
+  },
+  {
    "no": 529,
    "name": "AI 챗봇(챗GPT 등)",
    "totalCount": 32,
-   "changeRate": "4.53",
-   "riseCount": 16,
-   "fallCount": 14,
+   "changeRate": "4.92",
+   "riseCount": 21,
+   "fallCount": 9,
    "steadyCount": 2
-  },
-  {
-   "no": 159,
-   "name": "자동차 대표주",
-   "totalCount": 7,
-   "changeRate": "3.58",
-   "riseCount": 6,
-   "fallCount": 1,
-   "steadyCount": 0
   }
  ],
  "detailSample": {
@@ -40,18 +40,18 @@
     "reutersCode": "017670",
     "stockName": "SK텔레콤",
     "sosok": "0",
-    "closePrice": "77,000",
-    "compareToPreviousClosePrice": "3,500",
+    "closePrice": "76,600",
+    "compareToPreviousClosePrice": "3,100",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "4.76",
-    "accumulatedTradingVolume": "274,999",
-    "accumulatedTradingValue": "21,108",
-    "localTradedAt": "2026-12-24T09:23:17+09:00",
-    "marketValue": "165,388",
+    "fluctuationsRatio": "4.22",
+    "accumulatedTradingVolume": "437,327",
+    "accumulatedTradingValue": "33,555",
+    "localTradedAt": "2026-12-24T10:20:23+09:00",
+    "marketValue": "164,529",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,31 +81,31 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/017670",
     "newPcUrl": "https://stock.naver.com/domestic/stock/017670",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/017670_interest.png",
-    "marketValueRaw": "16538834081000",
-    "accumulatedTradingVolumeRaw": "274999",
-    "accumulatedTradingValueRaw": "21108000000",
-    "closePriceRaw": "77000",
-    "compareToPreviousClosePriceRaw": "3500"
+    "compareToPreviousClosePriceRaw": "3100",
+    "accumulatedTradingValueRaw": "33555000000",
+    "marketValueRaw": "16452918059800",
+    "accumulatedTradingVolumeRaw": "437327",
+    "closePriceRaw": "76600"
    },
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "032640",
-    "reutersCode": "032640",
-    "stockName": "LG유플러스",
+    "itemCode": "030200",
+    "reutersCode": "030200",
+    "stockName": "KT",
     "sosok": "0",
-    "closePrice": "15,210",
-    "compareToPreviousClosePrice": "220",
+    "closePrice": "48,200",
+    "compareToPreviousClosePrice": "900",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "1.47",
-    "accumulatedTradingVolume": "48,744",
-    "accumulatedTradingValue": "736",
-    "localTradedAt": "2026-12-24T09:23:20+09:00",
-    "marketValue": "64,555",
+    "fluctuationsRatio": "1.90",
+    "accumulatedTradingVolume": "72,923",
+    "accumulatedTradingValue": "3,500",
+    "localTradedAt": "2026-12-24T10:20:22+09:00",
+    "marketValue": "121,474",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -116,7 +116,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-24T08:02:10.407+09:00",
+    "tradableStatusUpdatedAt": "2026-12-24T08:02:09.732+09:00",
     "stockExchangeType": {
      "code": "KS",
      "zoneId": "Asia/Seoul",
@@ -132,14 +132,14 @@
      "nationName": "대한민국",
      "name": "KOSPI"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/032640",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/032640",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/032640_interest.png",
-    "marketValueRaw": "6455545803720",
-    "accumulatedTradingVolumeRaw": "48744",
-    "accumulatedTradingValueRaw": "736000000",
-    "closePriceRaw": "15210",
-    "compareToPreviousClosePriceRaw": "220"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/030200",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/030200",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/030200_interest.png",
+    "compareToPreviousClosePriceRaw": "900",
+    "accumulatedTradingValueRaw": "3500000000",
+    "marketValueRaw": "12147445217000",
+    "accumulatedTradingVolumeRaw": "72923",
+    "closePriceRaw": "48200"
    }
   ]
  }
