@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.02,
-   "lastAt": "2026-12-23T21:07:07-05:00"
+   "last": 142.37,
+   "lastAt": "2026-12-23T21:14:17-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.02,
-   "lastAt": "2026-12-23T21:07:07-05:00"
+   "last": 142.37,
+   "lastAt": "2026-12-23T21:14:17-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.02,
-   "lastAt": "2026-12-23T21:07:07-05:00"
+   "last": 142.37,
+   "lastAt": "2026-12-23T21:14:17-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 39.11,
-   "lastAt": "2026-12-23T21:07:11-05:00"
+   "last": 39.32,
+   "lastAt": "2026-12-23T21:14:46-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 482.72,
-   "lastAt": "2026-12-23T21:07:01-05:00"
+   "last": 484.1,
+   "lastAt": "2026-12-23T21:14:31-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 482.72,
-   "lastAt": "2026-12-23T21:07:01-05:00"
-  },
-  {
-   "id": "hold-2026-12-23-KOSPI-theme_lead-000150.KS-12231734",
-   "kind": "holding",
-   "ticker": "000150.KS",
-   "name": "두산",
-   "msg": "두산 — 1차 익절 (절반): 현재 667,000원(+0.0%) · 매도 절반 · 667,000원 부근(지정가) | 오늘 +3% 687,010원에 닿았어요 — 지정가를 걸어뒀으면 체결, 아니면 지금 절반 매도 · 나머지 손절선은 매수가 667,000원",
-   "active": false,
-   "hitAt": "2026-12-23T17:34+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 484.1,
+   "lastAt": "2026-12-23T21:14:31-05:00"
   },
   {
    "id": "hold-2026-12-23-KOSDAQ-theme_lead-267320.KQ-12231734",
@@ -430,7 +419,18 @@
    "hitAt": "2026-12-24T11:07+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_lead-424760.KQ-12241115",
+   "kind": "holding",
+   "ticker": "424760.KQ",
+   "name": "벨로크",
+   "msg": "벨로크 — 전량 손절: 현재 2,125원(-7.5%) · 매도 전량 · 2,125원 부근(지정가) | 손절선 2,136원(-7.0%) 이탈",
+   "active": false,
+   "hitAt": "2026-12-24T11:15+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-24T11:07+09:00"
+ "checkedAt": "2026-12-24T11:14+09:00"
 }
