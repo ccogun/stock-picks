@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.18,
-   "lastAt": "2026-12-23T19:02:43-05:00"
+   "last": 143.16,
+   "lastAt": "2026-12-23T19:08:34-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.18,
-   "lastAt": "2026-12-23T19:02:43-05:00"
+   "last": 143.16,
+   "lastAt": "2026-12-23T19:08:34-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.18,
-   "lastAt": "2026-12-23T19:02:43-05:00"
+   "last": 143.16,
+   "lastAt": "2026-12-23T19:08:34-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 40.11,
-   "lastAt": "2026-12-23T19:02:38-05:00"
+   "last": 40.07,
+   "lastAt": "2026-12-23T19:08:42-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 487.15,
-   "lastAt": "2026-12-23T19:02:31-05:00"
+   "last": 487.33,
+   "lastAt": "2026-12-23T19:07:06-05:00"
   },
   {
    "id": "amd-265",
@@ -87,74 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 487.15,
-   "lastAt": "2026-12-23T19:02:31-05:00"
-  },
-  {
-   "id": "hold-2026-12-21-KOSDAQ-theme_cand-170790.KQ-12230911",
-   "kind": "holding",
-   "ticker": "170790.KQ",
-   "name": "파이오링크",
-   "msg": "파이오링크 — 경계 · 추가 매수 금지: 현재 21,400원(-5.0%) · 손절선 20,958원까지 2.1% 남음",
-   "active": false,
-   "hitAt": "2026-12-23T09:11+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-21-KOSDAQ-theme_cand-458870.KQ-12230911",
-   "kind": "holding",
-   "ticker": "458870.KQ",
-   "name": "씨어스",
-   "msg": "씨어스 — 전량 손절: 현재 20,800원(-8.2%) · 매도 전량 · 20,800원 부근(지정가) | 손절선 21,064원(-7.0%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-23T09:11+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-kw-2026-12-02-KOSDAQ-strategy-211270.KQ-12230911",
-   "kind": "holding",
-   "ticker": "211270.KQ",
-   "name": "AP위성",
-   "msg": "AP위성 — 영웅문 감시가 변경(13,860원): 현재 15,000원(+23.3%) · 자동감시주문 손절가 12,990원 → 13,860원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-23T09:11+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-11-26-KOSDAQ-theme_cand-099320.KQ-12230929",
-   "kind": "holding",
-   "ticker": "099320.KQ",
-   "name": "쎄트렉아이",
-   "msg": "쎄트렉아이 — 경계 · 추가 매수 금지: 현재 92,400원(-4.4%) · 손절선 89,917원까지 2.8% 남음",
-   "active": false,
-   "hitAt": "2026-12-23T09:29+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-18-KOSDAQ-theme_cand-388050.KQ-12230935",
-   "kind": "holding",
-   "ticker": "388050.KQ",
-   "name": "지투파워",
-   "msg": "지투파워 — 1차 익절 근접: 현재 9,390원(+12.1%) · 지정가 매도 준비 · 절반 9,550원 | 1차 목표 9,550원(+14.0%)까지 1.7% — 닿으면 절반 익절 준비",
-   "active": false,
-   "hitAt": "2026-12-23T09:35+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-kw-2026-12-18-KOSDAQ-theme_cand-388050.KQ-12230941",
-   "kind": "holding",
-   "ticker": "388050.KQ",
-   "name": "지투파워",
-   "msg": "지투파워 — 영웅문 감시가 변경(8,780원): 현재 9,470원(+13.0%) · 자동감시주문 손절가 7,790원 → 8,780원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-23T09:41+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 487.33,
+   "lastAt": "2026-12-23T19:07:06-05:00"
   },
   {
    "id": "hold-2026-12-18-KOSDAQ-theme-072950.KQ-12231047",
@@ -485,7 +419,29 @@
    "hitAt": "2026-12-24T09:02+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme-072950.KQ-12240908",
+   "kind": "holding",
+   "ticker": "072950.KQ",
+   "name": "빛샘전자",
+   "msg": "빛샘전자 — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 11,250원(-4.0%) · 손절선 10,893원까지 3.3% 남음",
+   "active": false,
+   "hitAt": "2026-12-24T09:08+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-23-KOSDAQ-theme_cand-083650.KQ-12240908",
+   "kind": "holding",
+   "ticker": "083650.KQ",
+   "name": "비에이치아이",
+   "msg": "비에이치아이 — 본전 정리: 현재 47,100원(-0.7%) · 매도 남은 물량 전부 · 47,100원 부근(지정가) | 1차 익절 뒤 손절선(매수가 47,450원) 이탈 — 남은 절반 정리",
+   "active": false,
+   "hitAt": "2026-12-24T09:08+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-24T09:02+09:00"
+ "checkedAt": "2026-12-24T09:08+09:00"
 }
