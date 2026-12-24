@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.76,
-   "lastAt": "2026-12-23T19:29:22-05:00"
+   "last": 142.99,
+   "lastAt": "2026-12-23T19:36:20-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.76,
-   "lastAt": "2026-12-23T19:29:22-05:00"
+   "last": 142.99,
+   "lastAt": "2026-12-23T19:36:20-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.76,
-   "lastAt": "2026-12-23T19:29:22-05:00"
+   "last": 142.99,
+   "lastAt": "2026-12-23T19:36:20-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 39.88,
-   "lastAt": "2026-12-23T19:29:40-05:00"
+   "last": 39.94,
+   "lastAt": "2026-12-23T19:36:42-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 486.5,
-   "lastAt": "2026-12-23T19:29:25-05:00"
+   "last": 486.87,
+   "lastAt": "2026-12-23T19:36:41-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 486.5,
-   "lastAt": "2026-12-23T19:29:25-05:00"
-  },
-  {
-   "id": "hold-2026-12-18-KOSDAQ-theme_cand-190510.KQ-12231125",
-   "kind": "holding",
-   "ticker": "190510.KQ",
-   "name": "나무가",
-   "msg": "나무가 — 경계 · 추가 매수 금지: 현재 18,930원(-3.5%) · 손절선 18,251원까지 3.7% 남음",
-   "active": false,
-   "hitAt": "2026-12-23T11:25+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 486.87,
+   "lastAt": "2026-12-23T19:36:41-05:00"
   },
   {
    "id": "hold-2026-12-02-KOSDAQ-strategy-211270.KQ-12231207",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-24T09:29+09:00"
+ "checkedAt": "2026-12-24T09:36+09:00"
 }
