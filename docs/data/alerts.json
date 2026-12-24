@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.99,
-   "lastAt": "2026-12-23T19:36:20-05:00"
+   "last": 142.83,
+   "lastAt": "2026-12-23T19:42:15-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.99,
-   "lastAt": "2026-12-23T19:36:20-05:00"
+   "last": 142.83,
+   "lastAt": "2026-12-23T19:42:15-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.99,
-   "lastAt": "2026-12-23T19:36:20-05:00"
+   "last": 142.83,
+   "lastAt": "2026-12-23T19:42:15-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 39.94,
-   "lastAt": "2026-12-23T19:36:42-05:00"
+   "last": 39.61,
+   "lastAt": "2026-12-23T19:42:43-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 486.87,
-   "lastAt": "2026-12-23T19:36:41-05:00"
+   "last": 485.03,
+   "lastAt": "2026-12-23T19:42:39-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 486.87,
-   "lastAt": "2026-12-23T19:36:41-05:00"
+   "last": 485.03,
+   "lastAt": "2026-12-23T19:42:39-05:00"
   },
   {
    "id": "hold-2026-12-02-KOSDAQ-strategy-211270.KQ-12231207",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-24T09:29+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_lead-424760.KQ-12240942",
+   "kind": "holding",
+   "ticker": "424760.KQ",
+   "name": "벨로크",
+   "msg": "벨로크 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 2,220원(-3.3%) · 손절 2,136원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-24T09:42+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-24T09:36+09:00"
+ "checkedAt": "2026-12-24T09:42+09:00"
 }
