@@ -1,14 +1,5 @@
 [
  {
-  "at": "2026-12-15T07:36+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-15T08:12+09:00",
   "scanned": [
    "KOSPI",
@@ -2076,6 +2067,18 @@
    "KOSPI",
    "KOSDAQ",
    "ETF_KR"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-24T18:32+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "SP500",
+   "NASDAQ",
+   "ETF_KR",
+   "ETF_US"
   ],
   "added": []
  }
