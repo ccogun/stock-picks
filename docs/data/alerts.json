@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.32,
-   "lastAt": "2026-12-23T18:56:35-05:00"
+   "last": 143.18,
+   "lastAt": "2026-12-23T19:02:43-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.32,
-   "lastAt": "2026-12-23T18:56:35-05:00"
+   "last": 143.18,
+   "lastAt": "2026-12-23T19:02:43-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.32,
-   "lastAt": "2026-12-23T18:56:35-05:00"
+   "last": 143.18,
+   "lastAt": "2026-12-23T19:02:43-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 40.23,
-   "lastAt": "2026-12-23T18:56:40-05:00"
+   "last": 40.11,
+   "lastAt": "2026-12-23T19:02:38-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 487.42,
-   "lastAt": "2026-12-23T18:56:32-05:00"
+   "last": 487.15,
+   "lastAt": "2026-12-23T19:02:31-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 487.42,
-   "lastAt": "2026-12-23T18:56:32-05:00"
+   "last": 487.15,
+   "lastAt": "2026-12-23T19:02:31-05:00"
   },
   {
    "id": "hold-2026-12-21-KOSDAQ-theme_cand-170790.KQ-12230911",
@@ -419,7 +419,73 @@
    "hitAt": "2026-12-24T08:04+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-16-KOSPI-theme_cand-012330.KS-12240902",
+   "kind": "holding",
+   "ticker": "012330.KS",
+   "name": "현대모비스",
+   "msg": "현대모비스 — 영웅문 감시가 변경(414,500원): 현재 447,000원(+16.1%) · 자동감시주문 손절가 408,000원 → 414,500원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-24T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme-072950.KQ-12240902",
+   "kind": "holding",
+   "ticker": "072950.KQ",
+   "name": "빛샘전자",
+   "msg": "빛샘전자 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 11,380원(-2.8%) · 손절 10,893원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-24T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_cand-190510.KQ-12240902",
+   "kind": "holding",
+   "ticker": "190510.KQ",
+   "name": "나무가",
+   "msg": "나무가 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 19,580원(-0.2%) · 손절 18,251원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-24T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_lead-424760.KQ-12240902",
+   "kind": "holding",
+   "ticker": "424760.KQ",
+   "name": "벨로크",
+   "msg": "벨로크 — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 2,185원(-4.9%) · 손절선 2,136원까지 2.3% 남음",
+   "active": false,
+   "hitAt": "2026-12-24T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_lead-397030.KQ-12240902",
+   "kind": "holding",
+   "ticker": "397030.KQ",
+   "name": "에이프릴바이오",
+   "msg": "에이프릴바이오 — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 17,150원(-5.4%) · 손절선 16,853원까지 1.8% 남음",
+   "active": false,
+   "hitAt": "2026-12-24T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-23-KOSDAQ-theme_lead-267320.KQ-12240902",
+   "kind": "holding",
+   "ticker": "267320.KQ",
+   "name": "나인테크",
+   "msg": "나인테크 — 본전 정리: 현재 2,145원(-1.2%) · 매도 남은 물량 전부 · 2,145원 부근(지정가) | 1차 익절 뒤 손절선(매수가 2,170원) 이탈 — 남은 절반 정리",
+   "active": false,
+   "hitAt": "2026-12-24T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-24T08:56+09:00"
+ "checkedAt": "2026-12-24T09:02+09:00"
 }
