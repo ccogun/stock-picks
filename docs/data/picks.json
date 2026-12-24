@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:10+09:00",
+ "updated": "2026-12-25T06:24+09:00",
  "picks": [
   {
    "id": "2026-11-20-KOSPI-investor-015760.KS",
@@ -4545,7 +4545,13 @@
     "10": 7.75
    },
    "maxRet": 8.79,
-   "minRet": -1.6
+   "minRet": -1.6,
+   "ext": {
+    "phase": "after",
+    "price": 136.31,
+    "at": "2026-12-24T16:10:00-05:00",
+    "ret": 8.53
+   }
   },
   {
    "id": "2026-11-26-SP500-chart-DRI",
@@ -4799,7 +4805,13 @@
     "10": -6.52
    },
    "maxRet": 8.1,
-   "minRet": -9.58
+   "minRet": -9.58,
+   "ext": {
+    "phase": "after",
+    "price": 78.44,
+    "at": "2026-12-24T13:35:00-05:00",
+    "ret": -4.35
+   }
   },
   {
    "id": "2026-11-26-SP500-swing-CBRE",
@@ -4895,7 +4907,13 @@
     "10": 18.18
    },
    "maxRet": 34.5,
-   "minRet": -0.25
+   "minRet": -0.25,
+   "ext": {
+    "phase": "after",
+    "price": 505.0,
+    "at": "2026-12-24T16:10:00-05:00",
+    "ret": 33.26
+   }
   },
   {
    "id": "2026-11-26-NASDAQ-strategy-TXN",
@@ -4938,7 +4956,13 @@
     "10": 1.77
    },
    "maxRet": 11.16,
-   "minRet": -4.24
+   "minRet": -4.24,
+   "ext": {
+    "phase": "after",
+    "price": 293.6,
+    "at": "2026-12-24T15:35:00-05:00",
+    "ret": 8.66
+   }
   },
   {
    "id": "2026-11-26-NASDAQ-strategy-NVDA",
@@ -5769,6 +5793,12 @@
    "snap": {
     "5": 6.31,
     "10": 5.82
+   },
+   "ext": {
+    "phase": "after",
+    "price": 74.81,
+    "at": "2026-12-24T14:50:00-05:00",
+    "ret": 10.88
    }
   },
   {
@@ -5862,6 +5892,12 @@
    "snap": {
     "5": 3.33,
     "10": 0.2
+   },
+   "ext": {
+    "phase": "after",
+    "price": 640.52,
+    "at": "2026-12-24T15:15:00-05:00",
+    "ret": -2.1
    }
   },
   {
@@ -6005,6 +6041,12 @@
    "snap": {
     "5": 8.1,
     "10": 3.26
+   },
+   "ext": {
+    "phase": "after",
+    "price": 266.58,
+    "at": "2026-12-24T14:40:00-05:00",
+    "ret": 5.29
    }
   },
   {
@@ -6588,6 +6630,12 @@
    "snap": {
     "5": 5.38,
     "10": -4.29
+   },
+   "ext": {
+    "phase": "after",
+    "price": 249.5,
+    "at": "2026-12-24T16:20:00-05:00",
+    "ret": 2.22
    }
   },
   {
@@ -6633,6 +6681,12 @@
    "snap": {
     "5": 2.49,
     "10": 1.66
+   },
+   "ext": {
+    "phase": "after",
+    "price": 309.99,
+    "at": "2026-12-24T15:55:00-05:00",
+    "ret": -4.82
    }
   },
   {
@@ -6784,6 +6838,12 @@
    "snap": {
     "5": 4.18,
     "10": 2.94
+   },
+   "ext": {
+    "phase": "after",
+    "price": 486.12,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": 3.14
    }
   },
   {
@@ -7084,6 +7144,12 @@
    "snap": {
     "5": -1.73,
     "10": 0.62
+   },
+   "ext": {
+    "phase": "after",
+    "price": 1431.25,
+    "at": "2026-12-24T15:30:00-05:00",
+    "ret": 4.56
    }
   },
   {
@@ -8121,6 +8187,12 @@
    "snap": {
     "5": 2.28,
     "10": 2.06
+   },
+   "ext": {
+    "phase": "after",
+    "price": 221.3918,
+    "at": "2026-12-24T14:05:00-05:00",
+    "ret": -2.0
    }
   },
   {
@@ -9058,6 +9130,12 @@
    "snap": {
     "5": 3.63,
     "10": 6.12
+   },
+   "ext": {
+    "phase": "after",
+    "price": 501.9,
+    "at": "2026-12-24T15:55:00-05:00",
+    "ret": 12.48
    }
   },
   {
@@ -9158,6 +9236,12 @@
    "snap": {
     "5": 10.53,
     "10": 12.29
+   },
+   "ext": {
+    "phase": "after",
+    "price": 81.77,
+    "at": "2026-12-24T15:50:00-05:00",
+    "ret": 14.73
    }
   },
   {
@@ -9256,6 +9340,12 @@
    "snap": {
     "5": 7.06,
     "10": 6.13
+   },
+   "ext": {
+    "phase": "after",
+    "price": 283.85,
+    "at": "2026-12-24T15:55:00-05:00",
+    "ret": 7.26
    }
   },
   {
@@ -9497,6 +9587,12 @@
    "snap": {
     "5": 6.82,
     "10": 8.56
+   },
+   "ext": {
+    "phase": "after",
+    "price": 202.4,
+    "at": "2026-12-24T15:25:00-05:00",
+    "ret": 20.35
    }
   },
   {
@@ -9792,6 +9888,12 @@
    "snap": {
     "5": 7.64,
     "10": 3.7
+   },
+   "ext": {
+    "phase": "after",
+    "price": 215.45,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": 4.67
    }
   },
   {
@@ -9884,6 +9986,12 @@
    "snap": {
     "5": -0.87,
     "10": -6.29
+   },
+   "ext": {
+    "phase": "after",
+    "price": 98.73,
+    "at": "2026-12-24T15:35:00-05:00",
+    "ret": -8.68
    }
   },
   {
@@ -9982,6 +10090,12 @@
    "snap": {
     "5": 4.85,
     "10": 4.48
+   },
+   "ext": {
+    "phase": "after",
+    "price": 515.47,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": 8.78
    }
   },
   {
@@ -10080,6 +10194,12 @@
    "snap": {
     "5": 1.8,
     "10": -1.46
+   },
+   "ext": {
+    "phase": "after",
+    "price": 228.32,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": 1.36
    }
   },
   {
@@ -11097,6 +11217,12 @@
    "snap": {
     "5": 7.19,
     "10": 15.88
+   },
+   "ext": {
+    "phase": "after",
+    "price": 205.167,
+    "at": "2026-12-24T16:20:00-05:00",
+    "ret": 11.03
    }
   },
   {
@@ -11140,6 +11266,12 @@
    "snap": {
     "5": 4.33,
     "10": 20.34
+   },
+   "ext": {
+    "phase": "after",
+    "price": 183.3888,
+    "at": "2026-12-24T15:55:00-05:00",
+    "ret": 18.75
    }
   },
   {
@@ -11379,7 +11511,13 @@
    },
    "chartStop": 182.0809,
    "chartTarget": 208.6283,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 197.5,
+    "at": "2026-12-24T13:05:00-05:00",
+    "ret": 3.44
+   }
   },
   {
    "id": "2026-12-08-SP500-strategy-CBOE",
@@ -11433,7 +11571,13 @@
    },
    "chartStop": 358.92,
    "chartTarget": 424.82,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 373.37,
+    "at": "2026-12-24T13:55:00-05:00",
+    "ret": -1.97
+   }
   },
   {
    "id": "2026-12-08-SP500-strategy-PTC",
@@ -11487,7 +11631,13 @@
    },
    "chartStop": 190.86,
    "chartTarget": 208.57,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 196.62,
+    "at": "2026-12-24T16:00:00-05:00",
+    "ret": -0.07
+   }
   },
   {
    "id": "2026-12-08-SP500-strategy-APO",
@@ -11727,7 +11877,13 @@
    },
    "chartStop": 145.17,
    "chartTarget": 166.92,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 153.0,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": 0.38
+   }
   },
   {
    "id": "2026-12-08-NASDAQ-strategy-ADBE",
@@ -11847,7 +12003,13 @@
    },
    "chartStop": 236.29,
    "chartTarget": 262.03,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 241.93,
+    "at": "2026-12-24T15:35:00-05:00",
+    "ret": -1.2
+   }
   },
   {
    "id": "2026-12-09-KOSPI-strategy-036570.KS",
@@ -12942,7 +13104,13 @@
    },
    "chartStop": 520.86,
    "chartTarget": 592.08,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 526.0,
+    "at": "2026-12-24T14:25:00-05:00",
+    "ret": -3.42
+   }
   },
   {
    "id": "2026-12-09-NASDAQ-strategy-ROP",
@@ -13058,7 +13226,13 @@
    },
    "chartStop": 81.99,
    "chartTarget": 95.74,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 86.53,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": -0.06
+   }
   },
   {
    "id": "2026-12-09-NASDAQ-chart-ABNB",
@@ -13114,7 +13288,13 @@
    },
    "chartStop": 177.38,
    "chartTarget": 212.44,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 184.77,
+    "at": "2026-12-24T15:35:00-05:00",
+    "ret": -2.27
+   }
   },
   {
    "id": "2026-12-09-NASDAQ-strategy-SNPS",
@@ -13908,7 +14088,13 @@
    },
    "chartStop": 1385.577,
    "chartTarget": 1572.9265,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 1433.16,
+    "at": "2026-12-24T15:15:00-05:00",
+    "ret": -1.03
+   }
   },
   {
    "id": "2026-12-10-SP500-strategy-CASY",
@@ -13962,7 +14148,13 @@
    },
    "chartStop": 706.36,
    "chartTarget": 841.62,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 783.73,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": 4.3
+   }
   },
   {
    "id": "2026-12-10-SP500-strategy-FISV",
@@ -14074,7 +14266,13 @@
    },
    "chartStop": 318.17,
    "chartTarget": 429.45,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 392.25,
+    "at": "2026-12-24T16:20:00-05:00",
+    "ret": 10.41
+   }
   },
   {
    "id": "2026-12-10-NASDAQ-strategy-RKLB",
@@ -15030,7 +15228,13 @@
    },
    "chartStop": 142.92,
    "chartTarget": 155.31,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 147.31,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": -1.07
+   }
   },
   {
    "id": "2026-12-11-SP500-strategy-PFG",
@@ -15083,7 +15287,13 @@
    },
    "chartStop": 89.62,
    "chartTarget": 98.38,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 99.48,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": 7.5
+   }
   },
   {
    "id": "2026-12-11-SP500-strategy-DASH",
@@ -15136,7 +15346,13 @@
    },
    "chartStop": 152.7,
    "chartTarget": 207.27,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 177.34,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": 3.77
+   }
   },
   {
    "id": "2026-12-11-NASDAQ-strategy-NBIS",
@@ -15189,7 +15405,13 @@
    },
    "chartStop": 81.95,
    "chartTarget": 90.48,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 94.75,
+    "at": "2026-12-24T16:20:00-05:00",
+    "ret": 11.74
+   }
   },
   {
    "id": "2026-12-11-NASDAQ-strategy-CPRT",
@@ -15242,7 +15464,13 @@
    },
    "chartStop": 29.88,
    "chartTarget": 36.85,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 34.13,
+    "at": "2026-12-24T16:05:00-05:00",
+    "ret": 5.99
+   }
   },
   {
    "id": "2026-12-11-NASDAQ-strategy-FAST",
@@ -15295,7 +15523,13 @@
    },
    "chartStop": 50.74,
    "chartTarget": 54.18,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 52.43,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": 0.23
+   }
   },
   {
    "id": "2026-12-11-SP500-chart-RL",
@@ -15350,7 +15584,13 @@
    },
    "chartStop": 379.07,
    "chartTarget": 428.76,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 380.82,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": -3.74
+   }
   },
   {
    "id": "2026-12-14-KOSPI-strategy-326030.KS",
@@ -16441,7 +16681,13 @@
    },
    "chartStop": 114.22,
    "chartTarget": 142.4,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 133.35,
+    "at": "2026-12-24T16:15:00-05:00",
+    "ret": 7.88
+   }
   },
   {
    "id": "2026-12-14-SP500-chart-V",
@@ -16486,7 +16732,7 @@
    "lastPrice": 447.41,
    "lastDate": "2026-12-24",
    "ret": 3.66,
-   "maxRet": 3.68,
+   "maxRet": 3.67,
    "minRet": -4.42,
    "benchRet": 4.44,
    "excess": -0.78,
@@ -16496,7 +16742,13 @@
    },
    "chartStop": 415.57,
    "chartTarget": 463.73,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 448.49,
+    "at": "2026-12-24T16:05:00-05:00",
+    "ret": 3.91
+   }
   },
   {
    "id": "2026-12-14-SP500-strategy-EW",
@@ -16549,7 +16801,13 @@
    },
    "chartStop": 103.95,
    "chartTarget": 110.67,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 106.12,
+    "at": "2026-12-24T13:55:00-05:00",
+    "ret": -0.98
+   }
   },
   {
    "id": "2026-12-14-SP500-strategy-OTIS",
@@ -16602,7 +16860,13 @@
    },
    "chartStop": 65.12,
    "chartTarget": 82.76,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 71.69,
+    "at": "2026-12-24T14:45:00-05:00",
+    "ret": 0.97
+   }
   },
   {
    "id": "2026-12-14-SP500-strategy-CVX",
@@ -16655,7 +16919,13 @@
    },
    "chartStop": 192.73,
    "chartTarget": 210.61,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 209.75,
+    "at": "2026-12-24T15:40:00-05:00",
+    "ret": 5.57
+   }
   },
   {
    "id": "2026-12-14-NASDAQ-chart-SHOP",
@@ -16710,7 +16980,13 @@
    },
    "chartStop": 149.91,
    "chartTarget": 202.67,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 179.25,
+    "at": "2026-12-24T16:10:00-05:00",
+    "ret": 7.01
+   }
   },
   {
    "id": "2026-12-14-NASDAQ-strategy-GEHC",
@@ -16763,7 +17039,13 @@
    },
    "chartStop": 76.09,
    "chartTarget": 83.15,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 79.63,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": 1.52
+   }
   },
   {
    "id": "2026-12-14-NASDAQ-strategy-LIN",
@@ -16816,7 +17098,13 @@
    },
    "chartStop": 491.56,
    "chartTarget": 537.17,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 509.35,
+    "at": "2026-12-24T14:55:00-05:00",
+    "ret": 0.51
+   }
   },
   {
    "id": "2026-12-14-NASDAQ-strategy-SBUX",
@@ -16869,7 +17157,13 @@
    },
    "chartStop": 100.62,
    "chartTarget": 109.95,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 106.66,
+    "at": "2026-12-24T14:50:00-05:00",
+    "ret": 2.82
+   }
   },
   {
    "id": "2026-12-15-KOSDAQ-theme-402030.KQ",
@@ -17485,7 +17779,13 @@
    },
    "chartStop": 245.5094,
    "chartTarget": 274.7313,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 266.98,
+    "at": "2026-12-24T15:30:00-05:00",
+    "ret": 4.6
+   }
   },
   {
    "id": "2026-12-15-SP500-chart-LH",
@@ -17540,7 +17840,13 @@
    },
    "chartStop": 360.97,
    "chartTarget": 405.6,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 381.27,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": 1.44
+   }
   },
   {
    "id": "2026-12-15-SP500-strategy-NDAQ",
@@ -17593,7 +17899,13 @@
    },
    "chartStop": 104.91,
    "chartTarget": 119.58,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 114.95,
+    "at": "2026-12-24T15:25:00-05:00",
+    "ret": 4.66
+   }
   },
   {
    "id": "2026-12-15-SP500-strategy-ES",
@@ -17646,7 +17958,13 @@
    },
    "chartStop": 62.41,
    "chartTarget": 82.44,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 70.29,
+    "at": "2026-12-24T15:45:00-05:00",
+    "ret": 1.74
+   }
   },
   {
    "id": "2026-12-15-SP500-strategy-JKHY",
@@ -17699,7 +18017,13 @@
    },
    "chartStop": 143.43,
    "chartTarget": 156.74,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 158.8,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": 7.39
+   }
   },
   {
    "id": "2026-12-15-NASDAQ-strategy-QCOM",
@@ -17752,7 +18076,13 @@
    },
    "chartStop": 136.97,
    "chartTarget": 171.39,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 163.7227,
+    "at": "2026-12-24T14:35:00-05:00",
+    "ret": 10.3
+   }
   },
   {
    "id": "2026-12-15-NASDAQ-strategy-MNST",
@@ -17805,7 +18135,13 @@
    },
    "chartStop": 41.67,
    "chartTarget": 45.33,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 44.52,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": 2.81
+   }
   },
   {
    "id": "2026-12-15-NASDAQ-strategy-MU",
@@ -17858,7 +18194,13 @@
    },
    "chartStop": 725.91,
    "chartTarget": 844.26,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 757.25,
+    "at": "2026-12-24T16:20:00-05:00",
+    "ret": -1.06
+   }
   },
   {
    "id": "2026-12-16-KOSPI-strategy-229640.KS",
@@ -18588,7 +18930,13 @@
    },
    "chartStop": 96.09,
    "chartTarget": 105.0,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 103.32,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": 4.3
+   }
   },
   {
    "id": "2026-12-16-SP500-strategy-EVRG",
@@ -18641,7 +18989,13 @@
    },
    "chartStop": 73.53,
    "chartTarget": 95.64,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 84.62,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": 4.6
+   }
   },
   {
    "id": "2026-12-16-SP500-strategy-LEN",
@@ -18752,7 +19106,13 @@
    },
    "chartStop": 387.61,
    "chartTarget": 439.27,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 437.5,
+    "at": "2026-12-24T15:40:00-05:00",
+    "ret": 8.07
+   }
   },
   {
    "id": "2026-12-16-NASDAQ-strategy-XEL",
@@ -18805,7 +19165,13 @@
    },
    "chartStop": 74.23,
    "chartTarget": 83.22,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 80.24,
+    "at": "2026-12-24T14:40:00-05:00",
+    "ret": 4.21
+   }
   },
   {
    "id": "2026-12-16-NASDAQ-strategy-PEP",
@@ -18858,7 +19224,13 @@
    },
    "chartStop": 129.91,
    "chartTarget": 139.76,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 141.9301,
+    "at": "2026-12-24T14:45:00-05:00",
+    "ret": 5.13
+   }
   },
   {
    "id": "2026-12-16-SP500-chart-HUM",
@@ -18913,7 +19285,13 @@
    },
    "chartStop": 409.94,
    "chartTarget": 447.98,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 435.11,
+    "at": "2026-12-24T14:50:00-05:00",
+    "ret": 2.96
+   }
   },
   {
    "id": "2026-12-18-KOSDAQ-theme-072950.KQ",
@@ -22558,7 +22936,13 @@
    "snap": {},
    "chartStop": 48.74,
    "chartTarget": 59.74,
-   "rule": "v2"
+   "rule": "v2",
+   "ext": {
+    "phase": "after",
+    "price": 52.63,
+    "at": "2026-12-24T15:50:00-05:00",
+    "ret": 0.44
+   }
   },
   {
    "id": "2026-12-23-KOSPI-theme-010130.KS",
@@ -23481,7 +23865,13 @@
    "chartTarget": 153.92,
    "rule": "v3",
    "ruleRet": 0.9,
-   "ruleState": "none"
+   "ruleState": "none",
+   "ext": {
+    "phase": "after",
+    "price": 136.8829,
+    "at": "2026-12-24T15:10:00-05:00",
+    "ret": 1.38
+   }
   },
   {
    "id": "2026-12-23-SP500-theme_lead-DNN",
@@ -23529,7 +23919,13 @@
    "chartTarget": 2.33,
    "rule": "v3",
    "ruleRet": 0.49,
-   "ruleState": "none"
+   "ruleState": "none",
+   "ext": {
+    "phase": "after",
+    "price": 2.0673,
+    "at": "2026-12-24T16:20:00-05:00",
+    "ret": 1.34
+   }
   },
   {
    "id": "2026-12-24-KOSPI-theme-088350.KS",
@@ -24496,7 +24892,13 @@
    "chartTarget": 75.2,
    "rule": "v3",
    "ruleRet": -0.11,
-   "ruleState": "none"
+   "ruleState": "none",
+   "ext": {
+    "phase": "after",
+    "price": 64.73,
+    "at": "2026-12-24T16:20:00-05:00",
+    "ret": -1.88
+   }
   },
   {
    "id": "2026-12-24-SP500-theme_cand-HOOD",
@@ -24544,7 +24946,13 @@
    "chartTarget": 87.22,
    "rule": "v3",
    "ruleRet": 0.17,
-   "ruleState": "none"
+   "ruleState": "none",
+   "ext": {
+    "phase": "after",
+    "price": 76.26,
+    "at": "2026-12-24T16:20:00-05:00",
+    "ret": -0.33
+   }
   },
   {
    "id": "2026-12-24-SP500-theme_lead-SERV",
@@ -24592,7 +25000,13 @@
    "chartTarget": 2.55,
    "rule": "v3",
    "ruleRet": 0.9,
-   "ruleState": "none"
+   "ruleState": "none",
+   "ext": {
+    "phase": "after",
+    "price": 2.2,
+    "at": "2026-12-24T16:05:00-05:00",
+    "ret": -1.35
+   }
   },
   {
    "id": "2026-12-24-SP500-theme_lead-WDAY",
@@ -24640,7 +25054,13 @@
    "chartTarget": 190.07,
    "rule": "v3",
    "ruleRet": 0.19,
-   "ruleState": "none"
+   "ruleState": "none",
+   "ext": {
+    "phase": "after",
+    "price": 167.04,
+    "at": "2026-12-24T13:00:00-05:00",
+    "ret": 0.19
+   }
   },
   {
    "id": "2026-12-24-SP500-theme_lead-TENB",
@@ -24688,7 +25108,13 @@
    "chartTarget": 64.63,
    "rule": "v3",
    "ruleRet": -0.12,
-   "ruleState": "none"
+   "ruleState": "none",
+   "ext": {
+    "phase": "after",
+    "price": 56.72,
+    "at": "2026-12-24T14:40:00-05:00",
+    "ret": 0.05
+   }
   }
  ]
 }
