@@ -419,7 +419,29 @@
    "hitAt": "2026-12-24T10:12+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12241029",
+   "kind": "holding",
+   "ticker": "059120.KQ",
+   "name": "아진엑스텍",
+   "msg": "아진엑스텍 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 7,990원(-0.6%) · 손절 7,476원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-24T10:29+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-24-KOSDAQ-theme_cand-465480.KQ-12241029",
+   "kind": "holding",
+   "ticker": "465480.KQ",
+   "name": "인스피언",
+   "msg": "인스피언 — 1차 익절 (절반): 현재 6,020원(-0.5%) · 매도 절반 · 6,020원 부근(지정가) | 오늘 +3% 6,232원에 닿았어요 — 지정가를 걸어뒀으면 체결, 아니면 지금 절반 매도 · 나머지 손절선은 매수가 6,050원",
+   "active": false,
+   "hitAt": "2026-12-24T10:29+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-24T10:18+09:00"
+ "checkedAt": "2026-12-24T10:29+09:00"
 }
