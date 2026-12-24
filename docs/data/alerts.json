@@ -91,17 +91,6 @@
    "lastAt": "2026-12-23T16:00:00-05:00"
   },
   {
-   "id": "hold-2026-12-16-KOSDAQ-strategy-024840.KQ-12231227",
-   "kind": "holding",
-   "ticker": "024840.KQ",
-   "name": "KBI메탈",
-   "msg": "KBI메탈 — 전량 손절: 현재 4,250원(-7.0%) · 매도 전량 · 4,250원 부근(지정가) | 손절선 4,250원(-7.0%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-23T12:27+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
    "id": "hold-2026-12-18-KOSDAQ-theme_cand-388050.KQ-12231324",
    "kind": "holding",
    "ticker": "388050.KQ",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-24T10:12+09:00"
+ "checkedAt": "2026-12-24T10:18+09:00"
 }
