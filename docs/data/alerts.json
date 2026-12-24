@@ -91,28 +91,6 @@
    "lastAt": "2026-12-23T16:00:00-05:00"
   },
   {
-   "id": "hold-2026-12-18-KOSDAQ-theme_cand-388050.KQ-12231324",
-   "kind": "holding",
-   "ticker": "388050.KQ",
-   "name": "지투파워",
-   "msg": "지투파워 — 남은 물량 정리: 현재 8,770원(+4.7%) · 매도 남은 물량 전부 · 8,770원 부근(지정가) | 최고 종가 9,940원에서 2ATR 넘게 하락(추적 손절선 8,781원)",
-   "active": false,
-   "hitAt": "2026-12-23T13:24+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-16-KOSPI-theme_lead-005850.KS-12231348",
-   "kind": "holding",
-   "ticker": "005850.KS",
-   "name": "에스엘",
-   "msg": "에스엘 — 보유 · 보유 기한(5거래일) 지남: 현재 52,300원(+0.5%) · 1차 익절 59,341원, 손절 48,410원",
-   "active": false,
-   "hitAt": "2026-12-23T13:48+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
    "id": "hold-2026-12-10-KOSDAQ-theme_cand-058610.KQ-12231522",
    "kind": "holding",
    "ticker": "058610.KQ",
@@ -441,7 +419,18 @@
    "hitAt": "2026-12-24T10:29+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-24-KOSDAQ-theme_cand-465480.KQ-12241037",
+   "kind": "holding",
+   "ticker": "465480.KQ",
+   "name": "인스피언",
+   "msg": "인스피언 — 본전 정리: 현재 6,000원(-0.8%) · 매도 남은 물량 전부 · 6,000원 부근(지정가) | 1차 익절 뒤 손절선(매수가 6,050원) 이탈 — 남은 절반 정리",
+   "active": false,
+   "hitAt": "2026-12-24T10:37+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-24T10:29+09:00"
+ "checkedAt": "2026-12-24T10:36+09:00"
 }
