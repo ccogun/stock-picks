@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.13,
-   "lastAt": "2026-12-23T16:00:00-05:00"
+   "last": 142.02,
+   "lastAt": "2026-12-23T21:07:07-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.13,
-   "lastAt": "2026-12-23T16:00:00-05:00"
+   "last": 142.02,
+   "lastAt": "2026-12-23T21:07:07-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.13,
-   "lastAt": "2026-12-23T16:00:00-05:00"
+   "last": 142.02,
+   "lastAt": "2026-12-23T21:07:07-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 40.05,
-   "lastAt": "2026-12-23T16:00:00-05:00"
+   "last": 39.11,
+   "lastAt": "2026-12-23T21:07:11-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 487.62,
-   "lastAt": "2026-12-23T16:00:00-05:00"
+   "last": 482.72,
+   "lastAt": "2026-12-23T21:07:01-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 487.62,
-   "lastAt": "2026-12-23T16:00:00-05:00"
+   "last": 482.72,
+   "lastAt": "2026-12-23T21:07:01-05:00"
   },
   {
    "id": "hold-2026-12-23-KOSPI-theme_lead-000150.KS-12231734",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-24T10:37+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_lead-397030.KQ-12241107",
+   "kind": "holding",
+   "ticker": "397030.KQ",
+   "name": "에이프릴바이오",
+   "msg": "에이프릴바이오 — 전량 손절: 현재 16,710원(-7.8%) · 매도 전량 · 16,710원 부근(지정가) | 손절선 16,853원(-7.0%) 이탈",
+   "active": false,
+   "hitAt": "2026-12-24T11:07+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-24T10:49+09:00"
+ "checkedAt": "2026-12-24T11:07+09:00"
 }
