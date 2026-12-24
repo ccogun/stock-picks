@@ -2209,7 +2209,326 @@
     "chg": 11.79,
     "cls": "miss"
    }
+  ],
+  "2026-12-24": [
+   {
+    "code": "090460",
+    "name": "비에이치",
+    "mk": "KOSPI",
+    "chg": 21.84,
+    "cls": "pick",
+    "pick": "2026-12-24-KOSPI-theme_lead-090460.KS",
+    "method": "theme_lead",
+    "recDate": "2026-12-24",
+    "theme": "아이폰"
+   },
+   {
+    "code": "002780",
+    "name": "진흥기업",
+    "mk": "KOSPI",
+    "chg": 21.33,
+    "cls": "miss"
+   },
+   {
+    "code": "000320",
+    "name": "노루홀딩스",
+    "mk": "KOSPI",
+    "chg": 14.99,
+    "cls": "miss"
+   },
+   {
+    "code": "004920",
+    "name": "씨아이테크",
+    "mk": "KOSPI",
+    "chg": 13.36,
+    "cls": "miss"
+   },
+   {
+    "code": "002870",
+    "name": "신풍",
+    "mk": "KOSPI",
+    "chg": 12.59,
+    "cls": "miss"
+   },
+   {
+    "code": "003200",
+    "name": "일신방직",
+    "mk": "KOSPI",
+    "chg": 9.61,
+    "cls": "miss"
+   },
+   {
+    "code": "002020",
+    "name": "코오롱",
+    "mk": "KOSPI",
+    "chg": 9.38,
+    "cls": "pick",
+    "pick": "2026-12-24-KOSPI-theme_lead-002020.KS",
+    "method": "theme_lead",
+    "recDate": "2026-12-24",
+    "theme": "두나무(Dunamu)"
+   },
+   {
+    "code": "307950",
+    "name": "현대오토에버",
+    "mk": "KOSPI",
+    "chg": 8.62,
+    "cls": "pick",
+    "pick": "2026-12-21-KOSPI-theme_lead-307950.KS",
+    "method": "theme_lead",
+    "recDate": "2026-12-21",
+    "theme": "피지컬 AI/휴머노이드 로봇"
+   },
+   {
+    "code": "021820",
+    "name": "세원정공",
+    "mk": "KOSPI",
+    "chg": 7.88,
+    "cls": "miss"
+   },
+   {
+    "code": "011070",
+    "name": "LG이노텍",
+    "mk": "KOSPI",
+    "chg": 6.99,
+    "cls": "pick",
+    "pick": "2026-12-11-KOSPI-combined-011070.KS",
+    "method": "combined",
+    "recDate": "2026-12-11",
+    "theme": "아이폰"
+   },
+   {
+    "code": "064400",
+    "name": "LG씨엔에스",
+    "mk": "KOSPI",
+    "chg": 6.95,
+    "cls": "theme",
+    "theme": "클라우드 컴퓨팅"
+   },
+   {
+    "code": "004100",
+    "name": "태양금속",
+    "mk": "KOSPI",
+    "chg": 6.95,
+    "cls": "miss"
+   },
+   {
+    "code": "000950",
+    "name": "전방",
+    "mk": "KOSPI",
+    "chg": 6.43,
+    "cls": "miss"
+   },
+   {
+    "code": "001430",
+    "name": "세아베스틸지주",
+    "mk": "KOSPI",
+    "chg": 6.32,
+    "cls": "miss"
+   },
+   {
+    "code": "036530",
+    "name": "SNT홀딩스",
+    "mk": "KOSPI",
+    "chg": 6.26,
+    "cls": "miss"
+   },
+   {
+    "code": "210980",
+    "name": "SK디앤디",
+    "mk": "KOSPI",
+    "chg": 6.19,
+    "cls": "miss"
+   },
+   {
+    "code": "012030",
+    "name": "DB",
+    "mk": "KOSPI",
+    "chg": 6.15,
+    "cls": "pick",
+    "pick": "2026-12-15-KOSPI-strategy-012030.KS",
+    "method": "strategy",
+    "recDate": "2026-12-16",
+    "theme": "클라우드 컴퓨팅"
+   },
+   {
+    "code": "077500",
+    "name": "유니퀘스트",
+    "mk": "KOSPI",
+    "chg": 6.1,
+    "cls": "miss"
+   },
+   {
+    "code": "027410",
+    "name": "BGF",
+    "mk": "KOSPI",
+    "chg": 6.0,
+    "cls": "miss"
+   },
+   {
+    "code": "111380",
+    "name": "동인기연",
+    "mk": "KOSPI",
+    "chg": 5.74,
+    "cls": "miss"
+   },
+   {
+    "code": "0158J0",
+    "name": "제논",
+    "mk": "KOSDAQ",
+    "chg": 191.25,
+    "cls": "miss"
+   },
+   {
+    "code": "900100",
+    "name": "파이온엑스",
+    "mk": "KOSDAQ",
+    "chg": 30.0,
+    "cls": "miss"
+   },
+   {
+    "code": "123840",
+    "name": "뉴온",
+    "mk": "KOSDAQ",
+    "chg": 29.73,
+    "cls": "miss"
+   },
+   {
+    "code": "027360",
+    "name": "아주IB투자",
+    "mk": "KOSDAQ",
+    "chg": 26.21,
+    "cls": "pick",
+    "pick": "2026-12-24-KOSDAQ-theme_lead-027360.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-24",
+    "theme": "야놀자(Yanolja)"
+   },
+   {
+    "code": "043710",
+    "name": "코스리거글로벌",
+    "mk": "KOSDAQ",
+    "chg": 21.85,
+    "cls": "miss"
+   },
+   {
+    "code": "019660",
+    "name": "글로본",
+    "mk": "KOSDAQ",
+    "chg": 20.16,
+    "cls": "miss"
+   },
+   {
+    "code": "347860",
+    "name": "알체라",
+    "mk": "KOSDAQ",
+    "chg": 18.64,
+    "cls": "pick",
+    "pick": "2026-12-24-KOSDAQ-theme_lead-347860.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-24",
+    "theme": "딥페이크(deepfake)"
+   },
+   {
+    "code": "476040",
+    "name": "오가노이드사이언스",
+    "mk": "KOSDAQ",
+    "chg": 16.59,
+    "cls": "theme",
+    "theme": "오가노이드"
+   },
+   {
+    "code": "078860",
+    "name": "아이오케이이엔엠",
+    "mk": "KOSDAQ",
+    "chg": 16.29,
+    "cls": "miss"
+   },
+   {
+    "code": "267980",
+    "name": "매일유업",
+    "mk": "KOSDAQ",
+    "chg": 15.42,
+    "cls": "miss"
+   },
+   {
+    "code": "212560",
+    "name": "네오오토",
+    "mk": "KOSDAQ",
+    "chg": 14.29,
+    "cls": "miss"
+   },
+   {
+    "code": "067370",
+    "name": "선바이오",
+    "mk": "KOSDAQ",
+    "chg": 14.23,
+    "cls": "miss"
+   },
+   {
+    "code": "418620",
+    "name": "E8",
+    "mk": "KOSDAQ",
+    "chg": 14.09,
+    "cls": "miss"
+   },
+   {
+    "code": "263860",
+    "name": "지니언스",
+    "mk": "KOSDAQ",
+    "chg": 13.98,
+    "cls": "theme",
+    "theme": "보안주(정보)"
+   },
+   {
+    "code": "106240",
+    "name": "파인테크닉스",
+    "mk": "KOSDAQ",
+    "chg": 13.79,
+    "cls": "miss"
+   },
+   {
+    "code": "098070",
+    "name": "한텍",
+    "mk": "KOSDAQ",
+    "chg": 13.44,
+    "cls": "theme",
+    "theme": "원자력발전소 해체"
+   },
+   {
+    "code": "321820",
+    "name": "아티스트컴퍼니",
+    "mk": "KOSDAQ",
+    "chg": 12.72,
+    "cls": "theme",
+    "theme": "지능형로봇/인공지능(AI)"
+   },
+   {
+    "code": "0015G0",
+    "name": "그린광학",
+    "mk": "KOSDAQ",
+    "chg": 11.95,
+    "cls": "miss"
+   },
+   {
+    "code": "342870",
+    "name": "오아투엑스",
+    "mk": "KOSDAQ",
+    "chg": 11.93,
+    "cls": "miss"
+   },
+   {
+    "code": "100790",
+    "name": "미래에셋벤처투자",
+    "mk": "KOSDAQ",
+    "chg": 11.29,
+    "cls": "pick",
+    "pick": "2026-12-24-KOSDAQ-theme_cand-100790.KQ",
+    "method": "theme_cand",
+    "recDate": "2026-12-24",
+    "theme": "스페이스X(SpaceX)"
+   }
   ]
  },
- "updated": "2026-12-23T23:21+09:00"
+ "updated": "2026-12-24T16:26+09:00"
 }

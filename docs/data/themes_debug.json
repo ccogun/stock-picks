@@ -1,22 +1,22 @@
 {
  "listSample": [
   {
-   "no": 483,
-   "name": "야놀자(Yanolja)",
-   "totalCount": 5,
-   "changeRate": "5.91",
-   "riseCount": 4,
-   "fallCount": 1,
-   "steadyCount": 0
-  },
-  {
    "no": 529,
    "name": "AI 챗봇(챗GPT 등)",
    "totalCount": 32,
-   "changeRate": "5.55",
-   "riseCount": 14,
-   "fallCount": 15,
-   "steadyCount": 3
+   "changeRate": "6.30",
+   "riseCount": 16,
+   "fallCount": 16,
+   "steadyCount": 0
+  },
+  {
+   "no": 483,
+   "name": "야놀자(Yanolja)",
+   "totalCount": 5,
+   "changeRate": "6.21",
+   "riseCount": 4,
+   "fallCount": 1,
+   "steadyCount": 0
   }
  ],
  "detailSample": {
@@ -40,18 +40,18 @@
     "reutersCode": "027360",
     "stockName": "아주IB투자",
     "sosok": "1",
-    "closePrice": "5,140",
-    "compareToPreviousClosePrice": "1,020",
+    "closePrice": "5,180",
+    "compareToPreviousClosePrice": "1,060",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "24.76",
-    "accumulatedTradingVolume": "64,039,967",
-    "accumulatedTradingValue": "313,302",
-    "localTradedAt": "2026-12-24T15:23:22+09:00",
-    "marketValue": "6,227",
+    "fluctuationsRatio": "25.73",
+    "accumulatedTradingVolume": "64,821,428",
+    "accumulatedTradingValue": "317,338",
+    "localTradedAt": "2026-12-24T16:25:23+09:00",
+    "marketValue": "6,275",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/027360",
     "newPcUrl": "https://stock.naver.com/domestic/stock/027360",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/027360_interest.png",
-    "compareToPreviousClosePriceRaw": "1020",
-    "accumulatedTradingVolumeRaw": "64039967",
-    "accumulatedTradingValueRaw": "313302000000",
-    "marketValueRaw": "622687386840",
-    "closePriceRaw": "5140"
+    "marketValueRaw": "627533203080",
+    "closePriceRaw": "5180",
+    "compareToPreviousClosePriceRaw": "1060",
+    "accumulatedTradingVolumeRaw": "64821428",
+    "accumulatedTradingValueRaw": "317338000000"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "019550",
     "stockName": "SBI인베스트먼트",
     "sosok": "1",
-    "closePrice": "528",
-    "compareToPreviousClosePrice": "13",
+    "closePrice": "530",
+    "compareToPreviousClosePrice": "15",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "2.52",
-    "accumulatedTradingVolume": "177,331",
-    "accumulatedTradingValue": "93",
-    "localTradedAt": "2026-12-24T15:23:26+09:00",
-    "marketValue": "425",
+    "fluctuationsRatio": "2.91",
+    "accumulatedTradingVolume": "236,958",
+    "accumulatedTradingValue": "124",
+    "localTradedAt": "2026-12-24T16:25:26+09:00",
+    "marketValue": "427",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/019550",
     "newPcUrl": "https://stock.naver.com/domestic/stock/019550",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/019550_interest.png",
-    "compareToPreviousClosePriceRaw": "13",
-    "accumulatedTradingVolumeRaw": "177331",
-    "accumulatedTradingValueRaw": "93000000",
-    "marketValueRaw": "42537250272",
-    "closePriceRaw": "528"
+    "marketValueRaw": "42698376220",
+    "closePriceRaw": "530",
+    "compareToPreviousClosePriceRaw": "15",
+    "accumulatedTradingVolumeRaw": "236958",
+    "accumulatedTradingValueRaw": "124000000"
    }
   ]
  }
