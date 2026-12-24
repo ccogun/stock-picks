@@ -4,7 +4,7 @@
    "no": 483,
    "name": "야놀자(Yanolja)",
    "totalCount": 5,
-   "changeRate": "6.26",
+   "changeRate": "6.11",
    "riseCount": 4,
    "fallCount": 1,
    "steadyCount": 0
@@ -13,10 +13,10 @@
    "no": 529,
    "name": "AI 챗봇(챗GPT 등)",
    "totalCount": 32,
-   "changeRate": "5.94",
+   "changeRate": "5.71",
    "riseCount": 16,
-   "fallCount": 14,
-   "steadyCount": 2
+   "fallCount": 15,
+   "steadyCount": 1
   }
  ],
  "detailSample": {
@@ -40,18 +40,18 @@
     "reutersCode": "027360",
     "stockName": "아주IB투자",
     "sosok": "1",
-    "closePrice": "5,200",
-    "compareToPreviousClosePrice": "1,080",
+    "closePrice": "5,170",
+    "compareToPreviousClosePrice": "1,050",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "26.21",
-    "accumulatedTradingVolume": "65,768,328",
-    "accumulatedTradingValue": "322,276",
-    "localTradedAt": "2026-12-24T17:21:22+09:00",
-    "marketValue": "6,300",
+    "fluctuationsRatio": "25.49",
+    "accumulatedTradingVolume": "66,112,055",
+    "accumulatedTradingValue": "324,060",
+    "localTradedAt": "2026-12-24T17:47:22+09:00",
+    "marketValue": "6,263",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/027360",
     "newPcUrl": "https://stock.naver.com/domestic/stock/027360",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/027360_interest.png",
-    "marketValueRaw": "629956111200",
-    "closePriceRaw": "5200",
-    "compareToPreviousClosePriceRaw": "1080",
-    "accumulatedTradingVolumeRaw": "65768328",
-    "accumulatedTradingValueRaw": "322276000000"
+    "compareToPreviousClosePriceRaw": "1050",
+    "accumulatedTradingValueRaw": "324060000000",
+    "marketValueRaw": "626321749020",
+    "accumulatedTradingVolumeRaw": "66112055",
+    "closePriceRaw": "5170"
    },
    {
     "stockType": "domestic",
@@ -104,7 +104,7 @@
     "fluctuationsRatio": "2.91",
     "accumulatedTradingVolume": "236,958",
     "accumulatedTradingValue": "124",
-    "localTradedAt": "2026-12-24T17:21:26+09:00",
+    "localTradedAt": "2026-12-24T17:47:26+09:00",
     "marketValue": "427",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/019550",
     "newPcUrl": "https://stock.naver.com/domestic/stock/019550",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/019550_interest.png",
-    "marketValueRaw": "42698376220",
-    "closePriceRaw": "530",
     "compareToPreviousClosePriceRaw": "15",
+    "accumulatedTradingValueRaw": "124000000",
+    "marketValueRaw": "42698376220",
     "accumulatedTradingVolumeRaw": "236958",
-    "accumulatedTradingValueRaw": "124000000"
+    "closePriceRaw": "530"
    }
   ]
  }
