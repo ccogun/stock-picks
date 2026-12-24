@@ -1,21 +1,21 @@
 {
  "listSample": [
   {
-   "no": 529,
-   "name": "AI 챗봇(챗GPT 등)",
-   "totalCount": 32,
-   "changeRate": "7.09",
-   "riseCount": 11,
-   "fallCount": 20,
-   "steadyCount": 1
-  },
-  {
    "no": 483,
    "name": "야놀자(Yanolja)",
    "totalCount": 5,
-   "changeRate": "6.02",
+   "changeRate": "6.26",
    "riseCount": 4,
    "fallCount": 1,
+   "steadyCount": 0
+  },
+  {
+   "no": 529,
+   "name": "AI 챗봇(챗GPT 등)",
+   "totalCount": 32,
+   "changeRate": "6.06",
+   "riseCount": 15,
+   "fallCount": 17,
    "steadyCount": 0
   }
  ],
@@ -40,18 +40,18 @@
     "reutersCode": "027360",
     "stockName": "아주IB투자",
     "sosok": "1",
-    "closePrice": "5,080",
-    "compareToPreviousClosePrice": "960",
+    "closePrice": "5,190",
+    "compareToPreviousClosePrice": "1,070",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "23.30",
-    "accumulatedTradingVolume": "47,839,664",
-    "accumulatedTradingValue": "229,445",
-    "localTradedAt": "2026-12-24T13:24:21+09:00",
-    "marketValue": "6,154",
+    "fluctuationsRatio": "25.97",
+    "accumulatedTradingVolume": "56,399,203",
+    "accumulatedTradingValue": "273,627",
+    "localTradedAt": "2026-12-24T14:20:21+09:00",
+    "marketValue": "6,287",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/027360",
     "newPcUrl": "https://stock.naver.com/domestic/stock/027360",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/027360_interest.png",
-    "closePriceRaw": "5080",
-    "compareToPreviousClosePriceRaw": "960",
-    "accumulatedTradingValueRaw": "229445000000",
-    "marketValueRaw": "615418662480",
-    "accumulatedTradingVolumeRaw": "47839664"
+    "compareToPreviousClosePriceRaw": "1070",
+    "accumulatedTradingVolumeRaw": "56399203",
+    "accumulatedTradingValueRaw": "273627000000",
+    "marketValueRaw": "628744657140",
+    "closePriceRaw": "5190"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "088350",
     "stockName": "한화생명",
     "sosok": "0",
-    "closePrice": "4,110",
-    "compareToPreviousClosePrice": "130",
+    "closePrice": "4,090",
+    "compareToPreviousClosePrice": "110",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "3.27",
-    "accumulatedTradingVolume": "3,168,364",
-    "accumulatedTradingValue": "13,146",
-    "localTradedAt": "2026-12-24T13:24:21+09:00",
-    "marketValue": "35,697",
+    "fluctuationsRatio": "2.76",
+    "accumulatedTradingVolume": "3,386,555",
+    "accumulatedTradingValue": "14,039",
+    "localTradedAt": "2026-12-24T14:20:20+09:00",
+    "marketValue": "35,523",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/088350",
     "newPcUrl": "https://stock.naver.com/domestic/stock/088350",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/088350_interest.png",
-    "closePriceRaw": "4110",
-    "compareToPreviousClosePriceRaw": "130",
-    "accumulatedTradingValueRaw": "13146000000",
-    "marketValueRaw": "3569658300000",
-    "accumulatedTradingVolumeRaw": "3168364"
+    "compareToPreviousClosePriceRaw": "110",
+    "accumulatedTradingVolumeRaw": "3386555",
+    "accumulatedTradingValueRaw": "14039000000",
+    "marketValueRaw": "3552287700000",
+    "closePriceRaw": "4090"
    }
   ]
  }
