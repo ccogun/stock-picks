@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:20+09:00",
+ "updated": "2026-12-26T01:20+09:00",
  "metric": "10거래일 시점 지수 대비 초과수익(%p), 손절 종료는 종료 시점 값",
  "overall": {
   "combined": {
@@ -20,7 +20,7 @@
   },
   "theme_cand": {
    "n": 51,
-   "open": 37,
+   "open": 39,
    "hit": 33.3,
    "avg": 0.63,
    "best": 67.37,
@@ -28,7 +28,7 @@
   },
   "theme_lead": {
    "n": 22,
-   "open": 44,
+   "open": 47,
    "hit": 9.1,
    "avg": -5.42,
    "best": 22.06,
@@ -211,11 +211,11 @@
    },
    "theme_cand": {
     "n": 0,
-    "open": 1
+    "open": 3
    },
    "theme_lead": {
     "n": 0,
-    "open": 7
+    "open": 10
    },
    "investor": {
     "n": 6,
@@ -522,7 +522,7 @@
  "byThemeLasting": {
   "하루짜리 테마": {
    "n": 9,
-   "open": 15,
+   "open": 17,
    "hit": 33.3,
    "avg": -0.81,
    "best": 13.08,
@@ -580,7 +580,7 @@
   },
   "미국 테마 ETF": {
    "n": 0,
-   "open": 1
+   "open": 3
   }
  },
  "byStyle": {
