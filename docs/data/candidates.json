@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:20+09:00",
+ "updated": "2026-12-26T00:20+09:00",
  "markets": {
   "KOSPI": {
    "phase": "after",
@@ -10,12 +10,761 @@
    "items": []
   },
   "SP500": {
-   "phase": "pre",
-   "items": []
+   "phase": "regular",
+   "items": [
+    {
+     "ticker": "CBOE",
+     "name": "Cboe Global Markets",
+     "price": 373.37,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 99.2,
+     "flow": null,
+     "stop": 353.61,
+     "target": 412.9,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.9
+    },
+    {
+     "ticker": "MRSH",
+     "name": "Marsh McLennan",
+     "price": 214.29,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 93.8,
+     "flow": null,
+     "stop": 206.01,
+     "target": 230.85,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.4
+    },
+    {
+     "ticker": "MCK",
+     "name": "McKesson",
+     "price": 1092.86,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 94.4,
+     "flow": null,
+     "stop": 1049.85,
+     "target": 1178.87,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.4
+    },
+    {
+     "ticker": "CSCO",
+     "name": "Cisco",
+     "price": 133.23,
+     "signals": [
+      "breakout"
+     ],
+     "why": [
+      "20일 고점 돌파"
+     ],
+     "rs_pct": 93.2,
+     "flow": null,
+     "stop": 124.4,
+     "target": 150.89,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.3
+    },
+    {
+     "ticker": "TKO",
+     "name": "TKO Group Holdings",
+     "price": 227.05,
+     "signals": [
+      "breakout"
+     ],
+     "why": [
+      "20일 고점 돌파"
+     ],
+     "rs_pct": 92.8,
+     "flow": null,
+     "stop": 214.47,
+     "target": 252.22,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.3
+    },
+    {
+     "ticker": "LH",
+     "name": "Labcorp",
+     "price": 381.27,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 91.6,
+     "flow": null,
+     "stop": 367.55,
+     "target": 408.72,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.2
+    },
+    {
+     "ticker": "AJG",
+     "name": "Arthur J. Gallagher & Co.",
+     "price": 286.67,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 92.4,
+     "flow": null,
+     "stop": 273.1,
+     "target": 313.82,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.2
+    },
+    {
+     "ticker": "DRI",
+     "name": "Darden Restaurants",
+     "price": 244.86,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 90.8,
+     "flow": null,
+     "stop": 232.03,
+     "target": 270.53,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.1
+    },
+    {
+     "ticker": "CRL",
+     "name": "Charles River Laboratories",
+     "price": 360.28,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 91.2,
+     "flow": null,
+     "stop": 334.8,
+     "target": 411.24,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.1
+    },
+    {
+     "ticker": "UPS",
+     "name": "United Parcel Service",
+     "price": 115.13,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 90.6,
+     "flow": null,
+     "stop": 110.29,
+     "target": 124.8,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.1
+    },
+    {
+     "ticker": "EW",
+     "name": "Edwards Lifesciences",
+     "price": 106.12,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 91.0,
+     "flow": null,
+     "stop": 101.89,
+     "target": 114.59,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.1
+    },
+    {
+     "ticker": "BRO",
+     "name": "Brown & Brown",
+     "price": 74.2,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 90.0,
+     "flow": null,
+     "stop": 71.18,
+     "target": 80.24,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.0
+    },
+    {
+     "ticker": "V",
+     "name": "Visa Inc.",
+     "price": 447.41,
+     "signals": [
+      "breakout"
+     ],
+     "why": [
+      "20일 고점 돌파"
+     ],
+     "rs_pct": 89.6,
+     "flow": null,
+     "stop": 432.02,
+     "target": 478.18,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.0
+    },
+    {
+     "ticker": "VLTO",
+     "name": "Veralto",
+     "price": 117.65,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 88.8,
+     "flow": null,
+     "stop": 113.5,
+     "target": 125.94,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.9
+    },
+    {
+     "ticker": "CME",
+     "name": "CME Group",
+     "price": 321.96,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 89.4,
+     "flow": null,
+     "stop": 311.55,
+     "target": 342.79,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.9
+    },
+    {
+     "ticker": "YUM",
+     "name": "Yum! Brands",
+     "price": 167.88,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 88.6,
+     "flow": null,
+     "stop": 161.47,
+     "target": 180.69,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.9
+    },
+    {
+     "ticker": "WTW",
+     "name": "Willis Towers Watson",
+     "price": 355.69,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 88.2,
+     "flow": null,
+     "stop": 339.5,
+     "target": 388.06,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.8
+    },
+    {
+     "ticker": "MA",
+     "name": "Mastercard",
+     "price": 685.49,
+     "signals": [
+      "breakout"
+     ],
+     "why": [
+      "20일 고점 돌파"
+     ],
+     "rs_pct": 87.6,
+     "flow": null,
+     "stop": 661.2,
+     "target": 734.07,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.8
+    },
+    {
+     "ticker": "ADP",
+     "name": "Automatic Data Processing",
+     "price": 317.59,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 87.3,
+     "flow": null,
+     "stop": 304.25,
+     "target": 344.28,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.7
+    },
+    {
+     "ticker": "OMC",
+     "name": "Omnicom Group",
+     "price": 91.25,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 86.9,
+     "flow": null,
+     "stop": 86.64,
+     "target": 100.47,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.7
+    },
+    {
+     "ticker": "EXR",
+     "name": "Extra Space Storage",
+     "price": 159.13,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 86.5,
+     "flow": null,
+     "stop": 153.76,
+     "target": 169.88,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.6
+    },
+    {
+     "ticker": "MSCI",
+     "name": "MSCI",
+     "price": 654.05,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 85.7,
+     "flow": null,
+     "stop": 628.23,
+     "target": 705.68,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.6
+    },
+    {
+     "ticker": "CPAY",
+     "name": "Corpay",
+     "price": 470.85,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 84.7,
+     "flow": null,
+     "stop": 445.55,
+     "target": 521.45,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.5
+    },
+    {
+     "ticker": "ICE",
+     "name": "Intercontinental Exchange",
+     "price": 181.88,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 84.3,
+     "flow": null,
+     "stop": 175.76,
+     "target": 194.13,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.4
+    },
+    {
+     "ticker": "ZBH",
+     "name": "Zimmer Biomet",
+     "price": 106.63,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 82.7,
+     "flow": null,
+     "stop": 101.4,
+     "target": 117.09,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.3
+    },
+    {
+     "ticker": "RSG",
+     "name": "Republic Services",
+     "price": 248.44,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 82.9,
+     "flow": null,
+     "stop": 240.42,
+     "target": 264.48,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.3
+    },
+    {
+     "ticker": "ABNB",
+     "name": "Airbnb",
+     "price": 184.62,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 83.3,
+     "flow": null,
+     "stop": 175.31,
+     "target": 203.24,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.3
+    },
+    {
+     "ticker": "FOX",
+     "name": "Fox Corporation (Class B)",
+     "price": 66.17,
+     "signals": [
+      "breakout"
+     ],
+     "why": [
+      "20일 고점 돌파"
+     ],
+     "rs_pct": 82.5,
+     "flow": null,
+     "stop": 62.69,
+     "target": 73.13,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.2
+    },
+    {
+     "ticker": "WM",
+     "name": "Waste Management",
+     "price": 241.52,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 81.7,
+     "catalysts": [
+      "자사주(중) 2027년 분기 배당 9.3% 인상(0.945$→1.0325$, 연 4.13$)·최대 30억$ 자사주 매입 승인, 24년 연속 배당"
+     ],
+     "flow": null,
+     "stop": 233.79,
+     "target": 256.98,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.2
+    },
+    {
+     "ticker": "ALL",
+     "name": "Allstate",
+     "price": 264.27,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 80.5,
+     "flow": null,
+     "stop": 254.73,
+     "target": 283.34,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.1
+    },
+    {
+     "ticker": "WEC",
+     "name": "WEC Energy Group",
+     "price": 117.86,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 80.7,
+     "flow": null,
+     "stop": 114.32,
+     "target": 124.93,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.1
+    },
+    {
+     "ticker": "FTNT",
+     "name": "Fortinet",
+     "price": 202.14,
+     "signals": [
+      "breakout"
+     ],
+     "why": [
+      "20일 고점 돌파"
+     ],
+     "rs_pct": 81.3,
+     "flow": null,
+     "stop": 184.47,
+     "target": 237.49,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.1
+    },
+    {
+     "ticker": "SPGI",
+     "name": "S&P Global",
+     "price": 470.15,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 81.5,
+     "flow": null,
+     "stop": 450.51,
+     "target": 509.42,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.1
+    }
+   ]
   },
   "NASDAQ": {
-   "phase": "pre",
-   "items": []
+   "phase": "regular",
+   "items": [
+    {
+     "ticker": "SHOP",
+     "name": "Shopify Inc.",
+     "price": 179.99,
+     "signals": [
+      "breakout"
+     ],
+     "why": [
+      "20일 고점 돌파"
+     ],
+     "rs_pct": 95.0,
+     "catalysts": [
+      "기타(약) FTSE Russell, 12/11 장 마감 후 Russell 1000 편입 + JPMorgan 2027 인터넷 최선호주 지목에 7일"
+     ],
+     "flow": null,
+     "stop": 163.09,
+     "target": 213.79,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.5
+    },
+    {
+     "ticker": "CSCO",
+     "name": "Cisco Systems, Inc.",
+     "price": 133.23,
+     "signals": [
+      "breakout"
+     ],
+     "why": [
+      "20일 고점 돌파"
+     ],
+     "rs_pct": 91.0,
+     "flow": null,
+     "stop": 124.4,
+     "target": 150.89,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 19.1
+    },
+    {
+     "ticker": "ADP",
+     "name": "Automatic Data Processing, Inc.",
+     "price": 317.59,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 88.0,
+     "flow": null,
+     "stop": 304.25,
+     "target": 344.28,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.8
+    },
+    {
+     "ticker": "ABNB",
+     "name": "Airbnb, Inc.",
+     "price": 184.62,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 86.0,
+     "flow": null,
+     "stop": 175.31,
+     "target": 203.24,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.6
+    },
+    {
+     "ticker": "FTNT",
+     "name": "Fortinet, Inc.",
+     "price": 202.14,
+     "signals": [
+      "breakout"
+     ],
+     "why": [
+      "20일 고점 돌파"
+     ],
+     "rs_pct": 85.0,
+     "flow": null,
+     "stop": 184.47,
+     "target": 237.49,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.5
+    },
+    {
+     "ticker": "AMGN",
+     "name": "Amgen Inc.",
+     "price": 476.44,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 81.0,
+     "flow": null,
+     "stop": 455.24,
+     "target": 518.85,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 18.1
+    }
+   ]
   }
  }
 }

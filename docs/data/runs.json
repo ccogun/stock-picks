@@ -1,17 +1,5 @@
 [
  {
-  "at": "2026-12-16T16:22+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "ETF_KR"
-  ],
-  "added": [
-   "KOSPI:LG디스플레이(strategy)",
-   "KOSDAQ:KBI메탈(strategy)"
-  ]
- },
- {
   "at": "2026-12-16T17:22+09:00",
   "scanned": [
    "KOSPI",
@@ -2046,6 +2034,15 @@
  },
  {
   "at": "2026-12-25T23:20+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-26T00:20+09:00",
   "scanned": [
    "SP500",
    "NASDAQ",
