@@ -1,6 +1,6 @@
 {
  "values": {
-  "swing_vol": 2.75,
+  "swing_vol": 3.0,
   "weight": {
    "breakout": -5,
    "pullback": 0,
@@ -11,7 +11,7 @@
    "reversal": 0,
    "macd": -15,
    "bollinger": 5,
-   "swing": -15,
+   "swing": -20,
    "trendline": 0,
    "zone": 0
   },
@@ -182,11 +182,25 @@
    "old": -10,
    "new": -15,
    "reason": "macd 신호 최근 28건 적중 32.1%, 평균 -1.68%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-25T12:25+09:00",
+   "param": "swing_vol",
+   "old": 2.75,
+   "new": 3.0,
+   "reason": "swing 신호 최근 13건 적중 23.1%, 평균 -6.64%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-25T12:25+09:00",
+   "param": "weight.swing",
+   "old": -15,
+   "new": -20,
+   "reason": "swing 신호 최근 13건 적중 23.1%, 평균 -6.64%p → 기준 강화"
   }
  ],
  "lastChange": {
-  "swing_vol": "2026-12-18T12:25+09:00",
-  "weight.swing": "2026-12-18T12:25+09:00",
+  "swing_vol": "2026-12-25T12:25+09:00",
+  "weight.swing": "2026-12-25T12:25+09:00",
   "flow_bonus": "2026-12-22T09:23+09:00",
   "theme_max": "2026-12-16T16:24+09:00",
   "breakout_vol": "2026-12-22T05:20+09:00",

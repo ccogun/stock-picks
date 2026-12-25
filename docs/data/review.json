@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:54+09:00",
+ "updated": "2026-12-25T12:25+09:00",
  "metric": "10거래일 시점 지수 대비 초과수익(%p), 손절 종료는 종료 시점 값",
  "overall": {
   "combined": {
@@ -672,7 +672,7 @@
    "reversal": 0,
    "macd": -15,
    "bollinger": 5,
-   "swing": -15,
+   "swing": -20,
    "trendline": 0,
    "zone": 0
   },
@@ -684,7 +684,7 @@
   "div_min_us": 0.03,
   "quality_roe_min": 0.15,
   "reversal_rsi": 30,
-  "swing_vol": 2.75,
+  "swing_vol": 3.0,
   "flow_bonus": 10,
   "pullback_in_bear": false,
   "investor_stop": 0.09,
@@ -692,20 +692,6 @@
   "theme_max": 1
  },
  "recentChanges": [
-  {
-   "at": "2026-12-16T01:20+09:00",
-   "param": "rs_min",
-   "old": 75,
-   "new": 80,
-   "reason": "조정장 차트 추천 적중 23.1% → 상대강도 기준 상향"
-  },
-  {
-   "at": "2026-12-16T16:24+09:00",
-   "param": "theme_max",
-   "old": 2,
-   "new": 1,
-   "reason": "테마 추천 평균 -2.3%p 부진 → 하루 1종목"
-  },
   {
    "at": "2026-12-17T09:32+09:00",
    "param": "weight.macd",
@@ -761,6 +747,20 @@
    "old": -10,
    "new": -15,
    "reason": "macd 신호 최근 28건 적중 32.1%, 평균 -1.68%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-25T12:25+09:00",
+   "param": "swing_vol",
+   "old": 2.75,
+   "new": 3.0,
+   "reason": "swing 신호 최근 13건 적중 23.1%, 평균 -6.64%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-25T12:25+09:00",
+   "param": "weight.swing",
+   "old": -15,
+   "new": -20,
+   "reason": "swing 신호 최근 13건 적중 23.1%, 평균 -6.64%p → 기준 강화"
   }
  ]
 }

@@ -1,22 +1,5 @@
 [
  {
-  "at": "2026-12-16T00:22+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": [
-   "SP500:Labcorp",
-   "SP500:Nasdaq, Inc.(strategy)",
-   "SP500:Eversource Energy(strategy)",
-   "SP500:Jack Henry & Associates(strategy)",
-   "NASDAQ:QUALCOMM Incorporated(strategy)",
-   "NASDAQ:Monster Beverage Corporation(strategy)",
-   "NASDAQ:Micron Technology, Inc.(strategy)"
-  ]
- },
- {
   "at": "2026-12-16T01:20+09:00",
   "scanned": [
    "SP500",
@@ -2066,6 +2049,15 @@
  },
  {
   "at": "2026-12-25T10:52+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-25T12:24+09:00",
   "scanned": [
    "KOSPI",
    "KOSDAQ",
