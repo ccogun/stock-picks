@@ -1,21 +1,5 @@
 [
  {
-  "at": "2026-12-17T00:22+09:00",
-  "scanned": [
-   "SP500",
-   "NASDAQ",
-   "ETF_US"
-  ],
-  "added": [
-   "SP500:Arch Capital Group(strategy)",
-   "SP500:Evergy(strategy)",
-   "SP500:Lennar(strategy)",
-   "NASDAQ:Intuitive Surgical, Inc.(strategy)",
-   "NASDAQ:Xcel Energy Inc.(strategy)",
-   "NASDAQ:PepsiCo, Inc.(strategy)"
-  ]
- },
- {
   "at": "2026-12-17T00:30+09:00",
   "scanned": [
    "SP500",
@@ -2040,6 +2024,15 @@
  },
  {
   "at": "2026-12-26T08:22+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-26T09:22+09:00",
   "scanned": [
    "SP500",
    "NASDAQ",
