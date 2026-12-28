@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.5,
-   "lastAt": "2026-12-27T21:50:32-05:00"
+   "last": 139.35,
+   "lastAt": "2026-12-27T21:56:41-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.5,
-   "lastAt": "2026-12-27T21:50:32-05:00"
+   "last": 139.35,
+   "lastAt": "2026-12-27T21:56:41-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.5,
-   "lastAt": "2026-12-27T21:50:32-05:00"
+   "last": 139.35,
+   "lastAt": "2026-12-27T21:56:41-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 36.99,
-   "lastAt": "2026-12-27T21:50:54-05:00"
+   "last": 36.97,
+   "lastAt": "2026-12-27T21:57:02-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 473.6,
-   "lastAt": "2026-12-27T21:50:52-05:00"
+   "last": 473.27,
+   "lastAt": "2026-12-27T21:57:01-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 473.6,
-   "lastAt": "2026-12-27T21:50:52-05:00"
-  },
-  {
-   "id": "hold-2026-12-23-KOSPI-theme-010130.KS-12240914",
-   "kind": "holding",
-   "ticker": "010130.KS",
-   "name": "고려아연",
-   "msg": "고려아연 — 절반 부분 손절: 현재 994,000원(-7.4%) · 매도 절반 · 994,000원 부근(지정가) | 1차 손절 -7% 997,890원 도달 — 절반 매도, 나머지는 -10% 965,700원에서",
-   "active": false,
-   "hitAt": "2026-12-24T09:14+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 473.27,
+   "lastAt": "2026-12-27T21:57:01-05:00"
   },
   {
    "id": "hold-2026-12-18-KOSDAQ-theme_cand-190510.KQ-12240920",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-28T11:50+09:00"
+ "checkedAt": "2026-12-28T11:57+09:00"
 }
