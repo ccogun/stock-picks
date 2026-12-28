@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-28T12:25+09:00",
+ "updated": "2026-12-28T13:23+09:00",
  "amt": 10000000,
  "all": {
   "n": 471,
-  "pnl": 3302439,
-  "pnlNet": -5138561,
-  "avg": 0.07,
+  "pnl": 2349384,
+  "pnlNet": -6091616,
+  "avg": 0.05,
   "win": 37,
   "open": 199,
-  "bench": 1.66
+  "bench": 1.65
  },
  "byMethod": {
   "chart": {
    "n": 50,
-   "pnl": -5686998,
-   "pnlNet": -6238998,
-   "avg": -1.14,
-   "win": 28,
+   "pnl": -5468990,
+   "pnlNet": -6020990,
+   "avg": -1.09,
+   "win": 30,
    "open": 18,
-   "bench": 1.04
+   "bench": 1.03
   },
   "combined": {
    "n": 21,
-   "pnl": 8016498,
-   "pnlNet": 7559498,
-   "avg": 3.82,
+   "pnl": 7914255,
+   "pnlNet": 7457255,
+   "avg": 3.77,
    "win": 48,
    "open": 7,
-   "bench": 3.96
+   "bench": 3.94
   },
   "investor": {
    "n": 14,
@@ -40,12 +40,12 @@
   },
   "strategy": {
    "n": 165,
-   "pnl": -1768719,
-   "pnlNet": -4172719,
-   "avg": -0.11,
+   "pnl": -2110246,
+   "pnlNet": -4514246,
+   "avg": -0.13,
    "win": 36,
    "open": 57,
-   "bench": 2.46
+   "bench": 2.45
   },
   "swing": {
    "n": 13,
@@ -58,41 +58,41 @@
   },
   "theme": {
    "n": 36,
-   "pnl": 974181,
-   "pnlNet": 146181,
-   "avg": 0.27,
+   "pnl": 560158,
+   "pnlNet": -267842,
+   "avg": 0.16,
    "win": 31,
    "open": 14,
-   "bench": 1.48
+   "bench": 1.47
   },
   "theme_cand": {
    "n": 95,
-   "pnl": 9095088,
-   "pnlNet": 6949088,
-   "avg": 0.96,
-   "win": 45,
+   "pnl": 7813295,
+   "pnlNet": 5667295,
+   "avg": 0.82,
+   "win": 41,
    "open": 42,
-   "bench": 0.97
+   "bench": 0.95
   },
   "theme_lead": {
    "n": 77,
-   "pnl": -1721962,
-   "pnlNet": -3362962,
-   "avg": -0.22,
-   "win": 36,
+   "pnl": -753438,
+   "pnlNet": -2394438,
+   "avg": -0.1,
+   "win": 42,
    "open": 49,
-   "bench": 0.15
+   "bench": 0.12
   }
  },
  "byRegion": {
   "KR": {
    "n": 287,
-   "pnl": 14846424,
-   "pnlNet": 8245424,
-   "avg": 0.52,
-   "win": 37,
+   "pnl": 13893369,
+   "pnlNet": 7292369,
+   "avg": 0.48,
+   "win": 38,
    "open": 119,
-   "bench": 1.87
+   "bench": 1.85
   },
   "US": {
    "n": 184,
@@ -174,7 +174,7 @@
   "swing": 0.0,
   "theme": 1.0,
   "theme_cand": 1.2,
-  "theme_lead": 0.9
+  "theme_lead": 1.0
  },
  "weightNote": "1,000만원 기준 배수. 표본이 적을수록 1배 쪽으로 당겨 계산(최소 0.5배·최대 1.5배).",
  "curve": {
@@ -325,8 +325,8 @@
    ],
    [
     "2026-12-28",
-    11020626,
-    131565454,
+    9976325,
+    129748394,
     435
    ]
   ],
@@ -477,8 +477,8 @@
    ],
    [
     "2026-12-28",
-    22666922,
-    61380563,
+    21622621,
+    59563503,
     261
    ]
   ],
@@ -638,22 +638,22 @@
  "v2": {
   "all": {
    "n": 471,
-   "old": 0.04,
-   "new": 0.25,
+   "old": 0.01,
+   "new": 0.23,
    "oldWin": 36,
    "newWin": 41
   },
   "good": {
-   "n": 79,
-   "old": -1.97,
-   "new": -0.61,
+   "n": 80,
+   "old": -2.0,
+   "new": -0.6,
    "oldWin": 28,
    "newWin": 35
   },
   "weak": {
-   "n": 392,
-   "old": 0.45,
-   "new": 0.42,
+   "n": 391,
+   "old": 0.43,
+   "new": 0.4,
    "oldWin": 38,
    "newWin": 42
   },
@@ -1128,7 +1128,7 @@
   "2026-12-28-KOSDAQ-theme_lead-950200.KQ": false,
   "2026-12-28-KOSDAQ-theme_lead-476040.KQ": false,
   "2026-12-28-KOSDAQ-theme_lead-223250.KQ": false,
-  "2026-12-28-KOSDAQ-theme_lead-175140.KQ": false,
+  "2026-12-28-KOSDAQ-theme_lead-175140.KQ": true,
   "2026-12-28-KOSDAQ-theme_lead-290560.KQ": true,
   "2026-12-28-KOSDAQ-theme_lead-060720.KQ": false,
   "2026-12-28-KOSDAQ-theme_lead-108490.KQ": false,
