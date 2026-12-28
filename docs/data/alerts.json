@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.67,
-   "lastAt": "2026-12-28T02:18:16-05:00"
+   "last": 137.35,
+   "lastAt": "2026-12-28T02:26:33-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.67,
-   "lastAt": "2026-12-28T02:18:16-05:00"
+   "last": 137.35,
+   "lastAt": "2026-12-28T02:26:33-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.67,
-   "lastAt": "2026-12-28T02:18:16-05:00"
+   "last": 137.35,
+   "lastAt": "2026-12-28T02:26:33-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 35.46,
-   "lastAt": "2026-12-28T02:18:32-05:00"
+   "last": 35.28,
+   "lastAt": "2026-12-28T02:26:36-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 466.0,
-   "lastAt": "2026-12-28T02:18:15-05:00"
+   "last": 465.35,
+   "lastAt": "2026-12-28T02:26:33-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 466.0,
-   "lastAt": "2026-12-28T02:18:15-05:00"
-  },
-  {
-   "id": "hold-2026-12-24-KOSDAQ-theme_cand-465480.KQ-12241037",
-   "kind": "holding",
-   "ticker": "465480.KQ",
-   "name": "인스피언",
-   "msg": "인스피언 — 본전 정리: 현재 6,000원(-0.8%) · 매도 남은 물량 전부 · 6,000원 부근(지정가) | 1차 익절 뒤 손절선(매수가 6,050원) 이탈 — 남은 절반 정리",
-   "active": false,
-   "hitAt": "2026-12-24T10:37+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 465.35,
+   "lastAt": "2026-12-28T02:26:33-05:00"
   },
   {
    "id": "hold-2026-12-18-KOSDAQ-theme_lead-397030.KQ-12241107",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-28T16:18+09:00"
+ "checkedAt": "2026-12-28T16:26+09:00"
 }
