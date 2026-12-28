@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "id": "121000212775",
-   "t": null,
-   "n": null,
-   "title": "[학습용 후보/참고] 6개",
-   "body": "Masco(차트) $85.40 · 손절 $79.42\nSouthwest Airlines(전략) $44.38 · 손절 $41.27\nAmerican Express(전략) $313.91 · 손절 $291.94\nEverest Group(전략) $415.01 · 손절 $385.96\nVertex Pharmaceuticals Incorporated(전략) $544.60 · 손절 $506.48\nRoper Technologies, Inc.(전략) $488.08 · 손절 $453.91\n학습용 후보 — 매수 추천 아님, Claude 승인 대상 아님(자동 점검만 통과)",
-   "tag": "blue_book",
-   "at": "2026-12-10T00:21+09:00"
-  },
-  {
    "id": "121000485276",
    "t": "AEP",
    "n": "American Electric Power Company, Inc.",
@@ -3599,6 +3590,15 @@
    "body": "5,760원 (-0.4%)\n매도 남은 물량 전부 · 5,760원 부근(지정가)\n1차 익절 뒤 손절선(매수가 5,782원) 이탈 — 남은 절반 정리",
    "tag": "small_red_triangle_down",
    "at": "2026-12-28T13:21+09:00"
+  },
+  {
+   "id": "12281341380",
+   "t": "072950.KQ",
+   "n": "빛샘전자",
+   "title": "[손절/전량 매도] 빛샘전자",
+   "body": "10,870원 (-7.2%)\n매도 전량 · 10,870원 부근(지정가)\n손절선 10,893원(-7.0%) 이탈",
+   "tag": "small_red_triangle_down",
+   "at": "2026-12-28T13:41+09:00"
   }
  ]
 }

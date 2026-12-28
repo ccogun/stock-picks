@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.83,
-   "lastAt": "2026-12-27T23:28:19-05:00"
+   "last": 138.78,
+   "lastAt": "2026-12-27T23:40:44-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.83,
-   "lastAt": "2026-12-27T23:28:19-05:00"
+   "last": 138.78,
+   "lastAt": "2026-12-27T23:40:44-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 138.83,
-   "lastAt": "2026-12-27T23:28:19-05:00"
+   "last": 138.78,
+   "lastAt": "2026-12-27T23:40:44-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 36.56,
-   "lastAt": "2026-12-27T23:28:43-05:00"
+   "last": 36.4,
+   "lastAt": "2026-12-27T23:40:47-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 471.0,
-   "lastAt": "2026-12-27T23:28:08-05:00"
+   "last": 470.61,
+   "lastAt": "2026-12-27T23:39:49-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 471.0,
-   "lastAt": "2026-12-27T23:28:08-05:00"
+   "last": 470.61,
+   "lastAt": "2026-12-27T23:39:49-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12241029",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-28T13:21+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme-072950.KQ-12281341",
+   "kind": "holding",
+   "ticker": "072950.KQ",
+   "name": "빛샘전자",
+   "msg": "빛샘전자 — 전량 손절: 현재 10,870원(-7.2%) · 매도 전량 · 10,870원 부근(지정가) | 손절선 10,893원(-7.0%) 이탈",
+   "active": false,
+   "hitAt": "2026-12-28T13:41+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-28T13:28+09:00"
+ "checkedAt": "2026-12-28T13:40+09:00"
 }
