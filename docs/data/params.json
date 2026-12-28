@@ -13,7 +13,8 @@
    "bollinger": 5,
    "swing": -20,
    "trendline": 0,
-   "zone": 0
+   "zone": -5,
+   "book_granville4": 5
   },
   "flow_bonus": 10,
   "theme_max": 1,
@@ -196,6 +197,20 @@
    "old": -15,
    "new": -20,
    "reason": "swing 신호 최근 13건 적중 23.1%, 평균 -6.64%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-29T00:24+09:00",
+   "param": "weight.zone",
+   "old": 0,
+   "new": -5,
+   "reason": "zone 신호 최근 8건 적중 37.5%, 평균 -1.17%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-29T00:24+09:00",
+   "param": "weight.book_granville4",
+   "old": 0,
+   "new": 5,
+   "reason": "book_granville4 신호 최근 9건 적중 66.7%, 평균 2.88%p → 기준 완화"
   }
  ],
  "lastChange": {
@@ -208,6 +223,8 @@
   "rs_min": "2026-12-16T01:20+09:00",
   "weight.macd": "2026-12-24T10:22+09:00",
   "weight.bollinger": "2026-12-11T01:21+09:00",
-  "investor_stop": "2026-12-18T09:30+09:00"
+  "investor_stop": "2026-12-18T09:30+09:00",
+  "weight.zone": "2026-12-29T00:24+09:00",
+  "weight.book_granville4": "2026-12-29T00:24+09:00"
  }
 }
