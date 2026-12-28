@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.86,
-   "lastAt": "2026-12-27T21:32:36-05:00"
+   "last": 139.5,
+   "lastAt": "2026-12-27T21:50:32-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.86,
-   "lastAt": "2026-12-27T21:32:36-05:00"
+   "last": 139.5,
+   "lastAt": "2026-12-27T21:50:32-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.86,
-   "lastAt": "2026-12-27T21:32:36-05:00"
+   "last": 139.5,
+   "lastAt": "2026-12-27T21:50:32-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.25,
-   "lastAt": "2026-12-27T21:32:38-05:00"
+   "last": 36.99,
+   "lastAt": "2026-12-27T21:50:54-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 474.97,
-   "lastAt": "2026-12-27T21:32:00-05:00"
+   "last": 473.6,
+   "lastAt": "2026-12-27T21:50:52-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 474.97,
-   "lastAt": "2026-12-27T21:32:00-05:00"
+   "last": 473.6,
+   "lastAt": "2026-12-27T21:50:52-05:00"
   },
   {
    "id": "hold-2026-12-23-KOSPI-theme-010130.KS-12240914",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-28T10:51+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-28-KOSDAQ-theme_cand-290270.KQ-12281151",
+   "kind": "holding",
+   "ticker": "290270.KQ",
+   "name": "휴네시온",
+   "msg": "휴네시온 — 1차 익절 (절반): 현재 5,810원(+1.9%) · 매도 절반 · 5,810원 부근(지정가) | 오늘 +3% 5,871원에 닿았어요 — 지정가를 걸어뒀으면 체결, 아니면 지금 절반 매도 · 나머지 손절선은 매수가 5,700원",
+   "active": false,
+   "hitAt": "2026-12-28T11:51+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-28T11:32+09:00"
+ "checkedAt": "2026-12-28T11:50+09:00"
 }
