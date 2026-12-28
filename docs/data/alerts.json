@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.49,
-   "lastAt": "2026-12-28T02:38:15-05:00"
+   "last": 137.48,
+   "lastAt": "2026-12-28T02:43:16-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.49,
-   "lastAt": "2026-12-28T02:38:15-05:00"
+   "last": 137.48,
+   "lastAt": "2026-12-28T02:43:16-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.49,
-   "lastAt": "2026-12-28T02:38:15-05:00"
+   "last": 137.48,
+   "lastAt": "2026-12-28T02:43:16-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 35.37,
-   "lastAt": "2026-12-28T02:38:29-05:00"
+   "last": 35.38,
+   "lastAt": "2026-12-28T02:44:30-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 466.0,
-   "lastAt": "2026-12-28T02:38:04-05:00"
+   "last": 465.12,
+   "lastAt": "2026-12-28T02:43:01-05:00"
   },
   {
    "id": "amd-265",
@@ -87,30 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 466.0,
-   "lastAt": "2026-12-28T02:38:04-05:00"
-  },
-  {
-   "id": "hold-2026-12-18-KOSDAQ-theme_lead-397030.KQ-12241107",
-   "kind": "holding",
-   "ticker": "397030.KQ",
-   "name": "에이프릴바이오",
-   "msg": "에이프릴바이오 — 전량 손절: 현재 16,710원(-7.8%) · 매도 전량 · 16,710원 부근(지정가) | 손절선 16,853원(-7.0%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-24T11:07+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-18-KOSDAQ-theme_lead-424760.KQ-12241115",
-   "kind": "holding",
-   "ticker": "424760.KQ",
-   "name": "벨로크",
-   "msg": "벨로크 — 전량 손절: 현재 2,125원(-7.5%) · 매도 전량 · 2,125원 부근(지정가) | 손절선 2,136원(-7.0%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-24T11:15+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 465.12,
+   "lastAt": "2026-12-28T02:43:01-05:00"
   },
   {
    "id": "hold-2026-12-11-KOSDAQ-theme_cand-388720.KQ-12241418",
@@ -443,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-28T16:38+09:00"
+ "checkedAt": "2026-12-28T16:44+09:00"
 }
