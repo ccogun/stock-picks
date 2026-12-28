@@ -91,17 +91,6 @@
    "lastAt": "2026-12-24T16:00:00-05:00"
   },
   {
-   "id": "hold-kw-2026-12-16-KOSPI-theme_cand-012330.KS-12240902",
-   "kind": "holding",
-   "ticker": "012330.KS",
-   "name": "현대모비스",
-   "msg": "현대모비스 — 영웅문 감시가 변경(414,500원): 현재 447,000원(+16.1%) · 자동감시주문 손절가 408,000원 → 414,500원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-24T09:02+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
    "id": "hold-2026-12-18-KOSDAQ-theme-072950.KQ-12240902",
    "kind": "holding",
    "ticker": "072950.KQ",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-28T09:34+09:00"
+ "checkedAt": "2026-12-28T09:40+09:00"
 }
