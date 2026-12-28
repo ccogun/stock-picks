@@ -91,28 +91,6 @@
    "lastAt": "2026-12-24T16:00:00-05:00"
   },
   {
-   "id": "hold-2026-12-18-KOSDAQ-theme-072950.KQ-12240902",
-   "kind": "holding",
-   "ticker": "072950.KQ",
-   "name": "빛샘전자",
-   "msg": "빛샘전자 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 11,380원(-2.8%) · 손절 10,893원(-7.0%)",
-   "active": false,
-   "hitAt": "2026-12-24T09:02+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-18-KOSDAQ-theme_cand-190510.KQ-12240902",
-   "kind": "holding",
-   "ticker": "190510.KQ",
-   "name": "나무가",
-   "msg": "나무가 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 19,580원(-0.2%) · 손절 18,251원(-7.0%)",
-   "active": false,
-   "hitAt": "2026-12-24T09:02+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
    "id": "hold-2026-12-18-KOSDAQ-theme_lead-424760.KQ-12240902",
    "kind": "holding",
    "ticker": "424760.KQ",
@@ -443,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-28T10:04+09:00"
+ "checkedAt": "2026-12-28T10:10+09:00"
 }
