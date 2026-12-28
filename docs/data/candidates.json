@@ -1,13 +1,35 @@
 {
- "updated": "2026-12-28T08:43+09:00",
+ "updated": "2026-12-28T09:28+09:00",
  "markets": {
   "KOSPI": {
-   "phase": "pre",
+   "phase": "regular",
    "items": []
   },
   "KOSDAQ": {
-   "phase": "pre",
-   "items": []
+   "phase": "regular",
+   "items": [
+    {
+     "ticker": "092870.KQ",
+     "name": "엑시콘",
+     "price": 65200.0,
+     "signals": [
+      "pullback"
+     ],
+     "why": [
+      "20일선 눌림 반등"
+     ],
+     "rs_pct": 94.0,
+     "flow": "한쪽 순매수",
+     "f5": 13256.0,
+     "i5": -39067.0,
+     "stop": 55521.9,
+     "target": 84556.2,
+     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
+     "trend": 1,
+     "support": 0,
+     "score": 24.4
+    }
+   ]
   },
   "SP500": {
    "phase": "after",
