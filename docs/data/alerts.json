@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.83,
-   "lastAt": "2026-12-28T09:34:18-05:00"
+   "last": 139.78,
+   "lastAt": "2026-12-28T09:52:13-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.83,
-   "lastAt": "2026-12-28T09:34:18-05:00"
+   "last": 139.78,
+   "lastAt": "2026-12-28T09:52:13-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.83,
-   "lastAt": "2026-12-28T09:34:18-05:00"
+   "last": 139.78,
+   "lastAt": "2026-12-28T09:52:13-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.26,
-   "lastAt": "2026-12-28T09:34:17-05:00"
+   "last": 37.23,
+   "lastAt": "2026-12-28T09:52:10-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 474.7,
-   "lastAt": "2026-12-28T09:34:17-05:00"
+   "last": 470.9,
+   "lastAt": "2026-12-28T09:52:12-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 474.7,
-   "lastAt": "2026-12-28T09:34:17-05:00"
-  },
-  {
-   "id": "hold-2026-12-11-KOSDAQ-theme_cand-388720.KQ-12241426",
-   "kind": "holding",
-   "ticker": "388720.KQ",
-   "name": "유일로보틱스",
-   "msg": "유일로보틱스 — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 61,200원(-3.6%) · 손절선 59,055원까지 3.6% 남음",
-   "active": false,
-   "hitAt": "2026-12-24T14:26+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 470.9,
+   "lastAt": "2026-12-28T09:52:12-05:00"
   },
   {
    "id": "hold-kw-2026-12-03-SP500-chart-FTNT-12242334",
@@ -431,5 +420,5 @@
    "notified": true
   }
  ],
- "checkedAt": "2026-12-28T23:34+09:00"
+ "checkedAt": "2026-12-28T23:52+09:00"
 }
