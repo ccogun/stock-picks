@@ -13,7 +13,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 141.76,
-   "lastAt": "2026-12-27T20:51:12-05:00"
+   "lastAt": "2026-12-27T20:58:59-05:00"
   },
   {
    "id": "soxx-103",
@@ -28,7 +28,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 141.76,
-   "lastAt": "2026-12-27T20:51:12-05:00"
+   "lastAt": "2026-12-27T20:58:59-05:00"
   },
   {
    "id": "soxx-87",
@@ -43,7 +43,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 141.76,
-   "lastAt": "2026-12-27T20:51:12-05:00"
+   "lastAt": "2026-12-27T20:58:59-05:00"
   },
   {
    "id": "soxl-11",
@@ -58,7 +58,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 38.77,
-   "lastAt": "2026-12-27T20:51:11-05:00"
+   "lastAt": "2026-12-27T20:58:58-05:00"
   },
   {
    "id": "amd-359",
@@ -73,7 +73,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 481.1,
-   "lastAt": "2026-12-27T20:51:11-05:00"
+   "lastAt": "2026-12-27T20:58:58-05:00"
   },
   {
    "id": "amd-265",
@@ -88,18 +88,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 481.1,
-   "lastAt": "2026-12-27T20:51:11-05:00"
-  },
-  {
-   "id": "hold-2026-12-23-KOSDAQ-theme_cand-083650.KQ-12240908",
-   "kind": "holding",
-   "ticker": "083650.KQ",
-   "name": "비에이치아이",
-   "msg": "비에이치아이 — 본전 정리: 현재 47,100원(-0.7%) · 매도 남은 물량 전부 · 47,100원 부근(지정가) | 1차 익절 뒤 손절선(매수가 47,450원) 이탈 — 남은 절반 정리",
-   "active": false,
-   "hitAt": "2026-12-24T09:08+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "lastAt": "2026-12-27T20:58:58-05:00"
   },
   {
    "id": "hold-2026-12-23-KOSPI-theme-010130.KS-12240914",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-28T10:51+09:00"
+ "checkedAt": "2026-12-28T10:58+09:00"
 }
