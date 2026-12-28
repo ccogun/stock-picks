@@ -419,7 +419,18 @@
    "hitAt": "2026-12-28T09:08+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-16-KOSPI-theme_lead-005850.KS-12280920",
+   "kind": "holding",
+   "ticker": "005850.KS",
+   "name": "에스엘",
+   "msg": "에스엘 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 51,600원(-0.9%) · 손절 48,410원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-28T09:20+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-28T09:14+09:00"
+ "checkedAt": "2026-12-28T09:20+09:00"
 }
