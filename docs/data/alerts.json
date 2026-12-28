@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.35,
-   "lastAt": "2026-12-28T02:26:33-05:00"
+   "last": 137.49,
+   "lastAt": "2026-12-28T02:38:15-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.35,
-   "lastAt": "2026-12-28T02:26:33-05:00"
+   "last": 137.49,
+   "lastAt": "2026-12-28T02:38:15-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 137.35,
-   "lastAt": "2026-12-28T02:26:33-05:00"
+   "last": 137.49,
+   "lastAt": "2026-12-28T02:38:15-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 35.28,
-   "lastAt": "2026-12-28T02:26:36-05:00"
+   "last": 35.37,
+   "lastAt": "2026-12-28T02:38:29-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 465.35,
-   "lastAt": "2026-12-28T02:26:33-05:00"
+   "last": 466.0,
+   "lastAt": "2026-12-28T02:38:04-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 465.35,
-   "lastAt": "2026-12-28T02:26:33-05:00"
+   "last": 466.0,
+   "lastAt": "2026-12-28T02:38:04-05:00"
   },
   {
    "id": "hold-2026-12-18-KOSDAQ-theme_lead-397030.KQ-12241107",
@@ -419,7 +419,29 @@
    "hitAt": "2026-12-28T16:18+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-22-KOSDAQ-theme_cand-264850.KQ-12281638",
+   "kind": "holding",
+   "ticker": "264850.KQ",
+   "name": "이랜시스",
+   "msg": "이랜시스 — 절반 부분 손절: 현재 6,120원(-3.6%) · 매도 절반 · 6,120원 부근(지정가) | 손절선까지 절반 넘게 하락 + 20일선 아래 2일 마감, 나머지 손절 5,906원",
+   "active": false,
+   "hitAt": "2026-12-28T16:38+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-24-KOSDAQ-theme_cand-101170.KQ-12281638",
+   "kind": "holding",
+   "ticker": "101170.KQ",
+   "name": "우림피티에스",
+   "msg": "우림피티에스 — 본전 정리: 현재 9,720원(-0.4%) · 매도 남은 물량 전부 · 9,720원 부근(지정가) | 1차 익절 뒤 손절선(매수가 9,760원) 이탈 — 남은 절반 정리",
+   "active": false,
+   "hitAt": "2026-12-28T16:38+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-28T16:26+09:00"
+ "checkedAt": "2026-12-28T16:38+09:00"
 }
