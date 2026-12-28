@@ -419,7 +419,40 @@
    "hitAt": "2026-12-24T23:34+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-18-KOSDAQ-theme_cand-056360.KQ-12280902",
+   "kind": "holding",
+   "ticker": "056360.KQ",
+   "name": "코위버",
+   "msg": "코위버 — 영웅문 감시가 변경(8,530원): 현재 8,270원(+5.9%) · 자동감시주문 손절가 8,220원 → 8,530원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-28T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-21-KOSPI-theme_cand-011210.KS-12280902",
+   "kind": "holding",
+   "ticker": "011210.KS",
+   "name": "현대위아",
+   "msg": "현대위아 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 54,100원(-0.5%) · 손절 50,579원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-28T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-23-KOSDAQ-theme_lead-347700.KQ-12280902",
+   "kind": "holding",
+   "ticker": "347700.KQ",
+   "name": "스피어",
+   "msg": "스피어 — 절반 부분 손절: 현재 25,800원(-9.2%) · 매도 절반 · 25,800원 부근(지정가) | 1차 손절 -7% 26,412원 도달 — 절반 매도, 나머지는 -10% 25,560원에서",
+   "active": false,
+   "hitAt": "2026-12-28T09:02+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-28T08:50+09:00"
+ "checkedAt": "2026-12-28T09:02+09:00"
 }
