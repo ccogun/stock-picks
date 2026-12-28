@@ -419,7 +419,18 @@
    "hitAt": "2026-12-28T09:20+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_cand-190510.KQ-12280934",
+   "kind": "holding",
+   "ticker": "190510.KQ",
+   "name": "나무가",
+   "msg": "나무가 — 보유 · 보유 기한(5거래일) 지남: 현재 19,650원(+0.1%) · 1차 익절 22,373원, 손절 18,251원",
+   "active": false,
+   "hitAt": "2026-12-28T09:34+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-28T09:26+09:00"
+ "checkedAt": "2026-12-28T09:34+09:00"
 }
