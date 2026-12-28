@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:54",
+ "updated": "2026-12-28T11:46",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -414,6 +414,15 @@
    "currency": "KRW",
    "price": 19990,
    "at": "2026-12-24"
+  },
+  {
+   "id": "2026-12-28-KOSDAQ-theme_cand-290270.KQ",
+   "ticker": "290270.KQ",
+   "name": "휴네시온",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 5700,
+   "at": "2026-12-28"
   }
  ],
  "history": {
@@ -1412,6 +1421,14 @@
    "by": "체결 수집기",
    "ticker": "090460.KS",
    "name": "비에이치"
+  },
+  "2026-12-28-KOSDAQ-theme_cand-290270.KQ": {
+   "price": 5700,
+   "at": "2026-12-28",
+   "u": 1798425980265,
+   "ticker": "290270.KQ",
+   "name": "휴네시온",
+   "by": "체결 수집기"
   }
  },
  "deleted": {
