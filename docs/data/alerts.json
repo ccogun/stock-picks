@@ -91,39 +91,6 @@
    "lastAt": "2026-12-24T16:00:00-05:00"
   },
   {
-   "id": "hold-2026-12-23-KOSPI-theme_lead-000150.KS-12231746",
-   "kind": "holding",
-   "ticker": "000150.KS",
-   "name": "두산",
-   "msg": "두산 — 본전 정리: 현재 667,000원(+0.0%) · 매도 남은 물량 전부 · 667,000원 부근(지정가) | 1차 익절 뒤 손절선(매수가 667,000원) 이탈 — 남은 절반 정리",
-   "active": false,
-   "hitAt": "2026-12-23T17:46+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-23-KOSPI-theme_lead-011230.KS-12231752",
-   "kind": "holding",
-   "ticker": "011230.KS",
-   "name": "삼화전자",
-   "msg": "삼화전자 — 본전 정리: 현재 2,185원(+0.0%) · 매도 남은 물량 전부 · 2,185원 부근(지정가) | 1차 익절 뒤 손절선(매수가 2,185원) 이탈 — 남은 절반 정리",
-   "active": false,
-   "hitAt": "2026-12-23T17:52+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-23-KOSDAQ-theme_lead-459550.KQ-12231758",
-   "kind": "holding",
-   "ticker": "459550.KQ",
-   "name": "알트",
-   "msg": "알트 — 1차 익절 (절반): 현재 1,288원(-0.3%) · 매도 절반 · 1,288원 부근(지정가) | 오늘 +3% 1,331원에 닿았어요 — 지정가를 걸어뒀으면 체결, 아니면 지금 절반 매도 · 나머지 손절선은 매수가 1,292원",
-   "active": false,
-   "hitAt": "2026-12-23T17:58+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
    "id": "hold-2026-12-23-KOSDAQ-theme_lead-459550.KQ-12231810",
    "kind": "holding",
    "ticker": "459550.KQ",
@@ -452,7 +419,62 @@
    "hitAt": "2026-12-28T09:02+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-11-KOSDAQ-theme_cand-388720.KQ-12280908",
+   "kind": "holding",
+   "ticker": "388720.KQ",
+   "name": "유일로보틱스",
+   "msg": "유일로보틱스 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 61,600원(-3.0%) · 손절 59,055원(-7.0%)",
+   "active": false,
+   "hitAt": "2026-12-28T09:08+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-18-KOSDAQ-theme_cand-056360.KQ-12280908",
+   "kind": "holding",
+   "ticker": "056360.KQ",
+   "name": "코위버",
+   "msg": "코위버 — 남은 물량 정리: 현재 8,300원(+6.3%) · 매도 남은 물량 전부 · 8,300원 부근(지정가) | 최고 종가 10,470원에서 2ATR 넘게 하락(추적 손절선 8,511원)",
+   "active": false,
+   "hitAt": "2026-12-28T09:08+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-21-KOSPI-theme_cand-011210.KS-12280908",
+   "kind": "holding",
+   "ticker": "011210.KS",
+   "name": "현대위아",
+   "msg": "현대위아 — 보유 · 보유 기한(5거래일) 지남: 현재 54,500원(+0.2%) · 1차 익절 62,000원, 손절 50,579원",
+   "active": false,
+   "hitAt": "2026-12-28T09:08+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-24-KOSDAQ-theme_cand-101170.KQ-12280908",
+   "kind": "holding",
+   "ticker": "101170.KQ",
+   "name": "우림피티에스",
+   "msg": "우림피티에스 — 영웅문 감시가 변경(9,760원): 현재 10,050원(+3.0%) · 자동감시주문 손절가 9,070원 → 9,760원로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-28T09:08+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-24-KOSDAQ-theme_cand-101170.KQ-12280908",
+   "kind": "holding",
+   "ticker": "101170.KQ",
+   "name": "우림피티에스",
+   "msg": "우림피티에스 — 1차 익절 (절반): 현재 10,050원(+3.0%) · 매도 절반 · 10,050원 부근(지정가) | 오늘 +3% 10,053원에 닿았어요 — 지정가를 걸어뒀으면 체결, 아니면 지금 절반 매도 · 나머지 손절선은 매수가 9,760원",
+   "active": false,
+   "hitAt": "2026-12-28T09:08+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-28T09:02+09:00"
+ "checkedAt": "2026-12-28T09:08+09:00"
 }
