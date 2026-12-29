@@ -1,17 +1,5 @@
 [
  {
-  "at": "2026-12-18T08:43+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "SP500",
-   "NASDAQ",
-   "ETF_KR",
-   "ETF_US"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-18T09:28+09:00",
   "scanned": [
    "KOSPI",
@@ -2060,5 +2048,16 @@
    "ETF_KR"
   ],
   "added": []
+ },
+ {
+  "at": "2026-12-29T14:22+09:00",
+  "scanned": [
+   "KOSPI",
+   "KOSDAQ",
+   "ETF_KR"
+  ],
+  "added": [
+   "KOSDAQ:엠플러스(테마 후보)"
+  ]
  }
 ]
