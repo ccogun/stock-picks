@@ -3183,7 +3183,321 @@
     "chg": 15.67,
     "cls": "miss"
    }
+  ],
+  "2026-12-29": [
+   {
+    "code": "322000",
+    "name": "HD현대에너지솔루션",
+    "mk": "KOSPI",
+    "chg": 27.67,
+    "cls": "theme",
+    "theme": "우주태양광(페로브스카이트 등)"
+   },
+   {
+    "code": "009830",
+    "name": "한화솔루션",
+    "mk": "KOSPI",
+    "chg": 22.03,
+    "cls": "theme",
+    "theme": "우주태양광(페로브스카이트 등)"
+   },
+   {
+    "code": "010060",
+    "name": "OCI홀딩스",
+    "mk": "KOSPI",
+    "chg": 18.33,
+    "cls": "miss"
+   },
+   {
+    "code": "475150",
+    "name": "SK이터닉스",
+    "mk": "KOSPI",
+    "chg": 13.51,
+    "cls": "theme",
+    "theme": "고체산화물 연료전지(SOFC)"
+   },
+   {
+    "code": "450080",
+    "name": "에코프로머티",
+    "mk": "KOSPI",
+    "chg": 12.98,
+    "cls": "theme",
+    "theme": "니켈"
+   },
+   {
+    "code": "272210",
+    "name": "한화시스템",
+    "mk": "KOSPI",
+    "chg": 12.84,
+    "cls": "pick",
+    "pick": "2026-12-29-KOSPI-theme_cand-272210.KS",
+    "method": "theme_cand",
+    "recDate": "2026-12-29",
+    "theme": "우주항공산업(누리호/인공위성 등)"
+   },
+   {
+    "code": "009835",
+    "name": "한화솔루션우",
+    "mk": "KOSPI",
+    "chg": 12.71,
+    "cls": "miss"
+   },
+   {
+    "code": "006400",
+    "name": "삼성SDI",
+    "mk": "KOSPI",
+    "chg": 11.18,
+    "cls": "pick",
+    "pick": "2026-12-29-KOSPI-theme_lead-006400.KS",
+    "method": "theme_lead",
+    "recDate": "2026-12-29",
+    "theme": "2차전지(생산)"
+   },
+   {
+    "code": "109070",
+    "name": "주성코퍼레이션",
+    "mk": "KOSPI",
+    "chg": 10.83,
+    "cls": "miss"
+   },
+   {
+    "code": "002020",
+    "name": "코오롱",
+    "mk": "KOSPI",
+    "chg": 10.26,
+    "cls": "pick",
+    "pick": "2026-12-24-KOSPI-theme_lead-002020.KS",
+    "method": "theme_lead",
+    "recDate": "2026-12-24",
+    "theme": "두나무(Dunamu)"
+   },
+   {
+    "code": "112610",
+    "name": "씨에스윈드",
+    "mk": "KOSPI",
+    "chg": 10.06,
+    "cls": "miss"
+   },
+   {
+    "code": "066970",
+    "name": "엘앤에프",
+    "mk": "KOSPI",
+    "chg": 9.42,
+    "cls": "miss"
+   },
+   {
+    "code": "025560",
+    "name": "미래산업",
+    "mk": "KOSPI",
+    "chg": 9.25,
+    "cls": "miss"
+   },
+   {
+    "code": "011690",
+    "name": "와이투솔루션",
+    "mk": "KOSPI",
+    "chg": 8.82,
+    "cls": "theme",
+    "theme": "로봇(산업용/협동로봇 등)"
+   },
+   {
+    "code": "006570",
+    "name": "대림통상",
+    "mk": "KOSPI",
+    "chg": 8.73,
+    "cls": "miss"
+   },
+   {
+    "code": "011930",
+    "name": "신성이엔지",
+    "mk": "KOSPI",
+    "chg": 8.44,
+    "cls": "theme",
+    "theme": "전력저장장치(ESS)"
+   },
+   {
+    "code": "336260",
+    "name": "두산퓨얼셀",
+    "mk": "KOSPI",
+    "chg": 8.41,
+    "cls": "theme",
+    "theme": "고체산화물 연료전지(SOFC)"
+   },
+   {
+    "code": "002630",
+    "name": "오리엔트바이오",
+    "mk": "KOSPI",
+    "chg": 8.11,
+    "cls": "miss"
+   },
+   {
+    "code": "0158J0",
+    "name": "제논",
+    "mk": "KOSDAQ",
+    "chg": 29.97,
+    "cls": "miss"
+   },
+   {
+    "code": "178320",
+    "name": "서진시스템",
+    "mk": "KOSDAQ",
+    "chg": 29.94,
+    "cls": "pick",
+    "pick": "2026-12-29-KOSDAQ-theme_lead-178320.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-29",
+    "theme": "고체산화물 연료전지(SOFC)"
+   },
+   {
+    "code": "405000",
+    "name": "플라즈맵",
+    "mk": "KOSDAQ",
+    "chg": 29.93,
+    "cls": "miss"
+   },
+   {
+    "code": "054090",
+    "name": "삼진엘앤디",
+    "mk": "KOSDAQ",
+    "chg": 29.89,
+    "cls": "theme",
+    "theme": "전력저장장치(ESS)"
+   },
+   {
+    "code": "290560",
+    "name": "파라택시스이더리움",
+    "mk": "KOSDAQ",
+    "chg": 29.84,
+    "cls": "pick",
+    "pick": "2026-12-28-KOSDAQ-theme_lead-290560.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-28",
+    "theme": "보안주(정보)"
+   },
+   {
+    "code": "123840",
+    "name": "뉴온",
+    "mk": "KOSDAQ",
+    "chg": 29.79,
+    "cls": "miss"
+   },
+   {
+    "code": "950200",
+    "name": "소마젠",
+    "mk": "KOSDAQ",
+    "chg": 28.68,
+    "cls": "pick",
+    "pick": "2026-12-28-KOSDAQ-theme_lead-950200.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-28",
+    "theme": "모더나(MODERNA)"
+   },
+   {
+    "code": "480200",
+    "name": "인터엑스",
+    "mk": "KOSDAQ",
+    "chg": 27.23,
+    "cls": "miss"
+   },
+   {
+    "code": "354320",
+    "name": "알멕",
+    "mk": "KOSDAQ",
+    "chg": 24.78,
+    "cls": "pick",
+    "pick": "2026-12-29-KOSDAQ-theme_lead-354320.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-29",
+    "theme": "우주항공산업(누리호/인공위성 등)"
+   },
+   {
+    "code": "208640",
+    "name": "썸에이지",
+    "mk": "KOSDAQ",
+    "chg": 24.61,
+    "cls": "miss"
+   },
+   {
+    "code": "273940",
+    "name": "데스틴파워",
+    "mk": "KOSDAQ",
+    "chg": 24.0,
+    "cls": "theme",
+    "theme": "고체산화물 연료전지(SOFC)"
+   },
+   {
+    "code": "353190",
+    "name": "휴럼",
+    "mk": "KOSDAQ",
+    "chg": 23.48,
+    "cls": "miss"
+   },
+   {
+    "code": "347700",
+    "name": "스피어",
+    "mk": "KOSDAQ",
+    "chg": 22.27,
+    "cls": "pick",
+    "pick": "2026-12-29-KOSDAQ-theme_lead-347700.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-29",
+    "theme": "스페이스X(SpaceX)"
+   },
+   {
+    "code": "486990",
+    "name": "노타",
+    "mk": "KOSDAQ",
+    "chg": 20.06,
+    "cls": "pick",
+    "pick": "2026-12-29-KOSDAQ-theme_lead-486990.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-29",
+    "theme": "지능형로봇/인공지능(AI)"
+   },
+   {
+    "code": "088280",
+    "name": "쏘닉스",
+    "mk": "KOSDAQ",
+    "chg": 19.15,
+    "cls": "miss"
+   },
+   {
+    "code": "000250",
+    "name": "삼천당제약",
+    "mk": "KOSDAQ",
+    "chg": 19.0,
+    "cls": "miss"
+   },
+   {
+    "code": "295310",
+    "name": "에이치브이엠",
+    "mk": "KOSDAQ",
+    "chg": 18.4,
+    "cls": "theme",
+    "theme": "스페이스X(SpaceX)"
+   },
+   {
+    "code": "493410",
+    "name": "넥스아이",
+    "mk": "KOSDAQ",
+    "chg": 18.35,
+    "cls": "miss"
+   },
+   {
+    "code": "087010",
+    "name": "펩트론",
+    "mk": "KOSDAQ",
+    "chg": 17.53,
+    "cls": "miss"
+   },
+   {
+    "code": "0161M0",
+    "name": "네오사피엔스",
+    "mk": "KOSDAQ",
+    "chg": 17.09,
+    "cls": "miss"
+   }
   ]
  },
- "updated": "2026-12-28T23:24+09:00"
+ "updated": "2026-12-29T16:23+09:00"
 }
