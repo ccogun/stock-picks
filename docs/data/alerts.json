@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.02,
-   "lastAt": "2026-12-29T00:07:18-05:00"
+   "last": 143.21,
+   "lastAt": "2026-12-29T00:12:33-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.02,
-   "lastAt": "2026-12-29T00:07:18-05:00"
+   "last": 143.21,
+   "lastAt": "2026-12-29T00:12:33-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.02,
-   "lastAt": "2026-12-29T00:07:18-05:00"
+   "last": 143.21,
+   "lastAt": "2026-12-29T00:12:33-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 39.77,
-   "lastAt": "2026-12-29T00:07:43-05:00"
+   "last": 39.82,
+   "lastAt": "2026-12-29T00:13:41-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 485.35,
-   "lastAt": "2026-12-29T00:06:06-05:00"
+   "last": 486.16,
+   "lastAt": "2026-12-29T00:12:33-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 485.35,
-   "lastAt": "2026-12-29T00:06:06-05:00"
+   "last": 486.16,
+   "lastAt": "2026-12-29T00:12:33-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12281051",
@@ -418,7 +418,18 @@
    "hitAt": "2026-12-29T12:05+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-21-KOSPI-theme_cand-011210.KS-12291413",
+   "kind": "holding",
+   "ticker": "011210.KS",
+   "name": "현대위아",
+   "msg": "현대위아 — 보유 · 보유 기한(5거래일) 지남: 현재 54,400원(+0.0%) · 1차 익절 62,000원, 손절 50,579원",
+   "active": false,
+   "hitAt": "2026-12-29T14:13+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-29T14:07+09:00"
+ "checkedAt": "2026-12-29T14:13+09:00"
 }
