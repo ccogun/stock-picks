@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.9,
-   "lastAt": "2026-12-28T19:11:30-05:00"
+   "last": 142.96,
+   "lastAt": "2026-12-28T19:20:03-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.9,
-   "lastAt": "2026-12-28T19:11:30-05:00"
+   "last": 142.96,
+   "lastAt": "2026-12-28T19:20:03-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 142.9,
-   "lastAt": "2026-12-28T19:11:30-05:00"
+   "last": 142.96,
+   "lastAt": "2026-12-28T19:20:03-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 39.66,
-   "lastAt": "2026-12-28T19:15:40-05:00"
+   "last": 39.73,
+   "lastAt": "2026-12-28T19:21:38-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 483.3,
-   "lastAt": "2026-12-28T19:14:50-05:00"
+   "last": 484.37,
+   "lastAt": "2026-12-28T19:20:39-05:00"
   },
   {
    "id": "amd-265",
@@ -87,52 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 483.3,
-   "lastAt": "2026-12-28T19:14:50-05:00"
-  },
-  {
-   "id": "hold-2026-12-18-KOSDAQ-theme_cand-190510.KQ-12280934",
-   "kind": "holding",
-   "ticker": "190510.KQ",
-   "name": "나무가",
-   "msg": "나무가 — 보유 · 보유 기한(5거래일) 지남: 현재 19,650원(+0.1%) · 1차 익절 22,373원, 손절 18,251원",
-   "active": false,
-   "hitAt": "2026-12-28T09:34+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-16-KOSPI-theme_lead-005850.KS-12281004",
-   "kind": "holding",
-   "ticker": "005850.KS",
-   "name": "에스엘",
-   "msg": "에스엘 — 보유 · 보유 기한(5거래일) 지남: 현재 52,100원(+0.1%) · 1차 익절 59,341원, 손절 48,410원",
-   "active": false,
-   "hitAt": "2026-12-28T10:04+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-18-KOSDAQ-theme_cand-190510.KQ-12281004",
-   "kind": "holding",
-   "ticker": "190510.KQ",
-   "name": "나무가",
-   "msg": "나무가 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 19,580원(-0.2%) · 손절 18,251원(-7.0%)",
-   "active": false,
-   "hitAt": "2026-12-28T10:04+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-11-KOSDAQ-theme_cand-388720.KQ-12281016",
-   "kind": "holding",
-   "ticker": "388720.KQ",
-   "name": "유일로보틱스",
-   "msg": "유일로보틱스 — 경계 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 61,200원(-3.6%) · 손절선 59,055원까지 3.6% 남음",
-   "active": false,
-   "hitAt": "2026-12-28T10:16+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 484.37,
+   "lastAt": "2026-12-28T19:20:39-05:00"
   },
   {
    "id": "hold-2026-12-09-KOSDAQ-theme-059120.KQ-12281032",
@@ -464,5 +420,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-29T09:15+09:00"
+ "checkedAt": "2026-12-29T09:21+09:00"
 }
