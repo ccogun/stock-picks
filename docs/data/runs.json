@@ -1,16 +1,5 @@
 [
  {
-  "at": "2026-12-18T13:20+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "ETF_KR"
-  ],
-  "added": [
-   "KOSDAQ:지투파워(테마 후보)"
-  ]
- },
- {
   "at": "2026-12-18T14:22+09:00",
   "scanned": [
    "KOSPI",
@@ -2031,6 +2020,15 @@
    "SP500",
    "NASDAQ",
    "ETF_KR",
+   "ETF_US"
+  ],
+  "added": []
+ },
+ {
+  "at": "2026-12-29T20:20+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
    "ETF_US"
   ],
   "added": []
