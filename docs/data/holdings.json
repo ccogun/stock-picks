@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:46",
+ "updated": "2026-12-29T09:54",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -350,15 +350,6 @@
    "market": "KOSPI",
    "currency": "KRW",
    "price": 289000,
-   "at": "2026-12-23"
-  },
-  {
-   "id": "2026-12-23-KOSDAQ-theme_lead-459550.KQ",
-   "ticker": "459550.KQ",
-   "name": "알트",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 1292,
    "at": "2026-12-23"
   },
   {
@@ -1375,10 +1366,14 @@
   "2026-12-23-KOSDAQ-theme_lead-459550.KQ": {
    "price": 1292,
    "at": "2026-12-23",
-   "u": 1798015965781,
+   "u": 1798505645342,
    "by": "체결 수집기",
    "ticker": "459550.KQ",
-   "name": "알트"
+   "name": "알트",
+   "sold": {
+    "price": 1280,
+    "at": "2026-12-29"
+   }
   },
   "2026-12-24-KOSDAQ-theme_cand-101170.KQ": {
    "price": 9760,
