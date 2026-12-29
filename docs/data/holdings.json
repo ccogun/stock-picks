@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:53",
+ "updated": "2026-12-29T12:54",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -296,15 +296,6 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 7678.8,
-   "at": "2026-12-23"
-  },
-  {
-   "id": "2026-12-23-KOSPI-theme_lead-004170.KS",
-   "ticker": "004170.KS",
-   "name": "신세계",
-   "market": "KOSPI",
-   "currency": "KRW",
-   "price": 289000,
    "at": "2026-12-23"
   },
   {
@@ -1324,10 +1315,14 @@
   "2026-12-23-KOSPI-theme_lead-004170.KS": {
    "price": 289000,
    "at": "2026-12-23",
-   "u": 1798015121310,
+   "u": 1798516446108,
    "by": "체결 수집기",
    "ticker": "004170.KS",
-   "name": "신세계"
+   "name": "신세계",
+   "sold": {
+    "price": 283500,
+    "at": "2026-12-29"
+   }
   },
   "2026-12-23-KOSDAQ-theme_lead-459550.KQ": {
    "price": 1292,
