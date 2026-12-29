@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-29T13:20+09:00",
+ "updated": "2026-12-29T13:26+09:00",
  "mode": "실전",
  "max": 1,
  "themes": [
   {
    "no": "559",
    "name": "고체산화물 연료전지(SOFC)",
-   "chg": 7.23,
-   "chg3": 3.1,
+   "chg": 7.16,
+   "chg3": 2.76,
    "up": 16,
    "flat": 0,
    "down": 1,
    "kind": "산업·기술",
-   "score": 8.78,
+   "score": 8.54,
    "desc": "고체산화물 연료전지(SOFC)는 수소를 연료로 세라믹과 같은 고체 산화물을 전해질로 사용하는 전지. 연료의 화학 에너지를 전기적 반응을 통해 전기 에너지로 변환시키는 장치로 대기 오염을 일으키지 않고, 전기 발생 효율이 높은 것이 특징임. 수소뿐만 아니라 가스와 같은 다양한 연료를 직접 전기로 만들 수 있고, 반대로 전기를 가스로도 변환할 수 있어 친환경 ",
    "focusHot": false,
    "hot": true,
@@ -23,25 +23,25 @@
      "name": "서진시스템",
      "ticker": "178320.KQ",
      "market": "KOSDAQ",
-     "chg": 26.49
+     "chg": 25.37
     },
     {
      "name": "데스틴파워",
      "ticker": "273940.KQ",
      "market": "KOSDAQ",
-     "chg": 23.55
+     "chg": 21.5
     },
     {
      "name": "SK이터닉스",
      "ticker": "475150.KS",
      "market": "KOSPI",
-     "chg": 11.57
+     "chg": 11.11
     },
     {
      "name": "코세스",
      "ticker": "089890.KQ",
      "market": "KOSDAQ",
-     "chg": 10.62
+     "chg": 10.23
     },
     {
      "name": "엘티씨",
@@ -53,18 +53,18 @@
      "name": "한선엔지니어링",
      "ticker": "452280.KQ",
      "market": "KOSDAQ",
-     "chg": 9.12
+     "chg": 9.03
     }
    ],
    "count": 16,
    "leaders": [
     {
      "name": "서진시스템",
-     "chg": 26.49
+     "chg": 25.37
     },
     {
      "name": "데스틴파워",
-     "chg": 23.55
+     "chg": 21.5
     }
    ],
    "cand": {
@@ -74,13 +74,13 @@
   {
    "no": "467",
    "name": "모더나(MODERNA)",
-   "chg": 6.86,
-   "chg3": 11.35,
+   "chg": 6.77,
+   "chg3": 11.34,
    "up": 4,
    "flat": 0,
    "down": 2,
    "kind": "질병·보건",
-   "score": 12.54,
+   "score": 12.44,
    "desc": "美 제약사 모더나(moderna) 관련 종목군. 코로나19 팬데믹 이후 모더나(moderna) 코로나19 백신과 관련해 부각됐으며, 코로나19 시국 이후 모더나-美 머크가 공동 개발하고 있는 암 백신 관련에서도 시장에서 부각. 모더나(mRNA) 개별 이슈 및 주가와 연동하여 움직이는 경향이 있음.",
    "focusHot": false,
    "hot": true,
@@ -97,7 +97,7 @@
      "name": "파미셀",
      "ticker": "005690.KS",
      "market": "KOSPI",
-     "chg": 7.06
+     "chg": 6.63
     },
     {
      "name": "에스티팜",
@@ -115,13 +115,13 @@
      "name": "녹십자",
      "ticker": "006280.KS",
      "market": "KOSPI",
-     "chg": -0.16
+     "chg": 0.08
     },
     {
      "name": "삼성바이오로직스",
      "ticker": "207940.KS",
      "market": "KOSPI",
-     "chg": -0.62
+     "chg": -0.48
     }
    ],
    "count": 6,
@@ -132,20 +132,20 @@
     },
     {
      "name": "파미셀",
-     "chg": 7.06
+     "chg": 6.63
     }
    ]
   },
   {
    "no": "329",
    "name": "전력저장장치(ESS)",
-   "chg": 6.63,
-   "chg3": 4.37,
-   "up": 38,
-   "flat": 1,
-   "down": 3,
+   "chg": 6.45,
+   "chg3": 4.1,
+   "up": 36,
+   "flat": 2,
+   "down": 4,
    "kind": "산업·기술",
-   "score": 8.81,
+   "score": 8.5,
    "desc": "전력저장장치(ESS : Energy Storage System)란 발전소에서 생산된 전력을 저장해 두었다가 전력이 가장 필요한 시기와 장소에 공급하여 에너지 효율을 높이는 시스템을 말함. ESS는 에너지 효율을 극대화 할 수 있을 뿐만 아니라, 전력수요의 불확실성을 해결할 수 있으며, 신재생에너지를 안정적으로 공급하는 기능도 있어 필수적인 미래 유망 사업으",
    "focusHot": false,
    "hot": true,
@@ -159,34 +159,34 @@
      "chg": 29.89
     },
     {
-     "name": "HD현대에너지솔루션",
-     "ticker": "322000.KS",
-     "market": "KOSPI",
-     "chg": 26.53
-    },
-    {
      "name": "서진시스템",
      "ticker": "178320.KQ",
      "market": "KOSDAQ",
-     "chg": 26.49
+     "chg": 25.37
+    },
+    {
+     "name": "HD현대에너지솔루션",
+     "ticker": "322000.KS",
+     "market": "KOSPI",
+     "chg": 25.0
     },
     {
      "name": "데스틴파워",
      "ticker": "273940.KQ",
      "market": "KOSDAQ",
-     "chg": 23.55
+     "chg": 21.5
     },
     {
      "name": "더블유씨피",
      "ticker": "393890.KQ",
      "market": "KOSDAQ",
-     "chg": 18.11
+     "chg": 17.17
     },
     {
      "name": "지에프아이",
      "ticker": "493330.KQ",
      "market": "KOSDAQ",
-     "chg": 14.81
+     "chg": 14.62
     }
    ],
    "count": 42,
@@ -196,21 +196,21 @@
      "chg": 29.89
     },
     {
-     "name": "HD현대에너지솔루션",
-     "chg": 26.53
+     "name": "서진시스템",
+     "chg": 25.37
     }
    ]
   },
   {
    "no": "595",
    "name": "우주태양광(페로브스카이트 등)",
-   "chg": 6.16,
-   "chg3": 6.29,
+   "chg": 5.83,
+   "chg3": 5.87,
    "up": 9,
    "flat": 0,
    "down": 1,
    "kind": "산업·기술",
-   "score": 9.3,
+   "score": 8.77,
    "desc": "우주태양광이란 우주 공간에서 태양에너지를 수집해 지상으로 전력을 전송하는 차세대 에너지 기술. 대기·기상 영향이 없는 환경에서 안정적인 발전이 가능하다는 점이 특징이며, 경량·고효율 태양전지가 핵심 기술로 부각되고 있음. 특히, 페로브스카이트 태양전지는 기존 실리콘 대비 가볍고 유연하며 고효율 구현이 가능해 우주용 태양광 소재로 주목. 글로벌 우주개발 확대",
    "focusHot": false,
    "hot": true,
@@ -221,31 +221,31 @@
      "name": "HD현대에너지솔루션",
      "ticker": "322000.KS",
      "market": "KOSPI",
-     "chg": 26.53
+     "chg": 25.0
     },
     {
      "name": "한화솔루션",
      "ticker": "009830.KS",
      "market": "KOSPI",
-     "chg": 16.52
+     "chg": 15.64
     },
     {
      "name": "대주전자재료",
      "ticker": "078600.KQ",
      "market": "KOSDAQ",
-     "chg": 10.04
+     "chg": 9.27
     },
     {
      "name": "엘케이켐",
      "ticker": "489500.KQ",
      "market": "KOSDAQ",
-     "chg": 5.79
+     "chg": 6.05
     },
     {
      "name": "석경에이티",
      "ticker": "357550.KQ",
      "market": "KOSDAQ",
-     "chg": 4.73
+     "chg": 4.55
     },
     {
      "name": "선익시스템",
@@ -258,24 +258,24 @@
    "leaders": [
     {
      "name": "HD현대에너지솔루션",
-     "chg": 26.53
+     "chg": 25.0
     },
     {
      "name": "한화솔루션",
-     "chg": 16.52
+     "chg": 15.64
     }
    ]
   },
   {
    "no": "584",
    "name": "스페이스X(SpaceX)",
-   "chg": 5.93,
-   "chg3": 6.63,
+   "chg": 5.65,
+   "chg3": 6.2,
    "up": 13,
    "flat": 0,
    "down": 1,
    "kind": "산업·기술",
-   "score": 9.24,
+   "score": 8.75,
    "desc": "일론 머스크가 화성 진출을 목표로 2002년 설립한 미국의 우주 발사체·인프라·수송 기업. 스페이스X(SpaceX)의 사업 구조는 크게 재사용 로켓 발사, 위성 인터넷 서비스 두 축으로 구성되어 있음. 스페이스X가 기업공개(IPO)를 추진함에 따라 우주 발사·위성·통신·소재·지분 보유 등으로 부각된 종목군. 스페이스X(SPCX)는 2026년6월 나스닥시장에",
    "focusHot": false,
    "hot": true,
@@ -286,61 +286,61 @@
      "name": "스피어",
      "ticker": "347700.KQ",
      "market": "KOSDAQ",
-     "chg": 22.42
+     "chg": 20.63
     },
     {
      "name": "에이치브이엠",
      "ticker": "295310.KQ",
      "market": "KOSDAQ",
-     "chg": 15.68
+     "chg": 15.95
     },
     {
      "name": "와이제이링크",
      "ticker": "209640.KQ",
      "market": "KOSDAQ",
-     "chg": 7.67
+     "chg": 7.94
     },
     {
      "name": "센서뷰",
      "ticker": "321370.KQ",
      "market": "KOSDAQ",
-     "chg": 7.05
-    },
-    {
-     "name": "나노팀",
-     "ticker": "417010.KQ",
-     "market": "KOSDAQ",
-     "chg": 6.71
+     "chg": 7.21
     },
     {
      "name": "켄코아에어로스페이스",
      "ticker": "274090.KQ",
      "market": "KOSDAQ",
-     "chg": 6.69
+     "chg": 6.53
+    },
+    {
+     "name": "미래에셋증권",
+     "ticker": "006800.KS",
+     "market": "KOSPI",
+     "chg": 6.16
     }
    ],
    "count": 14,
    "leaders": [
     {
      "name": "스피어",
-     "chg": 22.42
+     "chg": 20.63
     },
     {
      "name": "에이치브이엠",
-     "chg": 15.68
+     "chg": 15.95
     }
    ]
   },
   {
    "no": "579",
    "name": "2차전지(나트륨이온)",
-   "chg": 5.68,
-   "chg3": -0.02,
+   "chg": 5.59,
+   "chg3": -0.39,
    "up": 8,
    "flat": 0,
    "down": 0,
    "kind": "산업·기술",
-   "score": 5.67,
+   "score": 5.39,
    "desc": "기존 리튬이온 배터리의 대안으로 주목받는 차세대 2차전지인 나트륨이온(소듐이온) 배터리 관련 업체. 리튬 대신 나트륨을 사용하여 에너지 저장 및 전송 효율을 높이고, 안정성 및 경제성을 향상시킨 전지. 리튬보다 저렴하고 자원이 풍부해 가격 경쟁력이 높으며, 에너지밀도는 낮지만, 저온에서도 안정적인 편임.",
    "focusHot": false,
    "hot": true,
@@ -351,19 +351,13 @@
      "name": "더블유씨피",
      "ticker": "393890.KQ",
      "market": "KOSDAQ",
-     "chg": 18.11
+     "chg": 17.17
     },
     {
      "name": "삼성SDI",
      "ticker": "006400.KS",
      "market": "KOSPI",
-     "chg": 9.69
-    },
-    {
-     "name": "에코프로비엠",
-     "ticker": "247540.KQ",
-     "market": "KOSDAQ",
-     "chg": 5.86
+     "chg": 9.21
     },
     {
      "name": "메가터치",
@@ -372,40 +366,46 @@
      "chg": 5.76
     },
     {
+     "name": "에코프로비엠",
+     "ticker": "247540.KQ",
+     "market": "KOSDAQ",
+     "chg": 5.45
+    },
+    {
      "name": "에코프로",
      "ticker": "086520.KQ",
      "market": "KOSDAQ",
-     "chg": 5.15
+     "chg": 4.57
     },
     {
      "name": "나인테크",
      "ticker": "267320.KQ",
      "market": "KOSDAQ",
-     "chg": 4.51
+     "chg": 4.28
     }
    ],
    "count": 8,
    "leaders": [
     {
      "name": "더블유씨피",
-     "chg": 18.11
+     "chg": 17.17
     },
     {
      "name": "삼성SDI",
-     "chg": 9.69
+     "chg": 9.21
     }
    ]
   },
   {
    "no": "99",
    "name": "지능형로봇/인공지능(AI)",
-   "chg": 3.15,
-   "chg3": 2.39,
-   "up": 54,
+   "chg": 3.02,
+   "chg3": 2.32,
+   "up": 56,
    "flat": 3,
-   "down": 15,
+   "down": 13,
    "kind": "산업·기술",
-   "score": 4.34,
+   "score": 4.18,
    "watch": {
     "why": "CES 2027(1월 초, 라스베이거스) 휴머노이드 대거 공개 기대 — 12/11 급락장에도 로봇주 강세(뉴스핌 12/11)",
     "until": "2027-01-10",
@@ -420,31 +420,31 @@
      "name": "노타",
      "ticker": "486990.KQ",
      "market": "KOSDAQ",
-     "chg": 22.72
-    },
-    {
-     "name": "에스투더블유",
-     "ticker": "488280.KQ",
-     "market": "KOSDAQ",
-     "chg": 12.37
-    },
-    {
-     "name": "마키나락스",
-     "ticker": "477850.KQ",
-     "market": "KOSDAQ",
-     "chg": 10.13
-    },
-    {
-     "name": "씨메스로보틱스",
-     "ticker": "475400.KQ",
-     "market": "KOSDAQ",
-     "chg": 8.93
+     "chg": 22.46
     },
     {
      "name": "클로봇",
      "ticker": "466100.KQ",
      "market": "KOSDAQ",
-     "chg": 8.07
+     "chg": 12.4
+    },
+    {
+     "name": "에스투더블유",
+     "ticker": "488280.KQ",
+     "market": "KOSDAQ",
+     "chg": 11.43
+    },
+    {
+     "name": "씨메스로보틱스",
+     "ticker": "475400.KQ",
+     "market": "KOSDAQ",
+     "chg": 10.71
+    },
+    {
+     "name": "마키나락스",
+     "ticker": "477850.KQ",
+     "market": "KOSDAQ",
+     "chg": 9.82
     },
     {
      "name": "유디엠텍",
@@ -457,11 +457,11 @@
    "leaders": [
     {
      "name": "노타",
-     "chg": 22.72
+     "chg": 22.46
     },
     {
-     "name": "에스투더블유",
-     "chg": 12.37
+     "name": "클로봇",
+     "chg": 12.4
     }
    ],
    "picked": [
@@ -471,13 +471,13 @@
   {
    "no": "480",
    "name": "메타버스(Metaverse)",
-   "chg": 1.32,
-   "chg3": -0.7,
-   "up": 30,
-   "flat": 2,
+   "chg": 1.21,
+   "chg3": -0.77,
+   "up": 29,
+   "flat": 3,
    "down": 13,
    "kind": "산업·기술",
-   "score": 0.97,
+   "score": 0.82,
    "focus": "소프트웨어",
    "focusHot": true,
    "desc": "메타버스(Metaverse)는 가상공간과 현실세계를 각각 의미하는 메타(Meta)와 유니버스(Universe)의 합성어로 아바타 등을 활용해 소통할 수 있는 가상 세계를 의미. 가상현실(VR)보다 진보된 개념으로 웹과 인터넷 등의 가상세계가 현실세계에 흡수된 형태. 3차원의 가상세계를 구축하고 활용하는 서비스로 정치, 경제, 사회, 문화 등 전방위적으로 현",
@@ -487,48 +487,48 @@
      "name": "코세스",
      "ticker": "089890.KQ",
      "market": "KOSDAQ",
-     "chg": 10.62
-    },
-    {
-     "name": "미투온",
-     "ticker": "201490.KQ",
-     "market": "KOSDAQ",
-     "chg": 7.8
-    },
-    {
-     "name": "이랜텍",
-     "ticker": "054210.KQ",
-     "market": "KOSDAQ",
-     "chg": 7.62
+     "chg": 10.23
     },
     {
      "name": "비트맥스",
      "ticker": "377030.KQ",
      "market": "KOSDAQ",
-     "chg": 6.59
+     "chg": 8.66
     },
     {
-     "name": "셀바스AI",
-     "ticker": "108860.KQ",
+     "name": "미투온",
+     "ticker": "201490.KQ",
      "market": "KOSDAQ",
-     "chg": 5.37
+     "chg": 7.35
     },
     {
-     "name": "씨이랩",
-     "ticker": "189330.KQ",
+     "name": "이랜텍",
+     "ticker": "054210.KQ",
      "market": "KOSDAQ",
-     "chg": 4.99
+     "chg": 6.95
+    },
+    {
+     "name": "버넥트",
+     "ticker": "438700.KQ",
+     "market": "KOSDAQ",
+     "chg": 5.09
+    },
+    {
+     "name": "케이쓰리아이",
+     "ticker": "431190.KQ",
+     "market": "KOSDAQ",
+     "chg": 5.05
     }
    ],
    "count": 45,
    "leaders": [
     {
      "name": "코세스",
-     "chg": 10.62
+     "chg": 10.23
     },
     {
-     "name": "미투온",
-     "chg": 7.8
+     "name": "비트맥스",
+     "chg": 8.66
     }
    ],
    "cand": {
@@ -538,13 +538,13 @@
   {
    "no": "587",
    "name": "피지컬 AI/휴머노이드 로봇",
-   "chg": 2.4,
-   "chg3": 2.72,
+   "chg": 2.35,
+   "chg3": 2.77,
    "up": 35,
-   "flat": 2,
-   "down": 11,
+   "flat": 1,
+   "down": 12,
    "kind": "산업·기술",
-   "score": 3.76,
+   "score": 3.74,
    "watch": {
     "why": "CES 2027(1월 초, 라스베이거스) 휴머노이드 대거 공개 기대 — 12/11 급락장에도 로봇주 강세(뉴스핌 12/11)",
     "until": "2027-01-10",
@@ -556,51 +556,51 @@
    "hot": false,
    "top": [
     {
+     "name": "클로봇",
+     "ticker": "466100.KQ",
+     "market": "KOSDAQ",
+     "chg": 12.4
+    },
+    {
      "name": "에이엘로봇",
      "ticker": "471800.KQ",
      "market": "KOSDAQ",
      "chg": 12.31
     },
     {
+     "name": "씨메스로보틱스",
+     "ticker": "475400.KQ",
+     "market": "KOSDAQ",
+     "chg": 10.71
+    },
+    {
      "name": "에스오에스랩",
      "ticker": "464080.KQ",
      "market": "KOSDAQ",
-     "chg": 10.76
+     "chg": 10.55
     },
     {
      "name": "마키나락스",
      "ticker": "477850.KQ",
      "market": "KOSDAQ",
-     "chg": 10.13
+     "chg": 9.82
     },
     {
-     "name": "씨메스로보틱스",
-     "ticker": "475400.KQ",
+     "name": "알에스오토메이션",
+     "ticker": "140670.KQ",
      "market": "KOSDAQ",
-     "chg": 8.93
-    },
-    {
-     "name": "클로봇",
-     "ticker": "466100.KQ",
-     "market": "KOSDAQ",
-     "chg": 8.07
-    },
-    {
-     "name": "아이엘",
-     "ticker": "307180.KQ",
-     "market": "KOSDAQ",
-     "chg": 5.53
+     "chg": 6.18
     }
    ],
    "count": 46,
    "leaders": [
     {
-     "name": "에이엘로봇",
-     "chg": 12.31
+     "name": "클로봇",
+     "chg": 12.4
     },
     {
-     "name": "에스오에스랩",
-     "chg": 10.76
+     "name": "에이엘로봇",
+     "chg": 12.31
     }
    ],
    "cand": {
@@ -610,13 +610,13 @@
   {
    "no": "505",
    "name": "로봇(산업용/협동로봇 등)",
-   "chg": 2.37,
-   "chg3": 1.63,
-   "up": 66,
-   "flat": 2,
-   "down": 13,
+   "chg": 2.2,
+   "chg3": 1.49,
+   "up": 63,
+   "flat": 0,
+   "down": 18,
    "kind": "산업·기술",
-   "score": 3.19,
+   "score": 2.95,
    "watch": {
     "why": "CES 2027(1월 초, 라스베이거스) 휴머노이드 대거 공개 기대 — 12/11 급락장에도 로봇주 강세(뉴스핌 12/11)",
     "until": "2027-01-10",
@@ -631,7 +631,13 @@
      "name": "KH바텍",
      "ticker": "060720.KQ",
      "market": "KOSDAQ",
-     "chg": 12.87
+     "chg": 12.6
+    },
+    {
+     "name": "클로봇",
+     "ticker": "466100.KQ",
+     "market": "KOSDAQ",
+     "chg": 12.4
     },
     {
      "name": "에이엘로봇",
@@ -640,16 +646,10 @@
      "chg": 12.31
     },
     {
-     "name": "클로봇",
-     "ticker": "466100.KQ",
+     "name": "에스피시스템스",
+     "ticker": "317830.KQ",
      "market": "KOSDAQ",
-     "chg": 8.07
-    },
-    {
-     "name": "와이투솔루션",
-     "ticker": "011690.KS",
-     "market": "KOSPI",
-     "chg": 8.01
+     "chg": 8.57
     },
     {
      "name": "코스모로보틱스",
@@ -658,21 +658,21 @@
      "chg": 7.9
     },
     {
-     "name": "대성하이텍",
-     "ticker": "129920.KQ",
-     "market": "KOSDAQ",
-     "chg": 7.66
+     "name": "와이투솔루션",
+     "ticker": "011690.KS",
+     "market": "KOSPI",
+     "chg": 7.81
     }
    ],
    "count": 80,
    "leaders": [
     {
      "name": "KH바텍",
-     "chg": 12.87
+     "chg": 12.6
     },
     {
-     "name": "에이엘로봇",
-     "chg": 12.31
+     "name": "클로봇",
+     "chg": 12.4
     }
    ],
    "cand": {
@@ -682,13 +682,13 @@
   {
    "no": "108",
    "name": "백신/진단시약/방역(신종플루, AI 등)",
-   "chg": 0.97,
-   "chg3": 0.24,
-   "up": 27,
-   "flat": 1,
-   "down": 13,
+   "chg": 0.92,
+   "chg3": 0.22,
+   "up": 25,
+   "flat": 2,
+   "down": 14,
    "kind": "질병·보건",
-   "score": 1.09,
+   "score": 1.03,
    "watch": {
     "why": "질병청 2026-27절기 독감 유행주의보(9/11) 발령 중, 11/6 발생 재증가 발표 — 겨울 정점 대비",
     "until": "2027-01-31",
@@ -701,13 +701,13 @@
      "name": "바이오니아",
      "ticker": "064550.KQ",
      "market": "KOSDAQ",
-     "chg": 11.61
+     "chg": 11.03
     },
     {
      "name": "아리바이오랩",
      "ticker": "261780.KQ",
      "market": "KOSDAQ",
-     "chg": 8.53
+     "chg": 8.64
     },
     {
      "name": "인벤티지랩",
@@ -719,30 +719,30 @@
      "name": "랩지노믹스",
      "ticker": "084650.KQ",
      "market": "KOSDAQ",
-     "chg": 5.29
+     "chg": 5.06
     },
     {
      "name": "파루",
      "ticker": "043200.KQ",
      "market": "KOSDAQ",
-     "chg": 4.09
+     "chg": 4.36
     },
     {
-     "name": "프로티아",
-     "ticker": "303360.KQ",
+     "name": "수젠텍",
+     "ticker": "253840.KQ",
      "market": "KOSDAQ",
-     "chg": 3.29
+     "chg": 3.16
     }
    ],
    "count": 41,
    "leaders": [
     {
      "name": "바이오니아",
-     "chg": 11.61
+     "chg": 11.03
     },
     {
      "name": "아리바이오랩",
-     "chg": 8.53
+     "chg": 8.64
     }
    ],
    "cand": {
@@ -754,62 +754,62 @@
   {
    "name": "한화에어로스페이스",
    "theme": "지능형로봇/인공지능(AI)",
-   "chg": 3.9,
-   "score": 33.7
+   "chg": 3.7,
+   "score": 33.5
+  },
+  {
+   "name": "한라캐스트",
+   "theme": "지능형로봇/인공지능(AI)",
+   "chg": 0.5,
+   "score": 33.1
   },
   {
    "name": "슈어소프트테크",
    "theme": "피지컬 AI/휴머노이드 로봇",
    "chg": 5.1,
-   "score": 33.3
-  },
-  {
-   "name": "한라캐스트",
-   "theme": "지능형로봇/인공지능(AI)",
-   "chg": 0.9,
-   "score": 33.3
+   "score": 32.9
   },
   {
    "name": "현대차",
    "theme": "피지컬 AI/휴머노이드 로봇",
    "chg": 2.8,
-   "score": 32.7
+   "score": 32.6
   },
   {
    "name": "한라캐스트",
    "theme": "피지컬 AI/휴머노이드 로봇",
-   "chg": 0.9,
-   "score": 32.3
-  },
-  {
-   "name": "마키나락스",
-   "theme": "지능형로봇/인공지능(AI)",
-   "chg": 10.1,
-   "score": 32.0
-  },
-  {
-   "name": "LIG디펜스앤에어로스페이스",
-   "theme": "로봇(산업용/협동로봇 등)",
-   "chg": 4.1,
-   "score": 31.4
+   "chg": 0.5,
+   "score": 32.5
   },
   {
    "name": "이랜시스",
    "theme": "피지컬 AI/휴머노이드 로봇",
-   "chg": 5.1,
-   "score": 31.4
+   "chg": 4.9,
+   "score": 32.2
+  },
+  {
+   "name": "마키나락스",
+   "theme": "지능형로봇/인공지능(AI)",
+   "chg": 9.8,
+   "score": 31.3
+  },
+  {
+   "name": "현대글로비스",
+   "theme": "피지컬 AI/휴머노이드 로봇",
+   "chg": 1.1,
+   "score": 31.0
+  },
+  {
+   "name": "LIG디펜스앤에어로스페이스",
+   "theme": "로봇(산업용/협동로봇 등)",
+   "chg": 3.4,
+   "score": 30.9
   },
   {
    "name": "한라캐스트",
    "theme": "로봇(산업용/협동로봇 등)",
-   "chg": 0.9,
-   "score": 31.2
-  },
-  {
-   "name": "인탑스",
-   "theme": "로봇(산업용/협동로봇 등)",
-   "chg": 3.9,
-   "score": 30.9
+   "chg": 0.5,
+   "score": 30.7
   }
  ]
 }
