@@ -4,7 +4,7 @@
    "no": 559,
    "name": "고체산화물 연료전지(SOFC)",
    "totalCount": 17,
-   "changeRate": "8.58",
+   "changeRate": "8.87",
    "riseCount": 17,
    "fallCount": 0,
    "steadyCount": 0
@@ -13,7 +13,7 @@
    "no": 595,
    "name": "우주태양광(페로브스카이트 등)",
    "totalCount": 10,
-   "changeRate": "7.74",
+   "changeRate": "7.91",
    "riseCount": 10,
    "fallCount": 0,
    "steadyCount": 0
@@ -50,7 +50,7 @@
     "fluctuationsRatio": "28.68",
     "accumulatedTradingVolume": "4,449,111",
     "accumulatedTradingValue": "28,485",
-    "localTradedAt": "2026-12-29T16:22:24+09:00",
+    "localTradedAt": "2026-12-29T17:22:25+09:00",
     "marketValue": "1,295",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/950200",
     "newPcUrl": "https://stock.naver.com/domestic/stock/950200",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/950200_interest.png",
-    "closePriceRaw": "6730",
-    "marketValueRaw": "129458636690",
     "compareToPreviousClosePriceRaw": "1500",
+    "accumulatedTradingValueRaw": "28485000000",
     "accumulatedTradingVolumeRaw": "4449111",
-    "accumulatedTradingValueRaw": "28485000000"
+    "marketValueRaw": "129458636690",
+    "closePriceRaw": "6730"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "005690",
     "stockName": "파미셀",
     "sosok": "0",
-    "closePrice": "10,040",
-    "compareToPreviousClosePrice": "570",
+    "closePrice": "10,080",
+    "compareToPreviousClosePrice": "610",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "6.02",
-    "accumulatedTradingVolume": "631,135",
-    "accumulatedTradingValue": "6,233",
-    "localTradedAt": "2026-12-29T16:22:25+09:00",
-    "marketValue": "6,024",
+    "fluctuationsRatio": "6.44",
+    "accumulatedTradingVolume": "637,805",
+    "accumulatedTradingValue": "6,300",
+    "localTradedAt": "2026-12-29T17:22:24+09:00",
+    "marketValue": "6,048",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/005690",
     "newPcUrl": "https://stock.naver.com/domestic/stock/005690",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/005690_interest.png",
-    "closePriceRaw": "10040",
-    "marketValueRaw": "602440300560",
-    "compareToPreviousClosePriceRaw": "570",
-    "accumulatedTradingVolumeRaw": "631135",
-    "accumulatedTradingValueRaw": "6233000000"
+    "compareToPreviousClosePriceRaw": "610",
+    "accumulatedTradingValueRaw": "6300000000",
+    "accumulatedTradingVolumeRaw": "637805",
+    "marketValueRaw": "604840461120",
+    "closePriceRaw": "10080"
    }
   ]
  }
