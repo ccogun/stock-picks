@@ -12,7 +12,7 @@
    "macd": -15,
    "bollinger": 5,
    "swing": -20,
-   "trendline": 0,
+   "trendline": -5,
    "zone": -5,
    "book_granville4": 5
   },
@@ -240,6 +240,13 @@
    "old": 0,
    "new": -5,
    "reason": "pullback 신호 최근 23건 적중 39.1%, 평균 -0.19%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-30T05:20+09:00",
+   "param": "weight.trendline",
+   "old": 0,
+   "new": -5,
+   "reason": "trendline 신호 최근 21건 적중 19.0%, 평균 -0.51%p → 기준 강화"
   }
  ],
  "lastChange": {
@@ -256,6 +263,7 @@
   "weight.zone": "2026-12-29T00:24+09:00",
   "weight.book_granville4": "2026-12-29T00:24+09:00",
   "pullback_vol": "2026-12-30T00:20+09:00",
-  "weight.pullback": "2026-12-30T00:20+09:00"
+  "weight.pullback": "2026-12-30T00:20+09:00",
+  "weight.trendline": "2026-12-30T05:20+09:00"
  }
 }

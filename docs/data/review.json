@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:20+09:00",
+ "updated": "2026-12-30T05:20+09:00",
  "metric": "10거래일 시점 지수 대비 초과수익(%p), 손절 종료는 종료 시점 값",
  "overall": {
   "combined": {
@@ -51,10 +51,10 @@
    "worst": -22.84
   },
   "strategy": {
-   "n": 149,
-   "open": 16,
-   "hit": 35.6,
-   "avg": -0.92,
+   "n": 150,
+   "open": 15,
+   "hit": 35.3,
+   "avg": -1.01,
    "best": 45.58,
    "worst": -24.11
   },
@@ -284,10 +284,10 @@
     "worst": -10.31
    },
    "strategy": {
-    "n": 47,
-    "open": 6,
-    "hit": 31.9,
-    "avg": -1.16,
+    "n": 48,
+    "open": 5,
+    "hit": 31.2,
+    "avg": -1.42,
     "best": 20.34,
     "worst": -15.37
    },
@@ -443,10 +443,10 @@
    "worst": -0.79
   },
   "trendline": {
-   "n": 52,
-   "open": 10,
-   "hit": 30.8,
-   "avg": -0.64,
+   "n": 53,
+   "open": 9,
+   "hit": 30.2,
+   "avg": -0.89,
    "best": 37.39,
    "worst": -21.74
   },
@@ -493,10 +493,10 @@
  },
  "byRegime": {
   "하락": {
-   "n": 168,
-   "open": 35,
-   "hit": 33.9,
-   "avg": -0.9,
+   "n": 169,
+   "open": 34,
+   "hit": 33.7,
+   "avg": -0.97,
    "best": 67.37,
    "worst": -26.98
   },
@@ -651,7 +651,7 @@
    "worst": -17.75
   }
  },
- "stopOuts": 175,
+ "stopOuts": 176,
  "params": {
   "rs_min": 80,
   "rs_min_bear": 85,
@@ -673,7 +673,7 @@
    "macd": -15,
    "bollinger": 5,
    "swing": -20,
-   "trendline": 0,
+   "trendline": -5,
    "zone": -5,
    "book_granville4": 5
   },
@@ -693,13 +693,6 @@
   "theme_max": 1
  },
  "recentChanges": [
-  {
-   "at": "2026-12-22T09:23+09:00",
-   "param": "flow_bonus",
-   "old": 5,
-   "new": 10,
-   "reason": "수급 동반 종목이 평균 +5.8%p 우수 → 가산점 상향"
-  },
   {
    "at": "2026-12-24T10:22+09:00",
    "param": "weight.macd",
@@ -762,6 +755,13 @@
    "old": 0,
    "new": -5,
    "reason": "pullback 신호 최근 23건 적중 39.1%, 평균 -0.19%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-30T05:20+09:00",
+   "param": "weight.trendline",
+   "old": 0,
+   "new": -5,
+   "reason": "trendline 신호 최근 21건 적중 19.0%, 평균 -0.51%p → 기준 강화"
   }
  ]
 }
