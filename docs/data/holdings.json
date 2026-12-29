@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:23",
+ "updated": "2026-12-29T09:09",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -350,15 +350,6 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 28400,
-   "at": "2026-12-23"
-  },
-  {
-   "id": "2026-12-23-KOSPI-theme_lead-011230.KS",
-   "ticker": "011230.KS",
-   "name": "삼화전자",
-   "market": "KOSPI",
-   "currency": "KRW",
-   "price": 2185,
    "at": "2026-12-23"
   },
   {
@@ -1369,10 +1360,14 @@
   "2026-12-23-KOSPI-theme_lead-011230.KS": {
    "price": 2185,
    "at": "2026-12-23",
-   "u": 1798015092593,
+   "u": 1798502998288,
    "by": "체결 수집기",
    "ticker": "011230.KS",
-   "name": "삼화전자"
+   "name": "삼화전자",
+   "sold": {
+    "price": 2285,
+    "at": "2026-12-29"
+   }
   },
   "2026-12-23-KOSPI-theme_lead-004170.KS": {
    "price": 289000,
