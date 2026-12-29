@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.2,
-   "lastAt": "2026-12-29T01:30:39-05:00"
+   "last": 143.25,
+   "lastAt": "2026-12-29T01:33:36-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.2,
-   "lastAt": "2026-12-29T01:30:39-05:00"
+   "last": 143.25,
+   "lastAt": "2026-12-29T01:33:36-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.2,
-   "lastAt": "2026-12-29T01:30:39-05:00"
+   "last": 143.25,
+   "lastAt": "2026-12-29T01:33:36-05:00"
   },
   {
    "id": "soxl-11",
@@ -58,7 +58,7 @@
    "hitPrice": null,
    "notified": false,
    "last": 39.88,
-   "lastAt": "2026-12-29T01:31:49-05:00"
+   "lastAt": "2026-12-29T01:37:43-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 486.79,
-   "lastAt": "2026-12-29T01:31:45-05:00"
+   "last": 487.01,
+   "lastAt": "2026-12-29T01:37:37-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 486.79,
-   "lastAt": "2026-12-29T01:31:45-05:00"
-  },
-  {
-   "id": "hold-kw-2026-12-24-KOSPI-theme_lead-090460.KS-12281321",
-   "kind": "holding",
-   "ticker": "090460.KS",
-   "name": "비에이치",
-   "msg": "비에이치 — 영웅문 감시가 변경(19,990원): 현재 20,650원(+3.3%) · 자동감시주문 손절가 18,590원 → 19,990원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-28T13:21+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 487.01,
+   "lastAt": "2026-12-29T01:37:37-05:00"
   },
   {
    "id": "hold-2026-12-24-KOSPI-theme_lead-090460.KS-12281321",
@@ -431,5 +420,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-29T15:31+09:00"
+ "checkedAt": "2026-12-29T15:37+09:00"
 }
