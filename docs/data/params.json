@@ -3,7 +3,7 @@
   "swing_vol": 3.0,
   "weight": {
    "breakout": -10,
-   "pullback": 0,
+   "pullback": -5,
    "ext": 0,
    "value": 0,
    "dividend": 0,
@@ -20,7 +20,8 @@
   "theme_max": 1,
   "breakout_vol": 2.5,
   "rs_min": 80,
-  "investor_stop": 0.09
+  "investor_stop": 0.09,
+  "pullback_vol": 1.2
  },
  "history": [
   {
@@ -225,6 +226,20 @@
    "old": -5,
    "new": -10,
    "reason": "breakout 신호 최근 16건 적중 31.2%, 평균 -2.39%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-30T00:20+09:00",
+   "param": "pullback_vol",
+   "old": 1.0,
+   "new": 1.2,
+   "reason": "pullback 신호 최근 23건 적중 39.1%, 평균 -0.19%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-30T00:20+09:00",
+   "param": "weight.pullback",
+   "old": 0,
+   "new": -5,
+   "reason": "pullback 신호 최근 23건 적중 39.1%, 평균 -0.19%p → 기준 강화"
   }
  ],
  "lastChange": {
@@ -239,6 +254,8 @@
   "weight.bollinger": "2026-12-11T01:21+09:00",
   "investor_stop": "2026-12-18T09:30+09:00",
   "weight.zone": "2026-12-29T00:24+09:00",
-  "weight.book_granville4": "2026-12-29T00:24+09:00"
+  "weight.book_granville4": "2026-12-29T00:24+09:00",
+  "pullback_vol": "2026-12-30T00:20+09:00",
+  "weight.pullback": "2026-12-30T00:20+09:00"
  }
 }

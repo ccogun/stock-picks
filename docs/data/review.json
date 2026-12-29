@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:20+09:00",
+ "updated": "2026-12-30T00:20+09:00",
  "metric": "10거래일 시점 지수 대비 초과수익(%p), 손절 종료는 종료 시점 값",
  "overall": {
   "combined": {
@@ -43,18 +43,18 @@
    "worst": -16.31
   },
   "chart": {
-   "n": 42,
-   "open": 8,
-   "hit": 38.1,
-   "avg": -1.07,
+   "n": 45,
+   "open": 5,
+   "hit": 40.0,
+   "avg": -0.89,
    "best": 16.28,
    "worst": -22.84
   },
   "strategy": {
-   "n": 143,
-   "open": 22,
-   "hit": 36.4,
-   "avg": -0.86,
+   "n": 149,
+   "open": 16,
+   "hit": 35.6,
+   "avg": -0.92,
    "best": 45.58,
    "worst": -24.11
   },
@@ -226,18 +226,18 @@
     "worst": -5.99
    },
    "chart": {
-    "n": 31,
-    "open": 5,
-    "hit": 38.7,
-    "avg": -0.46,
+    "n": 33,
+    "open": 3,
+    "hit": 39.4,
+    "avg": -0.31,
     "best": 16.28,
     "worst": -11.34
    },
    "strategy": {
-    "n": 46,
-    "open": 8,
-    "hit": 37.0,
-    "avg": -1.06,
+    "n": 49,
+    "open": 5,
+    "hit": 36.7,
+    "avg": -1.11,
     "best": 12.29,
     "worst": -12.58
    },
@@ -276,18 +276,18 @@
     "worst": -11.09
    },
    "chart": {
-    "n": 6,
-    "open": 1,
-    "hit": 33.3,
-    "avg": -1.52,
+    "n": 7,
+    "open": 0,
+    "hit": 42.9,
+    "avg": -1.19,
     "best": 12.59,
     "worst": -10.31
    },
    "strategy": {
-    "n": 44,
-    "open": 9,
-    "hit": 34.1,
-    "avg": -1.04,
+    "n": 47,
+    "open": 6,
+    "hit": 31.9,
+    "avg": -1.16,
     "best": 20.34,
     "worst": -15.37
    },
@@ -371,18 +371,18 @@
  },
  "bySignal": {
   "breakout": {
-   "n": 16,
-   "open": 4,
-   "hit": 31.2,
-   "avg": -2.39,
+   "n": 18,
+   "open": 2,
+   "hit": 38.9,
+   "avg": -1.82,
    "best": 8.56,
    "worst": -22.84
   },
   "pullback": {
-   "n": 22,
-   "open": 3,
-   "hit": 40.9,
-   "avg": -0.17,
+   "n": 23,
+   "open": 2,
+   "hit": 39.1,
+   "avg": -0.19,
    "best": 16.28,
    "worst": -9.46
   },
@@ -395,10 +395,10 @@
    "worst": -5.2
   },
   "bollinger": {
-   "n": 22,
-   "open": 4,
-   "hit": 50.0,
-   "avg": 0.9,
+   "n": 25,
+   "open": 1,
+   "hit": 44.0,
+   "avg": 0.43,
    "best": 18.21,
    "worst": -10.68
   },
@@ -435,18 +435,18 @@
    "worst": -14.0
   },
   "reversal": {
-   "n": 4,
-   "open": 2,
-   "hit": 50.0,
-   "avg": 4.65,
+   "n": 5,
+   "open": 1,
+   "hit": 60.0,
+   "avg": 4.61,
    "best": 16.51,
    "worst": -0.79
   },
   "trendline": {
-   "n": 51,
-   "open": 11,
-   "hit": 31.4,
-   "avg": -0.54,
+   "n": 52,
+   "open": 10,
+   "hit": 30.8,
+   "avg": -0.64,
    "best": 37.39,
    "worst": -21.74
   },
@@ -475,10 +475,10 @@
    "worst": -8.05
   },
   "zone": {
-   "n": 9,
-   "open": 4,
-   "hit": 33.3,
-   "avg": -1.82,
+   "n": 10,
+   "open": 3,
+   "hit": 30.0,
+   "avg": -2.05,
    "best": 7.72,
    "worst": -8.17
   },
@@ -501,9 +501,9 @@
    "worst": -26.98
   },
   "조정": {
-   "n": 212,
-   "open": 63,
-   "hit": 37.7,
+   "n": 221,
+   "open": 54,
+   "hit": 37.6,
    "avg": -1.04,
    "best": 34.31,
    "worst": -17.75
@@ -656,7 +656,7 @@
   "rs_min": 80,
   "rs_min_bear": 85,
   "breakout_vol": 2.5,
-  "pullback_vol": 1.0,
+  "pullback_vol": 1.2,
   "pullback_rsi_lo": 45,
   "pullback_rsi_hi": 62,
   "rsi_max": 78,
@@ -664,7 +664,7 @@
   "ext_gap_max": 0.15,
   "weight": {
    "breakout": -10,
-   "pullback": 0,
+   "pullback": -5,
    "ext": 0,
    "value": 0,
    "dividend": 0,
@@ -693,20 +693,6 @@
   "theme_max": 1
  },
  "recentChanges": [
-  {
-   "at": "2026-12-22T05:20+09:00",
-   "param": "breakout_vol",
-   "old": 2.0,
-   "new": 2.25,
-   "reason": "breakout 신호 최근 16건 적중 31.2%, 평균 -2.39%p → 기준 강화"
-  },
-  {
-   "at": "2026-12-22T05:20+09:00",
-   "param": "weight.breakout",
-   "old": 0,
-   "new": -5,
-   "reason": "breakout 신호 최근 16건 적중 31.2%, 평균 -2.39%p → 기준 강화"
-  },
   {
    "at": "2026-12-22T09:23+09:00",
    "param": "flow_bonus",
@@ -762,6 +748,20 @@
    "old": -5,
    "new": -10,
    "reason": "breakout 신호 최근 16건 적중 31.2%, 평균 -2.39%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-30T00:20+09:00",
+   "param": "pullback_vol",
+   "old": 1.0,
+   "new": 1.2,
+   "reason": "pullback 신호 최근 23건 적중 39.1%, 평균 -0.19%p → 기준 강화"
+  },
+  {
+   "at": "2026-12-30T00:20+09:00",
+   "param": "weight.pullback",
+   "old": 0,
+   "new": -5,
+   "reason": "pullback 신호 최근 23건 적중 39.1%, 평균 -0.19%p → 기준 강화"
   }
  ]
 }
