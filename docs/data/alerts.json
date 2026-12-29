@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.15,
-   "lastAt": "2026-12-29T01:18:30-05:00"
+   "last": 143.2,
+   "lastAt": "2026-12-29T01:30:39-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.15,
-   "lastAt": "2026-12-29T01:18:30-05:00"
+   "last": 143.2,
+   "lastAt": "2026-12-29T01:30:39-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 143.15,
-   "lastAt": "2026-12-29T01:18:30-05:00"
+   "last": 143.2,
+   "lastAt": "2026-12-29T01:30:39-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 39.82,
-   "lastAt": "2026-12-29T01:19:45-05:00"
+   "last": 39.88,
+   "lastAt": "2026-12-29T01:31:49-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 485.99,
-   "lastAt": "2026-12-29T01:19:38-05:00"
+   "last": 486.79,
+   "lastAt": "2026-12-29T01:31:45-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 485.99,
-   "lastAt": "2026-12-29T01:19:38-05:00"
+   "last": 486.79,
+   "lastAt": "2026-12-29T01:31:45-05:00"
   },
   {
    "id": "hold-kw-2026-12-24-KOSPI-theme_lead-090460.KS-12281321",
@@ -418,7 +418,18 @@
    "hitAt": "2026-12-29T14:55+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-29-KOSDAQ-theme_cand-259630.KQ-12291531",
+   "kind": "holding",
+   "ticker": "259630.KQ",
+   "name": "엠플러스",
+   "msg": "엠플러스 — 본전 정리: 현재 9,940원(+0.0%) · 매도 남은 물량 전부 · 9,940원 부근(지정가) | 1차 익절 뒤 손절선(매수가 9,940원) 이탈 — 남은 절반 정리",
+   "active": false,
+   "hitAt": "2026-12-29T15:31+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-29T15:19+09:00"
+ "checkedAt": "2026-12-29T15:31+09:00"
 }
