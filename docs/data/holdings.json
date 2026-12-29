@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:54",
+ "updated": "2026-12-29T13:08",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -215,15 +215,6 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 8377.29,
-   "at": "2026-12-18"
-  },
-  {
-   "id": "2026-12-18-KOSDAQ-theme_lead-129920.KQ",
-   "ticker": "129920.KQ",
-   "name": "대성하이텍",
-   "market": "KOSDAQ",
-   "currency": "KRW",
-   "price": 13335,
    "at": "2026-12-18"
   },
   {
@@ -1036,10 +1027,14 @@
   "2026-12-18-KOSDAQ-theme_lead-129920.KQ": {
    "price": 13335,
    "at": "2026-12-18",
-   "u": 1797571342535,
+   "u": 1798517308017,
    "by": "체결 수집기",
    "ticker": "129920.KQ",
-   "name": "대성하이텍"
+   "name": "대성하이텍",
+   "sold": {
+    "price": 12310,
+    "at": "2026-12-29"
+   }
   },
   "2026-12-18-KOSDAQ-theme_lead-032190.KQ": {
    "price": 26150,
