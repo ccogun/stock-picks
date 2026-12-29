@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.99,
-   "lastAt": "2026-12-29T09:33:19-05:00"
+   "last": 141.76,
+   "lastAt": "2026-12-29T09:39:26-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.99,
-   "lastAt": "2026-12-29T09:33:19-05:00"
+   "last": 141.76,
+   "lastAt": "2026-12-29T09:39:26-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.99,
-   "lastAt": "2026-12-29T09:33:19-05:00"
+   "last": 141.76,
+   "lastAt": "2026-12-29T09:39:26-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 38.82,
-   "lastAt": "2026-12-29T09:33:18-05:00"
+   "last": 38.66,
+   "lastAt": "2026-12-29T09:39:25-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 481.76,
-   "lastAt": "2026-12-29T09:33:18-05:00"
+   "last": 482.16,
+   "lastAt": "2026-12-29T09:39:25-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 481.76,
-   "lastAt": "2026-12-29T09:33:18-05:00"
-  },
-  {
-   "id": "hold-2026-12-24-KOSPI-theme_lead-090460.KS-12281321",
-   "kind": "holding",
-   "ticker": "090460.KS",
-   "name": "비에이치",
-   "msg": "비에이치 — 1차 익절 (절반): 현재 20,650원(+3.3%) · 매도 절반 · 20,650원 부근(지정가) | +3% 20,590원 도달 — 절반 매도, 나머지 손절선은 매수가(19,990원)",
-   "active": false,
-   "hitAt": "2026-12-28T13:21+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 482.16,
+   "lastAt": "2026-12-29T09:39:25-05:00"
   },
   {
    "id": "hold-2026-12-28-KOSDAQ-theme_cand-290270.KQ-12281321",
@@ -431,5 +420,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-29T23:33+09:00"
+ "checkedAt": "2026-12-29T23:39+09:00"
 }
