@@ -3505,7 +3505,329 @@
     "cls": "theme",
     "theme": "스페이스X(SpaceX)"
    }
+  ],
+  "2026-12-30": [
+   {
+    "code": "450080",
+    "name": "에코프로머티",
+    "mk": "KOSPI",
+    "chg": 18.42,
+    "cls": "theme",
+    "theme": "니켈"
+   },
+   {
+    "code": "011390",
+    "name": "부산산업",
+    "mk": "KOSPI",
+    "chg": 15.4,
+    "cls": "miss"
+   },
+   {
+    "code": "002020",
+    "name": "코오롱",
+    "mk": "KOSPI",
+    "chg": 12.21,
+    "cls": "pick",
+    "pick": "2026-12-24-KOSPI-theme_lead-002020.KS",
+    "method": "theme_lead",
+    "recDate": "2026-12-24",
+    "theme": "두나무(Dunamu)"
+   },
+   {
+    "code": "900140",
+    "name": "엘브이엠씨홀딩스",
+    "mk": "KOSPI",
+    "chg": 11.55,
+    "cls": "miss"
+   },
+   {
+    "code": "011330",
+    "name": "유니켐",
+    "mk": "KOSPI",
+    "chg": 11.42,
+    "cls": "miss"
+   },
+   {
+    "code": "00279K",
+    "name": "아모레퍼시픽홀딩스3우C",
+    "mk": "KOSPI",
+    "chg": 10.18,
+    "cls": "miss"
+   },
+   {
+    "code": "001080",
+    "name": "MH머트리얼즈",
+    "mk": "KOSPI",
+    "chg": 9.71,
+    "cls": "miss"
+   },
+   {
+    "code": "003580",
+    "name": "HLB글로벌",
+    "mk": "KOSPI",
+    "chg": 9.65,
+    "cls": "miss"
+   },
+   {
+    "code": "028670",
+    "name": "팬오션",
+    "mk": "KOSPI",
+    "chg": 9.57,
+    "cls": "miss"
+   },
+   {
+    "code": "005070",
+    "name": "코스모신소재",
+    "mk": "KOSPI",
+    "chg": 9.45,
+    "cls": "miss"
+   },
+   {
+    "code": "012280",
+    "name": "영화금속",
+    "mk": "KOSPI",
+    "chg": 9.43,
+    "cls": "miss"
+   },
+   {
+    "code": "432320",
+    "name": "KB스타리츠",
+    "mk": "KOSPI",
+    "chg": 9.26,
+    "cls": "miss"
+   },
+   {
+    "code": "484870",
+    "name": "엠앤씨솔루션",
+    "mk": "KOSPI",
+    "chg": 9.14,
+    "cls": "miss"
+   },
+   {
+    "code": "003060",
+    "name": "에이프로젠바이오로직스",
+    "mk": "KOSPI",
+    "chg": 9.13,
+    "cls": "theme",
+    "theme": "바이오시밀러(복제 바이오의약품)"
+   },
+   {
+    "code": "002870",
+    "name": "신풍",
+    "mk": "KOSPI",
+    "chg": 9.1,
+    "cls": "miss"
+   },
+   {
+    "code": "025620",
+    "name": "차AI헬스케어",
+    "mk": "KOSPI",
+    "chg": 8.73,
+    "cls": "miss"
+   },
+   {
+    "code": "003780",
+    "name": "진양산업",
+    "mk": "KOSPI",
+    "chg": 8.47,
+    "cls": "miss"
+   },
+   {
+    "code": "014990",
+    "name": "인디에프",
+    "mk": "KOSPI",
+    "chg": 8.35,
+    "cls": "miss"
+   },
+   {
+    "code": "000320",
+    "name": "노루홀딩스",
+    "mk": "KOSPI",
+    "chg": 8.06,
+    "cls": "miss"
+   },
+   {
+    "code": "352820",
+    "name": "하이브",
+    "mk": "KOSPI",
+    "chg": 8.01,
+    "cls": "miss"
+   },
+   {
+    "code": "114190",
+    "name": "강원에너지",
+    "mk": "KOSDAQ",
+    "chg": 29.99,
+    "cls": "pick",
+    "pick": "2026-12-30-KOSDAQ-theme_lead-114190.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-30",
+    "theme": "리튬"
+   },
+   {
+    "code": "053030",
+    "name": "바이넥스",
+    "mk": "KOSDAQ",
+    "chg": 29.98,
+    "cls": "pick",
+    "pick": "2026-12-30-KOSDAQ-theme_lead-053030.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-30",
+    "theme": "바이오시밀러(복제 바이오의약품)"
+   },
+   {
+    "code": "060230",
+    "name": "제이케이시냅스",
+    "mk": "KOSDAQ",
+    "chg": 29.94,
+    "cls": "miss"
+   },
+   {
+    "code": "026910",
+    "name": "광진실업",
+    "mk": "KOSDAQ",
+    "chg": 29.94,
+    "cls": "miss"
+   },
+   {
+    "code": "338220",
+    "name": "뷰노",
+    "mk": "KOSDAQ",
+    "chg": 29.91,
+    "cls": "pick",
+    "pick": "2026-12-30-KOSDAQ-theme_lead-338220.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-30",
+    "theme": "의료AI"
+   },
+   {
+    "code": "950200",
+    "name": "소마젠",
+    "mk": "KOSDAQ",
+    "chg": 29.87,
+    "cls": "pick",
+    "pick": "2026-12-28-KOSDAQ-theme_lead-950200.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-28",
+    "theme": "모더나(MODERNA)"
+   },
+   {
+    "code": "123840",
+    "name": "뉴온",
+    "mk": "KOSDAQ",
+    "chg": 29.87,
+    "cls": "miss"
+   },
+   {
+    "code": "086040",
+    "name": "바이오톡스텍",
+    "mk": "KOSDAQ",
+    "chg": 29.87,
+    "cls": "miss"
+   },
+   {
+    "code": "290560",
+    "name": "파라택시스이더리움",
+    "mk": "KOSDAQ",
+    "chg": 29.85,
+    "cls": "pick",
+    "pick": "2026-12-28-KOSDAQ-theme_lead-290560.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-28",
+    "theme": "보안주(정보)"
+   },
+   {
+    "code": "0158J0",
+    "name": "제논",
+    "mk": "KOSDAQ",
+    "chg": 29.79,
+    "cls": "miss"
+   },
+   {
+    "code": "359090",
+    "name": "씨엔알리서치",
+    "mk": "KOSDAQ",
+    "chg": 28.44,
+    "cls": "miss"
+   },
+   {
+    "code": "054920",
+    "name": "한컴위드",
+    "mk": "KOSDAQ",
+    "chg": 26.35,
+    "cls": "pick",
+    "pick": "2026-12-22-KOSDAQ-theme_lead-054920.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-22",
+    "theme": "보안주(정보)"
+   },
+   {
+    "code": "058970",
+    "name": "엠로",
+    "mk": "KOSDAQ",
+    "chg": 25.75,
+    "cls": "pick",
+    "pick": "2026-12-30-KOSDAQ-theme_lead-058970.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-30",
+    "theme": "지능형로봇/인공지능(AI)"
+   },
+   {
+    "code": "0161M0",
+    "name": "네오사피엔스",
+    "mk": "KOSDAQ",
+    "chg": 24.04,
+    "cls": "miss"
+   },
+   {
+    "code": "0015S0",
+    "name": "페스카로",
+    "mk": "KOSDAQ",
+    "chg": 23.32,
+    "cls": "miss"
+   },
+   {
+    "code": "434480",
+    "name": "모니터랩",
+    "mk": "KOSDAQ",
+    "chg": 21.44,
+    "cls": "pick",
+    "pick": "2026-12-30-KOSDAQ-theme_cand-434480.KQ",
+    "method": "theme_cand",
+    "recDate": "2026-12-30",
+    "theme": "보안주(정보)"
+   },
+   {
+    "code": "480200",
+    "name": "인터엑스",
+    "mk": "KOSDAQ",
+    "chg": 21.2,
+    "cls": "theme",
+    "theme": "스마트팩토리(스마트공장)"
+   },
+   {
+    "code": "0147B0",
+    "name": "래블업",
+    "mk": "KOSDAQ",
+    "chg": 21.01,
+    "cls": "miss"
+   },
+   {
+    "code": "360350",
+    "name": "코셈",
+    "mk": "KOSDAQ",
+    "chg": 20.11,
+    "cls": "miss"
+   },
+   {
+    "code": "331740",
+    "name": "아우토크립트",
+    "mk": "KOSDAQ",
+    "chg": 19.12,
+    "cls": "theme",
+    "theme": "보안주(정보)"
+   }
   ]
  },
- "updated": "2026-12-29T23:21+09:00"
+ "updated": "2026-12-30T16:23+09:00"
 }
