@@ -3511,7 +3511,7 @@
     "code": "450080",
     "name": "에코프로머티",
     "mk": "KOSPI",
-    "chg": 18.42,
+    "chg": 18.28,
     "cls": "theme",
     "theme": "니켈"
    },
@@ -3519,7 +3519,14 @@
     "code": "011390",
     "name": "부산산업",
     "mk": "KOSPI",
-    "chg": 15.4,
+    "chg": 17.63,
+    "cls": "miss"
+   },
+   {
+    "code": "019685",
+    "name": "대교우B",
+    "mk": "KOSPI",
+    "chg": 12.26,
     "cls": "miss"
    },
    {
@@ -3534,45 +3541,31 @@
     "theme": "두나무(Dunamu)"
    },
    {
-    "code": "900140",
-    "name": "엘브이엠씨홀딩스",
+    "code": "001080",
+    "name": "MH머트리얼즈",
     "mk": "KOSPI",
-    "chg": 11.55,
+    "chg": 11.15,
     "cls": "miss"
    },
    {
     "code": "011330",
     "name": "유니켐",
     "mk": "KOSPI",
-    "chg": 11.42,
-    "cls": "miss"
-   },
-   {
-    "code": "00279K",
-    "name": "아모레퍼시픽홀딩스3우C",
-    "mk": "KOSPI",
-    "chg": 10.18,
-    "cls": "miss"
-   },
-   {
-    "code": "001080",
-    "name": "MH머트리얼즈",
-    "mk": "KOSPI",
-    "chg": 9.71,
-    "cls": "miss"
-   },
-   {
-    "code": "003580",
-    "name": "HLB글로벌",
-    "mk": "KOSPI",
-    "chg": 9.65,
+    "chg": 10.05,
     "cls": "miss"
    },
    {
     "code": "028670",
     "name": "팬오션",
     "mk": "KOSPI",
-    "chg": 9.57,
+    "chg": 9.94,
+    "cls": "miss"
+   },
+   {
+    "code": "900140",
+    "name": "엘브이엠씨홀딩스",
+    "mk": "KOSPI",
+    "chg": 9.93,
     "cls": "miss"
    },
    {
@@ -3583,33 +3576,11 @@
     "cls": "miss"
    },
    {
-    "code": "012280",
-    "name": "영화금속",
+    "code": "014990",
+    "name": "인디에프",
     "mk": "KOSPI",
-    "chg": 9.43,
+    "chg": 9.32,
     "cls": "miss"
-   },
-   {
-    "code": "432320",
-    "name": "KB스타리츠",
-    "mk": "KOSPI",
-    "chg": 9.26,
-    "cls": "miss"
-   },
-   {
-    "code": "484870",
-    "name": "엠앤씨솔루션",
-    "mk": "KOSPI",
-    "chg": 9.14,
-    "cls": "miss"
-   },
-   {
-    "code": "003060",
-    "name": "에이프로젠바이오로직스",
-    "mk": "KOSPI",
-    "chg": 9.13,
-    "cls": "theme",
-    "theme": "바이오시밀러(복제 바이오의약품)"
    },
    {
     "code": "002870",
@@ -3619,38 +3590,72 @@
     "cls": "miss"
    },
    {
-    "code": "025620",
-    "name": "차AI헬스케어",
+    "code": "484870",
+    "name": "엠앤씨솔루션",
     "mk": "KOSPI",
-    "chg": 8.73,
-    "cls": "miss"
-   },
-   {
-    "code": "003780",
-    "name": "진양산업",
-    "mk": "KOSPI",
-    "chg": 8.47,
-    "cls": "miss"
-   },
-   {
-    "code": "014990",
-    "name": "인디에프",
-    "mk": "KOSPI",
-    "chg": 8.35,
+    "chg": 8.75,
     "cls": "miss"
    },
    {
     "code": "000320",
     "name": "노루홀딩스",
     "mk": "KOSPI",
-    "chg": 8.06,
+    "chg": 8.39,
     "cls": "miss"
+   },
+   {
+    "code": "207940",
+    "name": "삼성바이오로직스",
+    "mk": "KOSPI",
+    "chg": 8.32,
+    "cls": "pick",
+    "pick": "2026-12-30-KOSPI-theme-207940.KS",
+    "method": "theme",
+    "recDate": "2026-12-30",
+    "theme": "모더나(MODERNA)"
+   },
+   {
+    "code": "0126Z0",
+    "name": "삼성에피스홀딩스",
+    "mk": "KOSPI",
+    "chg": 8.26,
+    "cls": "miss"
+   },
+   {
+    "code": "005420",
+    "name": "코스모화학",
+    "mk": "KOSPI",
+    "chg": 7.9,
+    "cls": "theme",
+    "theme": "리튬"
    },
    {
     "code": "352820",
     "name": "하이브",
     "mk": "KOSPI",
-    "chg": 8.01,
+    "chg": 7.78,
+    "cls": "miss"
+   },
+   {
+    "code": "011420",
+    "name": "갤럭시아에스엠",
+    "mk": "KOSPI",
+    "chg": 7.61,
+    "cls": "miss"
+   },
+   {
+    "code": "007460",
+    "name": "에이프로젠",
+    "mk": "KOSPI",
+    "chg": 7.55,
+    "cls": "theme",
+    "theme": "바이오시밀러(복제 바이오의약품)"
+   },
+   {
+    "code": "003780",
+    "name": "진양산업",
+    "mk": "KOSPI",
+    "chg": 7.55,
     "cls": "miss"
    },
    {
@@ -3747,25 +3752,14 @@
     "code": "359090",
     "name": "씨엔알리서치",
     "mk": "KOSDAQ",
-    "chg": 28.44,
+    "chg": 29.5,
     "cls": "miss"
-   },
-   {
-    "code": "054920",
-    "name": "한컴위드",
-    "mk": "KOSDAQ",
-    "chg": 26.35,
-    "cls": "pick",
-    "pick": "2026-12-22-KOSDAQ-theme_lead-054920.KQ",
-    "method": "theme_lead",
-    "recDate": "2026-12-22",
-    "theme": "보안주(정보)"
    },
    {
     "code": "058970",
     "name": "엠로",
     "mk": "KOSDAQ",
-    "chg": 25.75,
+    "chg": 26.05,
     "cls": "pick",
     "pick": "2026-12-30-KOSDAQ-theme_lead-058970.KQ",
     "method": "theme_lead",
@@ -3773,18 +3767,37 @@
     "theme": "지능형로봇/인공지능(AI)"
    },
    {
+    "code": "054920",
+    "name": "한컴위드",
+    "mk": "KOSDAQ",
+    "chg": 25.92,
+    "cls": "pick",
+    "pick": "2026-12-22-KOSDAQ-theme_lead-054920.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-22",
+    "theme": "보안주(정보)"
+   },
+   {
     "code": "0161M0",
     "name": "네오사피엔스",
     "mk": "KOSDAQ",
-    "chg": 24.04,
+    "chg": 23.87,
     "cls": "miss"
    },
    {
     "code": "0015S0",
     "name": "페스카로",
     "mk": "KOSDAQ",
-    "chg": 23.32,
+    "chg": 22.62,
     "cls": "miss"
+   },
+   {
+    "code": "480200",
+    "name": "인터엑스",
+    "mk": "KOSDAQ",
+    "chg": 21.54,
+    "cls": "theme",
+    "theme": "스마트팩토리(스마트공장)"
    },
    {
     "code": "434480",
@@ -3798,14 +3811,6 @@
     "theme": "보안주(정보)"
    },
    {
-    "code": "480200",
-    "name": "인터엑스",
-    "mk": "KOSDAQ",
-    "chg": 21.2,
-    "cls": "theme",
-    "theme": "스마트팩토리(스마트공장)"
-   },
-   {
     "code": "0147B0",
     "name": "래블업",
     "mk": "KOSDAQ",
@@ -3813,21 +3818,24 @@
     "cls": "miss"
    },
    {
-    "code": "360350",
-    "name": "코셈",
+    "code": "288620",
+    "name": "에스프리즘",
     "mk": "KOSDAQ",
-    "chg": 20.11,
+    "chg": 20.61,
     "cls": "miss"
    },
    {
-    "code": "331740",
-    "name": "아우토크립트",
+    "code": "263860",
+    "name": "지니언스",
     "mk": "KOSDAQ",
-    "chg": 19.12,
-    "cls": "theme",
+    "chg": 20.39,
+    "cls": "pick",
+    "pick": "2026-12-30-KOSDAQ-chart-263860.KQ",
+    "method": "chart",
+    "recDate": "2026-12-30",
     "theme": "보안주(정보)"
    }
   ]
  },
- "updated": "2026-12-30T16:23+09:00"
+ "updated": "2026-12-30T17:25+09:00"
 }
