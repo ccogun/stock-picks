@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:22+09:00",
+ "updated": "2026-12-30T22:24+09:00",
  "markets": {
   "KOSPI": {
    "phase": "after",
@@ -15,7 +15,7 @@
     {
      "ticker": "PANW",
      "name": "Palo Alto Networks",
-     "price": 524.0,
+     "price": 523.6244,
      "signals": [
       "ext"
      ],
@@ -24,31 +24,12 @@
      ],
      "rs_pct": 97.0,
      "flow": null,
-     "stop": 482.0,
-     "target": 608.01,
+     "stop": 481.62,
+     "target": 607.63,
      "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
      "score": 19.7
-    },
-    {
-     "ticker": "CSCO",
-     "name": "Cisco",
-     "price": 138.1,
-     "signals": [
-      "ext"
-     ],
-     "why": [
-      "시간외 갭 돌파"
-     ],
-     "rs_pct": 93.6,
-     "flow": null,
-     "stop": 129.73,
-     "target": 154.83,
-     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 0,
-     "score": 19.4
     }
    ]
   },
@@ -58,7 +39,7 @@
     {
      "ticker": "PANW",
      "name": "Palo Alto Networks, Inc.",
-     "price": 524.0,
+     "price": 523.6244,
      "signals": [
       "ext"
      ],
@@ -67,36 +48,17 @@
      ],
      "rs_pct": 95.0,
      "flow": null,
-     "stop": 482.0,
-     "target": 608.01,
+     "stop": 481.62,
+     "target": 607.63,
      "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
      "score": 19.5
     },
     {
-     "ticker": "CSCO",
-     "name": "Cisco Systems, Inc.",
-     "price": 138.1,
-     "signals": [
-      "ext"
-     ],
-     "why": [
-      "시간외 갭 돌파"
-     ],
-     "rs_pct": 93.0,
-     "flow": null,
-     "stop": 129.73,
-     "target": 154.83,
-     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 0,
-     "score": 19.3
-    },
-    {
      "ticker": "FTNT",
      "name": "Fortinet, Inc.",
-     "price": 214.5,
+     "price": 213.498,
      "signals": [
       "ext"
      ],
@@ -105,8 +67,8 @@
      ],
      "rs_pct": 87.0,
      "flow": null,
-     "stop": 197.71,
-     "target": 248.08,
+     "stop": 196.71,
+     "target": 247.07,
      "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
      "trend": 1,
      "support": 0,
