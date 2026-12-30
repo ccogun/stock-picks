@@ -4,19 +4,19 @@
    "no": 467,
    "name": "모더나(MODERNA)",
    "totalCount": 6,
-   "changeRate": "8.90",
+   "changeRate": "8.83",
    "riseCount": 6,
    "fallCount": 0,
    "steadyCount": 0
   },
   {
-   "no": 55,
-   "name": "보안주(정보)",
-   "totalCount": 52,
-   "changeRate": "6.65",
-   "riseCount": 49,
+   "no": 543,
+   "name": "의료AI",
+   "totalCount": 28,
+   "changeRate": "6.70",
+   "riseCount": 24,
    "fallCount": 3,
-   "steadyCount": 0
+   "steadyCount": 1
   }
  ],
  "detailSample": {
@@ -50,7 +50,7 @@
     "fluctuationsRatio": "29.87",
     "accumulatedTradingVolume": "3,283,253",
     "accumulatedTradingValue": "27,320",
-    "localTradedAt": "2026-12-30T17:24:25+09:00",
+    "localTradedAt": "2026-12-30T15:45:29+09:00",
     "marketValue": "1,681",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/950200",
     "newPcUrl": "https://stock.naver.com/domestic/stock/950200",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/950200_interest.png",
-    "marketValueRaw": "168123103220",
     "closePriceRaw": "8740",
     "compareToPreviousClosePriceRaw": "2010",
-    "accumulatedTradingVolumeRaw": "3283253",
-    "accumulatedTradingValueRaw": "27320000000"
+    "accumulatedTradingValueRaw": "27320000000",
+    "marketValueRaw": "168123103220",
+    "accumulatedTradingVolumeRaw": "3283253"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "207940",
     "stockName": "삼성바이오로직스",
     "sosok": "0",
-    "closePrice": "1,589,000",
-    "compareToPreviousClosePrice": "122,000",
+    "closePrice": "1,593,000",
+    "compareToPreviousClosePrice": "126,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "8.32",
-    "accumulatedTradingVolume": "114,580",
-    "accumulatedTradingValue": "179,188",
-    "localTradedAt": "2026-12-30T17:24:26+09:00",
-    "marketValue": "771,634",
+    "fluctuationsRatio": "8.59",
+    "accumulatedTradingVolume": "115,123",
+    "accumulatedTradingValue": "180,051",
+    "localTradedAt": "2026-12-30T18:02:05+09:00",
+    "marketValue": "773,576",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/207940",
     "newPcUrl": "https://stock.naver.com/domestic/stock/207940",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/207940_interest.png",
-    "marketValueRaw": "77163351139000",
-    "closePriceRaw": "1589000",
-    "compareToPreviousClosePriceRaw": "122000",
-    "accumulatedTradingVolumeRaw": "114580",
-    "accumulatedTradingValueRaw": "179188000000"
+    "closePriceRaw": "1593000",
+    "compareToPreviousClosePriceRaw": "126000",
+    "accumulatedTradingValueRaw": "180051000000",
+    "marketValueRaw": "77357594943000",
+    "accumulatedTradingVolumeRaw": "115123"
    }
   ]
  }
