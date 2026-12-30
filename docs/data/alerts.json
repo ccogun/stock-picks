@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.25,
-   "lastAt": "2026-12-29T21:54:39-05:00"
+   "last": 140.35,
+   "lastAt": "2026-12-29T22:00:10-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.25,
-   "lastAt": "2026-12-29T21:54:39-05:00"
+   "last": 140.35,
+   "lastAt": "2026-12-29T22:00:10-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.25,
-   "lastAt": "2026-12-29T21:54:39-05:00"
+   "last": 140.35,
+   "lastAt": "2026-12-29T22:00:10-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.35,
-   "lastAt": "2026-12-29T21:54:51-05:00"
+   "last": 37.42,
+   "lastAt": "2026-12-29T22:00:50-05:00"
   },
   {
    "id": "amd-359",
@@ -89,17 +89,6 @@
    "notified": false,
    "last": 478.51,
    "lastAt": "2026-12-29T21:52:57-05:00"
-  },
-  {
-   "id": "hold-2026-12-22-KOSDAQ-theme_cand-264850.KQ-12281702",
-   "kind": "holding",
-   "ticker": "264850.KQ",
-   "name": "이랜시스",
-   "msg": "이랜시스 — 경계 · 추가 매수 금지: 현재 6,120원(-3.6%) · 손절선 5,906원까지 3.6% 남음",
-   "active": false,
-   "hitAt": "2026-12-28T17:02+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
   },
   {
    "id": "hold-kw-2026-12-03-SP500-chart-FTNT-12282334",
@@ -431,5 +420,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-30T11:54+09:00"
+ "checkedAt": "2026-12-30T12:00+09:00"
 }
