@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.8,
-   "lastAt": "2026-12-29T19:00:11-05:00"
+   "last": 139.53,
+   "lastAt": "2026-12-29T19:05:53-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.8,
-   "lastAt": "2026-12-29T19:00:11-05:00"
+   "last": 139.53,
+   "lastAt": "2026-12-29T19:05:53-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.8,
-   "lastAt": "2026-12-29T19:00:11-05:00"
+   "last": 139.53,
+   "lastAt": "2026-12-29T19:05:53-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.06,
-   "lastAt": "2026-12-29T19:00:47-05:00"
+   "last": 36.88,
+   "lastAt": "2026-12-29T19:06:37-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 476.2,
-   "lastAt": "2026-12-29T19:00:15-05:00"
+   "last": 476.0,
+   "lastAt": "2026-12-29T19:06:39-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 476.2,
-   "lastAt": "2026-12-29T19:00:15-05:00"
-  },
-  {
-   "id": "hold-2026-12-28-KOSDAQ-theme_cand-290270.KQ-12281321",
-   "kind": "holding",
-   "ticker": "290270.KQ",
-   "name": "휴네시온",
-   "msg": "휴네시온 — 본전 정리: 현재 5,760원(-0.4%) · 매도 남은 물량 전부 · 5,760원 부근(지정가) | 1차 익절 뒤 손절선(매수가 5,782원) 이탈 — 남은 절반 정리",
-   "active": false,
-   "hitAt": "2026-12-28T13:21+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 476.0,
+   "lastAt": "2026-12-29T19:06:39-05:00"
   },
   {
    "id": "hold-2026-12-18-KOSDAQ-theme-072950.KQ-12281341",
@@ -431,5 +420,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-30T09:00+09:00"
+ "checkedAt": "2026-12-30T09:06+09:00"
 }
