@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.9,
-   "lastAt": "2026-12-30T09:32:44-05:00"
+   "last": 139.76,
+   "lastAt": "2026-12-30T09:38:47-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.9,
-   "lastAt": "2026-12-30T09:32:44-05:00"
+   "last": 139.76,
+   "lastAt": "2026-12-30T09:38:47-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.9,
-   "lastAt": "2026-12-30T09:32:44-05:00"
+   "last": 139.76,
+   "lastAt": "2026-12-30T09:38:47-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.92,
-   "lastAt": "2026-12-30T09:32:43-05:00"
+   "last": 37.0,
+   "lastAt": "2026-12-30T09:38:46-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 485.14,
-   "lastAt": "2026-12-30T09:32:43-05:00"
+   "last": 480.5,
+   "lastAt": "2026-12-30T09:38:45-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 485.14,
-   "lastAt": "2026-12-30T09:32:43-05:00"
-  },
-  {
-   "id": "hold-kw-2026-12-24-KOSPI-theme-088350.KS-12290903",
-   "kind": "holding",
-   "ticker": "088350.KS",
-   "name": "한화생명",
-   "msg": "한화생명 — 영웅문 감시가 변경(4,160원): 현재 4,300원(+3.4%) · 자동감시주문 손절가 3,865원 → 4,160원로 수정하세요",
-   "active": false,
-   "hitAt": "2026-12-29T09:03+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 480.5,
+   "lastAt": "2026-12-30T09:38:45-05:00"
   },
   {
    "id": "hold-2026-12-24-KOSPI-theme-088350.KS-12290903",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-30T23:32+09:00"
+ "checkedAt": "2026-12-30T23:38+09:00"
 }
