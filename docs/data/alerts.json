@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.15,
-   "lastAt": "2026-12-30T00:41:18-05:00"
+   "last": 141.3,
+   "lastAt": "2026-12-30T00:47:36-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.15,
-   "lastAt": "2026-12-30T00:41:18-05:00"
+   "last": 141.3,
+   "lastAt": "2026-12-30T00:47:36-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.15,
-   "lastAt": "2026-12-30T00:41:18-05:00"
+   "last": 141.3,
+   "lastAt": "2026-12-30T00:47:36-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 38.18,
-   "lastAt": "2026-12-30T00:41:52-05:00"
+   "last": 38.19,
+   "lastAt": "2026-12-30T00:47:34-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 481.53,
-   "lastAt": "2026-12-30T00:41:34-05:00"
+   "last": 481.9,
+   "lastAt": "2026-12-30T00:47:33-05:00"
   },
   {
    "id": "amd-265",
@@ -87,30 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 481.53,
-   "lastAt": "2026-12-30T00:41:34-05:00"
-  },
-  {
-   "id": "hold-2026-12-22-KOSDAQ-theme_cand-264850.KQ-12290903",
-   "kind": "holding",
-   "ticker": "264850.KQ",
-   "name": "이랜시스",
-   "msg": "이랜시스 — 보유 · 추가 매수 금지 · 보유 기한(5거래일) 지남: 현재 6,240원(-1.7%) · 손절 5,906원(-7.0%)",
-   "active": false,
-   "hitAt": "2026-12-29T09:03+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
-  },
-  {
-   "id": "hold-2026-12-22-KOSDAQ-theme-150900.KQ-12290903",
-   "kind": "holding",
-   "ticker": "150900.KQ",
-   "name": "파수AI",
-   "msg": "파수AI — 보유 · 보유 기한(5거래일) 지남: 현재 13,450원(+9.9%) · 1차 익절 13,946원, 손절 11,377원",
-   "active": false,
-   "hitAt": "2026-12-29T09:03+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 481.9,
+   "lastAt": "2026-12-30T00:47:33-05:00"
   },
   {
    "id": "hold-kw-2026-12-24-KOSPI-theme-088350.KS-12290903",
@@ -443,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-30T14:41+09:00"
+ "checkedAt": "2026-12-30T14:47+09:00"
 }
