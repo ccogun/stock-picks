@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.45,
-   "lastAt": "2026-12-29T22:36:58-05:00"
+   "last": 140.06,
+   "lastAt": "2026-12-29T22:57:34-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.45,
-   "lastAt": "2026-12-29T22:36:58-05:00"
+   "last": 140.06,
+   "lastAt": "2026-12-29T22:57:34-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 140.45,
-   "lastAt": "2026-12-29T22:36:58-05:00"
+   "last": 140.06,
+   "lastAt": "2026-12-29T22:57:34-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 37.46,
-   "lastAt": "2026-12-29T22:41:51-05:00"
+   "last": 37.21,
+   "lastAt": "2026-12-29T22:59:53-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 479.0,
-   "lastAt": "2026-12-29T22:37:59-05:00"
+   "last": 477.55,
+   "lastAt": "2026-12-29T22:59:46-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 479.0,
-   "lastAt": "2026-12-29T22:37:59-05:00"
+   "last": 477.55,
+   "lastAt": "2026-12-29T22:59:46-05:00"
   },
   {
    "id": "hold-kw-2026-12-03-SP500-chart-FTNT-12282334",
@@ -418,7 +418,18 @@
    "hitAt": "2026-12-30T11:55+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-12-30-KOSDAQ-theme_lead-058970.KQ-12301259",
+   "kind": "holding",
+   "ticker": "058970.KQ",
+   "name": "엠로",
+   "msg": "엠로 — 1차 익절 (절반): 현재 19,640원(-0.6%) · 매도 절반 · 19,640원 부근(지정가) | 오늘 +3% 20,353원에 닿았어요 — 지정가를 걸어뒀으면 체결, 아니면 지금 절반 매도 · 나머지 손절선은 매수가 19,760원",
+   "active": false,
+   "hitAt": "2026-12-30T12:59+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-30T12:41+09:00"
+ "checkedAt": "2026-12-30T12:59+09:00"
 }
