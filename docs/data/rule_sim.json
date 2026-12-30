@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-30T14:20+09:00",
+ "updated": "2026-12-30T15:21+09:00",
  "amt": 10000000,
  "all": {
   "n": 515,
-  "pnl": 27855017,
-  "pnlNet": 18428017,
-  "avg": 0.54,
-  "win": 40,
+  "pnl": 28479067,
+  "pnlNet": 19052067,
+  "avg": 0.55,
+  "win": 41,
   "open": 232,
-  "bench": 1.78
+  "bench": 1.86
  },
  "byMethod": {
   "chart": {
    "n": 53,
-   "pnl": -6889444,
-   "pnlNet": -7510444,
-   "avg": -1.3,
-   "win": 30,
+   "pnl": -5408810,
+   "pnlNet": -6029810,
+   "avg": -1.02,
+   "win": 32,
    "open": 20,
-   "bench": 0.85
+   "bench": 0.88
   },
   "combined": {
    "n": 21,
-   "pnl": 12472450,
-   "pnlNet": 12015450,
-   "avg": 5.94,
+   "pnl": 12454108,
+   "pnlNet": 11997108,
+   "avg": 5.93,
    "win": 52,
    "open": 7,
-   "bench": 4.07
+   "bench": 4.2
   },
   "investor": {
    "n": 14,
@@ -40,12 +40,12 @@
   },
   "strategy": {
    "n": 165,
-   "pnl": 1832947,
-   "pnlNet": -571053,
+   "pnl": 1799031,
+   "pnlNet": -604969,
    "avg": 0.11,
    "win": 36,
    "open": 57,
-   "bench": 2.38
+   "bench": 2.43
   },
   "swing": {
    "n": 13,
@@ -58,41 +58,41 @@
   },
   "theme": {
    "n": 38,
-   "pnl": -4199610,
-   "pnlNet": -5073610,
-   "avg": -1.11,
+   "pnl": -4471342,
+   "pnlNet": -5345342,
+   "avg": -1.18,
    "win": 34,
    "open": 14,
-   "bench": 1.56
+   "bench": 1.6
   },
   "theme_cand": {
    "n": 110,
-   "pnl": 17100493,
-   "pnlNet": 14609493,
-   "avg": 1.55,
+   "pnl": 16958762,
+   "pnlNet": 14467762,
+   "avg": 1.54,
    "win": 48,
    "open": 56,
-   "bench": 1.32
+   "bench": 1.43
   },
   "theme_lead": {
    "n": 101,
-   "pnl": 13143832,
-   "pnlNet": 10976832,
-   "avg": 1.3,
-   "win": 47,
+   "pnl": 12752968,
+   "pnlNet": 10585968,
+   "avg": 1.26,
+   "win": 48,
    "open": 66,
-   "bench": 1.05
+   "bench": 1.19
   }
  },
  "byRegion": {
   "KR": {
    "n": 329,
-   "pnl": 42164625,
-   "pnlNet": 34597625,
-   "avg": 1.28,
+   "pnl": 42788675,
+   "pnlNet": 35221675,
+   "avg": 1.3,
    "win": 43,
    "open": 152,
-   "bench": 2.2
+   "bench": 2.32
   },
   "US": {
    "n": 186,
@@ -116,7 +116,7 @@
   {
    "name": "삼천당제약",
    "m": "combined",
-   "r": 38.1
+   "r": 38.8
   },
   {
    "name": "안랩",
@@ -337,8 +337,8 @@
    ],
    [
     "2026-12-30",
-    34583308,
-    190799959,
+    33785893,
+    202496452,
     480
    ]
   ],
@@ -501,8 +501,8 @@
    ],
    [
     "2026-12-30",
-    49044666,
-    133539552,
+    48247251,
+    145236046,
     296
    ]
   ],
@@ -675,22 +675,22 @@
   "all": {
    "n": 515,
    "old": 0.52,
-   "new": 0.67,
+   "new": 0.69,
    "oldWin": 40,
    "newWin": 44
   },
   "good": {
    "n": 91,
-   "old": -0.72,
-   "new": 0.36,
+   "old": -0.79,
+   "new": 0.28,
    "oldWin": 33,
    "newWin": 40
   },
   "weak": {
    "n": 424,
-   "old": 0.79,
-   "new": 0.74,
-   "oldWin": 41,
+   "old": 0.8,
+   "new": 0.77,
+   "oldWin": 42,
    "newWin": 45
   },
   "note": "같은 추천을 옛 손절 규칙 vs 새 규칙(손절 -7% 고정·1차 +14%·본전 상향 없음)으로 계산. 좋은 신호 = RSI≤65 + (돌파·급락회귀·거래량 2배)"
@@ -1201,7 +1201,7 @@
   "2026-12-30-KOSDAQ-theme_cand-434480.KQ": true,
   "2026-12-30-KOSDAQ-theme_cand-086520.KQ": true,
   "2026-12-30-KOSDAQ-theme_cand-033640.KQ": false,
-  "2026-12-30-KOSDAQ-theme_cand-101170.KQ": false,
+  "2026-12-30-KOSDAQ-theme_cand-101170.KQ": true,
   "2026-12-30-KOSDAQ-theme_cand-264850.KQ": false,
   "2026-12-30-KOSDAQ-theme_lead-338220.KQ": false,
   "2026-12-30-KOSDAQ-theme_lead-114190.KQ": false,
@@ -1213,7 +1213,7 @@
   "2026-12-30-KOSDAQ-theme_lead-052400.KQ": false,
   "2026-12-30-KOSDAQ-theme_lead-236200.KQ": false,
   "2026-12-30-KOSDAQ-theme_cand-000250.KQ": false,
-  "2026-12-30-KOSDAQ-theme_cand-356890.KQ": true,
+  "2026-12-30-KOSDAQ-theme_cand-356890.KQ": false,
   "2026-12-30-KOSDAQ-theme_lead-053030.KQ": false,
   "2026-12-30-KOSDAQ-theme_lead-457600.KQ": true
  }
