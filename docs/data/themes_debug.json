@@ -4,7 +4,7 @@
    "no": 467,
    "name": "모더나(MODERNA)",
    "totalCount": 6,
-   "changeRate": "7.53",
+   "changeRate": "9.07",
    "riseCount": 6,
    "fallCount": 0,
    "steadyCount": 0
@@ -13,10 +13,10 @@
    "no": 543,
    "name": "의료AI",
    "totalCount": 28,
-   "changeRate": "5.87",
-   "riseCount": 23,
-   "fallCount": 4,
-   "steadyCount": 1
+   "changeRate": "6.03",
+   "riseCount": 24,
+   "fallCount": 2,
+   "steadyCount": 2
   }
  ],
  "detailSample": {
@@ -40,18 +40,18 @@
     "reutersCode": "052400",
     "stockName": "코나아이",
     "sosok": "1",
-    "closePrice": "34,200",
-    "compareToPreviousClosePrice": "2,900",
+    "closePrice": "34,550",
+    "compareToPreviousClosePrice": "3,250",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "9.27",
-    "accumulatedTradingVolume": "602,755",
-    "accumulatedTradingValue": "20,519",
-    "localTradedAt": "2026-12-30T13:20:21+09:00",
-    "marketValue": "7,292",
+    "fluctuationsRatio": "10.38",
+    "accumulatedTradingVolume": "661,490",
+    "accumulatedTradingValue": "22,523",
+    "localTradedAt": "2026-12-30T14:20:22+09:00",
+    "marketValue": "7,367",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -73,19 +73,19 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스닥",
      "nameEng": "KOSDAQ",
+     "name": "KOSDAQ",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국",
-     "name": "KOSDAQ"
+     "nationName": "대한민국"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/052400",
     "newPcUrl": "https://stock.naver.com/domestic/stock/052400",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/052400_interest.png",
-    "closePriceRaw": "34200",
-    "compareToPreviousClosePriceRaw": "2900",
-    "marketValueRaw": "729231415200",
-    "accumulatedTradingVolumeRaw": "602755",
-    "accumulatedTradingValueRaw": "20519000000"
+    "compareToPreviousClosePriceRaw": "3250",
+    "closePriceRaw": "34550",
+    "marketValueRaw": "736694309800",
+    "accumulatedTradingVolumeRaw": "661490",
+    "accumulatedTradingValueRaw": "22523000000"
    },
    {
     "stockType": "domestic",
@@ -102,9 +102,9 @@
      "name": "RISING"
     },
     "fluctuationsRatio": "8.74",
-    "accumulatedTradingVolume": "136,509",
-    "accumulatedTradingValue": "868",
-    "localTradedAt": "2026-12-30T13:20:22+09:00",
+    "accumulatedTradingVolume": "144,911",
+    "accumulatedTradingValue": "923",
+    "localTradedAt": "2026-12-30T14:20:22+09:00",
     "marketValue": "282",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -127,19 +127,19 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스닥",
      "nameEng": "KOSDAQ",
+     "name": "KOSDAQ",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국",
-     "name": "KOSDAQ"
+     "nationName": "대한민국"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/088340",
     "newPcUrl": "https://stock.naver.com/domestic/stock/088340",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/088340_interest.png",
-    "closePriceRaw": "6470",
     "compareToPreviousClosePriceRaw": "520",
+    "closePriceRaw": "6470",
     "marketValueRaw": "28237460960",
-    "accumulatedTradingVolumeRaw": "136509",
-    "accumulatedTradingValueRaw": "868000000"
+    "accumulatedTradingVolumeRaw": "144911",
+    "accumulatedTradingValueRaw": "923000000"
    }
   ]
  }
