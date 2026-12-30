@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.48,
-   "lastAt": "2026-12-29T19:16:49-05:00"
+   "last": 139.56,
+   "lastAt": "2026-12-29T19:25:20-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.48,
-   "lastAt": "2026-12-29T19:16:49-05:00"
+   "last": 139.56,
+   "lastAt": "2026-12-29T19:25:20-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 139.48,
-   "lastAt": "2026-12-29T19:16:49-05:00"
+   "last": 139.56,
+   "lastAt": "2026-12-29T19:25:20-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 36.75,
-   "lastAt": "2026-12-29T19:18:41-05:00"
+   "last": 36.88,
+   "lastAt": "2026-12-29T19:26:46-05:00"
   },
   {
    "id": "amd-359",
@@ -89,17 +89,6 @@
    "notified": false,
    "last": 475.5,
    "lastAt": "2026-12-29T19:15:51-05:00"
-  },
-  {
-   "id": "hold-2026-12-18-KOSDAQ-theme-072950.KQ-12281341",
-   "kind": "holding",
-   "ticker": "072950.KQ",
-   "name": "빛샘전자",
-   "msg": "빛샘전자 — 전량 손절: 현재 10,870원(-7.2%) · 매도 전량 · 10,870원 부근(지정가) | 손절선 10,893원(-7.0%) 이탈",
-   "active": false,
-   "hitAt": "2026-12-28T13:41+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
   },
   {
    "id": "hold-2026-12-18-KOSDAQ-theme_cand-190510.KQ-12281504",
@@ -429,7 +418,18 @@
    "hitAt": "2026-12-30T09:18+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-2026-11-26-KOSDAQ-theme_cand-099320.KQ-12300926",
+   "kind": "holding",
+   "ticker": "099320.KQ",
+   "name": "쎄트렉아이",
+   "msg": "쎄트렉아이 — 보유 · 보유 기한(5거래일) 지남: 현재 107,600원(+11.3%) · 1차 익절 110,221원, 손절 89,917원",
+   "active": false,
+   "hitAt": "2026-12-30T09:26+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-30T09:18+09:00"
+ "checkedAt": "2026-12-30T09:26+09:00"
 }
