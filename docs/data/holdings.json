@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:38",
+ "updated": "2026-12-30T13:40",
  "items": [
   {
    "id": "2026-12-01-SP500-chart-LLY",
@@ -269,6 +269,15 @@
    "market": "KOSDAQ",
    "currency": "KRW",
    "price": 19760,
+   "at": "2026-12-30"
+  },
+  {
+   "id": "2026-12-30-KOSDAQ-theme_cand-356890.KQ",
+   "ticker": "356890.KQ",
+   "name": "싸이버원",
+   "market": "KOSDAQ",
+   "currency": "KRW",
+   "price": 3610,
    "at": "2026-12-30"
   }
  ],
@@ -1416,6 +1425,14 @@
    "by": "체결 수집기",
    "ticker": "058970.KQ",
    "name": "엠로"
+  },
+  "2026-12-30-KOSDAQ-theme_cand-356890.KQ": {
+   "price": 3610,
+   "at": "2026-12-30",
+   "u": 1798605617472,
+   "ticker": "356890.KQ",
+   "name": "싸이버원",
+   "by": "체결 수집기"
   }
  },
  "deleted": {
