@@ -1,4 +1,24 @@
 {
+ "listSample": [
+  {
+   "no": 467,
+   "name": "모더나(MODERNA)",
+   "totalCount": 6,
+   "changeRate": "7.53",
+   "riseCount": 6,
+   "fallCount": 0,
+   "steadyCount": 0
+  },
+  {
+   "no": 543,
+   "name": "의료AI",
+   "totalCount": 28,
+   "changeRate": "5.87",
+   "riseCount": 23,
+   "fallCount": 4,
+   "steadyCount": 1
+  }
+ ],
  "detailSample": {
   "keys": [
    "stockListSortType",
@@ -16,22 +36,22 @@
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "223250",
-    "reutersCode": "223250",
-    "stockName": "드림씨아이에스",
+    "itemCode": "052400",
+    "reutersCode": "052400",
+    "stockName": "코나아이",
     "sosok": "1",
-    "closePrice": "6,080",
-    "compareToPreviousClosePrice": "680",
+    "closePrice": "34,200",
+    "compareToPreviousClosePrice": "2,900",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "12.59",
-    "accumulatedTradingVolume": "1,095,108",
-    "accumulatedTradingValue": "6,474",
-    "localTradedAt": "2026-12-30T12:20:23+09:00",
-    "marketValue": "1,496",
+    "fluctuationsRatio": "9.27",
+    "accumulatedTradingVolume": "602,755",
+    "accumulatedTradingValue": "20,519",
+    "localTradedAt": "2026-12-30T13:20:21+09:00",
+    "marketValue": "7,292",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -42,7 +62,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-30T08:02:43.404+09:00",
+    "tradableStatusUpdatedAt": "2026-12-30T08:02:15.461+09:00",
     "stockExchangeType": {
      "code": "KQ",
      "zoneId": "Asia/Seoul",
@@ -58,34 +78,34 @@
      "nationName": "대한민국",
      "name": "KOSDAQ"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/223250",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/223250",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/223250_interest.png",
-    "closePriceRaw": "6080",
-    "compareToPreviousClosePriceRaw": "680",
-    "accumulatedTradingVolumeRaw": "1095108",
-    "accumulatedTradingValueRaw": "6474000000",
-    "marketValueRaw": "149570699520"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/052400",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/052400",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/052400_interest.png",
+    "closePriceRaw": "34200",
+    "compareToPreviousClosePriceRaw": "2900",
+    "marketValueRaw": "729231415200",
+    "accumulatedTradingVolumeRaw": "602755",
+    "accumulatedTradingValueRaw": "20519000000"
    },
    {
     "stockType": "domestic",
     "stockEndType": "stock",
-    "itemCode": "498150",
-    "reutersCode": "498150",
-    "stockName": "엠비디",
+    "itemCode": "088340",
+    "reutersCode": "088340",
+    "stockName": "유라클",
     "sosok": "1",
-    "closePrice": "10,290",
-    "compareToPreviousClosePrice": "790",
+    "closePrice": "6,470",
+    "compareToPreviousClosePrice": "520",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "8.32",
-    "accumulatedTradingVolume": "711,251",
-    "accumulatedTradingValue": "7,324",
-    "localTradedAt": "2026-12-30T12:20:23+09:00",
-    "marketValue": "1,476",
+    "fluctuationsRatio": "8.74",
+    "accumulatedTradingVolume": "136,509",
+    "accumulatedTradingValue": "868",
+    "localTradedAt": "2026-12-30T13:20:22+09:00",
+    "marketValue": "282",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -96,7 +116,7 @@
     },
     "tradableStatus": "tradable",
     "tradableStatusCode": "ok",
-    "tradableStatusUpdatedAt": "2026-12-30T08:03:29.557+09:00",
+    "tradableStatusUpdatedAt": "2026-12-30T08:02:24.079+09:00",
     "stockExchangeType": {
      "code": "KQ",
      "zoneId": "Asia/Seoul",
@@ -112,14 +132,14 @@
      "nationName": "대한민국",
      "name": "KOSDAQ"
     },
-    "endUrl": "https://m.stock.naver.com/domestic/stock/498150",
-    "newPcUrl": "https://stock.naver.com/domestic/stock/498150",
-    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/498150_interest.png",
-    "closePriceRaw": "10290",
-    "compareToPreviousClosePriceRaw": "790",
-    "accumulatedTradingVolumeRaw": "711251",
-    "accumulatedTradingValueRaw": "7324000000",
-    "marketValueRaw": "147581629020"
+    "endUrl": "https://m.stock.naver.com/domestic/stock/088340",
+    "newPcUrl": "https://stock.naver.com/domestic/stock/088340",
+    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/088340_interest.png",
+    "closePriceRaw": "6470",
+    "compareToPreviousClosePriceRaw": "520",
+    "marketValueRaw": "28237460960",
+    "accumulatedTradingVolumeRaw": "136509",
+    "accumulatedTradingValueRaw": "868000000"
    }
   ]
  }
