@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:28+09:00",
+ "updated": "2026-12-31T01:22+09:00",
  "markets": {
   "KOSPI": {
    "phase": "after",
@@ -11,78 +11,11 @@
   },
   "SP500": {
    "phase": "regular",
-   "items": [
-    {
-     "ticker": "MRNA",
-     "name": "Moderna",
-     "price": 257.56,
-     "signals": [
-      "pullback"
-     ],
-     "why": [
-      "20일선 눌림 반등"
-     ],
-     "rs_pct": 97.4,
-     "catalysts": [
-      "허가(중) 흑색종 맞춤형 mRNA 백신(인티스메란, 키트루다 병용) FDA 우선심사 지정, 목표 결정일 2027-06-28(FinanceFeed",
-      "임상(중) 머크 키트루다 병용 개인맞춤 mRNA 암백신(인티스메란) 방광암 2상 INTerpath-005 중간분석서 무병생존 기준 충족(수치 미"
-     ],
-     "flow": null,
-     "stop": 228.32,
-     "target": 316.04,
-     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 0,
-     "score": 19.7
-    },
-    {
-     "ticker": "OKTA",
-     "name": "Okta, Inc.",
-     "price": 260.38,
-     "signals": [
-      "breakout"
-     ],
-     "why": [
-      "20일 고점 돌파"
-     ],
-     "rs_pct": 91.4,
-     "flow": null,
-     "stop": 233.54,
-     "target": 314.06,
-     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 최근 20일 고점(점선)을 거래량을 동반해 넘어선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 0,
-     "score": 19.1
-    }
-   ]
+   "items": []
   },
   "NASDAQ": {
    "phase": "regular",
-   "items": [
-    {
-     "ticker": "MRNA",
-     "name": "Moderna, Inc.",
-     "price": 257.56,
-     "signals": [
-      "pullback"
-     ],
-     "why": [
-      "20일선 눌림 반등"
-     ],
-     "rs_pct": 95.0,
-     "catalysts": [
-      "허가(중) 흑색종 맞춤형 mRNA 백신(인티스메란, 키트루다 병용) FDA 우선심사 지정, 목표 결정일 2027-06-28(FinanceFeed",
-      "임상(중) 머크 키트루다 병용 개인맞춤 mRNA 암백신(인티스메란) 방광암 2상 INTerpath-005 중간분석서 무병생존 기준 충족(수치 미"
-     ],
-     "flow": null,
-     "stop": 228.32,
-     "target": 316.04,
-     "chartNote": "차트의 캔들은 일봉, 주황선은 20일선, 파란선은 50일선입니다. 주가가 20일선까지 내려왔다가 다시 올라선 자리가 추천 시점(▲)이며, 빨간 점선(손절선) 아래로 종가가 내려가면 추천을 종료합니다.",
-     "trend": 1,
-     "support": 0,
-     "score": 19.5
-    }
-   ]
+   "items": []
   }
  }
 }

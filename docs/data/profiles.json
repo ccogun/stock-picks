@@ -594,7 +594,7 @@
   "industry": "Insurance - Diversified",
   "summaryEn": "Berkshire Hathaway Inc., together with its subsidiaries, engages in the insurance, freight rail transportation, and utility businesses. The company provides property, casualty, life, accident, and health insurance and reinsurance; operates railroad systems in North America; generates, transmits, stores, and distributes electricity from natural gas, coal, wind, solar, hydroelectric, nuclear, and ge",
   "ko": "버크셔 해서웨이. 워런 버핏이 이끈 지주회사로 보험(가이코)·철도·에너지 사업과 대규모 주식 투자를 합니다.",
-  "at": "2026-12-31T00:28+09:00"
+  "at": "2026-12-31T01:22+09:00"
  },
  "AAPL": {
   "summary": "애플은 스마트폰, 개인용 컴퓨터, 태블릿, 웨어러블 및 액세서리를 설계, 제조 및 판매하고 다양한 관련 서비스를 판매한다. 제품 카테고리는 iPhone, Mac, iPad, Wearables, Home 및 액세서리를 포함한다. 소프트웨어 플랫폼은 iOS, iPadOS, macOS, watchOS 및 tvOS를 포함한다.",
@@ -1549,7 +1549,7 @@
   "industry": "Beverages - Wineries & Distilleries",
   "summaryEn": "Brown-Forman Corporation, together with its subsidiaries, manufactures, distills, bottles, imports, exports, markets, and sells a variety of alcohol beverages. The company provides spirits, wines, whiskey spirits, whiskey-based flavored liqueurs, ready-to-drink cocktails, ready-to-pour products, vodkas, tequilas, gin, brandy, rum, bourbons, and liqueurs.",
   "ko": "잭다니엘 위스키로 유명한 미국 주류 회사로, 우드포드 리저브·핀리커 진 등 증류주를 만들어 세계 각국에 판매한다.",
-  "at": "2026-12-31T00:28+09:00"
+  "at": "2026-12-31T01:22+09:00"
  },
  "035900.KQ": {
   "sector": "코스닥 오락·문화",
@@ -3156,5 +3156,23 @@
   "industry": "제약",
   "summary": "동사는 1957년 설립된 케미컬 의약품 제조 및 바이오의약품 위탁개발생산(CDMO) 전문 기업으로, 2001년 코스닥시장에 상장함. 송도·오송공장에서 바이오의약품 CDMO 사업을, 부산공장에서는 캡슐제, 정제, 산제, 점안제 등 케미컬의약품을 생산하고 있음. 국내 최초 바이오의약품 CDMO로서 미국 FDA, 유럽 EMA, 일본 PMDA 등 글로벌 주요 규제기관의 GMP 실사를 통과하며 글로벌 CDMO로 도약하고 있음.",
   "at": "2026-12-30T13:21+09:00"
+ },
+ "NET": {
+  "summary": "이 회사는 연결 클라우드 회사다. 모든 규모와 지역의 비즈니스에 다양한 서비스를 제공하는 글로벌 클라우드 서비스 제공업체다. 이 회사의 네트워크는 온프레미스, 하이브리드, 클라우드 및 서비스형 소프트웨어 애플리케이션 전반에 걸쳐 보안, 성능 및 안정성을 제공하는 확장 가능한 통합 컨트롤 플레인 역할을 한다.",
+  "nameKo": "클라우드플레어",
+  "src": "naver",
+  "sector": "정보기술",
+  "industry": "Software - Infrastructure",
+  "summaryEn": "Cloudflare, Inc. operates as a cloud services provider that delivers a range of services to businesses worldwide.",
+  "at": "2026-12-31T01:22+09:00"
+ },
+ "S": {
+  "summary": "이 회사는 AI 기반 사이버 보안 제공업체다. 이 회사의 싱귤래리티 플랫폼은 기계 속도로 사이버 공격을 탐지, 예방 및 대응하여 조직이 엔드포인트, 클라우드 워크로드, 컨테이너, 신원, 모바일 및 네트워크 연결 장치를 보호할 수 있도록 지원한다. 이 회사의 싱귤래리티 플랫폼은 끊임없이 확장되는 무수히 많은 이질적인 외부 및 내부 소스에서 페타바이트 규모의 정형 및 비정형 데이터를 실시간으로 수집, 상관관계 분석, 쿼리한다.",
+  "nameKo": "센티넬원",
+  "src": "naver",
+  "sector": "정보기술",
+  "industry": "Software - Infrastructure",
+  "summaryEn": "SentinelOne, Inc. operates as a cybersecurity provider in the United States and internationally.",
+  "at": "2026-12-31T01:22+09:00"
  }
 }
