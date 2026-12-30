@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.27,
-   "lastAt": "2026-12-30T09:25:40-05:00"
+   "last": 140.9,
+   "lastAt": "2026-12-30T09:32:44-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.27,
-   "lastAt": "2026-12-30T09:25:40-05:00"
+   "last": 140.9,
+   "lastAt": "2026-12-30T09:32:44-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 141.27,
-   "lastAt": "2026-12-30T09:25:40-05:00"
+   "last": 140.9,
+   "lastAt": "2026-12-30T09:32:44-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 38.2,
-   "lastAt": "2026-12-30T09:25:55-05:00"
+   "last": 37.92,
+   "lastAt": "2026-12-30T09:32:43-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 481.36,
-   "lastAt": "2026-12-30T09:25:51-05:00"
+   "last": 485.14,
+   "lastAt": "2026-12-30T09:32:43-05:00"
   },
   {
    "id": "amd-265",
@@ -87,8 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 481.36,
-   "lastAt": "2026-12-30T09:25:51-05:00"
+   "last": 485.14,
+   "lastAt": "2026-12-30T09:32:43-05:00"
   },
   {
    "id": "hold-kw-2026-12-24-KOSPI-theme-088350.KS-12290903",
@@ -419,7 +419,18 @@
    "hitAt": "2026-12-30T14:41+09:00",
    "notified": true,
    "notifiedBy": "ntfy"
+  },
+  {
+   "id": "hold-kw-2026-12-03-SP500-chart-FTNT-12302332",
+   "kind": "holding",
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "msg": "Fortinet — 영웅문 감시가 변경($201.51): 현재 $211.81(+27.0%) · 자동감시주문 손절가 $190.10 → $201.51로 수정하세요",
+   "active": false,
+   "hitAt": "2026-12-30T23:32+09:00",
+   "notified": true,
+   "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-30T23:25+09:00"
+ "checkedAt": "2026-12-30T23:32+09:00"
 }
