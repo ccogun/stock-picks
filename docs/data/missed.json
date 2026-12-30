@@ -3511,7 +3511,7 @@
     "code": "450080",
     "name": "에코프로머티",
     "mk": "KOSPI",
-    "chg": 17.98,
+    "chg": 17.83,
     "cls": "theme",
     "theme": "니켈"
    },
@@ -3519,7 +3519,7 @@
     "code": "011390",
     "name": "부산산업",
     "mk": "KOSPI",
-    "chg": 17.19,
+    "chg": 16.52,
     "cls": "miss"
    },
    {
@@ -3537,49 +3537,49 @@
     "code": "001080",
     "name": "MH머트리얼즈",
     "mk": "KOSPI",
-    "chg": 11.31,
+    "chg": 10.51,
     "cls": "miss"
    },
    {
     "code": "011330",
     "name": "유니켐",
     "mk": "KOSPI",
-    "chg": 10.05,
-    "cls": "miss"
-   },
-   {
-    "code": "484870",
-    "name": "엠앤씨솔루션",
-    "mk": "KOSPI",
-    "chg": 9.85,
-    "cls": "miss"
-   },
-   {
-    "code": "028670",
-    "name": "팬오션",
-    "mk": "KOSPI",
-    "chg": 9.76,
-    "cls": "miss"
-   },
-   {
-    "code": "005070",
-    "name": "코스모신소재",
-    "mk": "KOSPI",
-    "chg": 9.45,
+    "chg": 10.2,
     "cls": "miss"
    },
    {
     "code": "900140",
     "name": "엘브이엠씨홀딩스",
     "mk": "KOSPI",
-    "chg": 9.39,
+    "chg": 10.11,
+    "cls": "miss"
+   },
+   {
+    "code": "005070",
+    "name": "코스모신소재",
+    "mk": "KOSPI",
+    "chg": 9.59,
+    "cls": "miss"
+   },
+   {
+    "code": "028670",
+    "name": "팬오션",
+    "mk": "KOSPI",
+    "chg": 9.57,
     "cls": "miss"
    },
    {
     "code": "014990",
     "name": "인디에프",
     "mk": "KOSPI",
-    "chg": 9.13,
+    "chg": 9.51,
+    "cls": "miss"
+   },
+   {
+    "code": "484870",
+    "name": "엠앤씨솔루션",
+    "mk": "KOSPI",
+    "chg": 9.2,
     "cls": "miss"
    },
    {
@@ -3590,10 +3590,17 @@
     "cls": "miss"
    },
    {
+    "code": "003780",
+    "name": "진양산업",
+    "mk": "KOSPI",
+    "chg": 8.81,
+    "cls": "miss"
+   },
+   {
     "code": "207940",
     "name": "삼성바이오로직스",
     "mk": "KOSPI",
-    "chg": 8.59,
+    "chg": 8.45,
     "cls": "pick",
     "pick": "2026-12-30-KOSPI-theme-207940.KS",
     "method": "theme",
@@ -3601,61 +3608,54 @@
     "theme": "모더나(MODERNA)"
    },
    {
-    "code": "003780",
-    "name": "진양산업",
-    "mk": "KOSPI",
-    "chg": 8.58,
-    "cls": "miss"
-   },
-   {
-    "code": "0126Z0",
-    "name": "삼성에피스홀딩스",
-    "mk": "KOSPI",
-    "chg": 8.15,
-    "cls": "miss"
-   },
-   {
     "code": "000320",
     "name": "노루홀딩스",
     "mk": "KOSPI",
-    "chg": 8.0,
+    "chg": 8.39,
     "cls": "miss"
+   },
+   {
+    "code": "950210",
+    "name": "프레스티지바이오파마",
+    "mk": "KOSPI",
+    "chg": 8.32,
+    "cls": "theme",
+    "theme": "바이오시밀러(복제 바이오의약품)"
    },
    {
     "code": "352820",
     "name": "하이브",
     "mk": "KOSPI",
-    "chg": 7.95,
-    "cls": "miss"
-   },
-   {
-    "code": "005420",
-    "name": "코스모화학",
-    "mk": "KOSPI",
-    "chg": 7.65,
+    "chg": 8.06,
     "cls": "miss"
    },
    {
     "code": "007460",
     "name": "에이프로젠",
     "mk": "KOSPI",
-    "chg": 7.63,
+    "chg": 7.94,
     "cls": "theme",
     "theme": "바이오시밀러(복제 바이오의약품)"
    },
    {
-    "code": "003060",
-    "name": "에이프로젠바이오로직스",
+    "code": "005420",
+    "name": "코스모화학",
     "mk": "KOSPI",
-    "chg": 7.4,
-    "cls": "theme",
-    "theme": "바이오시밀러(복제 바이오의약품)"
+    "chg": 7.78,
+    "cls": "miss"
    },
    {
     "code": "006110",
     "name": "삼아알미늄",
     "mk": "KOSPI",
-    "chg": 7.28,
+    "chg": 7.61,
+    "cls": "miss"
+   },
+   {
+    "code": "0126Z0",
+    "name": "삼성에피스홀딩스",
+    "mk": "KOSPI",
+    "chg": 7.6,
     "cls": "miss"
    },
    {
@@ -3749,17 +3749,10 @@
     "cls": "miss"
    },
    {
-    "code": "359090",
-    "name": "씨엔알리서치",
-    "mk": "KOSDAQ",
-    "chg": 29.2,
-    "cls": "miss"
-   },
-   {
     "code": "054920",
     "name": "한컴위드",
     "mk": "KOSDAQ",
-    "chg": 26.06,
+    "chg": 27.23,
     "cls": "pick",
     "pick": "2026-12-22-KOSDAQ-theme_lead-054920.KQ",
     "method": "theme_lead",
@@ -3767,35 +3760,17 @@
     "theme": "보안주(정보)"
    },
    {
-    "code": "058970",
-    "name": "엠로",
+    "code": "359090",
+    "name": "씨엔알리서치",
     "mk": "KOSDAQ",
-    "chg": 26.05,
-    "cls": "pick",
-    "pick": "2026-12-30-KOSDAQ-theme_lead-058970.KQ",
-    "method": "theme_lead",
-    "recDate": "2026-12-30",
-    "theme": "지능형로봇/인공지능(AI)"
-   },
-   {
-    "code": "0161M0",
-    "name": "네오사피엔스",
-    "mk": "KOSDAQ",
-    "chg": 23.71,
-    "cls": "miss"
-   },
-   {
-    "code": "288620",
-    "name": "에스프리즘",
-    "mk": "KOSDAQ",
-    "chg": 23.03,
+    "chg": 26.78,
     "cls": "miss"
    },
    {
     "code": "263860",
     "name": "지니언스",
     "mk": "KOSDAQ",
-    "chg": 22.97,
+    "chg": 24.9,
     "cls": "pick",
     "pick": "2026-12-30-KOSDAQ-chart-263860.KQ",
     "method": "chart",
@@ -3803,25 +3778,35 @@
     "theme": "보안주(정보)"
    },
    {
-    "code": "0015S0",
-    "name": "페스카로",
+    "code": "058970",
+    "name": "엠로",
     "mk": "KOSDAQ",
-    "chg": 22.0,
+    "chg": 24.55,
+    "cls": "pick",
+    "pick": "2026-12-30-KOSDAQ-theme_lead-058970.KQ",
+    "method": "theme_lead",
+    "recDate": "2026-12-30",
+    "theme": "지능형로봇/인공지능(AI)"
+   },
+   {
+    "code": "288620",
+    "name": "에스프리즘",
+    "mk": "KOSDAQ",
+    "chg": 24.44,
     "cls": "miss"
    },
    {
-    "code": "480200",
-    "name": "인터엑스",
+    "code": "0161M0",
+    "name": "네오사피엔스",
     "mk": "KOSDAQ",
-    "chg": 21.87,
-    "cls": "theme",
-    "theme": "스마트팩토리(스마트공장)"
+    "chg": 24.04,
+    "cls": "miss"
    },
    {
     "code": "434480",
     "name": "모니터랩",
     "mk": "KOSDAQ",
-    "chg": 21.29,
+    "chg": 22.16,
     "cls": "pick",
     "pick": "2026-12-30-KOSDAQ-theme_cand-434480.KQ",
     "method": "theme_cand",
@@ -3829,13 +3814,28 @@
     "theme": "보안주(정보)"
    },
    {
-    "code": "0147B0",
-    "name": "래블업",
+    "code": "480200",
+    "name": "인터엑스",
     "mk": "KOSDAQ",
-    "chg": 21.01,
+    "chg": 21.94,
+    "cls": "theme",
+    "theme": "스마트팩토리(스마트공장)"
+   },
+   {
+    "code": "0015S0",
+    "name": "페스카로",
+    "mk": "KOSDAQ",
+    "chg": 21.07,
+    "cls": "miss"
+   },
+   {
+    "code": "360350",
+    "name": "코셈",
+    "mk": "KOSDAQ",
+    "chg": 21.06,
     "cls": "miss"
    }
   ]
  },
- "updated": "2026-12-30T18:05+09:00"
+ "updated": "2026-12-30T19:26+09:00"
 }

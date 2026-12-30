@@ -4,19 +4,19 @@
    "no": 467,
    "name": "모더나(MODERNA)",
    "totalCount": 6,
-   "changeRate": "8.83",
+   "changeRate": "8.76",
    "riseCount": 6,
    "fallCount": 0,
    "steadyCount": 0
   },
   {
-   "no": 543,
-   "name": "의료AI",
-   "totalCount": 28,
-   "changeRate": "6.70",
-   "riseCount": 24,
-   "fallCount": 3,
-   "steadyCount": 1
+   "no": 55,
+   "name": "보안주(정보)",
+   "totalCount": 52,
+   "changeRate": "7.07",
+   "riseCount": 48,
+   "fallCount": 4,
+   "steadyCount": 0
   }
  ],
  "detailSample": {
@@ -50,7 +50,7 @@
     "fluctuationsRatio": "29.87",
     "accumulatedTradingVolume": "3,283,253",
     "accumulatedTradingValue": "27,320",
-    "localTradedAt": "2026-12-30T15:45:29+09:00",
+    "localTradedAt": "2026-12-30T19:25:24+09:00",
     "marketValue": "1,681",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
@@ -73,19 +73,19 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스닥",
      "nameEng": "KOSDAQ",
+     "name": "KOSDAQ",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국",
-     "name": "KOSDAQ"
+     "nationName": "대한민국"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/950200",
     "newPcUrl": "https://stock.naver.com/domestic/stock/950200",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/950200_interest.png",
-    "closePriceRaw": "8740",
     "compareToPreviousClosePriceRaw": "2010",
-    "accumulatedTradingValueRaw": "27320000000",
     "marketValueRaw": "168123103220",
-    "accumulatedTradingVolumeRaw": "3283253"
+    "accumulatedTradingVolumeRaw": "3283253",
+    "accumulatedTradingValueRaw": "27320000000",
+    "closePriceRaw": "8740"
    },
    {
     "stockType": "domestic",
@@ -94,18 +94,18 @@
     "reutersCode": "207940",
     "stockName": "삼성바이오로직스",
     "sosok": "0",
-    "closePrice": "1,593,000",
-    "compareToPreviousClosePrice": "126,000",
+    "closePrice": "1,591,000",
+    "compareToPreviousClosePrice": "124,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "8.59",
-    "accumulatedTradingVolume": "115,123",
-    "accumulatedTradingValue": "180,051",
-    "localTradedAt": "2026-12-30T18:02:05+09:00",
-    "marketValue": "773,576",
+    "fluctuationsRatio": "8.45",
+    "accumulatedTradingVolume": "115,713",
+    "accumulatedTradingValue": "180,989",
+    "localTradedAt": "2026-12-30T19:25:25+09:00",
+    "marketValue": "772,605",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -127,19 +127,19 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
+     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국",
-     "name": "KOSPI"
+     "nationName": "대한민국"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/207940",
     "newPcUrl": "https://stock.naver.com/domestic/stock/207940",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/207940_interest.png",
-    "closePriceRaw": "1593000",
-    "compareToPreviousClosePriceRaw": "126000",
-    "accumulatedTradingValueRaw": "180051000000",
-    "marketValueRaw": "77357594943000",
-    "accumulatedTradingVolumeRaw": "115123"
+    "compareToPreviousClosePriceRaw": "124000",
+    "marketValueRaw": "77260473041000",
+    "accumulatedTradingVolumeRaw": "115713",
+    "accumulatedTradingValueRaw": "180989000000",
+    "closePriceRaw": "1591000"
    }
   ]
  }
