@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-31T05:22+09:00",
+ "updated": "2026-12-31T05:28+09:00",
  "date": "2026-12-30",
- "spy": -1.0,
+ "spy": -0.97,
  "themes": [
   {
    "name": "사이버보안",
    "etf": "CIBR",
-   "chg": 2.64,
-   "chg5": 5.89,
-   "rel": 3.65,
+   "chg": 2.7,
+   "chg5": 5.95,
+   "rel": 3.67,
    "up": 11,
    "down": 0,
    "top": [
     {
      "ticker": "RBRK",
      "name": "RBRK",
-     "chg": 9.37
+     "chg": 9.69
     },
     {
      "ticker": "S",
      "name": "S",
-     "chg": 7.67
+     "chg": 7.86
     },
     {
      "ticker": "OKTA",
      "name": "OKTA",
-     "chg": 4.96
+     "chg": 4.85
     }
    ],
    "focus": "보안"
@@ -33,53 +33,26 @@
   {
    "name": "항공",
    "etf": "JETS",
-   "chg": 1.53,
-   "chg5": 1.64,
-   "rel": 2.53,
+   "chg": 1.62,
+   "chg5": 1.73,
+   "rel": 2.59,
    "up": 5,
    "down": 0,
    "top": [
     {
      "ticker": "LUV",
      "name": "LUV",
-     "chg": 2.83
-    },
-    {
-     "ticker": "UAL",
-     "name": "UAL",
-     "chg": 2.41
+     "chg": 2.88
     },
     {
      "ticker": "ALK",
      "name": "ALK",
-     "chg": 2.35
-    }
-   ],
-   "focus": null
-  },
-  {
-   "name": "클라우드",
-   "etf": "SKYY",
-   "chg": 0.67,
-   "chg5": 1.64,
-   "rel": 1.68,
-   "up": 6,
-   "down": 4,
-   "top": [
-    {
-     "ticker": "NET",
-     "name": "NET",
-     "chg": 4.51
+     "chg": 2.63
     },
     {
-     "ticker": "NTNX",
-     "name": "NTNX",
-     "chg": 4.03
-    },
-    {
-     "ticker": "DDOG",
-     "name": "DDOG",
-     "chg": 3.31
+     "ticker": "UAL",
+     "name": "UAL",
+     "chg": 2.55
     }
    ],
    "focus": null
@@ -87,8 +60,8 @@
   {
    "name": "소프트웨어",
    "etf": "IGV",
-   "chg": 0.65,
-   "chg5": 1.79,
+   "chg": 0.68,
+   "chg5": 1.82,
    "rel": 1.65,
    "up": 6,
    "down": 7,
@@ -96,39 +69,66 @@
     {
      "ticker": "DDOG",
      "name": "DDOG",
-     "chg": 3.31
+     "chg": 3.3
     },
     {
      "ticker": "PLTR",
      "name": "PLTR",
-     "chg": 1.3
+     "chg": 1.36
     },
     {
      "ticker": "SNOW",
      "name": "SNOW",
-     "chg": 0.91
+     "chg": 0.86
     }
    ],
    "focus": "소프트웨어"
   },
   {
+   "name": "클라우드",
+   "etf": "SKYY",
+   "chg": 0.68,
+   "chg5": 1.65,
+   "rel": 1.64,
+   "up": 6,
+   "down": 4,
+   "top": [
+    {
+     "ticker": "NET",
+     "name": "NET",
+     "chg": 4.68
+    },
+    {
+     "ticker": "NTNX",
+     "name": "NTNX",
+     "chg": 4.22
+    },
+    {
+     "ticker": "DDOG",
+     "name": "DDOG",
+     "chg": 3.3
+    }
+   ],
+   "focus": null
+  },
+  {
    "name": "2차전지·리튬",
    "etf": "LIT",
-   "chg": 0.18,
-   "chg5": -1.22,
+   "chg": 0.21,
+   "chg5": -1.2,
    "rel": 1.18,
    "up": 2,
    "down": 4,
    "top": [
     {
-     "ticker": "LAC",
-     "name": "LAC",
-     "chg": 0.44
-    },
-    {
      "ticker": "TSLA",
      "name": "TSLA",
-     "chg": 0.42
+     "chg": 0.39
+    },
+    {
+     "ticker": "LAC",
+     "name": "LAC",
+     "chg": 0.01
     },
     {
      "ticker": "SQM",
@@ -141,21 +141,21 @@
   {
    "name": "양자컴퓨터",
    "etf": "QTUM",
-   "chg": -0.58,
-   "chg5": -1.99,
-   "rel": 0.42,
+   "chg": -0.5,
+   "chg5": -1.9,
+   "rel": 0.47,
    "up": 1,
    "down": 5,
    "top": [
     {
      "ticker": "IONQ",
      "name": "IONQ",
-     "chg": 7.18
+     "chg": 7.11
     },
     {
      "ticker": "IBM",
      "name": "IBM",
-     "chg": -0.24
+     "chg": -0.19
     },
     {
      "ticker": "QUBT",
@@ -168,26 +168,26 @@
   {
    "name": "방산·우주",
    "etf": "ITA",
-   "chg": -0.61,
-   "chg5": 0.34,
+   "chg": -0.58,
+   "chg5": 0.37,
    "rel": 0.39,
    "up": 5,
    "down": 5,
    "top": [
     {
-     "ticker": "LMT",
-     "name": "LMT",
-     "chg": 0.82
-    },
-    {
      "ticker": "AXON",
      "name": "AXON",
-     "chg": 0.8
+     "chg": 0.88
+    },
+    {
+     "ticker": "LMT",
+     "name": "LMT",
+     "chg": 0.86
     },
     {
      "ticker": "NOC",
      "name": "NOC",
-     "chg": 0.42
+     "chg": 0.39
     }
    ],
    "focus": null
@@ -195,26 +195,26 @@
   {
    "name": "에너지(석유)",
    "etf": "XLE",
-   "chg": -0.85,
-   "chg5": 1.83,
-   "rel": 0.15,
+   "chg": -0.79,
+   "chg5": 1.89,
+   "rel": 0.18,
    "up": 0,
    "down": 8,
    "top": [
     {
      "ticker": "MPC",
      "name": "MPC",
-     "chg": -0.47
+     "chg": -0.41
     },
     {
      "ticker": "COP",
      "name": "COP",
-     "chg": -0.65
+     "chg": -0.64
     },
     {
      "ticker": "XOM",
      "name": "XOM",
-     "chg": -0.68
+     "chg": -0.7
     }
    ],
    "focus": null
@@ -222,26 +222,26 @@
   {
    "name": "전력·데이터센터 인프라",
    "etf": "GRID",
-   "chg": -0.9,
-   "chg5": 0.26,
-   "rel": 0.11,
+   "chg": -0.81,
+   "chg5": 0.35,
+   "rel": 0.16,
    "up": 0,
    "down": 9,
    "top": [
     {
      "ticker": "PWR",
      "name": "PWR",
-     "chg": -0.75
+     "chg": -0.66
+    },
+    {
+     "ticker": "NRG",
+     "name": "NRG",
+     "chg": -0.7
     },
     {
      "ticker": "ETN",
      "name": "ETN",
-     "chg": -0.92
-    },
-    {
-     "ticker": "GEV",
-     "name": "GEV",
-     "chg": -1.19
+     "chg": -0.81
     }
    ],
    "focus": null
@@ -249,9 +249,9 @@
   {
    "name": "금광",
    "etf": "GDX",
-   "chg": -1.17,
-   "chg5": -2.21,
-   "rel": -0.17,
+   "chg": -1.3,
+   "chg5": -2.33,
+   "rel": -0.33,
    "up": 0,
    "down": 7,
    "top": [
@@ -263,12 +263,12 @@
     {
      "ticker": "WPM",
      "name": "WPM",
-     "chg": -0.41
+     "chg": -0.54
     },
     {
      "ticker": "AEM",
      "name": "AEM",
-     "chg": -1.36
+     "chg": -1.34
     }
    ],
    "focus": null
@@ -276,21 +276,21 @@
   {
    "name": "로봇·자동화",
    "etf": "BOTZ",
-   "chg": -1.48,
-   "chg5": -1.33,
-   "rel": -0.48,
+   "chg": -1.42,
+   "chg5": -1.26,
+   "rel": -0.45,
    "up": 1,
    "down": 9,
    "top": [
     {
      "ticker": "TSLA",
      "name": "TSLA",
-     "chg": 0.42
+     "chg": 0.39
     },
     {
      "ticker": "PATH",
      "name": "PATH",
-     "chg": -0.22
+     "chg": -0.33
     },
     {
      "ticker": "ISRG",
@@ -303,26 +303,26 @@
   {
    "name": "지역은행",
    "etf": "KRE",
-   "chg": -1.58,
-   "chg5": -0.65,
-   "rel": -0.57,
+   "chg": -1.53,
+   "chg5": -0.6,
+   "rel": -0.56,
    "up": 0,
    "down": 8,
    "top": [
     {
      "ticker": "MTB",
      "name": "MTB",
-     "chg": -1.17
-    },
-    {
-     "ticker": "HBAN",
-     "name": "HBAN",
-     "chg": -1.24
+     "chg": -1.15
     },
     {
      "ticker": "CFG",
      "name": "CFG",
-     "chg": -1.27
+     "chg": -1.2
+    },
+    {
+     "ticker": "HBAN",
+     "name": "HBAN",
+     "chg": -1.23
     }
    ],
    "focus": null
@@ -330,26 +330,26 @@
   {
    "name": "반도체",
    "etf": "SMH",
-   "chg": -1.7,
-   "chg5": -1.66,
-   "rel": -0.69,
+   "chg": -1.63,
+   "chg5": -1.59,
+   "rel": -0.66,
    "up": 0,
    "down": 14,
    "top": [
     {
      "ticker": "TSM",
      "name": "TSM",
-     "chg": -0.35
+     "chg": -0.31
     },
     {
      "ticker": "ASML",
      "name": "ASML",
-     "chg": -0.59
+     "chg": -0.45
     },
     {
      "ticker": "AMD",
      "name": "AMD",
-     "chg": -0.89
+     "chg": -0.78
     }
    ],
    "focus": null
@@ -357,26 +357,26 @@
   {
    "name": "주택건설",
    "etf": "XHB",
-   "chg": -1.71,
-   "chg5": -1.3,
-   "rel": -0.7,
+   "chg": -1.65,
+   "chg5": -1.25,
+   "rel": -0.69,
    "up": 0,
    "down": 8,
    "top": [
     {
      "ticker": "KBH",
      "name": "KBH",
-     "chg": -0.93
+     "chg": -0.74
     },
     {
      "ticker": "NVR",
      "name": "NVR",
-     "chg": -1.39
+     "chg": -1.37
     },
     {
      "ticker": "HD",
      "name": "HD",
-     "chg": -1.5
+     "chg": -1.44
     }
    ],
    "focus": null
@@ -384,26 +384,26 @@
   {
    "name": "바이오",
    "etf": "XBI",
-   "chg": -1.79,
-   "chg5": -2.28,
-   "rel": -0.79,
-   "up": 1,
-   "down": 10,
+   "chg": -1.67,
+   "chg5": -2.16,
+   "rel": -0.7,
+   "up": 2,
+   "down": 9,
    "top": [
     {
      "ticker": "MRNA",
      "name": "MRNA",
-     "chg": 3.37
+     "chg": 3.65
     },
     {
      "ticker": "ALNY",
      "name": "ALNY",
-     "chg": -0.17
+     "chg": 0.03
     },
     {
      "ticker": "EXEL",
      "name": "EXEL",
-     "chg": -0.67
+     "chg": -0.58
     }
    ],
    "focus": null
@@ -411,53 +411,26 @@
   {
    "name": "소매·소비",
    "etf": "XRT",
-   "chg": -1.79,
-   "chg5": -1.2,
-   "rel": -0.79,
+   "chg": -1.76,
+   "chg5": -1.17,
+   "rel": -0.8,
    "up": 0,
    "down": 8,
    "top": [
     {
      "ticker": "COST",
      "name": "COST",
-     "chg": -0.46
+     "chg": -0.4
+    },
+    {
+     "ticker": "TJX",
+     "name": "TJX",
+     "chg": -0.89
     },
     {
      "ticker": "ROST",
      "name": "ROST",
-     "chg": -0.96
-    },
-    {
-     "ticker": "WMT",
-     "name": "WMT",
-     "chg": -0.96
-    }
-   ],
-   "focus": null
-  },
-  {
-   "name": "원전·우라늄",
-   "etf": "URA",
-   "chg": -1.88,
-   "chg5": -1.55,
-   "rel": -0.87,
-   "up": 0,
-   "down": 9,
-   "top": [
-    {
-     "ticker": "CCJ",
-     "name": "CCJ",
-     "chg": -1.07
-    },
-    {
-     "ticker": "NXE",
-     "name": "NXE",
-     "chg": -1.48
-    },
-    {
-     "ticker": "BWXT",
-     "name": "BWXT",
-     "chg": -1.63
+     "chg": -0.91
     }
    ],
    "focus": null
@@ -465,26 +438,53 @@
   {
    "name": "태양광",
    "etf": "TAN",
-   "chg": -1.97,
-   "chg5": -0.66,
-   "rel": -0.97,
+   "chg": -1.81,
+   "chg5": -0.5,
+   "rel": -0.84,
    "up": 0,
    "down": 7,
    "top": [
     {
      "ticker": "NXT",
      "name": "NXT",
-     "chg": -2.23
+     "chg": -1.96
     },
     {
      "ticker": "FSLR",
      "name": "FSLR",
-     "chg": -2.47
+     "chg": -2.36
     },
     {
      "ticker": "ENPH",
      "name": "ENPH",
-     "chg": -2.8
+     "chg": -2.66
+    }
+   ],
+   "focus": null
+  },
+  {
+   "name": "원전·우라늄",
+   "etf": "URA",
+   "chg": -1.94,
+   "chg5": -1.62,
+   "rel": -0.97,
+   "up": 0,
+   "down": 9,
+   "top": [
+    {
+     "ticker": "CCJ",
+     "name": "CCJ",
+     "chg": -1.1
+    },
+    {
+     "ticker": "BWXT",
+     "name": "BWXT",
+     "chg": -1.51
+    },
+    {
+     "ticker": "NXE",
+     "name": "NXE",
+     "chg": -1.58
     }
    ],
    "focus": null
@@ -492,26 +492,26 @@
   {
    "name": "구리·원자재",
    "etf": "COPX",
-   "chg": -2.08,
-   "chg5": -2.83,
-   "rel": -1.08,
+   "chg": -2.07,
+   "chg5": -2.82,
+   "rel": -1.11,
    "up": 0,
    "down": 4,
    "top": [
     {
      "ticker": "TECK",
      "name": "TECK",
-     "chg": -0.33
+     "chg": -0.41
     },
     {
      "ticker": "HBM",
      "name": "HBM",
-     "chg": -0.76
+     "chg": -0.96
     },
     {
      "ticker": "SCCO",
      "name": "SCCO",
-     "chg": -1.09
+     "chg": -1.19
     }
    ],
    "focus": null
@@ -519,26 +519,26 @@
   {
    "name": "가상자산",
    "etf": "BITQ",
-   "chg": -3.9,
-   "chg5": -4.03,
-   "rel": -2.9,
+   "chg": -3.97,
+   "chg5": -4.1,
+   "rel": -3.0,
    "up": 0,
    "down": 7,
    "top": [
     {
      "ticker": "MSTR",
      "name": "MSTR",
-     "chg": -0.46
+     "chg": -0.42
     },
     {
      "ticker": "HOOD",
      "name": "HOOD",
-     "chg": -2.97
+     "chg": -3.17
     },
     {
      "ticker": "COIN",
      "name": "COIN",
-     "chg": -3.54
+     "chg": -3.58
     }
    ],
    "focus": null
