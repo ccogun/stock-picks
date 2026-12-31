@@ -12,8 +12,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 136.63,
-   "lastAt": "2026-12-31T09:35:36-05:00"
+   "last": 136.53,
+   "lastAt": "2026-12-31T09:43:35-05:00"
   },
   {
    "id": "soxx-103",
@@ -27,8 +27,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 136.63,
-   "lastAt": "2026-12-31T09:35:36-05:00"
+   "last": 136.53,
+   "lastAt": "2026-12-31T09:43:35-05:00"
   },
   {
    "id": "soxx-87",
@@ -42,8 +42,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 136.63,
-   "lastAt": "2026-12-31T09:35:36-05:00"
+   "last": 136.53,
+   "lastAt": "2026-12-31T09:43:35-05:00"
   },
   {
    "id": "soxl-11",
@@ -57,8 +57,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 34.44,
-   "lastAt": "2026-12-31T09:35:35-05:00"
+   "last": 34.41,
+   "lastAt": "2026-12-31T09:43:34-05:00"
   },
   {
    "id": "amd-359",
@@ -72,8 +72,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 469.51,
-   "lastAt": "2026-12-31T09:35:34-05:00"
+   "last": 468.18,
+   "lastAt": "2026-12-31T09:43:34-05:00"
   },
   {
    "id": "amd-265",
@@ -87,19 +87,8 @@
    "hitAt": null,
    "hitPrice": null,
    "notified": false,
-   "last": 469.51,
-   "lastAt": "2026-12-31T09:35:34-05:00"
-  },
-  {
-   "id": "hold-2026-12-24-KOSPI-theme-088350.KS-12290903",
-   "kind": "holding",
-   "ticker": "088350.KS",
-   "name": "한화생명",
-   "msg": "한화생명 — 1차 익절 (절반): 현재 4,300원(+3.4%) · 매도 절반 · 4,300원 부근(지정가) | +3% 4,285원 도달 — 절반 매도, 나머지 손절선은 매수가(4,160원)",
-   "active": false,
-   "hitAt": "2026-12-29T09:03+09:00",
-   "notified": true,
-   "notifiedBy": "ntfy"
+   "last": 468.18,
+   "lastAt": "2026-12-31T09:43:34-05:00"
   },
   {
    "id": "hold-2026-12-11-KOSDAQ-theme_cand-388720.KQ-12290909",
@@ -432,5 +421,5 @@
    "notifiedBy": "ntfy"
   }
  ],
- "checkedAt": "2026-12-31T23:35+09:00"
+ "checkedAt": "2026-12-31T23:43+09:00"
 }
