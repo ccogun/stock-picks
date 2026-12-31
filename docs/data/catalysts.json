@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "ticker": "WAT",
+   "name": "Waters Corporation",
+   "date": "2027-01-12",
+   "type": "실적",
+   "summary": "JP모건 헬스케어 콘퍼런스 2027 발표 예정(2027-01-12, 회사 보도자료) — 2027년 가이던스 언급 여부 주목",
+   "strength": "약",
+   "upcoming": true,
+   "source": "Waters 보도자료(Finviz)"
+  },
+  {
    "ticker": "263860.KQ",
    "name": "지니언스",
    "date": "2026-12-30",
@@ -301,5 +311,5 @@
    "source": "Business Wire/BioSpace"
   }
  ],
- "updated": "2026-12-31T08:50+09:00"
+ "updated": "2026-12-31T21:45+09:00"
 }
