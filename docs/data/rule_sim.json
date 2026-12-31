@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-31T08:25+09:00",
+ "updated": "2026-12-31T09:20+09:00",
  "amt": 10000000,
  "all": {
-  "n": 521,
+  "n": 522,
   "pnl": 25951912,
-  "pnlNet": 16464912,
+  "pnlNet": 16441912,
   "avg": 0.5,
   "win": 41,
-  "open": 235,
+  "open": 236,
   "bench": 1.8
  },
  "byMethod": {
   "chart": {
-   "n": 53,
+   "n": 54,
    "pnl": -5142909,
-   "pnlNet": -5763909,
-   "avg": -0.97,
-   "win": 34,
-   "open": 20,
-   "bench": 0.66
+   "pnlNet": -5786909,
+   "avg": -0.95,
+   "win": 33,
+   "open": 21,
+   "bench": 0.65
   },
   "combined": {
    "n": 21,
@@ -86,13 +86,13 @@
  },
  "byRegion": {
   "KR": {
-   "n": 329,
+   "n": 330,
    "pnl": 44200415,
-   "pnlNet": 36633415,
+   "pnlNet": 36610415,
    "avg": 1.34,
    "win": 44,
-   "open": 152,
-   "bench": 2.44
+   "open": 153,
+   "bench": 2.43
   },
   "US": {
    "n": 192,
@@ -106,7 +106,7 @@
  },
  "exits": {
   "손절": 200,
-  "보유 중": 190,
+  "보유 중": 191,
   "추적 손절": 50,
   "본전 정리": 36,
   "1차 익절 후 보유": 33,
@@ -673,18 +673,18 @@
  },
  "v2": {
   "all": {
-   "n": 521,
+   "n": 522,
    "old": 0.48,
    "new": 0.61,
    "oldWin": 40,
    "newWin": 44
   },
   "good": {
-   "n": 91,
+   "n": 92,
    "old": -0.84,
    "new": 0.22,
    "oldWin": 35,
-   "newWin": 42
+   "newWin": 41
   },
   "weak": {
    "n": 430,
@@ -699,7 +699,8 @@
   "2026-12-25-KOSPI-chart-006120.KS": 1.3,
   "2026-12-28-KOSDAQ-chart-468530.KQ": 1.3,
   "2026-12-30-KOSDAQ-chart-263860.KQ": 1.3,
-  "2026-12-30-KOSDAQ-chart-121600.KQ": 1.3
+  "2026-12-30-KOSDAQ-chart-121600.KQ": 1.3,
+  "2026-12-31-KOSPI-chart-068270.KS": 1.3
  },
  "pickQ": {
   "2026-11-20-KOSPI-investor-015760.KS": false,
@@ -1221,6 +1222,7 @@
   "2026-12-30-SP500-theme_lead-LUV": false,
   "2026-12-30-SP500-theme_lead-DDOG": false,
   "2026-12-30-SP500-theme_cand-PLTR": false,
-  "2026-12-30-SP500-theme_lead-NET": false
+  "2026-12-30-SP500-theme_lead-NET": false,
+  "2026-12-31-KOSPI-chart-068270.KS": true
  }
 }
