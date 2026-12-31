@@ -594,7 +594,7 @@
   "industry": "Insurance - Diversified",
   "summaryEn": "Berkshire Hathaway Inc., together with its subsidiaries, engages in the insurance, freight rail transportation, and utility businesses. The company provides property, casualty, life, accident, and health insurance and reinsurance; operates railroad systems in North America; generates, transmits, stores, and distributes electricity from natural gas, coal, wind, solar, hydroelectric, nuclear, and ge",
   "ko": "버크셔 해서웨이. 워런 버핏이 이끈 지주회사로 보험(가이코)·철도·에너지 사업과 대규모 주식 투자를 합니다.",
-  "at": "2027-01-01T00:26+09:00"
+  "at": "2027-01-01T01:23+09:00"
  },
  "AAPL": {
   "summary": "애플은 스마트폰, 개인용 컴퓨터, 태블릿, 웨어러블 및 액세서리를 설계, 제조 및 판매하고 다양한 관련 서비스를 판매한다. 제품 카테고리는 iPhone, Mac, iPad, Wearables, Home 및 액세서리를 포함한다. 소프트웨어 플랫폼은 iOS, iPadOS, macOS, watchOS 및 tvOS를 포함한다.",
@@ -1549,7 +1549,7 @@
   "industry": "Beverages - Wineries & Distilleries",
   "summaryEn": "Brown-Forman Corporation, together with its subsidiaries, manufactures, distills, bottles, imports, exports, markets, and sells a variety of alcohol beverages. The company provides spirits, wines, whiskey spirits, whiskey-based flavored liqueurs, ready-to-drink cocktails, ready-to-pour products, vodkas, tequilas, gin, brandy, rum, bourbons, and liqueurs.",
   "ko": "잭다니엘 위스키로 유명한 미국 주류 회사로, 우드포드 리저브·핀리커 진 등 증류주를 만들어 세계 각국에 판매한다.",
-  "at": "2027-01-01T00:26+09:00"
+  "at": "2027-01-01T01:23+09:00"
  },
  "035900.KQ": {
   "sector": "코스닥 오락·문화",
@@ -3200,5 +3200,41 @@
   "industry": "제약",
   "summary": "동사는 2008년 유켐 주식회사로 설립되었고, 2010년 삼천리제약을 흡수합병하며 에스티팜주식회사로 상호 변경함. 2019년 유럽 소재 CRO 업체를 인수하고, 2021년 미국에 xRNA 및 유전자 치료제 개발 회사를 설립하여 One-stop-service 밸류체인을 구축함. 동사는 올리고핵산치료제 및 저분자 화학합성 신약 원료의약품 CDMO를 주력 사업으로 영위하고 있음.",
   "at": "2026-12-31T10:23+09:00"
+ },
+ "LAC": {
+  "summary": "이 회사는 리튬 자원 회사다. 이 회사는 태커 패스를 생산 단계로 발전시키는 데 주력한다. 이 회사는 전액 출자 자회사인 Lithium Nevada Corp를 통해 네바다주 북부 훔볼트 카운티에 위치한 Thacker Pass 프로젝트의 100% 지분을 소유하고 있다.",
+  "nameKo": "리튬 아메리카스",
+  "src": "naver",
+  "sector": "소재",
+  "industry": "Other Industrial Metals & Mining",
+  "summaryEn": "Lithium Americas Corp., a resource and materials company, focuses on developing, building, and operating of lithium deposits and chemical processing facilities in the United States and Canada. The company's flagship asset is the Thacker Pass project located in the McDermitt Caldera in Humboldt County, northern Nevada, as well as invests in exploration properties in the United States and Canada.",
+  "at": "2027-01-01T01:23+09:00"
+ },
+ "ALB": {
+  "summary": "이 회사는 필수 자원을 이동성, 에너지, 연결성 및 건강을 위한 핵심 요소로 전환하는 데 주력한다. 특수 화학 물질을 개발, 제조 및 판매하는 글로벌 기업이다. 에너지 저, 특수 화학, 케젠(Ketjen) 부문이 있다.",
+  "nameKo": "앨버말",
+  "src": "naver",
+  "sector": "소재",
+  "industry": "Specialty Chemicals",
+  "summaryEn": "Albemarle Corporation provides energy storage solutions worldwide. It operates through three segments: Energy Storage, Specialties, and Ketjen.",
+  "at": "2027-01-01T01:23+09:00"
+ },
+ "SCCO": {
+  "summary": "이 회사는 통합 구리 생산업체다. 구리, 몰리브덴, 은, 아연 생산에 종사한다. 광산, 제련 및 정제 시설은 페루와 멕시코에 위치하고 있으며 해당 국가와 아르헨티나, 칠레, 에콰도르에서 탐사 활동을 수행하고 있다.",
+  "nameKo": "서던 코퍼",
+  "src": "naver",
+  "sector": "소재",
+  "industry": "Copper",
+  "summaryEn": "Southern Copper Corporation engages in mining, exploring, smelting, and refining copper and other minerals in Mexico, the United States, Peru, Brazil, Chile, and Other American countries. The company is involved in the mining, milling, and flotation of copper ore to produce copper and molybdenum concentrates; smelting of copper concentrates to produce blister and anode copper; refining of anode co",
+  "at": "2027-01-01T01:23+09:00"
+ },
+ "FCX": {
+  "summary": "이 회사는 국제적인 광업 회사다. 구리, 금, 몰리브덴의 매장량이 입증되고 매장 가능성이 높은 지역적으로 다양한 자산을 운영한다. 자산 포트폴리오에는 구리 및 금 매장지인 인도네시아의 Grasberg 광구, 애리조나주 Morenci 광구 및 페루의 Cerro Verde 광구 등 북미와 남미에서 대규모 광산 운영이 포함된다.",
+  "nameKo": "프리포트 맥모란",
+  "src": "naver",
+  "sector": "소재",
+  "industry": "Copper",
+  "summaryEn": "Freeport-McMoRan Inc. engages in the mining of mineral properties in North America, South America, and Indonesia.",
+  "at": "2027-01-01T01:23+09:00"
  }
 }
