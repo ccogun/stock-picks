@@ -1,13 +1,13 @@
 {
- "updated": "2027-01-02T00:20+09:00",
+ "updated": "2027-01-02T01:24+09:00",
  "amt": 10000000,
  "all": {
-  "n": 542,
+  "n": 543,
   "pnl": 23307752,
-  "pnlNet": 13389752,
+  "pnlNet": 13379752,
   "avg": 0.43,
   "win": 39,
-  "open": 254,
+  "open": 255,
   "bench": 1.62
  },
  "byMethod": {
@@ -75,13 +75,13 @@
    "bench": 1.27
   },
   "theme_lead": {
-   "n": 109,
+   "n": 110,
    "pnl": 11559391,
-   "pnlNet": 9286391,
-   "avg": 1.06,
+   "pnlNet": 9276391,
+   "avg": 1.05,
    "win": 45,
-   "open": 73,
-   "bench": 1.06
+   "open": 74,
+   "bench": 1.05
   }
  },
  "byRegion": {
@@ -95,17 +95,17 @@
    "bench": 2.32
   },
   "US": {
-   "n": 196,
+   "n": 197,
    "pnl": -22816703,
-   "pnlNet": -24776703,
+   "pnlNet": -24786703,
    "avg": -1.16,
-   "win": 32,
-   "open": 86,
+   "win": 31,
+   "open": 87,
    "bench": 0.39
   }
  },
  "exits": {
-  "보유 중": 209,
+  "보유 중": 210,
   "손절": 202,
   "추적 손절": 50,
   "본전 정리": 36,
@@ -691,8 +691,8 @@
  },
  "v2": {
   "all": {
-   "n": 542,
-   "old": 0.42,
+   "n": 543,
+   "old": 0.41,
    "new": 0.56,
    "oldWin": 38,
    "newWin": 42
@@ -705,7 +705,7 @@
    "newWin": 40
   },
   "weak": {
-   "n": 448,
+   "n": 449,
    "old": 0.69,
    "new": 0.66,
    "oldWin": 39,
@@ -1261,6 +1261,7 @@
   "2027-01-01-KOSDAQ-theme_cand-041020.KQ": false,
   "2027-01-01-KOSDAQ-theme_cand-319400.KQ": false,
   "2027-01-01-KOSPI-theme_cand-011210.KS": false,
-  "2027-01-01-KOSDAQ-theme_cand-079370.KQ": false
+  "2027-01-01-KOSDAQ-theme_cand-079370.KQ": false,
+  "2027-01-01-SP500-theme_lead-HBM": false
  }
 }

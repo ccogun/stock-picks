@@ -1,17 +1,5 @@
 [
  {
-  "at": "2026-12-23T08:24+09:00",
-  "scanned": [
-   "KOSPI",
-   "KOSDAQ",
-   "SP500",
-   "NASDAQ",
-   "ETF_KR",
-   "ETF_US"
-  ],
-  "added": []
- },
- {
   "at": "2026-12-23T09:20+09:00",
   "scanned": [
    "KOSPI",
@@ -2060,5 +2048,16 @@
    "ETF_US"
   ],
   "added": []
+ },
+ {
+  "at": "2027-01-02T01:24+09:00",
+  "scanned": [
+   "SP500",
+   "NASDAQ",
+   "ETF_US"
+  ],
+  "added": [
+   "US:HBM(구리·원자재 대장주)"
+  ]
  }
 ]
