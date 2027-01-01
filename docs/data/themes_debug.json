@@ -81,11 +81,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/052400",
     "newPcUrl": "https://stock.naver.com/domestic/stock/052400",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/052400_interest.png",
+    "marketValueRaw": "747355587800",
+    "closePriceRaw": "35050",
     "compareToPreviousClosePriceRaw": "3750",
     "accumulatedTradingVolumeRaw": "932751",
-    "accumulatedTradingValueRaw": "31929000000",
-    "marketValueRaw": "747355587800",
-    "closePriceRaw": "35050"
+    "accumulatedTradingValueRaw": "31929000000"
    },
    {
     "stockType": "domestic",
@@ -135,11 +135,11 @@
     "endUrl": "https://m.stock.naver.com/domestic/stock/088340",
     "newPcUrl": "https://stock.naver.com/domestic/stock/088340",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/088340_interest.png",
+    "marketValueRaw": "28499323040",
+    "closePriceRaw": "6530",
     "compareToPreviousClosePriceRaw": "580",
     "accumulatedTradingVolumeRaw": "310220",
-    "accumulatedTradingValueRaw": "2024000000",
-    "marketValueRaw": "28499323040",
-    "closePriceRaw": "6530"
+    "accumulatedTradingValueRaw": "2024000000"
    }
   ]
  }
