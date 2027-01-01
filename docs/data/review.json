@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:21+09:00",
+ "updated": "2027-01-01T13:23+09:00",
  "metric": "10거래일 시점 지수 대비 초과수익(%p), 손절 종료는 종료 시점 값",
  "overall": {
   "combined": {
@@ -689,7 +689,7 @@
   "div_min_us": 0.03,
   "quality_roe_min": 0.15,
   "reversal_rsi": 30,
-  "swing_vol": 3.0,
+  "swing_vol": 3.25,
   "flow_bonus": 10,
   "pullback_in_bear": false,
   "investor_stop": 0.09,
@@ -697,13 +697,6 @@
   "theme_max": 1
  },
  "recentChanges": [
-  {
-   "at": "2026-12-25T12:25+09:00",
-   "param": "swing_vol",
-   "old": 2.75,
-   "new": 3.0,
-   "reason": "swing 신호 최근 13건 적중 23.1%, 평균 -6.64%p → 기준 강화"
-  },
   {
    "at": "2026-12-25T12:25+09:00",
    "param": "weight.swing",
@@ -766,6 +759,13 @@
    "old": -15,
    "new": -20,
    "reason": "macd 신호 최근 30건 적중 30.0%, 평균 -1.88%p → 기준 강화"
+  },
+  {
+   "at": "2027-01-01T13:23+09:00",
+   "param": "swing_vol",
+   "old": 3.0,
+   "new": 3.25,
+   "reason": "swing 신호 최근 13건 적중 23.1%, 평균 -6.64%p → 기준 강화"
   }
  ]
 }
